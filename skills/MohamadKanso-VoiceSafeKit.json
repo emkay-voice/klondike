@@ -31,7 +31,7 @@
   "icon_color": null,
   "source": "https://github.com/MohamadKanso/VoiceSafeKit",
   "package_name": "voicesafekit",
-  "pypi_version": "0.6.0",
+  "pypi_version": "0.7.1",
   "license": "MIT",
   "archived": false,
   "author": "MohamadKanso",
@@ -60,8 +60,9 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-05-02T13:45:47Z",
-  "last_updated": "2026-11-07T17:12:48.158909Z",
+  "last_updated": "2026-12-19T14:41:33.940533Z",
+  "pushed_at": "2026-12-19T14:40:49Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.6.0"
+  "pypi_latest": "0.7.1"
 }

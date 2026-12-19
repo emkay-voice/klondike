@@ -18,7 +18,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-control-panel",
   "package_name": "ovos-control-panel",
-  "pypi_version": "0.0.1a116",
+  "pypi_version": "0.0.1a117",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -27,7 +27,7 @@
   "type_group": "Tool",
   "stars": 1,
   "forks": 1,
-  "open_issues": 4,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -53,8 +53,9 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-10T17:37:33Z",
-  "last_updated": "2026-12-09T02:36:43.426242Z",
+  "last_updated": "2026-12-19T12:48:25.196635Z",
+  "pushed_at": "2026-12-19T12:48:05Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a116"
+  "pypi_latest": "0.0.1a117"
 }

@@ -229,11 +229,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T23:05:13Z",
-    "last_updated": "2026-12-05T11:14:47.871290Z",
+    "last_updated": "2026-12-09T21:16:13.140470Z",
+    "pushed_at": "2026-12-19T10:56:25Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.2.1",
     "compat": {
       "badge_id": "ovos-skill-365tomorrows-stories.emkay-voice",
@@ -1837,9 +1838,10 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T12:16:45Z",
-    "last_updated": "2026-11-22T11:34:17.319794Z",
+    "last_updated": "2026-12-09T21:11:30.939528Z",
+    "pushed_at": "2026-12-19T10:56:20Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.2",
@@ -1908,7 +1910,7 @@
     "type_group": "Skill",
     "stars": 1,
     "forks": 2,
-    "open_issues": 2,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -1925,14 +1927,21 @@
       }
     ],
     "languages": [
+      "da-dk",
       "en-us"
     ],
-    "locale_content": {},
-    "in_ovos_localize": false,
+    "locale_content": {
+      "da-dk": {
+        "name": "Andrew Lang Eventyr (udbyder)",
+        "description": "Andrew Langs eventyrb\u00f8ger, udbyder til ovos-common-reading-pipeline-plugin. Ingen selvst\u00e6ndig stemmegr\u00e6nseflade. Kun p\u00e5 engelsk, ingen overs\u00e6ttelse."
+      }
+    },
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T19:20:27Z",
-    "last_updated": "2026-12-05T11:16:04.456628Z",
+    "last_updated": "2026-12-10T09:17:23.067041Z",
+    "pushed_at": "2026-12-19T10:56:16Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-andrew-lang-tales.emkay-voice",
@@ -2414,11 +2423,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T18:24:40Z",
-    "last_updated": "2026-12-05T11:15:06.954483Z",
+    "last_updated": "2026-12-09T21:16:22.773849Z",
+    "pushed_at": "2026-12-19T10:56:11Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.2.1",
     "compat": {
       "badge_id": "ovos-skill-arxiv-papers.emkay-voice",
@@ -3110,11 +3120,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-11-22T15:36:23Z",
-    "last_updated": "2026-12-05T23:14:10.384261Z",
+    "last_updated": "2026-12-09T21:22:00.494318Z",
+    "pushed_at": "2026-12-19T10:56:08Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.2",
     "compat": {
       "badge_id": "ovos-skill-autovolume.emkay-voice",
@@ -3569,9 +3580,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-06T15:41:17Z",
-    "last_updated": "2026-12-06T17:42:37.969301Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-12-13T15:58:43.555833Z",
+    "pushed_at": "2026-12-19T10:50:42Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0",
     "compat": {
       "badge_id": "ovos-skill-backgammon.emkay-voice",
@@ -3697,7 +3709,7 @@
     "type_group": "Skill",
     "stars": 1,
     "forks": 2,
-    "open_issues": 2,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -3714,10 +3726,15 @@
       }
     ],
     "languages": [
+      "da-dk",
       "de-de",
       "en-us"
     ],
     "locale_content": {
+      "da-dk": {
+        "name": "Bechstein Eventyr (udbyder)",
+        "description": "Ludwig Bechsteins tyske eventyr, udbyder til ovos-common-reading-pipeline-plugin. Kun p\u00e5 tysk, ingen overs\u00e6ttelse."
+      },
       "de-de": {
         "name": "Bechstein-M\u00e4rchen (Anbieter)",
         "description": "Anbieter f\u00fcr Ludwig Bechsteins deutsche M\u00e4rchen f\u00fcr ovos-common-reading-pipeline-plugin. Nur auf Deutsch, keine \u00dcbersetzung.",
@@ -3727,11 +3744,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T21:45:17Z",
-    "last_updated": "2026-12-05T11:15:07.358194Z",
+    "last_updated": "2026-12-10T09:17:19.921892Z",
+    "pushed_at": "2026-12-19T10:56:03Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-bechstein-tales.emkay-voice",
@@ -3797,7 +3815,7 @@
     "type_group": "Infrastructure",
     "stars": 0,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "on_pypi": false,
     "has_release": true,
     "in_ovos_store": false,
@@ -3827,8 +3845,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-27T23:30:01Z",
-    "last_updated": "2026-12-19T11:34:51Z",
-    "pushed_at": "2026-12-19T11:34:51Z",
+    "last_updated": "2026-12-19T12:54:51Z",
+    "pushed_at": "2026-12-19T12:54:51Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -4065,8 +4083,9 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-08T15:07:54Z",
     "last_updated": "2026-12-09T21:58:51.553614Z",
+    "pushed_at": "2026-12-19T10:55:59Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a7",
     "compat": {
       "badge_id": "ovos-skill-body-teacher.emkay-voice",
@@ -5260,9 +5279,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-06T14:13:37Z",
-    "last_updated": "2026-12-06T15:21:51.399318Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-12-13T15:59:21.874725Z",
+    "pushed_at": "2026-12-19T10:50:38Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0",
     "compat": {
       "badge_id": "ovos-skill-checkers.emkay-voice",
@@ -5901,9 +5921,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-06T14:13:19Z",
-    "last_updated": "2026-12-06T14:42:14.110676Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-12-13T16:00:19.551633Z",
+    "pushed_at": "2026-12-19T10:50:45Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0",
     "compat": {
       "badge_id": "ovos-skill-code-breaker.emkay-voice",
@@ -6511,9 +6532,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T14:56:13Z",
-    "last_updated": "2026-12-04T18:18:59Z",
+    "last_updated": "2026-12-19T12:19:54Z",
+    "pushed_at": "2026-12-19T12:19:54Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "andlo-ovos-common-reading-pipeline-plugin",
@@ -7386,7 +7408,7 @@
       "public-domain",
       "free-software",
       "teacher",
-      "kids"
+      "family"
     ],
     "category": "Education",
     "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-copyright-teacher/main/icon.png",
@@ -7631,9 +7653,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-08T14:56:01Z",
-    "last_updated": "2026-12-08T23:07:39.628165Z",
+    "last_updated": "2026-12-11T07:42:24.597391Z",
+    "pushed_at": "2026-12-19T10:55:52Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a7",
     "compat": {
       "badge_id": "ovos-skill-copyright-teacher.emkay-voice",
@@ -7699,7 +7722,7 @@
     "type_group": "Skill",
     "stars": 1,
     "forks": 2,
-    "open_issues": 1,
+    "open_issues": 0,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -7716,10 +7739,15 @@
       }
     ],
     "languages": [
+      "da-dk",
       "en-us",
       "fr-fr"
     ],
     "locale_content": {
+      "da-dk": {
+        "name": "Cosquin Eventyr (udbyder)",
+        "description": "Emmanuel Cosquins folkeeventyr fra Lorraine, udbyder til ovos-common-reading-pipeline-plugin. Kun p\u00e5 fransk, ingen overs\u00e6ttelse."
+      },
       "fr-fr": {
         "name": "Contes de Cosquin (fournisseur)",
         "description": "Fournisseur des contes populaires de Lorraine d'Emmanuel Cosquin pour ovos-common-reading-pipeline-plugin. Uniquement en fran\u00e7ais, sans traduction.",
@@ -7729,11 +7757,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T22:16:02Z",
-    "last_updated": "2026-12-05T11:15:54.707444Z",
+    "last_updated": "2026-12-10T09:17:27.880544Z",
+    "pushed_at": "2026-12-19T10:55:48Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-cosquin-tales.emkay-voice",
@@ -9622,11 +9651,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-11-21T14:16:22Z",
-    "last_updated": "2026-12-05T23:12:30.484720Z",
+    "last_updated": "2026-12-10T09:18:50.074147Z",
+    "pushed_at": "2026-12-19T10:55:44Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.3",
     "compat": {
       "badge_id": "ovos-skill-documents.emkay-voice",
@@ -9793,7 +9823,7 @@
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 2,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -9968,9 +9998,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-06T18:18:57Z",
-    "last_updated": "2026-12-06T19:48:22.121864Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-12-11T21:05:15.434728Z",
+    "pushed_at": "2026-12-19T10:50:49Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.3",
     "compat": {
       "badge_id": "ovos-skill-drawing.emkay-voice",
@@ -10035,7 +10066,7 @@
     "type_group": "Infrastructure",
     "stars": 8,
     "forks": 2,
-    "open_issues": 38,
+    "open_issues": 40,
     "on_pypi": false,
     "has_release": true,
     "in_ovos_store": false,
@@ -10065,8 +10096,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-14T19:56:56Z",
-    "last_updated": "2026-12-19T11:29:08Z",
-    "pushed_at": "2026-12-19T11:29:08Z",
+    "last_updated": "2026-12-19T14:51:50Z",
+    "pushed_at": "2026-12-19T14:51:50Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -10117,8 +10148,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-16T16:44:24Z",
-    "last_updated": "2026-12-19T11:27:40Z",
-    "pushed_at": "2026-12-19T11:27:40Z",
+    "last_updated": "2026-12-19T14:31:20Z",
+    "pushed_at": "2026-12-19T14:31:20Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -11929,6 +11960,11 @@
         "name": "show_pictures",
         "type": "checkbox",
         "label": "Show pictures on the screen"
+      },
+      {
+        "name": "answer_seconds",
+        "type": "number",
+        "label": "Time to think (seconds)"
       }
     ],
     "settings": "fields",
@@ -12108,11 +12144,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-08-16T19:34:38Z",
-    "last_updated": "2026-12-05T23:14:18.188727Z",
+    "last_updated": "2026-12-11T21:04:00.942162Z",
+    "pushed_at": "2026-12-19T10:55:40Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.5",
     "compat": {
       "badge_id": "ovos-skill-geography-practice.emkay-voice",
@@ -12445,6 +12482,11 @@
         "name": "show_pictures",
         "type": "checkbox",
         "label": "Show pictures on the screen"
+      },
+      {
+        "name": "answer_seconds",
+        "type": "number",
+        "label": "Time to think (seconds)"
       }
     ],
     "settings": "fields",
@@ -12619,11 +12661,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-08-17T10:58:37Z",
-    "last_updated": "2026-12-05T23:13:35.389494Z",
+    "last_updated": "2026-12-11T21:04:35.566563Z",
+    "pushed_at": "2026-12-19T10:55:35Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.5",
     "compat": {
       "badge_id": "ovos-skill-geometry-practice.emkay-voice",
@@ -12775,9 +12818,10 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T18:04:14Z",
-    "last_updated": "2026-11-22T11:36:37.764717Z",
+    "last_updated": "2026-12-09T21:22:31.041539Z",
+    "pushed_at": "2026-12-19T10:55:31Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.2",
@@ -13191,7 +13235,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-04T06:43:42Z",
-    "last_updated": "2026-12-05T17:13:07Z",
+    "last_updated": "2026-12-19T11:45:55Z",
+    "pushed_at": "2026-12-19T11:45:55Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -13468,7 +13513,7 @@
     "type_group": "Skill",
     "stars": 0,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -13659,9 +13704,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-10T15:52:22Z",
-    "last_updated": "2026-12-10T17:43:15Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-12-11T07:45:13.961510Z",
+    "pushed_at": "2026-12-19T10:55:27Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.2",
     "compat": {
       "badge_id": "ovos-skill-health-teacher.emkay-voice",
@@ -15417,11 +15463,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-07-22T15:31:53Z",
-    "last_updated": "2026-12-05T23:14:18.428452Z",
+    "last_updated": "2026-12-09T21:19:32.156113Z",
+    "pushed_at": "2026-12-19T10:55:23Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.2.2",
     "compat": {
       "badge_id": "ovos-skill-horoscope-readings.emkay-voice",
@@ -19793,8 +19840,9 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T18:43:52Z",
-    "last_updated": "2026-12-05T17:18:42Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-19T12:37:16Z",
+    "pushed_at": "2026-12-19T12:37:16Z",
+    "is_new_repo": true,
     "is_recently_updated": false
   },
   {
@@ -20449,6 +20497,11 @@
         "name": "show_pictures",
         "type": "checkbox",
         "label": "Show pictures on the screen"
+      },
+      {
+        "name": "answer_seconds",
+        "type": "number",
+        "label": "Time to think (seconds)"
       }
     ],
     "settings": "fields",
@@ -20632,11 +20685,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-08-16T18:31:58Z",
-    "last_updated": "2026-12-05T23:14:34.441630Z",
+    "last_updated": "2026-12-11T21:06:22.561402Z",
+    "pushed_at": "2026-12-19T10:55:15Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.5",
     "compat": {
       "badge_id": "ovos-skill-math-practice.emkay-voice",
@@ -22196,6 +22250,73 @@
     "last_updated": "2026-05-09T15:50:48Z",
     "is_new_repo": false,
     "is_recently_updated": false
+  },
+  {
+    "id": "OpenVoiceOS-ovos-skill-music-assistant",
+    "skill_id": null,
+    "name": "Music Assistant",
+    "description": null,
+    "examples": [
+      "play soma fm radio",
+      "play secret agent",
+      "play metal detector"
+    ],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/OpenVoiceOS/ovos-skill-music-assistant",
+    "package_name": "ovos-skill-music-assistant",
+    "pypi_version": "0.2.0a1",
+    "license": "Apache-2.0",
+    "archived": true,
+    "author": "OpenVoiceOS",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": true,
+    "settings_fields": [
+      {
+        "name": "url",
+        "type": "text",
+        "label": "Music Assistant server address"
+      },
+      {
+        "name": "token",
+        "type": "text",
+        "label": "Music Assistant API token"
+      }
+    ],
+    "settings": "fields",
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Setup",
+        "content": "Check which player stack you run before installing anything. On the classic\n`ovos-audio`/OCP stack, this skill does the catalog search and hands playback\nto [ovos-media-plugin-mass](https://github.com/OpenVoiceOS/ovos-media-plugin-mass);\ninstall both together. On the newer `ovos-media` stack, this skill is replaced\nentirely at flag day by\n[ovos-media-provider-mass](https://github.com/OpenVoiceOS/ovos-media-provider-mass),\nwhich does catalog search and playback on its own \u2014 do not install this skill\nthere.\n\nFor the classic stack:\n\npip install ovos-skill-music-assistant ovos-media-plugin-mass\n\nSet your Music Assistant server URL in this skill's settings \u2014 the\n`url` field in `settings.json`, reachable through the OVOS control panel\nunder this skill's settings page:\n\n{ \"url\": \"http://192.168.1\u2026"
+      }
+    ],
+    "languages": [
+      "en-us",
+      "eu-es",
+      "gl-es"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2025-09-07T22:37:54Z",
+    "last_updated": "2026-09-02T18:40:44.756410Z",
+    "pushed_at": "2026-09-02T18:40:24Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.2.0a1"
   },
   {
     "id": "emkay-voice-ovos-skill-music-teacher",
@@ -24914,11 +25035,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-11-21T14:45:20Z",
-    "last_updated": "2026-12-05T23:14:23.374783Z",
+    "last_updated": "2026-12-10T09:18:48.181447Z",
+    "pushed_at": "2026-12-19T10:55:07Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.3",
     "compat": {
       "badge_id": "ovos-skill-opds-books.emkay-voice",
@@ -25157,6 +25279,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-21T13:53:14Z",
     "last_updated": "2026-10-01T18:38:22.005180Z",
+    "pushed_at": "2026-11-19T19:39:39Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.8",
@@ -26634,6 +26757,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-10-16T22:07:42Z",
     "last_updated": "2023-11-25T20:27:22Z",
+    "pushed_at": "2023-11-25T20:27:22Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -27621,7 +27745,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-control-panel",
     "package_name": "ovos-control-panel",
-    "pypi_version": "0.0.1a116",
+    "pypi_version": "0.0.1a117",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -27630,7 +27754,7 @@
     "type_group": "Tool",
     "stars": 1,
     "forks": 1,
-    "open_issues": 4,
+    "open_issues": 5,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -27656,10 +27780,11 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-10T17:37:33Z",
-    "last_updated": "2026-12-09T02:36:43.426242Z",
+    "last_updated": "2026-12-19T12:48:25.196635Z",
+    "pushed_at": "2026-12-19T12:48:05Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.0.1a116"
+    "pypi_latest": "0.0.1a117"
   },
   {
     "id": "andlo-ovos-control-panel-mark1",
@@ -28139,6 +28264,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-07-28T12:04:44Z",
     "last_updated": "2024-07-28T12:35:47Z",
+    "pushed_at": "2024-07-28T12:35:47Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -29328,7 +29454,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-gui-tui",
     "package_name": "ovos-gui-tui",
-    "pypi_version": "0.1.0",
+    "pypi_version": "0.1.1",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -29337,7 +29463,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -29367,11 +29493,11 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-18T13:58:37Z",
-    "last_updated": "2026-12-18T20:12:44.903505Z",
-    "pushed_at": "2026-12-19T11:21:51Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-19T13:36:29.524981Z",
+    "pushed_at": "2026-12-19T13:34:55Z",
+    "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0"
+    "pypi_latest": "0.1.1"
   },
   {
     "id": "OscillateLabsLLC-ovos-gui-visage",
@@ -29487,8 +29613,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-15T16:32:52Z",
-    "last_updated": "2026-12-19T11:24:41Z",
-    "pushed_at": "2026-12-19T11:24:41Z",
+    "last_updated": "2026-12-19T12:36:26Z",
+    "pushed_at": "2026-12-19T12:36:26Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -30567,8 +30693,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-18T20:54:26Z",
-    "last_updated": "2026-12-19T11:33:57Z",
-    "pushed_at": "2026-12-19T11:33:57Z",
+    "last_updated": "2026-12-19T11:45:22Z",
+    "pushed_at": "2026-12-19T11:45:22Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -31723,60 +31849,6 @@
     "pypi_latest": "1.0.3a3"
   },
   {
-    "id": "OpenVoiceOS-ovos-media-plugin-ffplay",
-    "skill_id": null,
-    "name": "ovos-media-plugin-ffplay",
-    "description": "This plugin adds ffplay as an audio backend for ovos-audio and ovos-media. It plays media through the `ffplay` command from FFmpeg.",
-    "examples": [],
-    "tags": [
-      "plugin",
-      "tigregotico"
-    ],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-ffplay",
-    "package_name": "ovos-media-plugin-ffplay",
-    "pypi_version": "1.0.0a2",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Audio Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 5,
-    "on_pypi": true,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "`pip install ovos-media-plugin-ffplay`"
-      },
-      {
-        "heading": "Configuration",
-        "content": "Edit your `mycroft.conf` file to expose the ffplay backend.\n\n{\n  \"Audio\": {\n    \"backends\": {\n      \"ffplay\": {\n        \"type\": \"ovos_ffplay\",\n        \"active\": true\n      }\n    }\n  }\n}"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-01-28T18:41:30Z",
-    "last_updated": "2026-12-07T12:09:23.280973Z",
-    "is_new_repo": false,
-    "is_recently_updated": true,
-    "pypi_latest": "1.0.0a2"
-  },
-  {
     "id": "OpenVoiceOS-ovos-media-plugin-mass",
     "skill_id": null,
     "name": "ovos-media-plugin-mass",
@@ -32152,6 +32224,54 @@
     "is_recently_updated": false
   },
   {
+    "id": "OpenVoiceOS-ovos-media-provider-bandcamp",
+    "skill_id": null,
+    "name": "ovos-media-provider-bandcamp",
+    "description": "OVOS MediaProvider plugin for Bandcamp (replaces ovos-skill-bandcamp)",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-bandcamp",
+    "package_name": "ovos-media-provider-bandcamp",
+    "pypi_version": "0.0.1a6",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "OpenVoiceOS",
+    "tier": 1,
+    "component_type": "Provider Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "pip install ovos-media-provider-bandcamp\n\nThe plugin registers under the `opm.media.provider` entry-point group as `bandcamp`. The OCP pipeline loads it in-process. There is nothing to configure.\n\n### Configuration\n\n| Key | Default | Description |\n| --- | --- | --- |\n| `max_pages` | `1` | Number of Bandcamp search-result pages to walk per query. |"
+      }
+    ],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-06-22T22:52:36Z",
+    "last_updated": "2026-12-07T11:59:15.462145Z",
+    "pushed_at": "2026-12-07T11:59:05Z",
+    "is_new_repo": false,
+    "is_recently_updated": true,
+    "pypi_latest": "0.0.1a6"
+  },
+  {
     "id": "emkay-voice-ovos-media-provider-ha-music",
     "skill_id": null,
     "name": "ovos-media-provider-ha-music",
@@ -32222,57 +32342,6 @@
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.2.1"
-  },
-  {
-    "id": "OpenVoiceOS-ovos-media-provider-mass",
-    "skill_id": null,
-    "name": "ovos-media-provider-mass",
-    "description": "OVOS **MediaProvider** plugin for Music Assistant.",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-mass",
-    "package_name": "ovos-media-provider-mass",
-    "pypi_version": "0.0.1a6",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Provider Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 1,
-    "on_pypi": true,
-    "has_release": true,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install ovos-media-provider-mass\n\nThe `opm.media.provider` plugin type is available in `ovos-plugin-manager` 2.11.6a1 and later."
-      },
-      {
-        "heading": "Configure",
-        "content": "Per-provider settings live under `media_providers` in `mycroft.conf`, keyed by\nthe provider's entry-point name:\n\n{\n  \"media_providers\": {\n    \"music_assistant\": {\n      \"url\": \"http://192.168.1.100:8095\",\n      \"token\": \"your-mass-api-token\",\n      \"max_results\": 10\n    }\n  }\n}\n\n`url` is required (the provider reports itself unavailable without it). `token`\nis required by Music Assistant 2.11+ (create one in the MA web UI under\nSettings \u2192 Users); older, unauthenticated servers keep working without it. Set\n`\"enabled\": false` to disable without uninstalling."
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-06-23T17:15:35Z",
-    "last_updated": "2026-09-16T19:22:54.454872Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.0.1a6"
   },
   {
     "id": "OpenVoiceOS-ovos-media-provider-news",
@@ -34648,7 +34717,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2026-11-16T13:28:25Z",
     "last_updated": "2026-12-17T21:00:00.822553Z",
-    "pushed_at": "2026-12-19T11:20:51Z",
+    "pushed_at": "2026-12-19T11:55:49Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.4"
@@ -35916,7 +35985,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2026-11-20T22:27:01Z",
     "last_updated": "2026-12-16T22:12:04.701666Z",
-    "pushed_at": "2026-12-19T10:59:51Z",
+    "pushed_at": "2026-12-19T11:55:21Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.3.4"
@@ -36614,9 +36683,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T08:40:43Z",
-    "last_updated": "2026-12-04T18:19:02Z",
+    "last_updated": "2026-12-19T11:57:36Z",
+    "pushed_at": "2026-12-19T11:57:36Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-PHAL-plugin-sync",
@@ -37925,8 +37995,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T22:15:11Z",
-    "last_updated": "2026-12-05T23:03:42Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-19T12:54:11Z",
+    "pushed_at": "2026-12-19T12:54:11Z",
+    "is_new_repo": true,
     "is_recently_updated": false
   },
   {
@@ -38364,9 +38435,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:57:18Z",
-    "last_updated": "2026-12-04T21:58:41Z",
+    "last_updated": "2026-12-19T12:54:13Z",
+    "pushed_at": "2026-12-19T12:54:13Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "timonvanhasselt-ovos-skill-blackstories",
@@ -38789,9 +38861,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:23Z",
-    "last_updated": "2026-12-04T21:58:43Z",
+    "last_updated": "2026-12-19T12:54:14Z",
+    "pushed_at": "2026-12-19T12:54:14Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "strugee-ovos-skill-ci-test",
@@ -38978,8 +39051,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T22:28:31Z",
-    "last_updated": "2026-12-05T23:03:44Z",
-    "is_new_repo": false,
+    "last_updated": "2026-12-19T12:54:16Z",
+    "pushed_at": "2026-12-19T12:54:16Z",
+    "is_new_repo": true,
     "is_recently_updated": false
   },
   {
@@ -39509,9 +39583,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:40Z",
-    "last_updated": "2026-12-04T21:58:45Z",
+    "last_updated": "2026-12-19T12:54:17Z",
+    "pushed_at": "2026-12-19T12:54:17Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-skill-ddg",
@@ -39780,9 +39855,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:50Z",
-    "last_updated": "2026-12-04T21:58:47Z",
+    "last_updated": "2026-12-19T12:54:19Z",
+    "pushed_at": "2026-12-19T12:54:19Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-skill-did-you-mean-example",
@@ -39886,9 +39962,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:43Z",
-    "last_updated": "2026-12-04T21:58:49Z",
+    "last_updated": "2026-12-19T12:54:21Z",
+    "pushed_at": "2026-12-19T12:54:21Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "trueflint-ovos-skill-display-control",
@@ -39972,7 +40049,7 @@
     "requires_api_key": false,
     "settings_fields": [],
     "settings": null,
-    "gui": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -40069,9 +40146,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:59Z",
-    "last_updated": "2026-12-04T21:58:51Z",
+    "last_updated": "2026-12-19T12:54:22Z",
+    "pushed_at": "2026-12-19T12:54:22Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-skill-faces-example",
@@ -40130,120 +40208,165 @@
     "locale_content": {
       "ca-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "sigues un robot",
           "mostra'm una estrella",
+          "sigues un monstre",
           "sigues tu mateix",
-          "fes-me una foto"
+          "sigues un drac",
+          "deixa'm triar la teva cara",
+          "fes-me una foto",
+          "fes una ganyota"
         ]
       },
       "da-dk": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "v\u00e6r en robot",
           "vis mig en stjerne",
+          "v\u00e6r et monster",
           "v\u00e6r dig selv",
-          "tag et billede af mig"
+          "v\u00e6r en drage",
+          "lad mig v\u00e6lge dit ansigt",
+          "tag et billede af mig",
+          "lav en sjov grimasse"
         ]
       },
       "de-de": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "sei ein roboter",
           "zeig mir einen stern",
+          "sei ein monster",
           "sei du selbst",
-          "mach ein foto von mir"
+          "sei ein drache",
+          "lass mich dein gesicht w\u00e4hlen",
+          "mach ein foto von mir",
+          "schneide eine grimasse"
         ]
       },
       "es-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "s\u00e9 un robot",
           "ens\u00e9\u00f1ame una estrella",
+          "s\u00e9 un monstruo",
           "s\u00e9 t\u00fa mismo",
-          "hazme una foto"
+          "s\u00e9 un drag\u00f3n",
+          "d\u00e9jame elegir tu cara",
+          "hazme una foto",
+          "pon una cara graciosa"
         ]
       },
       "eu-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "izan robot bat",
           "erakutsi izar bat",
+          "izan munstro bat",
           "izan zu zeu",
-          "atera iezadazu argazki bat"
+          "izan herensuge bat",
+          "utzi zure aurpegia aukeratzen",
+          "atera iezadazu argazki bat",
+          "egin keinu barregarri bat"
         ]
       },
       "fr-fr": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "sois un robot",
           "montre-moi une \u00e9toile",
+          "sois un monstre",
           "sois toi-m\u00eame",
-          "prends une photo de moi"
+          "sois un dragon",
+          "laisse-moi choisir ton visage",
+          "prends une photo de moi",
+          "fais une grimace"
         ]
       },
       "gl-es": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "s\u00e9 un robot",
           "am\u00f3same unha estrela",
+          "s\u00e9 un monstro",
           "s\u00e9 ti mesmo",
-          "s\u00e1came unha foto"
+          "s\u00e9 un drag\u00f3n",
+          "d\u00e9ixame escoller a t\u00faa cara",
+          "s\u00e1came unha foto",
+          "fai unha careta"
         ]
       },
       "it-it": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "sii un robot",
           "mostrami una stella",
+          "sii un mostro",
           "sii te stesso",
-          "fammi una foto"
+          "sii un drago",
+          "fammi scegliere la tua faccia",
+          "fammi una foto",
+          "fai una faccia buffa"
         ]
       },
       "nl-nl": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "wees een robot",
           "laat een ster zien",
+          "wees een monster",
           "wees jezelf",
-          "maak een foto van mij"
+          "wees een draak",
+          "laat mij je gezicht kiezen",
+          "maak een foto van mij",
+          "trek een gek gezicht"
         ]
       },
       "pt-br": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "seja um rob\u00f4",
           "me mostre uma estrela",
+          "seja um monstro",
           "seja voc\u00ea mesmo",
-          "tire uma foto minha"
+          "seja um drag\u00e3o",
+          "me deixe escolher seu rosto",
+          "tire uma foto minha",
+          "fa\u00e7a uma careta"
         ]
       },
       "pt-pt": {
         "name": "Faces and pictures",
-        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+        "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
         "examples": [
           "s\u00ea um rob\u00f4",
           "mostra-me uma estrela",
+          "s\u00ea um monstro",
           "s\u00ea tu pr\u00f3prio",
-          "tira-me uma fotografia"
+          "s\u00ea um drag\u00e3o",
+          "deixa-me escolher a tua cara",
+          "tira-me uma fotografia",
+          "faz uma careta"
         ]
       }
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:57:00Z",
-    "last_updated": "2026-12-04T21:58:53Z",
+    "last_updated": "2026-12-19T12:54:24Z",
+    "pushed_at": "2026-12-19T12:54:24Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "JarbasHiveMind-ovos-skill-fallback-hivemind",
@@ -40745,7 +40868,7 @@
       }
     ],
     "settings": "page",
-    "gui": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -40853,9 +40976,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:09Z",
-    "last_updated": "2026-12-04T21:58:55Z",
+    "last_updated": "2026-12-19T12:54:25Z",
+    "pushed_at": "2026-12-19T12:54:25Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "trueflint-ovos-skill-goodnight",
@@ -41044,9 +41168,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:33Z",
-    "last_updated": "2026-12-04T21:58:57Z",
+    "last_updated": "2026-12-19T12:54:27Z",
+    "pushed_at": "2026-12-19T12:54:27Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-skill-hello-example",
@@ -41086,7 +41211,7 @@
     "requires_api_key": false,
     "settings_fields": [],
     "settings": null,
-    "gui": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -41194,9 +41319,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T23:09:09Z",
-    "last_updated": "2026-12-04T18:18:36Z",
-    "is_new_repo": true,
-    "is_recently_updated": true
+    "last_updated": "2026-12-19T12:19:56Z",
+    "pushed_at": "2026-12-19T12:19:56Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-skill-hello-world",
@@ -41795,9 +41921,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T21:31:58Z",
-    "last_updated": "2026-12-04T21:58:58Z",
+    "last_updated": "2026-12-19T12:54:29Z",
+    "pushed_at": "2026-12-19T12:54:29Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-skill-homescreen",
@@ -41897,51 +42024,6 @@
     "last_updated": "2026-11-12T22:15:41Z",
     "is_new_repo": false,
     "is_recently_updated": true
-  },
-  {
-    "id": "MenneBos-ovos-skill-HomeyWebhook",
-    "skill_id": null,
-    "name": "ovos-skill-HomeyWebhook",
-    "description": "This skill is used to trigger flows on the homey using Webhooks.",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/MenneBos/ovos-skill-HomeyWebhook",
-    "package_name": "ovos-skill-HomeyWebhook",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "MenneBos",
-    "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [],
-    "languages": [
-      "en-us",
-      "nl-nl"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-03-22T23:22:04Z",
-    "last_updated": "2025-05-30T14:21:28Z",
-    "pushed_at": "2025-05-30T14:21:28Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-skill-house-example",
@@ -42111,9 +42193,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:57:27Z",
-    "last_updated": "2026-12-04T21:59:00Z",
+    "last_updated": "2026-12-19T12:54:30Z",
+    "pushed_at": "2026-12-19T12:54:30Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "Meminn-ovos-skill-http-demo",
@@ -42186,7 +42269,7 @@
     "component_type": "Skill",
     "type_group": "Skill",
     "stars": 0,
-    "forks": 0,
+    "forks": 1,
     "open_issues": 0,
     "on_pypi": true,
     "has_release": true,
@@ -42280,9 +42363,9 @@
       },
       "it-it": {
         "name": "Kiosk",
-        "description": "Un assistente su uno schermo, con la voce: schermo intero, schermo acceso, installare come app.",
+        "description": "Un assistente su uno schermo, a voce: schermo intero, schermo sempre acceso, installazione come app.",
         "examples": [
-          "Schermo intero",
+          "Vai a schermo intero",
           "Tieni lo schermo acceso",
           "Installati come app"
         ]
@@ -42333,11 +42416,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-11-16T22:36:36Z",
-    "last_updated": "2026-12-05T23:13:44.339906Z",
-    "is_new_repo": true,
-    "is_recently_updated": false,
+    "last_updated": "2026-12-09T21:15:01.747396Z",
+    "pushed_at": "2026-12-19T10:55:19Z",
+    "is_new_repo": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.2",
     "compat": {
       "badge_id": "ovos-skill-kiosk.emkay-voice",
@@ -43135,9 +43219,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:52Z",
-    "last_updated": "2026-12-04T21:59:02Z",
+    "last_updated": "2026-12-19T12:54:32Z",
+    "pushed_at": "2026-12-19T12:54:32Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "JoergZ2-ovos-skill-my-foxess-cloud",
@@ -43851,7 +43936,7 @@
     "requires_api_key": false,
     "settings_fields": [],
     "settings": null,
-    "gui": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -43959,9 +44044,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:55:32Z",
-    "last_updated": "2026-12-04T21:59:04Z",
+    "last_updated": "2026-12-19T12:54:34Z",
+    "pushed_at": "2026-12-19T12:54:34Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "andlo-ovos-skill-note-practice",
@@ -44046,7 +44132,7 @@
     "requires_api_key": false,
     "settings_fields": [],
     "settings": null,
-    "gui": null,
+    "gui": "basic",
     "setup_notes": [],
     "languages": [
       "ca-es",
@@ -44143,9 +44229,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-28T21:56:26Z",
-    "last_updated": "2026-12-04T21:59:06Z",
+    "last_updated": "2026-12-19T12:54:35Z",
+    "pushed_at": "2026-12-19T12:54:35Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "realliljennie-a11y-ovos-skill-nursery-mode",
@@ -44364,6 +44451,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-12-28T23:01:11Z",
     "last_updated": "2024-03-30T22:31:08Z",
+    "pushed_at": "2024-03-30T22:31:08Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -45491,6 +45579,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T20:53:28Z",
     "last_updated": "2026-08-16T20:53:30Z",
+    "pushed_at": "2026-08-16T20:53:30Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -45840,6 +45929,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T19:52:39Z",
     "last_updated": "2026-08-16T19:59:24Z",
+    "pushed_at": "2026-08-16T19:59:24Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -46269,6 +46359,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T19:43:30Z",
     "last_updated": "2026-08-16T19:59:19Z",
+    "pushed_at": "2026-08-16T19:59:19Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -46532,9 +46623,10 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-02T19:21:04Z",
-    "last_updated": "2026-12-04T21:59:11Z",
+    "last_updated": "2026-12-19T12:54:37Z",
+    "pushed_at": "2026-12-19T12:54:37Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-skill-wikipedia",
@@ -47545,6 +47637,55 @@
         }
       }
     }
+  },
+  {
+    "id": "iBreve-ovos-skill-workwell-orchestrator",
+    "skill_id": null,
+    "name": "ovos-skill-workwell-orchestrator",
+    "description": "OVOS Skill",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/iBreve/ovos-skill-workwell-orchestrator",
+    "package_name": "ovos-skill-workwell-orchestrator",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "iBreve",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 1,
+    "forks": 1,
+    "open_issues": 2,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Installation",
+        "content": "Clone the repository and install the skill into the Python environment that runs the OVOS skills:\n\ngit clone https://github.com/iBreve/ovos-skill-workwell-orchestrator\ncd ovos-skill-workwell-orchestrator\npip install .\n\nIn a containerised OVOS setup, install the package in the image that runs the skills. The skill container has to use the same OVOS configuration and message bus as the other OVOS services."
+      }
+    ],
+    "languages": [
+      "en-us"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-11-25T12:26:13Z",
+    "last_updated": "2026-11-25T12:37:16Z",
+    "pushed_at": "2026-11-25T12:37:16Z",
+    "is_new_repo": true,
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-skill-youtube",
@@ -50027,7 +50168,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-07T07:57:51Z",
     "last_updated": "2026-12-17T18:28:52.522235Z",
-    "pushed_at": "2026-12-19T11:29:51Z",
+    "pushed_at": "2026-12-19T12:14:53Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a55",
@@ -51664,57 +51805,6 @@
     "pypi_latest": "0.4.1"
   },
   {
-    "id": "aka0kuro-ovos-tts-plugin-lingva",
-    "skill_id": null,
-    "name": "ovos-tts-plugin-lingva",
-    "description": "OVOS TTS plugin for Lingva.ml",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/aka0kuro/ovos-tts-plugin-lingva",
-    "package_name": "ovos-tts-plugin-lingva",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "aka0kuro",
-    "tier": 2,
-    "component_type": "Tool",
-    "type_group": "Tool",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "in_ovos_store": false,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install git+https://github.com/aka0kuro/ovos-tts-plugin-lingva.git"
-      },
-      {
-        "heading": "Configuration",
-        "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-lingva\"\n  }\n \n\n### Extra options\n\nYou can configure the Lingva instance and language settings:\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-lingva\",\n    \"ovos-tts-plugin-lingva\": {\n      \"lingva_instance\": \"https://lingva.ml\",\n      \"lang\": \"en\"\n    }\n\n### Supported Languages\n\nThe plugin supports a wide range of languages including:\n\n- **English**: en, en-US, en-GB, en-AU, en-CA, en-IN, en-IE, en-ZA, en-NG\n- **Spanish**: es, es-ES, es-US, es-MX\n- **French**: fr, fr-FR, fr-CA\n- **Portuguese**: pt, pt-PT, pt-BR\n- **German**: de, de-DE, de-AT, de-CH\n- **Italian**: it, it-IT\n- **Dutch**: nl, nl-NL, nl-BE\n- **Russian**: ru, ru-RU\n- **Japanese**: ja, ja-JP\n- **Korean**: ko, ko-KR\n- **Chinese**: zh, zh-CN, zh-TW\n- **Arabic**: ar, ar-SA\n- **Hindi**: hi, hi-IN\u2026"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-08-09T20:54:13Z",
-    "last_updated": "2025-08-10T18:26:33Z",
-    "pushed_at": "2025-08-10T18:26:33Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "OpenVoiceOS-ovos-tts-plugin-lux",
     "skill_id": null,
     "name": "ovos-tts-plugin-lux",
@@ -52820,7 +52910,7 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-tui-client\novos-tui                                  # connects to 127.0.0.1:8181\novos-tui --host 192.168.1.50 --lang da-dk\n\nA container image is published on every release: `docker run -it --rm --network host ghcr.io/andlo/ovos-tui-client:latest`. `pip install ovos-tui-client[web]` and `ovos-tui --web` serve it in a browser. See [Web and Docker](https://andlo.github.io/ovos-tui-client/web-and-docker/)."
+        "content": "pip install ovos-tui-client\novos-tui                                  # connects to 127.0.0.1:8181\novos-tui --host 192.168.1.50 --lang da-dk\n\nNothing to install? Try it in [Emkay](https://app.emkay.ai), OpenVoiceOS in your browser: *About Emkay \u2192 Terminal*, then `pip install ovos-tui-client` and `ovos-tui`. See [In Emkay](https://andlo.github.io/ovos-tui-client/web-and-docker/#in-emkay).\n\nA container image is published on every release: `docker run -it --rm --network host ghcr.io/andlo/ovos-tui-client:latest`. `pip install ovos-tui-client[web]` and `ovos-tui --web` serve it in a browser. See [Web and Docker](https://andlo.github.io/ovos-tui-client/web-and-docker/)."
       }
     ],
     "languages": [],
@@ -52828,6 +52918,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-22T19:17:04Z",
     "last_updated": "2026-10-01T08:21:20.235976Z",
+    "pushed_at": "2026-12-12T21:39:43Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.3.0a19"
@@ -57892,6 +57983,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:32Z",
     "last_updated": "2026-10-02T10:21:01.359152Z",
+    "pushed_at": "2026-10-02T10:19:15Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.4",
@@ -58363,6 +58455,11 @@
         "name": "show_pictures",
         "type": "checkbox",
         "label": "Show pictures on the screen"
+      },
+      {
+        "name": "answer_seconds",
+        "type": "number",
+        "label": "Time to think (seconds)"
       }
     ],
     "settings": "fields",
@@ -58591,11 +58688,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-08-16T19:34:27Z",
-    "last_updated": "2026-12-05T23:14:14.026658Z",
+    "last_updated": "2026-12-11T21:07:12.396553Z",
+    "pushed_at": "2026-12-19T10:55:03Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.5",
     "compat": {
       "badge_id": "ovos-skill-science-practice.emkay-voice",
@@ -60554,6 +60652,55 @@
     "is_recently_updated": false
   },
   {
+    "id": "TigreGotico-skill-ovos-radio-spain",
+    "skill_id": null,
+    "name": "skill-ovos-radio-spain",
+    "description": "Deprecated: superseded by the OVOS MediaProvider plugins.",
+    "examples": [],
+    "tags": [
+      "skill",
+      "spanish",
+      "tigregotico"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/TigreGotico/skill-ovos-radio-spain",
+    "package_name": "ovos-skill-radio-spain",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": true,
+    "author": "TigreGotico",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 10,
+    "on_pypi": false,
+    "has_release": false,
+    "in_ovos_store": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "en-us",
+      "pt-pt"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2024-08-31T19:32:10Z",
+    "last_updated": "2026-10-11T12:08:27Z",
+    "pushed_at": "2026-10-11T12:08:27Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "TigreGotico-skill-ovos-radio-tuga",
     "skill_id": null,
     "name": "skill-ovos-radio-tuga",
@@ -60850,6 +60997,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-09-22T19:41:43Z",
     "last_updated": "2023-09-24T16:12:04Z",
+    "pushed_at": "2023-09-24T16:12:04Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -61496,6 +61644,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:10:48Z",
     "last_updated": "2026-10-01T10:11:05.126376Z",
+    "pushed_at": "2026-10-01T16:20:38Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.3",
@@ -61602,6 +61751,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:29Z",
     "last_updated": "2026-10-01T16:20:36Z",
+    "pushed_at": "2026-10-01T16:20:36Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -62836,8 +62986,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-15T19:13:40Z",
-    "last_updated": "2026-12-19T11:23:13Z",
-    "pushed_at": "2026-12-19T11:23:13Z",
+    "last_updated": "2026-12-19T13:24:43Z",
+    "pushed_at": "2026-12-19T13:24:43Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -63773,8 +63923,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-19T10:42:11Z",
-    "last_updated": "2026-12-19T11:35:57Z",
-    "pushed_at": "2026-12-19T11:35:57Z",
+    "last_updated": "2026-12-19T14:59:24Z",
+    "pushed_at": "2026-12-19T14:59:24Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -63803,7 +63953,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/terminal",
     "package_name": "emkay-terminal",
-    "pypi_version": "0.1.0a40",
+    "pypi_version": "0.1.0a41",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -63836,7 +63986,7 @@
     "pushed_at": "2026-12-19T11:30:58Z",
     "is_new_repo": true,
     "is_recently_updated": true,
-    "pypi_latest": "0.1.0a40"
+    "pypi_latest": "0.1.0a41"
   },
   {
     "id": "thalovant-thalovant-skill-custos-fallback",
@@ -64929,6 +65079,11 @@
         "name": "show_pictures",
         "type": "checkbox",
         "label": "Show the questions on the screen"
+      },
+      {
+        "name": "answer_seconds",
+        "type": "number",
+        "label": "Time to think (seconds)"
       }
     ],
     "settings": "fields",
@@ -65113,11 +65268,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-08-16T19:49:22Z",
-    "last_updated": "2026-12-05T23:13:48.991072Z",
+    "last_updated": "2026-12-11T21:07:36.020809Z",
+    "pushed_at": "2026-12-19T10:54:59Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.6",
     "compat": {
       "badge_id": "ovos-skill-trivia-quiz.emkay-voice",
@@ -65339,6 +65495,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:09Z",
     "last_updated": "2026-10-02T10:20:16.901415Z",
+    "pushed_at": "2026-10-02T10:19:16Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.4",
@@ -65414,7 +65571,7 @@
     "type_group": "Skill",
     "stars": 1,
     "forks": 0,
-    "open_issues": 4,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "in_ovos_store": false,
@@ -65560,11 +65717,12 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-08-16T14:09:15Z",
-    "last_updated": "2026-12-05T23:12:24.594045Z",
+    "last_updated": "2026-12-13T16:00:19.787747Z",
+    "pushed_at": "2026-12-19T10:55:55Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.3",
     "compat": {
       "badge_id": "ovos-skill-convert.emkay-voice",
@@ -65973,7 +66131,7 @@
     "icon_color": null,
     "source": "https://github.com/MohamadKanso/VoiceSafeKit",
     "package_name": "voicesafekit",
-    "pypi_version": "0.6.0",
+    "pypi_version": "0.7.1",
     "license": "MIT",
     "archived": false,
     "author": "MohamadKanso",
@@ -66002,10 +66160,11 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-05-02T13:45:47Z",
-    "last_updated": "2026-11-07T17:12:48.158909Z",
+    "last_updated": "2026-12-19T14:41:33.940533Z",
+    "pushed_at": "2026-12-19T14:40:49Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.6.0"
+    "pypi_latest": "0.7.1"
   },
   {
     "id": "OpenVoiceOS-ovos-skill-volume",
@@ -68424,6 +68583,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-16T17:15:25Z",
     "last_updated": "2026-10-01T10:11:10.807588Z",
+    "pushed_at": "2026-10-01T16:20:47Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.3",

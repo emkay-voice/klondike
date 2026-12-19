@@ -55,118 +55,163 @@
   "locale_content": {
     "ca-es": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "sigues un robot",
         "mostra'm una estrella",
+        "sigues un monstre",
         "sigues tu mateix",
-        "fes-me una foto"
+        "sigues un drac",
+        "deixa'm triar la teva cara",
+        "fes-me una foto",
+        "fes una ganyota"
       ]
     },
     "da-dk": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "v\u00e6r en robot",
         "vis mig en stjerne",
+        "v\u00e6r et monster",
         "v\u00e6r dig selv",
-        "tag et billede af mig"
+        "v\u00e6r en drage",
+        "lad mig v\u00e6lge dit ansigt",
+        "tag et billede af mig",
+        "lav en sjov grimasse"
       ]
     },
     "de-de": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "sei ein roboter",
         "zeig mir einen stern",
+        "sei ein monster",
         "sei du selbst",
-        "mach ein foto von mir"
+        "sei ein drache",
+        "lass mich dein gesicht w\u00e4hlen",
+        "mach ein foto von mir",
+        "schneide eine grimasse"
       ]
     },
     "es-es": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "s\u00e9 un robot",
         "ens\u00e9\u00f1ame una estrella",
+        "s\u00e9 un monstruo",
         "s\u00e9 t\u00fa mismo",
-        "hazme una foto"
+        "s\u00e9 un drag\u00f3n",
+        "d\u00e9jame elegir tu cara",
+        "hazme una foto",
+        "pon una cara graciosa"
       ]
     },
     "eu-es": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "izan robot bat",
         "erakutsi izar bat",
+        "izan munstro bat",
         "izan zu zeu",
-        "atera iezadazu argazki bat"
+        "izan herensuge bat",
+        "utzi zure aurpegia aukeratzen",
+        "atera iezadazu argazki bat",
+        "egin keinu barregarri bat"
       ]
     },
     "fr-fr": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "sois un robot",
         "montre-moi une \u00e9toile",
+        "sois un monstre",
         "sois toi-m\u00eame",
-        "prends une photo de moi"
+        "sois un dragon",
+        "laisse-moi choisir ton visage",
+        "prends une photo de moi",
+        "fais une grimace"
       ]
     },
     "gl-es": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "s\u00e9 un robot",
         "am\u00f3same unha estrela",
+        "s\u00e9 un monstro",
         "s\u00e9 ti mesmo",
-        "s\u00e1came unha foto"
+        "s\u00e9 un drag\u00f3n",
+        "d\u00e9ixame escoller a t\u00faa cara",
+        "s\u00e1came unha foto",
+        "fai unha careta"
       ]
     },
     "it-it": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "sii un robot",
         "mostrami una stella",
+        "sii un mostro",
         "sii te stesso",
-        "fammi una foto"
+        "sii un drago",
+        "fammi scegliere la tua faccia",
+        "fammi una foto",
+        "fai una faccia buffa"
       ]
     },
     "nl-nl": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "wees een robot",
         "laat een ster zien",
+        "wees een monster",
         "wees jezelf",
-        "maak een foto van mij"
+        "wees een draak",
+        "laat mij je gezicht kiezen",
+        "maak een foto van mij",
+        "trek een gek gezicht"
       ]
     },
     "pt-br": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "seja um rob\u00f4",
         "me mostre uma estrela",
+        "seja um monstro",
         "seja voc\u00ea mesmo",
-        "tire uma foto minha"
+        "seja um drag\u00e3o",
+        "me deixe escolher seu rosto",
+        "tire uma foto minha",
+        "fa\u00e7a uma careta"
       ]
     },
     "pt-pt": {
       "name": "Faces and pictures",
-      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it.",
+      "description": "Say \u201cbe a robot\u201d and Emkay gets a robot face; \u201cbe yourself\u201d brings its own face back. \u201cShow me a star\u201d puts a star on the screen. \u201cTake a picture of me\u201d takes one with the camera and shows it. \u201cBe a monster\u201d builds a face from parts, in colours of its own, and \u201clet me choose your face\u201d shows them all. \u201cMake a funny face\u201d is an expression of its own, made of steps. \u201cBe a dragon\u201d is a face of its own, kept in the skill.",
       "examples": [
         "s\u00ea um rob\u00f4",
         "mostra-me uma estrela",
+        "s\u00ea um monstro",
         "s\u00ea tu pr\u00f3prio",
-        "tira-me uma fotografia"
+        "s\u00ea um drag\u00e3o",
+        "deixa-me escolher a tua cara",
+        "tira-me uma fotografia",
+        "faz uma careta"
       ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-28T21:57:00Z",
-  "last_updated": "2026-12-04T21:58:53Z",
+  "last_updated": "2026-12-19T12:54:24Z",
+  "pushed_at": "2026-12-19T12:54:24Z",
   "is_new_repo": true,
-  "is_recently_updated": true
+  "is_recently_updated": false
 }

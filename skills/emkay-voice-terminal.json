@@ -23,7 +23,7 @@
   "icon_color": "#000000",
   "source": "https://github.com/emkay-voice/terminal",
   "package_name": "emkay-terminal",
-  "pypi_version": "0.1.0a40",
+  "pypi_version": "0.1.0a41",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -56,5 +56,5 @@
   "pushed_at": "2026-12-19T11:30:58Z",
   "is_new_repo": true,
   "is_recently_updated": true,
-  "pypi_latest": "0.1.0a40"
+  "pypi_latest": "0.1.0a41"
 }

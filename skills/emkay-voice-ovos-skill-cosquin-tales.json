@@ -27,7 +27,7 @@
   "type_group": "Skill",
   "stars": 1,
   "forks": 2,
-  "open_issues": 1,
+  "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -44,10 +44,15 @@
     }
   ],
   "languages": [
+    "da-dk",
     "en-us",
     "fr-fr"
   ],
   "locale_content": {
+    "da-dk": {
+      "name": "Cosquin Eventyr (udbyder)",
+      "description": "Emmanuel Cosquins folkeeventyr fra Lorraine, udbyder til ovos-common-reading-pipeline-plugin. Kun p\u00e5 fransk, ingen overs\u00e6ttelse."
+    },
     "fr-fr": {
       "name": "Contes de Cosquin (fournisseur)",
       "description": "Fournisseur des contes populaires de Lorraine d'Emmanuel Cosquin pour ovos-common-reading-pipeline-plugin. Uniquement en fran\u00e7ais, sans traduction.",
@@ -57,11 +62,12 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-07-21T22:16:02Z",
-  "last_updated": "2026-12-05T11:15:54.707444Z",
+  "last_updated": "2026-12-10T09:17:27.880544Z",
+  "pushed_at": "2026-12-19T10:55:48Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.2.2",
   "compat": {
     "badge_id": "ovos-skill-cosquin-tales.emkay-voice",
