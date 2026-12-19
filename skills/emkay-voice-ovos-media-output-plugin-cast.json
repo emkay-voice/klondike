@@ -50,8 +50,9 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-05T11:34:31Z",
-  "last_updated": "2026-12-05T16:22:06.911167Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:19:39.608257Z",
+  "pushed_at": "2026-12-13T20:52:34Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.1"
 }

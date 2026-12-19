@@ -38,11 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Add your user to the `tty` and `input` groups.\n\n`sudo usermod -a -G tty,input $USER`\n\nYou can find more information in [this issue](https://github.com/boppreh/keyboard/issues/312).\n\nThen install the plugin.\n\n`pip install ovos-PHAL-plugin-hotkeys`"
+      "content": "uv pip install ovos-PHAL-plugin-hotkeys\n\nThe user that runs OVOS must be in the `tty` and `input` groups. The plugin reads `/dev/input/event*`."
     },
     {
-      "heading": "Configuration",
-      "content": "Add a bus message and a key combo under `\"key_down\"` or `\"key_up\"`.\n\nUse `\"key_down\"` to react when a key is pressed. Use `\"key_up\"` to react when a key is released.\n\nHere is a complete example based on events from a generic G20 USB remote.\n\n \"PHAL\": {\n    \"ovos-PHAL-plugin-hotkeys\": {\n        \"debug\": false,\n        \"key_down\": {\n            \"mycroft.mic.listen\": 582,\n            \"mycroft.mic.mute.toggle\": 190,\n            \"mycroft.mic.mute\": \"shift+m\",\n            \"mycroft.mic.unmute\": \"shift+u\",\n            \"mycroft.volume.increase\": 115,\n            \"mycroft.volume.decrease\": 114,\n            \"mycroft.volume.mute.toggle\": 113,\n            \"mycroft.volume.mute\": \"ctrl+shift+m\",\n            \"mycroft.volume.unmute\": \"ctrl+shift+u\",\n            \"homescreen.manager.show_active\": 144,\u2026"
+      "heading": "Configure",
+      "content": "Set `board` to load the default buttons of your hardware:\n\n\"PHAL\": {\n    \"ovos-PHAL-plugin-hotkeys\": {\n        \"board\": \"mark2\"\n    }\n}\n\nSupported boards: `mark2`, `mark1`, `respeaker`, `aiy`. Your own `key_down`, `key_up`, `switch_on` and `switch_off` entries override the preset.\n\nSee [docs/index.md](docs/index.md) for the board table, the full configuration and the topics."
     }
   ],
   "languages": [],
@@ -50,6 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-08-02T12:16:59Z",
   "last_updated": "2024-09-10T00:19:29.435964Z",
+  "pushed_at": "2026-12-15T01:46:30Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.2.0a1"

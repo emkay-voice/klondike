@@ -1,24 +1,24 @@
 {
   "id": "emkay-voice-ovos-adventure-plugin-emkays-quest",
-  "skill_id": null,
-  "name": "ovos-adventure-plugin-emkays-quest",
-  "description": "Emkay's Quest: a big fairy-tale adventure \u2013 help old King Mark the First keep Storyland's stories free, with Clumsy Hans, Rumpelstiltskin, Rapunzel, the beanstalk and Wonderland. For ovos-skill-adventure. Made for Emkay.",
-  "examples": [],
+  "skill_id": "ovos-adventure-plugin-emkays-quest.emkay-voice",
+  "name": "Emkay's Quest",
+  "description": "Old King Mark the First is fading, and the fairy tales of Storyland are getting mixed up. Young Emkay must find the three treasures before the last page of the great storybook goes blank.",
+  "examples": [
+    "play Emkay's Quest",
+    "look at the king",
+    "go to the great hall",
+    "go to the kitchen",
+    "help"
+  ],
   "tags": [
-    "adventure",
     "emkay",
-    "fairy-tale",
-    "game",
-    "interactive-fiction",
-    "mycroft",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin"
+    "adventure",
+    "game"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkays-quest/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#4527A0",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkays-quest",
   "package_name": "ovos-adventure-plugin-emkays-quest",
   "pypi_version": "0.1.1",
@@ -26,8 +26,8 @@
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -57,11 +57,156 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
-  "in_ovos_localize": false,
+  "locale_content": {
+    "ca-es": {
+      "name": "La Recerca d'Emkay",
+      "description": "El vell rei Mark Primer s'est\u00e0 apagant a poc a poc, i els contes del Pa\u00eds dels Contes s'estan embolicant. La jove Emkay ha de trobar els tres tresors abans que l'\u00faltima p\u00e0gina del gran llibre de contes quedi en blanc.",
+      "examples": [
+        "juga a La Recerca d'Emkay",
+        "mira el rei",
+        "ves al gran sal\u00f3",
+        "ves a la cuina",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "Emkays Eventyr",
+      "description": "Gamle kong Mark den F\u00f8rste er ved at slukke, og eventyrene i Fort\u00e6lleland blander sig sammen. Den unge Emkay skal finde de tre skatte, f\u00f8r den sidste side i den store eventyrbog bliver blank.",
+      "examples": [
+        "spil Emkays Eventyr",
+        "kig p\u00e5 kongen",
+        "g\u00e5 til riddersalen",
+        "g\u00e5 til k\u00f8kkenet",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Emkays Abenteuer",
+      "description": "Der alte K\u00f6nig Mark der Erste erlischt langsam, und die M\u00e4rchen im M\u00e4rchenland geraten durcheinander. Die junge Emkay muss die drei Sch\u00e4tze finden, bevor die letzte Seite des gro\u00dfen M\u00e4rchenbuchs leer wird.",
+      "examples": [
+        "spiel Emkays Abenteuer",
+        "untersuche den k\u00f6nig",
+        "geh zum rittersaal",
+        "geh in die k\u00fcche",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "La B\u00fasqueda de Emkay",
+      "description": "El viejo rey Mark Primero se est\u00e1 apagando poco a poco, y los cuentos del Pa\u00eds de los Cuentos se est\u00e1n enredando. La joven Emkay debe encontrar los tres tesoros antes de que la \u00faltima p\u00e1gina del gran libro de cuentos quede en blanco.",
+      "examples": [
+        "juega a La B\u00fasqueda de Emkay",
+        "mira al rey",
+        "ve al gran sal\u00f3n",
+        "ve a la cocina",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Emkayren Bilaketa",
+      "description": "Mark Lehena errege zaharra pixkanaka itzaltzen ari da, eta Ipuinen Herrialdeko ipuinak nahasten ari dira. Emkay gazteak hiru altxorrak aurkitu behar ditu ipuin liburu handiaren azken orria zuri geratu baino lehen.",
+      "examples": [
+        "jolastu Emkayren Bilaketa",
+        "begiratu erregea",
+        "joan areto nagusira",
+        "joan sukaldera",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "La Qu\u00eate d'Emkay",
+      "description": "Le vieux roi Mark Premier s'\u00e9teint peu \u00e0 peu, et les contes du Pays des Contes s'emm\u00ealent. La jeune Emkay doit trouver les trois tr\u00e9sors avant que la derni\u00e8re page du grand livre de contes soit blanche.",
+      "examples": [
+        "joue \u00e0 La Qu\u00eate d'Emkay",
+        "regarde le roi",
+        "va \u00e0 la grande salle",
+        "va \u00e0 la cuisine",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "A Procura de Emkay",
+      "description": "O vello rei Mark Primeiro estase apagando pouco a pouco, e os contos do Pa\u00eds dos Contos estanse enguedellando. A nova Emkay debe atopar os tres tesouros antes de que a \u00faltima p\u00e1xina do gran libro de contos quede en branco.",
+      "examples": [
+        "xoga a A Procura de Emkay",
+        "mira o rei",
+        "vai ao gran sal\u00f3n",
+        "vai \u00e1 coci\u00f1a",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "La Ricerca di Emkay",
+      "description": "Il vecchio re Mark Primo si sta lentamente spegnendo, e le fiabe del Paese delle Fiabe si stanno ingarbugliando. La giovane Emkay deve trovare i tre tesori prima che l'ultima pagina del grande libro delle fiabe diventi bianca.",
+      "examples": [
+        "gioca a La Ricerca di Emkay",
+        "guarda il re",
+        "vai al salone",
+        "vai alla cucina",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Emkays Eventyr",
+      "description": "Gamle kong Mark den F\u00f8rste holder p\u00e5 \u00e5 slukne, og eventyrene i Fortelleland blander seg sammen. Unge Emkay m\u00e5 finne de tre skattene f\u00f8r den siste siden i den store eventyrboka blir blank.",
+      "examples": [
+        "spill Emkays Eventyr",
+        "se p\u00e5 kongen",
+        "g\u00e5 til riddersalen",
+        "g\u00e5 til kj\u00f8kkenet",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "Emkays Avontuur",
+      "description": "De oude koning Mark de Eerste dooft langzaam uit, en de sprookjes van Sprookjesland raken in de war. De jonge Emkay moet de drie schatten vinden voordat de laatste bladzijde van het grote sprookjesboek leeg is.",
+      "examples": [
+        "speel Emkays Avontuur",
+        "bekijk de koning",
+        "ga naar de ridderzaal",
+        "ga naar de keuken",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "A Jornada de Emkay",
+      "description": "O velho rei Mark Primeiro est\u00e1 se apagando pouco a pouco, e os contos do Pa\u00eds dos Contos est\u00e3o se embaralhando. A jovem Emkay precisa encontrar os tr\u00eas tesouros antes que a \u00faltima p\u00e1gina do grande livro de contos fique em branco.",
+      "examples": [
+        "jogar A Jornada de Emkay",
+        "olhe o rei",
+        "v\u00e1 para o grande sal\u00e3o",
+        "v\u00e1 para a cozinha",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "A Jornada de Emkay",
+      "description": "O velho rei Mark Primeiro est\u00e1 a apagar-se pouco a pouco, e os contos do Pa\u00eds dos Contos est\u00e3o a baralhar-se. A jovem Emkay precisa encontrar os tr\u00eas tesouros antes que a \u00faltima p\u00e1gina do grande livro de contos fique em branco.",
+      "examples": [
+        "jogar A Jornada de Emkay",
+        "olhe o rei",
+        "v\u00e1 para o grande sal\u00e3o",
+        "v\u00e1 para a cozinha",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "Emkays \u00c4ventyr",
+      "description": "Gamle kung Mark den F\u00f6rste h\u00e5ller p\u00e5 att slockna, och sagorna i Sagolandet blandas ihop. Unga Emkay m\u00e5ste hitta de tre skatterna innan sista sidan i den stora sagoboken blir tom.",
+      "examples": [
+        "spela Emkays \u00c4ventyr",
+        "titta p\u00e5 kungen",
+        "g\u00e5 till riddarsalen",
+        "g\u00e5 till k\u00f6ket",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-06T00:38:55Z",
-  "last_updated": "2026-12-06T01:52:22.363108Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:09:10.517941Z",
+  "pushed_at": "2026-12-13T20:51:51Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.1"
 }

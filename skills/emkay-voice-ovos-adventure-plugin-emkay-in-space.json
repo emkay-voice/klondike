@@ -1,23 +1,24 @@
 {
   "id": "emkay-voice-ovos-adventure-plugin-emkay-in-space",
-  "skill_id": null,
-  "name": "ovos-adventure-plugin-emkay-in-space",
-  "description": "Emkay in space: wake up alone on a spaceship whose computer will not let you leave \u2013 and find Emkay. A voice adventure for ovos-skill-adventure. Made for Emkay.",
-  "examples": [],
+  "skill_id": "ovos-adventure-plugin-emkay-in-space.emkay-voice",
+  "name": "Emkay in space",
+  "description": "You wake up alone on a spaceship whose computer does not want you to leave. Find Emkay, find a way out.",
+  "examples": [
+    "play Emkay in space",
+    "take the torch",
+    "go out",
+    "go to the galley",
+    "help"
+  ],
   "tags": [
-    "adventure",
     "emkay",
-    "game",
-    "interactive-fiction",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
-    "space"
+    "adventure",
+    "game"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-emkay-in-space/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#14213D",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-adventure-plugin-emkay-in-space",
   "package_name": "ovos-adventure-plugin-emkay-in-space",
   "pypi_version": "0.1.1",
@@ -25,8 +26,8 @@
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -56,11 +57,156 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
-  "in_ovos_localize": false,
+  "locale_content": {
+    "ca-es": {
+      "name": "Emkay a l'espai",
+      "description": "Et despertes sol en una nau espacial l'ordinador de la qual no et vol deixar marxar. Troba l'Emkay, troba una sortida.",
+      "examples": [
+        "juga a Emkay a l'espai",
+        "agafa la llanterna",
+        "ves fora",
+        "ves a la cuina",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "Emkay i rummet",
+      "description": "Du v\u00e5gner alene p\u00e5 et rumskib, hvis computer ikke vil lade dig rejse. Find Emkay, find en vej ud.",
+      "examples": [
+        "spil Emkay i rummet",
+        "tag lommelygten",
+        "g\u00e5 ud",
+        "g\u00e5 til kabyssen",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Emkay im Weltall",
+      "description": "Du wachst allein auf einem Raumschiff auf, dessen Computer dich nicht gehen lassen will. Finde Emkay, finde einen Weg hinaus.",
+      "examples": [
+        "spiel Emkay im Weltall",
+        "nimm die taschenlampe",
+        "geh raus",
+        "geh in die komb\u00fcse",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "Emkay en el espacio",
+      "description": "Te despiertas solo en una nave espacial cuyo ordenador no quiere dejarte marchar. Encuentra a Emkay, encuentra una salida.",
+      "examples": [
+        "juega a Emkay en el espacio",
+        "coge la linterna",
+        "ve fuera",
+        "ve a la cocina",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Emkay espazioan",
+      "description": "Bakarrik esnatzen zara espazio-ontzi batean, eta haren ordenagailuak ez zaitu joaten utzi nahi. Aurkitu Emkay, aurkitu irteera bat.",
+      "examples": [
+        "jolastu Emkay espazioan",
+        "hartu linterna",
+        "joan kanpora",
+        "joan sukaldera",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "Emkay dans l'espace",
+      "description": "Tu te r\u00e9veilles seul sur un vaisseau spatial dont l'ordinateur ne veut pas te laisser partir. Trouve Emkay, trouve une issue.",
+      "examples": [
+        "joue \u00e0 Emkay dans l'espace",
+        "prends la lampe",
+        "va dehors",
+        "va \u00e0 la cuisine",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "Emkay no espazo",
+      "description": "Espertas s\u00f3 nunha nave espacial cuxo ordenador non te quere deixar marchar. Atopa a Emkay, atopa unha sa\u00edda.",
+      "examples": [
+        "xoga a Emkay no espazo",
+        "colle a lanterna",
+        "vai f\u00f3ra",
+        "vai \u00e1 coci\u00f1a",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "Emkay nello spazio",
+      "description": "Ti svegli da solo su un'astronave il cui computer non vuole lasciarti andare. Trova Emkay, trova una via d'uscita.",
+      "examples": [
+        "gioca a Emkay nello spazio",
+        "prendi la torcia",
+        "vai fuori",
+        "vai in cambusa",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Emkay i rommet",
+      "description": "Du v\u00e5kner alene p\u00e5 et romskip der datamaskinen ikke vil la deg dra. Finn Emkay, finn en vei ut.",
+      "examples": [
+        "spill Emkay i rommet",
+        "ta lommelykten",
+        "g\u00e5 ut",
+        "g\u00e5 til byssa",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "Emkay in de ruimte",
+      "description": "Je wordt alleen wakker op een ruimteschip waarvan de computer je niet wil laten gaan. Vind Emkay, vind een uitweg.",
+      "examples": [
+        "speel Emkay in de ruimte",
+        "pak de zaklamp",
+        "ga naar buiten",
+        "ga naar de kombuis",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "Emkay no espa\u00e7o",
+      "description": "Voc\u00ea acorda sozinho numa nave espacial cujo computador n\u00e3o quer deixar voc\u00ea ir embora. Encontre o Emkay, encontre uma sa\u00edda.",
+      "examples": [
+        "jogar Emkay no espa\u00e7o",
+        "pegue a lanterna",
+        "v\u00e1 para fora",
+        "v\u00e1 para a cozinha",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "Emkay no espa\u00e7o",
+      "description": "Acordas sozinho numa nave espacial cujo computador n\u00e3o te quer deixar partir. Encontra o Emkay, encontra uma sa\u00edda.",
+      "examples": [
+        "jogar Emkay no espa\u00e7o",
+        "apanha a lanterna",
+        "vai para fora",
+        "vai para a cozinha",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "Emkay i rymden",
+      "description": "Du vaknar ensam p\u00e5 ett rymdskepp vars dator inte vill sl\u00e4ppa iv\u00e4g dig. Hitta Emkay, hitta en v\u00e4g ut.",
+      "examples": [
+        "spela Emkay i rymden",
+        "ta ficklampan",
+        "g\u00e5 ut",
+        "g\u00e5 till byssan",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-05T22:53:19Z",
-  "last_updated": "2026-12-05T23:15:21.781709Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:18:12.571671Z",
+  "pushed_at": "2026-12-13T20:51:49Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.1"
 }

@@ -19,7 +19,7 @@
     "education",
     "math",
     "teacher",
-    "kids"
+    "family"
   ],
   "category": "Education",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-math-teacher/main/icon.png",
@@ -268,9 +268,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-07T07:58:00Z",
-  "last_updated": "2026-12-08T22:44:10.657110Z",
+  "last_updated": "2026-12-17T18:41:11.720835Z",
+  "pushed_at": "2026-12-17T16:14:12Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.0a57",
   "compat": {
     "badge_id": "ovos-skill-math-teacher.emkay-voice",

@@ -34,7 +34,7 @@
   "type_group": "Tool",
   "stars": 7,
   "forks": 7,
-  "open_issues": 4,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -55,6 +55,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-02-01T17:44:34Z",
   "last_updated": "2020-06-10T03:30:50.531861Z",
+  "pushed_at": "2026-12-15T01:57:49Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.0.3a1"

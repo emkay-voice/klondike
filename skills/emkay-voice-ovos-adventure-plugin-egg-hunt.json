@@ -1,24 +1,24 @@
 {
   "id": "emkay-voice-ovos-adventure-plugin-egg-hunt",
-  "skill_id": null,
-  "name": "ovos-adventure-plugin-egg-hunt",
-  "description": "The Great Egg Hunt: get the golden Voice Egg back from Cloud \u2013 past the plugin market, the translators and the privacy maze. A voice adventure for ovos-skill-adventure. Made for Emkay.",
-  "examples": [],
+  "skill_id": "ovos-adventure-plugin-egg-hunt.emkay-voice",
+  "name": "The Great Egg Hunt",
+  "description": "The golden Voice Egg has been stolen by Cloud, a company that wants every voice to go through its servers. Get it back!",
+  "examples": [
+    "play The Great Egg Hunt",
+    "look at the fountain",
+    "take the coin",
+    "go to the market",
+    "help"
+  ],
   "tags": [
-    "adventure",
     "emkay",
-    "game",
-    "interactive-fiction",
-    "openvoiceos",
-    "ovos",
-    "ovos-egg",
-    "ovos-plugin",
-    "privacy"
+    "adventure",
+    "game"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-egg-hunt/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#8E244D",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-adventure-plugin-egg-hunt",
   "package_name": "ovos-adventure-plugin-egg-hunt",
   "pypi_version": "0.1.1",
@@ -26,8 +26,8 @@
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -57,11 +57,156 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
-  "in_ovos_localize": false,
+  "locale_content": {
+    "ca-es": {
+      "name": "La Gran Recerca de l'Ou",
+      "description": "Cloud, una empresa que vol que totes les veus passin pels seus servidors, ha robat l'ou d'or de les veus. Recupera'l!",
+      "examples": [
+        "juga a La Gran Recerca de l'Ou",
+        "mira la font",
+        "agafa la moneda",
+        "ves al mercat",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "\u00c6ggejagten",
+      "description": "Det gyldne stemme\u00e6g er stj\u00e5let af Cloud, et firma, der vil have alle stemmer til at g\u00e5 gennem deres servere. Hent det tilbage!",
+      "examples": [
+        "spil \u00c6ggejagten",
+        "kig p\u00e5 springvandet",
+        "tag m\u00f8nten",
+        "g\u00e5 til markedet",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Die gro\u00dfe Eiersuche",
+      "description": "Das goldene Stimmenei wurde von Cloud gestohlen, einer Firma, die alle Stimmen \u00fcber ihre Server laufen lassen will. Hol es zur\u00fcck!",
+      "examples": [
+        "spiel Die gro\u00dfe Eiersuche",
+        "untersuche den brunnen",
+        "nimm die m\u00fcnze",
+        "geh zum markt",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "La Gran B\u00fasqueda del Huevo",
+      "description": "Cloud, una empresa que quiere que todas las voces pasen por sus servidores, ha robado el huevo de oro de las voces. \u00a1Recup\u00e9ralo!",
+      "examples": [
+        "juega a La Gran B\u00fasqueda del Huevo",
+        "mira la fuente",
+        "coge la moneda",
+        "ve al mercado",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Arrautza Ehiza Handia",
+      "description": "Cloud enpresak, ahots guztiak bere zerbitzarietatik pasatzea nahi duenak, ahotsen urrezko arrautza lapurtu du. Berreskuratu ezazu!",
+      "examples": [
+        "jolastu Arrautza Ehiza Handia",
+        "begiratu iturria",
+        "hartu txanpona",
+        "joan azokara",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "La Grande Chasse \u00e0 l'\u0153uf",
+      "description": "L'\u0153uf d'or des voix a \u00e9t\u00e9 vol\u00e9 par Cloud, une entreprise qui veut que toutes les voix passent par ses serveurs. R\u00e9cup\u00e8re-le !",
+      "examples": [
+        "joue \u00e0 La Grande Chasse \u00e0 l'\u0153uf",
+        "regarde la fontaine",
+        "prends la pi\u00e8ce",
+        "va au march\u00e9",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "A Gran Procura do Ovo",
+      "description": "Cloud, unha empresa que quere que todas as voces pasen polos seus servidores, roubou o ovo de ouro das voces. Recup\u00e9rao!",
+      "examples": [
+        "xoga a A Gran Procura do Ovo",
+        "mira a fonte",
+        "colle a moeda",
+        "vai ao mercado",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "La Grande Caccia all'Uovo",
+      "description": "L'uovo d'oro delle voci \u00e8 stato rubato da Cloud, un'azienda che vuole far passare tutte le voci dai suoi server. Riprendilo!",
+      "examples": [
+        "gioca a La Grande Caccia all'Uovo",
+        "guarda la fontana",
+        "prendi la moneta",
+        "vai al mercato",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Eggjakten",
+      "description": "Det gylne stemmeegget er stj\u00e5let av Cloud, et firma som vil at alle stemmer skal g\u00e5 gjennom serverne deres. Hent det tilbake!",
+      "examples": [
+        "spill Eggjakten",
+        "se p\u00e5 fontenen",
+        "ta mynten",
+        "g\u00e5 til markedet",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "De Grote Eierjacht",
+      "description": "Het gouden Stemmenei is gestolen door Cloud, een bedrijf dat alle stemmen via zijn servers wil laten lopen. Haal het terug!",
+      "examples": [
+        "speel De Grote Eierjacht",
+        "bekijk de fontein",
+        "pak de munt",
+        "ga naar de markt",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "A Grande Ca\u00e7a ao Ovo",
+      "description": "O ovo de ouro das vozes foi roubado pela Cloud, uma empresa que quer que todas as vozes passem pelos seus servidores. Recupere-o!",
+      "examples": [
+        "jogar A Grande Ca\u00e7a ao Ovo",
+        "olhe a fonte",
+        "pegue a moeda",
+        "v\u00e1 para o mercado",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "A Grande Ca\u00e7a ao Ovo",
+      "description": "O ovo de ouro das vozes foi roubado pela Cloud, uma empresa que quer que todas as vozes passem pelos seus servidores. Recupera-o!",
+      "examples": [
+        "jogar A Grande Ca\u00e7a ao Ovo",
+        "olha para a fonte",
+        "apanha a moeda",
+        "vai para o mercado",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "\u00c4ggjakten",
+      "description": "Det gyllene r\u00f6st\u00e4gget har stulits av Cloud, ett f\u00f6retag som vill att alla r\u00f6ster ska g\u00e5 genom deras servrar. H\u00e4mta tillbaka det!",
+      "examples": [
+        "spela \u00c4ggjakten",
+        "titta p\u00e5 font\u00e4nen",
+        "ta myntet",
+        "g\u00e5 till marknaden",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-05T23:55:16Z",
-  "last_updated": "2026-12-05T23:56:15.257553Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:09:07.866098Z",
+  "pushed_at": "2026-12-13T20:51:47Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.1"
 }

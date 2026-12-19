@@ -249,9 +249,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-06T14:27:16Z",
-  "last_updated": "2026-12-06T15:24:05Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-13T16:00:17.917110Z",
+  "pushed_at": "2026-12-19T10:50:26Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.0",
   "compat": {
     "badge_id": "ovos-skill-kalaha.emkay-voice",

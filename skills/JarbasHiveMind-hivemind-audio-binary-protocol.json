@@ -28,8 +28,8 @@
   "component_type": "Tool",
   "type_group": "Tool",
   "stars": 0,
-  "forks": 0,
-  "open_issues": 3,
+  "forks": 1,
+  "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -54,6 +54,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-10-24T10:23:15Z",
   "last_updated": "2026-03-04T19:09:21.305984Z",
+  "pushed_at": "2026-12-15T02:00:01Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.2.3a2"
