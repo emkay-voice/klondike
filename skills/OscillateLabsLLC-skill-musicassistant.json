@@ -67,9 +67,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2025-08-28T01:28:15Z",
-  "last_updated": "2026-11-06T04:14:44.304742Z",
+  "last_updated": "2026-12-12T16:44:44.880889Z",
+  "pushed_at": "2026-12-12T18:21:23Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "1.0.4",
   "compat": {
     "badge_id": "skill-musicassistant.oscillatelabsllc",

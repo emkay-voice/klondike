@@ -43,9 +43,10 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-10-13T00:32:13Z",
-  "last_updated": "2026-12-10T01:37:12.965666Z",
+  "last_updated": "2026-12-12T16:50:34.222918Z",
+  "pushed_at": "2026-12-12T16:50:08Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "1.0.3",
   "compat": {
     "badge_id": "ovos-skill-hangup.oscillatelabsllc",

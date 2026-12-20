@@ -65,10 +65,11 @@
     "sv-se"
   ],
   "locale_content": {},
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-11-16T18:15:26Z",
-  "last_updated": "2026-12-05T23:10:58.154102Z",
-  "is_new_repo": true,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:20:32.450921Z",
+  "pushed_at": "2026-12-13T20:55:49Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.3"
 }

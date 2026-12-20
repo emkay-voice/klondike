@@ -62,6 +62,15 @@
     "sv-se"
   ],
   "locale_content": {
+    "ca-es": {
+      "name": "Wikidata",
+      "description": "Fets breus i actuals de Wikidata: qui governa un pa\u00eds, capitals, poblaci\u00f3, aniversaris, on s\u00f3n els llocs.",
+      "examples": [
+        "on \u00e9s la torre eiffel",
+        "quants anys t\u00e9 mette frederiksen",
+        "quants habitants t\u00e9 dinamarca"
+      ]
+    },
     "da-dk": {
       "name": "Wikidata",
       "description": "Korte, aktuelle fakta fra Wikidata: hvem der leder et land, hovedst\u00e6der, indbyggertal, f\u00f8dselsdage, hvor steder ligger.",
@@ -71,6 +80,59 @@
         "hvad er hovedstaden i frankrig"
       ]
     },
+    "de-de": {
+      "name": "Wikidata",
+      "description": "Kurze, aktuelle Fakten aus Wikidata: wer ein Land regiert, Hauptst\u00e4dte, Einwohnerzahlen, Geburtstage, wo Orte liegen.",
+      "examples": [
+        "wo ist der eiffelturm",
+        "wie alt ist mette frederiksen",
+        "wie viele einwohner hat d\u00e4nemark"
+      ]
+    },
+    "es-es": {
+      "name": "Wikidata",
+      "description": "Datos breves y actuales de Wikidata: qui\u00e9n gobierna un pa\u00eds, capitales, poblaci\u00f3n, cumplea\u00f1os, d\u00f3nde est\u00e1n los lugares.",
+      "examples": [
+        "d\u00f3nde est\u00e1 la torre eiffel",
+        "cu\u00e1ntos a\u00f1os tiene mette frederiksen",
+        "cu\u00e1ntos habitantes tiene dinamarca"
+      ]
+    },
+    "eu-es": {
+      "name": "Wikidata",
+      "description": "Wikidatako datu labur eta eguneratuak: nork gobernatzen duen herrialde bat, hiriburuak, biztanleria, urtebetetzeak, non dauden lekuak.",
+      "examples": [
+        "non dago eiffel dorrea",
+        "zenbat biztanle bizi dira danimarkan"
+      ]
+    },
+    "fr-fr": {
+      "name": "Wikidata",
+      "description": "Des faits courts et \u00e0 jour tir\u00e9s de Wikidata : qui dirige un pays, les capitales, la population, les anniversaires, o\u00f9 se trouvent les lieux.",
+      "examples": [
+        "o\u00f9 est la tour eiffel",
+        "quel \u00e2ge a mette frederiksen",
+        "combien d'habitants compte le danemark"
+      ]
+    },
+    "gl-es": {
+      "name": "Wikidata",
+      "description": "Datos breves e actuais de Wikidata: quen goberna un pa\u00eds, capitais, poboaci\u00f3n, aniversarios, onde est\u00e1n os lugares.",
+      "examples": [
+        "onde est\u00e1 a torre eiffel",
+        "cantos anos ten mette frederiksen",
+        "cantos habitantes ten dinamarca"
+      ]
+    },
+    "it-it": {
+      "name": "Wikidata",
+      "description": "Fatti brevi e aggiornati da Wikidata: chi guida un paese, capitali, popolazione, compleanni, dove si trovano i luoghi.",
+      "examples": [
+        "dove si trova la torre eiffel",
+        "quanti anni ha mette frederiksen",
+        "quanti abitanti ha la danimarca"
+      ]
+    },
     "nb-no": {
       "name": "Wikidata",
       "description": "Korte, aktuelle fakta fra Wikidata: hvem som leder et land, hovedsteder, innbyggertall, bursdager, hvor steder ligger.",
@@ -78,6 +140,33 @@
         "hvem er statsminister i norge",
         "hvor ligger eiffelt\u00e5rnet",
         "hva er hovedstaden i frankrike"
+      ]
+    },
+    "nl-nl": {
+      "name": "Wikidata",
+      "description": "Korte, actuele feiten uit Wikidata: wie een land leidt, hoofdsteden, inwonertallen, verjaardagen, waar plaatsen liggen.",
+      "examples": [
+        "waar ligt de eiffeltoren",
+        "hoe oud is mette frederiksen",
+        "hoeveel inwoners heeft denemarken"
+      ]
+    },
+    "pt-br": {
+      "name": "Wikidata",
+      "description": "Fatos curtos e atuais do Wikidata: quem lidera um pa\u00eds, capitais, popula\u00e7\u00e3o, anivers\u00e1rios, onde ficam os lugares.",
+      "examples": [
+        "onde fica a torre eiffel",
+        "quantos anos tem mette frederiksen",
+        "quantos habitantes tem a dinamarca"
+      ]
+    },
+    "pt-pt": {
+      "name": "Wikidata",
+      "description": "Factos curtos e atuais da Wikidata: quem lidera um pa\u00eds, capitais, popula\u00e7\u00e3o, anivers\u00e1rios, onde ficam os lugares.",
+      "examples": [
+        "onde fica a torre eiffel",
+        "quantos anos tem mette frederiksen",
+        "quantos habitantes tem a dinamarca"
       ]
     },
     "sv-se": {
@@ -90,11 +179,12 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-11-19T21:10:22Z",
-  "last_updated": "2026-12-05T23:12:39.509784Z",
+  "last_updated": "2026-12-09T21:09:58.577084Z",
+  "pushed_at": "2026-12-13T20:55:41Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.2",
   "compat": {
     "badge_id": "ovos-skill-wikidata.emkay-voice",

@@ -26,7 +26,7 @@
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "PHAL Plugin",
+  "component_type": "Chat Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,

@@ -181,11 +181,12 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-08-16T18:25:07Z",
-  "last_updated": "2026-12-05T23:13:56.538312Z",
+  "last_updated": "2026-12-09T21:13:03.640134Z",
+  "pushed_at": "2026-12-13T20:53:26Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.2",
   "compat": {
     "badge_id": "ovos-skill-calculator.emkay-voice",

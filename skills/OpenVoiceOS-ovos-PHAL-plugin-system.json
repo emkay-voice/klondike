@@ -42,7 +42,7 @@
     },
     {
       "heading": "Config",
-      "content": "This plugin can run as an admin plugin. An admin plugin runs as root. To enable it, add this to `mycroft.conf`:\n\n{\n\"PHAL\": {\n    \"admin\": {\n        \"ovos-PHAL-plugin-system\": {\"enabled\": true}\n    }\n}\n}\n\nIf you omit this config, the plugin runs as the regular user. In that case, you need a polkit policy that allows `systemctl` without `sudo`. This policy is not yet implemented."
+      "content": "This plugin can run as an admin plugin. An admin plugin runs as root. To enable it, add this to `mycroft.conf`:\n\n{\n\"PHAL\": {\n    \"admin\": {\n        \"ovos-PHAL-plugin-system\": {\"enabled\": true}\n    }\n}\n}\n\nIf you omit this config, the plugin runs as the regular user. In that case, you need a polkit policy that allows `systemctl` without `sudo`. This policy is not yet implemented.\n\n### Restarting the core service\n\nThe `system.mycroft.service.restart` event restarts the service in `core_service` (default `ovos.service`). Set these keys in the plugin config:\n\n{\"PHAL\": {\"admin\": {\"ovos-PHAL-plugin-system\": {\n    \"enabled\": true,\n    \"core_service\": \"hivemind-satellite.service\",\n    \"core_service_user\": \"ovos\"\n}}}}\n\nAs an admin plugin (root), the plugin restarts the user service of `core_service_\u2026"
     }
   ],
   "languages": [],
@@ -50,6 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-03-14T14:03:04Z",
   "last_updated": "2025-11-05T00:48:35.337188Z",
+  "pushed_at": "2026-12-11T21:22:49Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.3.9a1"

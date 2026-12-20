@@ -130,11 +130,12 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-07-22T16:25:01Z",
-  "last_updated": "2026-12-05T11:14:28.569350Z",
+  "last_updated": "2026-12-09T21:13:07.800395Z",
+  "pushed_at": "2026-12-13T20:55:36Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.2.1",
   "compat": {
     "badge_id": "ovos-skill-voices-of-tomorrow.emkay-voice",

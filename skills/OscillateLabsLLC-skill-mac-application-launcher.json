@@ -86,9 +86,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2025-06-08T21:50:46Z",
-  "last_updated": "2026-11-04T03:27:32.803742Z",
+  "last_updated": "2026-12-12T16:48:36.614972Z",
+  "pushed_at": "2026-12-12T18:21:40Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "1.0.7",
   "compat": {
     "badge_id": "skill-mac-application-launcher.oscillatelabsllc",

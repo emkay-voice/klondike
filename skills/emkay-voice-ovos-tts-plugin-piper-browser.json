@@ -44,7 +44,7 @@
   "setup_notes": [
     {
       "heading": "Config",
-      "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan, Basque, Swedish and Norwegian\nBokm\u00e5l. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe first time, the voice downloads (tens of MB) and the plugin fails that\nsentence so `fallback_module` says it. With `\"wait_for_download\": true` it\nwaits for the voice instead; for when there is no network to fall back on\n(Emkay's \"local only\" mode sets it).\n\n**Slower o\u2026"
+      "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-piper-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-server\",\n  \"ovos-tts-plugin-piper-browser\": {\"voice\": \"da_DK-talesyntese-medium\"}\n}\n\n`voice` is a piper-voices name. Without one, the plugin takes the voice for\nOVOS' language: English (US and GB), Danish, German, Spanish, French, Italian,\nDutch, Portuguese (Portugal and Brazil), Catalan, Basque, Swedish and Norwegian\nBokm\u00e5l. English is\n`en_GB-alan-low`, Alan - the voice OpenVoiceOS speaks with by default, and\nMycroft's before it.\n\nThe chosen `voice` (and its `speaker`) speaks **its own language only**. A\nsentence in another language - a `speak` message with another `lang`, such as\nthe English word in the language teacher's \"Hvad betyder *dog*?\" - gets that\nlanguage's voice from the list above, so t\u2026"
     }
   ],
   "languages": [
@@ -64,10 +64,11 @@
     "sv-se"
   ],
   "locale_content": {},
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-11-16T13:28:15Z",
-  "last_updated": "2026-12-05T23:10:40.807705Z",
-  "is_new_repo": true,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:18:33.563669Z",
+  "pushed_at": "2026-12-13T20:56:03Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.3"
 }

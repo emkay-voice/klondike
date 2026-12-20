@@ -24,7 +24,7 @@
     "reading",
     "phonics",
     "teacher",
-    "kids"
+    "family"
   ],
   "category": "Education",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-reading-teacher/main/icon.png",
@@ -315,9 +315,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T10:47:08Z",
-  "last_updated": "2026-12-08T23:11:52.942108Z",
+  "last_updated": "2026-12-09T21:52:44.507334Z",
+  "pushed_at": "2026-12-13T20:55:07Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.0a9",
   "compat": {
     "badge_id": "ovos-skill-reading-teacher.emkay-voice",

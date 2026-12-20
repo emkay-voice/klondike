@@ -23,7 +23,7 @@
     "coding",
     "python",
     "teacher",
-    "kids"
+    "family"
   ],
   "category": "Education",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png",
@@ -293,9 +293,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T14:50:46Z",
-  "last_updated": "2026-12-08T23:09:35.545190Z",
-  "is_new_repo": false,
-  "is_recently_updated": false,
+  "last_updated": "2026-12-09T21:51:13.676093Z",
+  "pushed_at": "2026-12-13T20:53:35Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.4",
   "compat": {
     "badge_id": "ovos-skill-code-teacher.emkay-voice",

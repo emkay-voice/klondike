@@ -233,11 +233,12 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-08-17T14:27:03Z",
-  "last_updated": "2026-12-05T23:07:04.998945Z",
+  "last_updated": "2026-12-09T21:15:54.083501Z",
+  "pushed_at": "2026-12-13T20:54:02Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.2",
   "compat": {
     "badge_id": "ovos-skill-geography.emkay-voice",
