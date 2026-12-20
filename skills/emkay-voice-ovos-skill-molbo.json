@@ -199,6 +199,35 @@
   "pypi_latest": "0.1.1a1",
   "compat": {
     "badge_id": "ovos-skill-molbo.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-20T08:51:07+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 12/12 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-20T08:50:20+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 12,
+          "counted": 12
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-20T08:45:36+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

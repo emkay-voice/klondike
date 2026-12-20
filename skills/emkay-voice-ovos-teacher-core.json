@@ -66,7 +66,32 @@
   "is_recently_updated": true,
   "pypi_latest": "0.1.0a55",
   "compat": {
-    "badge_id": "emkay-voice-ovos-teacher-core",
-    "channels": {}
+    "badge_id": "ovos-teacher-pipeline",
+    "channels": {
+      "stable": {
+        "label": "not supported",
+        "state": "unsupported",
+        "level": 1,
+        "version_tested": "0.1.0a55",
+        "tested_at": "2026-12-20T08:49:44+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a55",
+        "tested_at": "2026-12-20T08:48:10+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a55",
+        "tested_at": "2026-12-20T08:44:31+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

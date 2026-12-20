@@ -232,6 +232,35 @@
   "pypi_latest": "0.1.0a8",
   "compat": {
     "badge_id": "ovos-skill-space-teacher.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a8",
+        "tested_at": "2026-12-20T08:49:47+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 52/53 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.1.0a8",
+        "tested_at": "2026-12-20T08:50:06+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 52,
+          "counted": 53
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a8",
+        "tested_at": "2026-12-20T08:49:02+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

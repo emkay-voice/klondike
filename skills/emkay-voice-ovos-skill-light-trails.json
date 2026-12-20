@@ -254,6 +254,36 @@
   "pypi_latest": "0.1.0",
   "compat": {
     "badge_id": "ovos-skill-light-trails.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-20T08:50:53+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 8/8 golden \u00b7 stops",
+        "state": "pass",
+        "level": 3,
+        "stop": "stops",
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-20T08:50:07+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 8,
+          "counted": 8
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-20T08:44:41+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }
