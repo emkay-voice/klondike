@@ -16,7 +16,7 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Detect Plugin",
+  "component_type": "Translate Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
@@ -40,7 +40,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-02T10:55:28Z",
-  "last_updated": "2026-12-08T00:16:58.283892Z",
+  "last_updated": "2026-12-10T23:16:10.079700Z",
+  "pushed_at": "2026-12-10T23:16:01Z",
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.4.0a1"

@@ -44,7 +44,8 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-03-26T20:58:41Z",
   "last_updated": "2026-11-17T15:20:56.406268Z",
+  "pushed_at": "2026-12-07T23:11:03Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "1.1.2a5"
 }

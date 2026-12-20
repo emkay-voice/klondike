@@ -25,8 +25,8 @@
   "component_type": "STT Plugin",
   "type_group": "Plugin",
   "stars": 5,
-  "forks": 1,
-  "open_issues": 6,
+  "forks": 2,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
   "in_ovos_store": false,
@@ -51,6 +51,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-01-31T18:16:25Z",
   "last_updated": "2026-01-31T18:18:34.239003Z",
+  "pushed_at": "2026-12-08T01:46:52Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.0.1a4"
