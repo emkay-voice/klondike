@@ -552,7 +552,6 @@ function assessmentHeadline(skill) {
   }
   if (skill.tier === 1) {
     if (skill.on_pypi && skill.has_release) return `<strong>Looks Complete</strong>: a confirmed manifest, published on PyPI, with a GitHub release.`;
-    if (skill.in_ovos_store) return `<strong>Looks Complete</strong>: listed in OVOS's own upcoming Skill Store, which a maintainer reviewed.`;
     return `<strong>Looks Complete</strong>.`;
   }
   if (skill.tier === 2) return `<strong>Incomplete</strong>: a confirmed manifest, but not everything is published (see below).`;
@@ -566,7 +565,6 @@ function renderAbout(skill) {
       { label: "Published on PyPI", ok: skill.on_pypi, detail: skill.on_pypi ? `${skill.package_name} ${skill.pypi_version}` : null },
       { label: "Has a GitHub release", ok: skill.has_release },
     ] : []),
-    { label: "In OVOS's upcoming Skill Store", ok: skill.in_ovos_store },
     { label: "License", ok: !!skill.license, detail: skill.license || "none declared" },
     { label: "Not archived", ok: !skill.archived },
   ];

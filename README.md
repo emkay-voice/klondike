@@ -1,4 +1,4 @@
-# ⛏️ OVOS Klondike Mercantile
+# <img src='https://raw.githubusercontent.com/emkay-voice/klondike/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> OVOS Klondike Mercantile
 
 A global, automatically-discovered directory of **OVOS skills,
 plugins, addons, and tools across all of GitHub** - not just one
@@ -8,6 +8,12 @@ town: everything that might be gold gets a place on the shelf,
 clearly labeled by how sure we are it's the real thing.
 
 **Live site**: [emkay.ai/klondike](https://emkay.ai/klondike/)
+
+It lives with Emkay ([emkay-voice](https://github.com/emkay-voice)) and digs for all of OpenVoiceOS.
+Its sibling [OVOS Atlas](https://emkay.ai/atlas/) reads every repo found here from the code every
+night and shows how it all fits together – Klondike says what exists, the atlas how it works.
+(It used to be `andlo/ovos-klondike-mercantile` at `andlo.github.io/ovos-klondike-mercantile/`;
+the old pages send you on, and the data files are still served there for programs that read them.)
 
 **Maintaining an OVOS repo and want it listed or correctly classified?**
 See [Getting your repo found and correctly listed](https://emkay.ai/klondike/for-maintainers.html)
@@ -77,11 +83,7 @@ manifest** was found for its actual type - not specifically
 
 - **Looks Complete** (tier 1): has a confirmed manifest for its type
   (`skill.json` for Skills, or a declared entry-points group for
-  Plugins), published on PyPI, has a GitHub release - **or** is
-  already listed in OVOS's own [upcoming Skill Store](https://openvoiceos.github.io/OVOS-skills-store/)
-  (not yet officially launched), which is treated as an even
-  stronger completeness signal (a maintainer reviewed and merged it)
-  since that store doesn't require PyPI or a release either.
+  Plugins), published on PyPI and has a GitHub release.
   Deliberately *not* called "Verified" - this checks that the
   expected pieces are present, not that the thing actually works.
 - **Incomplete** (tier 2): has a confirmed manifest, but is missing
@@ -101,9 +103,6 @@ manifest** was found for its actual type - not specifically
 Each entry is checked against:
 - **PyPI** - latest version, release date, and dependencies (the
   latter feeds the offline/hybrid/online badge - see below).
-- **OVOS's own upcoming Skill Store** (not yet officially launched) -
-  entries already listed there get an "OVOS Store" badge (and the
-  tier-1 override above).
 - **[OVOS Localize](https://openvoiceos.github.io/ovos-localize/)** -
   the official translation platform's own tracked-repo list. Entries
   it tracks get a right-aligned "Translate"/"Help Translate" link.
@@ -376,7 +375,16 @@ discovery search.
 - [andlo/ovos-skills-directory](https://github.com/andlo/ovos-skills-directory) -
   andlo's own curated, personal skill directory (higher bar: PyPI-published
   only, no tiers).
-- [OpenVoiceOS/OVOS-skills-store](https://github.com/OpenVoiceOS/OVOS-skills-store) -
-  OVOS's own upcoming, PR-reviewed Skill Store (not yet officially launched).
+- [OVOS Atlas](https://emkay.ai/atlas/) ([emkay-voice/atlas](https://github.com/emkay-voice/atlas)) -
+  every repo listed here and all of OpenVoiceOS, read from the code every night: bus messages,
+  settings, OVOS' release channels and a map of the whole ecosystem.
 - [OpenVoiceOS/ovos-localize](https://github.com/OpenVoiceOS/ovos-localize) -
   the official translation platform.
+
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/klondike/issues).
+
+## License
+
+GPL-3.0 – see [LICENSE](https://github.com/emkay-voice/klondike/blob/main/LICENSE). Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.

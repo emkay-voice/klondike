@@ -2,10 +2,6 @@
 // constants and pure rendering helpers with no dependency on either
 // page's specific DOM structure.
 
-const STORE_BADGE_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-  <path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3.5-3.5a1 1 0 1 1 1.4-1.4l2.8 2.8 6.3-6.3a1 1 0 0 1 1.4 0z" clip-rule="evenodd"/>
-</svg>`;
-
 // Generic per-type placeholder icons (no external asset, data: URIs)
 // shown when a skill/plugin/tool has no icon of its own, or its icon
 // URL fails to load. One shape per type_group (Skill/Plugin/Tool)
@@ -136,9 +132,6 @@ function renderBadges(skill) {
   const tier = TIER_META[skill.tier];
   if (tier) badges.push(`<span class="badge ${tier.cls}">${tier.label}</span>`);
 
-  if (skill.in_ovos_store) {
-    badges.push(`<span class="badge badge-store">${STORE_BADGE_SVG} OVOS Store</span>`);
-  }
   const conn = CONNECTIVITY_META[skill.connectivity];
   if (conn) badges.push(`<span class="badge ${conn.cls}">${conn.label}</span>`);
   if (skill.requires_api_key) {

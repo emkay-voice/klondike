@@ -6,11 +6,12 @@
   <title>OVOS Klondike Mercantile</title>
   <meta name="description" content="A global, automatically-discovered directory of OVOS skills across all of GitHub.">
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.svg">
   <script src="theme.js"></script>
 </head>
 <body>
   <header>
-    <h1>⛏️ OVOS Klondike Mercantile</h1>
+    <h1 class="brand"><img src="icon.svg" alt="">OVOS Klondike Mercantile</h1>
     <p class="subtitle">
       Every OVOS skill, plugin, addon or tool we could dig up across GitHub.<br>
       <strong>Found</strong> automatically · <strong>tested</strong> on <em>testing</em>, <em>alpha</em> and <em>stable</em> ·
@@ -27,8 +28,7 @@
         <ul>
           <li><strong>🔎 What we found</strong>: GitHub is searched every few hours
             (code, topics, repo names) and each repo is checked against PyPI, its
-            GitHub releases and OVOS's own
-            <a href="https://openvoiceos.github.io/OVOS-skills-store/">upcoming Skill Store</a>.
+            GitHub releases and OVOS Localize.
             That gives the badges such as <em>Looks Complete</em>. They describe the
             repo, not whether it works.</li>
           <li><strong>🧪 What we tested</strong>: every Looks Complete skill and pipeline
@@ -39,6 +39,11 @@
             device, and reports from users' own setups, shown next to our result, never
             as it. <a href="for-maintainers.html#device-reports">Maintainer and user reports</a></li>
         </ul>
+        <p><strong>🗺️ How it all fits together</strong>:
+          <a href="https://emkay.ai/atlas/">OVOS Atlas</a> reads every repo listed here, and all of
+          OpenVoiceOS, from the code every night – the bus messages each one sends and hears, its
+          settings, and a map of the whole ecosystem. Klondike says what exists; the atlas shows how it
+          works. A card's <em>See it in OVOS Atlas</em> goes to its page there.</p>
         <p>The release channels, each with its own label on every card:</p>
         <ul>
           <li><strong>testing</strong>: what the OVOS installer installs by default, so
@@ -73,7 +78,7 @@
       <h3 class="legend-subhead">🔎 What we found (badges)</h3>
       <dl>
         <dt><span class="badge badge-verified">Looks Complete</span></dt>
-        <dd>Has a proper <code>skill.json</code>/entry-point declaration, is published on PyPI, and has a GitHub release - OR is already listed in OVOS's own upcoming Skill Store (not yet officially launched; a stronger signal on its own, since that store doesn't require PyPI or a release either). Not the same as confirmed working: see <em>What we tested</em> above.</dd>
+        <dd>Has a proper <code>skill.json</code>/entry-point declaration, is published on PyPI, and has a GitHub release. Not the same as confirmed working: see <em>What we tested</em> above.</dd>
 
         <dt><span class="badge badge-partial">Incomplete</span></dt>
         <dd>Has a <code>skill.json</code>, but is missing a PyPI release and/or a GitHub release.</dd>
@@ -92,9 +97,6 @@
 
         <dt><span class="badge badge-online">Needs Internet (WAN)</span></dt>
         <dd>Fetches content from the internet to function.</dd>
-
-        <dt><span class="badge badge-store">OVOS Store</span></dt>
-        <dd>Also listed in OVOS's own upcoming Skill Store (not yet officially launched).</dd>
 
         <dt><span class="badge badge-key">API key</span></dt>
         <dd>Requires an API key or similar credential to configure.</dd>

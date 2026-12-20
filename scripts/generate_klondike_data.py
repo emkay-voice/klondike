@@ -56,7 +56,6 @@ DOCS_DIR = ROOT / "docs"
 FEED_PATH = DOCS_DIR / "skills.json"
 META_PATH = DOCS_DIR / "meta.json"
 STATE_PATH = ROOT / "state.json"
-OVOS_STORE_FEED_URL = "https://openvoiceos.github.io/OVOS-skills-store/skills.json"
 IGNORE_LIST_PATH = ROOT / "ignore.txt"
 
 # How many ALREADY-KNOWN candidates get refreshed per run, rotating
@@ -837,23 +836,13 @@ def latest_github_release(full_name):
     return None
 
 
-def fetch_ovos_store_package_names():
-    try:
-        with urllib.request.urlopen(OVOS_STORE_FEED_URL, timeout=10) as resp:
-            feed = json.load(resp)
-        return {item.get("package_name") for item in feed.get("items", [])}
-    except Exception:
-        return set()
-
-
 OVOS_LOCALIZE_SKILLS_URL = "https://raw.githubusercontent.com/OpenVoiceOS/ovos-localize/dev/skills.txt"
 
 
 def fetch_ovos_localize_tracked_repos():
     """Plain-text "owner/repo" list (one per line, "#"-comments
     allowed) of repos the official OVOS Localize translation
-    platform tracks - fetched via a plain HTTP GET, same as
-    fetch_ovos_store_package_names(), so it costs nothing against
+    platform tracks - fetched via a plain HTTP GET, so it costs nothing against
     GitHub's API rate limit regardless of how many entries this
     script processes."""
     try:
@@ -1243,7 +1232,7 @@ def days_since(iso_timestamp):
         return None
 
 
-def build_entry(full_name, repo, skill_json, tier, component_type, package_name_override, store_package_names, localize_tracked_repos):
+def build_entry(full_name, repo, skill_json, tier, component_type, package_name_override, localize_tracked_repos):
     owner, name = full_name.split("/", 1)
 
     # Fetched once, used for two things below: a description
@@ -1366,7 +1355,6 @@ def build_entry(full_name, repo, skill_json, tier, component_type, package_name_
         "open_issues": repo.get("open_issues_count", 0),
         "on_pypi": version is not None,
         "has_release": github_release is not None,
-        "in_ovos_store": package_name in store_package_names if package_name else False,
         "pipeline": extract_pipeline(description),
         "connectivity": connectivity,
         "requires_api_key": requires_api_key_from_settings(settings_fields),
@@ -1484,10 +1472,11 @@ def main():
         f"of {len(known_candidates)} known)"
     )
 
-    store_package_names = fetch_ovos_store_package_names()
     localize_tracked_repos = fetch_ovos_localize_tracked_repos()
 
     merged_entries = dict(previous_entries)  # everyone starts carried-over
+    for e in merged_entries.values():  # OVOS's Skill Store is no longer read (it never launched)
+        e.pop("in_ovos_store", None)
 
     for i, full_name in enumerate(to_process):
         if i > 0 and i % 20 == 0:
@@ -1637,23 +1626,10 @@ def main():
         entry = build_entry(
             full_name, repo, skill_json, tier=3,
             component_type=component_type, package_name_override=package_name_override,
-            store_package_names=store_package_names, localize_tracked_repos=localize_tracked_repos,
+            localize_tracked_repos=localize_tracked_repos,
         )
         if has_confirmed_manifest:
             entry["tier"] = 1 if (entry["on_pypi"] and entry["has_release"]) else 2
-        if entry["in_ovos_store"]:
-            # OVOS's own upcoming Skill Store (not yet officially
-            # launched) inclusion means a maintainer reviewed and
-            # merged this - a STRONGER completeness signal than
-            # PyPI+release, since that store doesn't require either
-            # (many OVOS skills install straight from source, not
-            # PyPI). Without this override, a skill could be
-            # reviewed, merged, and actively used there while this
-            # site badged it "Incomplete" - a real, confusing
-            # contradiction found by inspection. The underlying
-            # "Not on PyPI"/"No release" badges still show
-            # independently as plain facts either way.
-            entry["tier"] = 1
         # else: stays tier 3 (last-resort fallback, no formal manifest)
         if component_type == "Infrastructure":
             # No tier at all - not even tier 3. The tier system's

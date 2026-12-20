@@ -1,5 +1,5 @@
-// Light/dark theme. Follows the system setting until the visitor picks
-// one with the button; the choice is kept in localStorage. Loaded in
+// Light/dark theme. Dark (Emkay's look) until the visitor picks another
+// with the button; the choice is kept in localStorage. Loaded in
 // <head> so the theme is set before the page paints (no light flash).
 (function () {
   const KEY = "klondike_theme";
@@ -8,7 +8,8 @@
   const LABEL = { auto: "Theme: follows your system", light: "Theme: light", dark: "Theme: dark" };
 
   function load() {
-    try { return localStorage.getItem(KEY) || "auto"; } catch { return "auto"; }
+    // Emkay's pages are dark: dark until the visitor picks light or "follow the system"
+    try { return localStorage.getItem(KEY) || "dark"; } catch { return "dark"; }
   }
   function save(mode) {
     try { localStorage.setItem(KEY, mode); } catch { /* private mode: works for this page only */ }
@@ -19,7 +20,7 @@
   }
 
   let mode = load();
-  if (!MODES.includes(mode)) mode = "auto";
+  if (!MODES.includes(mode)) mode = "dark";
   apply(mode);
 
   function addButton() {

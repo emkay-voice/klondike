@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Getting listed · OVOS Klondike Mercantile</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.svg">
   <script src="theme.js"></script>
 </head>
 <body>
@@ -83,18 +84,8 @@
       </ol>
 
       <h2 class="detail-subhead">4. Reach "Looks Complete"</h2>
-      <p>Either of these gets you there:</p>
-      <ul class="guide-list">
-        <li>A confirmed manifest (from step 2) <strong>and</strong>
-          published on PyPI <strong>and</strong> a real GitHub
-          release.</li>
-        <li>Already listed in
-          <a href="https://openvoiceos.github.io/OVOS-skills-store/">OVOS's own upcoming Skill Store</a>
-          (not yet officially launched) - a maintainer reviewing and
-          merging a submission there counts as a stronger signal on
-          its own, since that store doesn't require PyPI or a
-          release either.</li>
-      </ul>
+      <p>A confirmed manifest (from step 2) <strong>and</strong> published on PyPI
+        <strong>and</strong> a real GitHub release.</p>
       <p class="guide-note">
         Missing PyPI or a release doesn't exclude you - it shows as
         an "Incomplete" badge with the specific gap named, not a
@@ -461,6 +452,19 @@ curl -fsSLO https://emkay.ai/klondike/compat/klondike-profile-&lt;channel&gt;.tx
         own tests or your report. If you submit one yourself for your own skill,
         you are pointed here instead, since yours belongs in your repo.
       </p>
+      <h2 class="detail-subhead" id="atlas">Your repo in OVOS Atlas</h2>
+      <p>
+        Everything listed here is also read by
+        <a href="https://emkay.ai/atlas/">OVOS Atlas</a>, every night, from the code: the bus
+        messages your repo sends and listens to, its settings, what it is built on, what OpenVoiceOS'
+        stable, testing and alpha channels install of it, and where <code>ovos-spec-lint</code> finds
+        your <code>locale/</code> breaking the specs. Its
+        <a href="https://emkay.ai/atlas/health.html">Health</a> page lists messages sent with nobody
+        listening, and the other way round. A <code>docs/bus.yaml</code> in your repo
+        <a href="https://emkay.ai/atlas/04-docs-bus-yaml.html">describes your messages</a> there.
+        The atlas opens no issues anywhere; it is yours to use.
+      </p>
+
       <h2 class="detail-subhead">Forks</h2>
       <p>
         Forks are excluded by default (to avoid random personal
