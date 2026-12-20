@@ -84,9 +84,9 @@ function renderStatRow(label, value) {
   return `<div class="stat-row"><span class="stat-label">${escapeHtml(label)}</span><span class="stat-value">${value}</span></div>`;
 }
 
-const REPO_URL = "https://github.com/andlo/ovos-klondike-mercantile";
+const REPO_URL = "https://github.com/emkay-voice/klondike";
 
-const PAGES_URL = "https://andlo.github.io/ovos-klondike-mercantile";
+const PAGES_URL = "https://emkay.ai/klondike";
 
 let compatDoc = null; // docs/compat/results.json, loaded beside skills.json
 

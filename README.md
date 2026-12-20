@@ -7,10 +7,10 @@ is a curated personal store, this is the mercantile at the edge of
 town: everything that might be gold gets a place on the shelf,
 clearly labeled by how sure we are it's the real thing.
 
-**Live site**: [andlo.github.io/ovos-klondike-mercantile](https://andlo.github.io/ovos-klondike-mercantile/)
+**Live site**: [emkay.ai/klondike](https://emkay.ai/klondike/)
 
 **Maintaining an OVOS repo and want it listed or correctly classified?**
-See [Getting your repo found and correctly listed](https://andlo.github.io/ovos-klondike-mercantile/for-maintainers.html)
+See [Getting your repo found and correctly listed](https://emkay.ai/klondike/for-maintainers.html)
 for the actual, practical checklist - what follows below is the
 deeper technical explanation for anyone curious how the discovery
 itself works.
@@ -272,7 +272,7 @@ fails 0, untested 1, loads 2, golden routing 3 plus the share routed; ties
 by stars), a section on the detail page
 (level, date, versions tested against, failure reason, log excerpt,
 languages), and a README badge via a shields.io endpoint on Pages:
-`https://img.shields.io/endpoint?url=https://andlo.github.io/ovos-klondike-mercantile/badges/<skill_id>/<channel>.json`.
+`https://img.shields.io/endpoint?url=https://emkay.ai/klondike/badges/<skill_id>/<channel>.json`.
 The badge id is the id the skill registers under (from its entry point),
 falling back to the entry id if two entries would share it.
 

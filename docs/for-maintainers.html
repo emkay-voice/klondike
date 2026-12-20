@@ -247,7 +247,7 @@
         is also run against a second, larger baseline, the <strong>Klondike
         profile</strong>: the installer's default skills, plus the installer's
         <em>extra skills</em> (off by default), plus a short curated list kept in
-        <a href="https://github.com/andlo/ovos-klondike-mercantile/blob/main/compat/klondike-profile.toml"><code>compat/klondike-profile.toml</code></a>,
+        <a href="https://github.com/emkay-voice/klondike/blob/main/compat/klondike-profile.toml"><code>compat/klondike-profile.toml</code></a>,
         with pipeline plugins placed where their README says. It gives two results:
       </p>
       <ul class="guide-list">
@@ -304,7 +304,7 @@
         <strong>Badge:</strong> the detail page shows a ready-to-paste snippet
         once your package has been tested. It looks like this:
       </p>
-      <pre class="setup-content">[![OVOS alpha](https://img.shields.io/endpoint?url=https://andlo.github.io/ovos-klondike-mercantile/badges/&lt;your-skill-id&gt;/alpha.json)](https://andlo.github.io/ovos-klondike-mercantile/detail.html?id=&lt;entry-id&gt;)</pre>
+      <pre class="setup-content">[![OVOS alpha](https://img.shields.io/endpoint?url=https://emkay.ai/klondike/badges/&lt;your-skill-id&gt;/alpha.json)](https://emkay.ai/klondike/detail.html?id=&lt;entry-id&gt;)</pre>
       <p class="guide-note">
         Three grey results are not failures: <em>needs config</em> (your own
         load error says it needs an API key, account or identity first; the
@@ -318,7 +318,7 @@
         as a ✗: it is kept out of the results and retried. Tests run in a job
         without any secrets or write access, since they install and import
         packages from PyPI. A result is information, not a verdict: if it looks
-        wrong, <a href="https://github.com/andlo/ovos-klondike-mercantile/issues">open an issue</a>.
+        wrong, <a href="https://github.com/emkay-voice/klondike/issues">open an issue</a>.
       </p>
 
       <h2 class="detail-subhead" id="device-reports">7. Test your skill on a real device</h2>
@@ -402,7 +402,7 @@ ovos-tui --set-channel testing</pre>
           <strong>Klondike's report link.</strong> When ovos-tui asks
           <em>Where do you submit test reports?</em> (or later: <code>Ctrl+P</code> →
           <strong>Settings: Skill store report link</strong>, or <code>--submit-url</code>), paste:
-          <pre class="setup-content">https://andlo.github.io/ovos-klondike-mercantile/detail.html?skill={skill_id}#report={report_fragment}</pre>
+          <pre class="setup-content">https://emkay.ai/klondike/detail.html?skill={skill_id}#report={report_fragment}</pre>
           The page ovos-tui shares then has an <em>Open detailed page</em> button that opens your
           skill's page here with the report filled in and checked. ovos-tui submits nothing itself:
           you look at the result and submit it from this page. The report travels after the
@@ -422,7 +422,7 @@ ovos-tui --set-channel testing</pre>
           channel's constraints and the lock (the <em>requirements</em> link in
           the profile's box above):
           <pre class="setup-content">cd "$(ls -d ~/.cache/ovos-tui-client/set-channel/&lt;channel&gt;/* | tail -1)"
-curl -fsSLO https://andlo.github.io/ovos-klondike-mercantile/compat/klondike-profile-&lt;channel&gt;.txt
+curl -fsSLO https://emkay.ai/klondike/compat/klondike-profile-&lt;channel&gt;.txt
 ~/.venvs/ovos/bin/pip install -c constraints.txt -c lock.txt -r klondike-profile-&lt;channel&gt;.txt</pre>
           run <code>ovos-tui --set-channel &lt;channel&gt;</code> once more so
           everything the profile added follows the channel too, set the pipeline from its

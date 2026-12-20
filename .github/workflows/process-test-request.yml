@@ -69,7 +69,7 @@ jobs:
           NUMBER: ${{ github.event.issue.number }}
         run: |
           gh workflow run skill-compat.yml -R "$GITHUB_REPOSITORY" -f only="$ENTRY_ID" -f force=true
-          gh issue comment "$NUMBER" -R "$GITHUB_REPOSITORY" --body "Queued a test of \`$ENTRY_ID\` on stable and alpha. Results show on its detail page when the run finishes, usually within 30 minutes: https://andlo.github.io/ovos-klondike-mercantile/detail.html?id=$ENTRY_ID"
+          gh issue comment "$NUMBER" -R "$GITHUB_REPOSITORY" --body "Queued a test of \`$ENTRY_ID\` on stable and alpha. Results show on its detail page when the run finishes, usually within 30 minutes: https://emkay.ai/klondike/detail.html?id=$ENTRY_ID"
           gh issue close "$NUMBER" -R "$GITHUB_REPOSITORY"
 
       - name: Explain why not
@@ -82,7 +82,7 @@ jobs:
         run: |
           case "$VERDICT" in
             recent) msg="\`$ENTRY_ID\` was tested within the last 24 hours, so this was not queued again. A new release is picked up automatically on the next nightly run." ;;
-            not_tested) msg="Only Looks Complete skills and pipeline plugins (not archived) are tested, and this entry isn't one of them. See https://andlo.github.io/ovos-klondike-mercantile/for-maintainers.html" ;;
+            not_tested) msg="Only Looks Complete skills and pipeline plugins (not archived) are tested, and this entry isn't one of them. See https://emkay.ai/klondike/for-maintainers.html" ;;
             *) msg="Couldn't identify the entry from the title (expected \`Test request: <entry id>\`). A maintainer will take a look." ;;
           esac
           gh issue comment "$NUMBER" -R "$GITHUB_REPOSITORY" --body "$msg"

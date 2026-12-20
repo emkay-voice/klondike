@@ -9,7 +9,7 @@ import json
 import re
 from pathlib import Path
 
-PAGES_URL = "https://andlo.github.io/ovos-klondike-mercantile"
+PAGES_URL = "https://emkay.ai/klondike"
 CHANNEL_ORDER = ["stable", "testing", "alpha"]
 # Feed component_type -> probe kind. Other plugin types (TTS, STT, wake
 # word ...) need hardware or models and are not meaningful in MiniCroft.

@@ -580,7 +580,7 @@ NOT_CODE = re.compile(r"(^|/)(tests?|docs?|examples?|\.github)/", re.I)
 
 
 def detect_settings_and_gui(full_name, branch, package_name, component_type, settings_fields):
-    """(settings, gui) from the repo's files (andlo/ovos-klondike-mercantile#77).
+    """(settings, gui) from the repo's files (emkay-voice/klondike#77).
 
     settings: "page" when it ships a controlpanel.json (its own page in
     ovos-control-panel, which can also write a plugin's own config), "fields"
