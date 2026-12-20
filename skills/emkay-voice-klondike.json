@@ -1,7 +1,7 @@
 {
-  "id": "andlo-ovos-klondike-mercantile",
+  "id": "emkay-voice-klondike",
   "skill_id": null,
-  "name": "ovos-klondike-mercantile",
+  "name": "klondike",
   "description": "A global, automatically-discovered directory of OVOS skills, plugins, addons and tools across all of GitHub - cross-referenced against PyPI, GitHub releases, the official OVOS Skill Store, and OVOS Localize.",
   "examples": [],
   "tags": [
@@ -16,12 +16,12 @@
   "icon": null,
   "icon_source": null,
   "icon_color": null,
-  "source": "https://github.com/andlo/ovos-klondike-mercantile",
+  "source": "https://github.com/emkay-voice/klondike",
   "package_name": null,
   "pypi_version": null,
   "license": "GPL-3.0",
   "archived": false,
-  "author": "andlo",
+  "author": "emkay-voice",
   "tier": null,
   "component_type": "Infrastructure",
   "type_group": "Infrastructure",
@@ -47,8 +47,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-18T20:54:26Z",
-  "last_updated": "2026-12-20T09:20:13Z",
-  "pushed_at": "2026-12-20T09:20:13Z",
+  "last_updated": "2026-12-20T16:50:05Z",
+  "pushed_at": "2026-12-20T16:50:05Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }
