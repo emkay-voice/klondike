@@ -675,6 +675,29 @@ function renderDetail(skill) {
     </div>
   `;
   wireReportBox(skill);
+  linkAtlas(skill);
+}
+
+// OVOS Atlas (emkay.ai/atlas) has a page for most repos: their bus messages, settings and who
+// they talk to, read from the code every night. Its repos.json says which page; no page, no button.
+let atlasRepos = null;
+function linkAtlas(skill) {
+  const m = /github\.com\/([^/]+\/[^/#?]+)/.exec(skill.source || "");
+  if (!m) return;
+  atlasRepos = atlasRepos || fetch("https://emkay.ai/atlas/repos.json").then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  atlasRepos.then(pages => {
+    const page = pages[m[1].replace(/\.git$/, "").toLowerCase()];
+    const links = document.querySelector(".detail-links");
+    if (!page || !links || links.querySelector(".detail-link-atlas")) return;
+    const a = document.createElement("a");
+    a.href = "https://emkay.ai/atlas/" + page;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.className = "detail-link-btn detail-link-atlas";
+    a.title = "Its bus messages, settings and who it talks to – OVOS Atlas, made from the code every night";
+    a.textContent = "See it in OVOS Atlas";
+    links.appendChild(a);
+  });
 }
 
 // ?skill=<skill_id>: many entries have no skill_id (only when their
