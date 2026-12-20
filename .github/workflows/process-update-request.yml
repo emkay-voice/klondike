@@ -1,7 +1,7 @@
 name: Process update-request issues
 
-# Triggered when someone opens an issue with the "update-request"
-# label (created via the detail page's "Request update" button,
+# Triggered when someone opens an issue titled "Update request: …" (or with
+# the "update-request" label), created via the detail page's "Request update" button,
 # pre-filled with the skill id in the title). Safe to fully
 # automate - all this does is bump a specific entry to the front of
 # the refresh rotation, no content gets removed or hidden.
@@ -16,7 +16,11 @@ permissions:
 
 jobs:
   process:
-    if: contains(github.event.issue.labels.*.name, 'update-request')
+    # by its title too: GitHub drops labels= from a new-issue link for anyone without triage rights,
+    # so outside the maintainers the label never arrives (label-requests.yml adds it afterwards)
+    if: >
+      contains(github.event.issue.labels.*.name, 'update-request') ||
+      startsWith(github.event.issue.title, 'Update request:')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

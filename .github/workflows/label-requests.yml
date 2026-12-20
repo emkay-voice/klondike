@@ -1,0 +1,33 @@
+# Labels the issues the site's buttons open, by their title.
+#
+# The buttons on a detail page open an issue with a title the workflows read
+# ("Update request: …", "Test request: …", "Flag: …", "Test report: …").
+# GitHub drops labels= from a new-issue link for anyone without triage rights,
+# so this puts the label on afterwards: maintainers can filter by it, and a
+# flag gets the "flagged" label that process-flag-approval.yml waits for
+# (next to the "approved" a maintainer adds). A label added here starts no
+# other workflow (GITHUB_TOKEN events don't).
+name: Label requests
+on:
+  issues:
+    types: [opened]
+permissions:
+  issues: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Label by title
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TITLE: ${{ github.event.issue.title }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          case "$TITLE" in
+            "Update request:"*) label=update-request ;;
+            "Test request:"*) label=test-request ;;
+            "Test report:"*) label=test-report ;;
+            "Flag:"*) label=flagged ;;
+            *) exit 0 ;;
+          esac
+          gh issue edit "$NUMBER" -R "$GITHUB_REPOSITORY" --add-label "$label"
