@@ -28,7 +28,6 @@
   "open_issues": 1,
   "on_pypi": false,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": "ovos-common-reading-pipeline-plugin",
   "connectivity": null,
   "requires_api_key": false,

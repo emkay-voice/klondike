@@ -31,7 +31,6 @@
   "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,

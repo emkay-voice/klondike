@@ -33,7 +33,6 @@
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "hybrid",
   "requires_api_key": true,

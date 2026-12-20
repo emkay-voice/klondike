@@ -30,7 +30,6 @@
   "open_issues": 0,
   "on_pypi": false,
   "has_release": false,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
@@ -42,8 +41,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-19T10:42:11Z",
-  "last_updated": "2026-12-20T16:48:59Z",
-  "pushed_at": "2026-12-20T16:48:59Z",
+  "last_updated": "2026-12-20T16:53:28Z",
+  "pushed_at": "2026-12-20T16:53:28Z",
   "is_new_repo": true,
   "is_recently_updated": false
 }
