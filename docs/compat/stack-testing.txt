@@ -6,7 +6,7 @@ click==8.5.1
 combo_lock==0.3.2
 dbus-next==0.2.3
 fann2==1.0.7
-filelock==4.6.2
+filelock==4.7.0
 fsspec==2026.9.0
 h11==0.16.0
 hf-xet==1.8.2
@@ -80,7 +80,7 @@ python-dateutil==2.9.0.post0
 PyYAML==6.0.5
 quebra-frases==0.3.7
 RapidFuzz==3.14.7
-regex==2026.12.10
+regex==2026.12.19
 requests==2.34.2
 rich==13.9.4
 rich-click==1.9.9

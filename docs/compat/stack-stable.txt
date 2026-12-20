@@ -9,7 +9,7 @@ combo_lock==0.3.2
 dbus-next==0.2.3
 defusedxml==0.7.1
 fann2==1.0.7
-filelock==4.6.2
+filelock==4.7.0
 flatbuffers==26.12.11
 ftfy==6.3.1
 h3==4.5.1
@@ -84,7 +84,7 @@ python-dateutil==2.9.0.post0
 PyYAML==6.0.5
 quebra-frases==0.3.7
 RapidFuzz==3.14.7
-regex==2026.12.10
+regex==2026.12.19
 requests==2.34.2
 rich==13.9.4
 rich-click==1.9.9
