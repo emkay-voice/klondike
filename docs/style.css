@@ -1339,3 +1339,12 @@ img.flag {
   box-shadow: 0 2px 8px var(--shadow);
 }
 .theme-toggle:hover { border-color: var(--accent); }
+
+/* OVOS Atlas' reading of a repo: the card's line and the detail page's section */
+.atlas-line { font-size: 0.74rem; color: var(--muted); margin-top: 0.4rem; }
+.atlas-ok { color: var(--green); font-weight: 600; }
+.atlas-warn { color: var(--red); font-weight: 600; }
+.atlas-note { color: var(--gold); font-weight: 600; }
+.atlas-section code { font-size: 0.8em; }
+.atlas-badge { margin-top: 0.6rem; font-size: 0.85rem; }
+.atlas-badge pre { white-space: pre-wrap; word-break: break-all; }

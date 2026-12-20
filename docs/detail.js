@@ -674,6 +674,44 @@ function renderDetail(skill) {
   `;
   wireReportBox(skill);
   linkAtlas(skill);
+  atlasSection(skill);
+}
+
+// What OVOS Atlas read from its code last night: health, lint, old names, each channel, shared
+// sentences – with a link to its page there and README badges.
+function atlasSection(skill) {
+  const m = /github\.com\/([^/]+\/[^/#?]+)/.exec(skill.source || "");
+  if (!m) return;
+  (ATLAS ? Promise.resolve(ATLAS) : loadAtlas()).then(() => {
+    const a = atlasFor(skill);
+    if (!a) return null;
+    return fetch(`${ATLAS_URL}api/repos/${encodeURIComponent(a.name)}.json`).then((r) => (r.ok ? r.json() : null));
+  }).then((r) => {
+    const root = document.getElementById("detail-root");
+    if (!r || !root || root.querySelector(".atlas-section")) return;
+    const ch = Object.entries(r.channels || {}).filter(([, v]) => v.installs);
+    const word = { inside: "today's version is in it", newer: "today's code is ahead", older: "today's version is older" };
+    const rows = [
+      ["Health", r.health.to_fix ? `<span class="atlas-warn">${r.health.to_fix} to fix</span>, ${r.health.to_look_at} to look at`
+                                 : `<span class="atlas-ok">nothing to fix</span>${r.health.to_look_at ? `, ${r.health.to_look_at} to look at` : ""}`],
+      ...(r.lint ? [["ovos-spec-lint", r.lint.errors || r.lint.warnings ? `${r.lint.errors} errors, ${r.lint.warnings} warnings in locale/` : `<span class="atlas-ok">clean</span>`]] : []),
+      ...(r.old_names.length ? [["Old message names", `${r.old_names.length} to move to their <code>ovos.*</code> names`]] : []),
+      ["OVOS channels", ch.length ? ch.map(([c, v]) => `${escapeHtml(c)} <code>${escapeHtml(v.installs)}</code>` +
+        (v.held_back ? ` – <span class="atlas-note">held back</span>` : word[v.today] ? ` – ${word[v.today]}` : "")).join("<br>")
+        : "no channel installs it"],
+      ...(r.shared_sentences.length ? [["Shared sentences", `${r.shared_sentences.length} with other skills – ${[...new Set(r.shared_sentences.map((s) => s.repo))].slice(0, 3).map(escapeHtml).join(", ")}`]] : []),
+      ["Messages", `sends ${r.sends.length}, hears ${r.hears.length}`],
+    ];
+    const md = `[![OVOS Atlas](https://img.shields.io/endpoint?url=${ATLAS_URL}api/badge/${r.name}-health.json)](${r.page})`;
+    const html = `<section class="detail-section atlas-section"><h2 class="detail-subhead">In OVOS Atlas</h2>
+      <p class="assessment-text">Read from its code last night (${escapeHtml(r.made || "")}).
+        <a href="${escapeHtml(r.page)}" target="_blank" rel="noopener">Its page in the atlas →</a></p>
+      <div class="stat-grid stat-grid-compact">${rows.map(([k, v]) => `<div class="stat-row"><span class="stat-label">${escapeHtml(k)}</span><span class="stat-value">${v}</span></div>`).join("")}</div>
+      <details class="atlas-badge"><summary>A badge for its README</summary><pre><code>${escapeHtml(md)}</code></pre></details>
+    </section>`;
+    const about = [...root.querySelectorAll(".detail-section")].find((s) => /About this listing/.test(s.textContent));
+    (about || root.lastElementChild).insertAdjacentHTML("afterend", html);
+  }).catch(() => {});
 }
 
 // OVOS Atlas (emkay.ai/atlas) has a page for most repos: their bus messages, settings and who

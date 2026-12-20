@@ -56,6 +56,7 @@ function renderCard(skill) {
         </div>
         <div class="badges">${renderBadges(skill)}</div>
         ${renderCompatLabels(skill) || renderQualityLabel(skill) ? `<div class="compat-labels">${renderCompatLabels(skill)}${renderQualityLabel(skill)}</div>` : ""}
+        ${renderAtlasLine(skill)}
         <p class="description">${escapeHtml(description)}</p>
         <ul class="examples">${examples}</ul>
         <div class="tags">${tags}</div>
@@ -540,6 +541,7 @@ Promise.all([
     populateSiteLangSelect(siteLangSelect);
     renderStatsLine(metaData, skills.length);
     applyFilters();
+    loadAtlas().then(applyFilters);
   })
   .catch((err) => {
     grid.innerHTML = "";

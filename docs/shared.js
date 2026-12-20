@@ -753,3 +753,34 @@ function populateSiteLangSelect(selectEl) {
   }
   selectEl.value = getSiteLanguage();
 }
+
+
+// OVOS Atlas (emkay.ai/atlas) reads every repo listed here from its code every night. Its
+// api/repos.json says, for each, how healthy it is, the old message names it still uses and which
+// OVOS channels install it. Loaded once; the cards and the detail page show it when it has come.
+// Missing or broken never blocks the store.
+const ATLAS_URL = "https://emkay.ai/atlas/";
+let ATLAS = null;
+function loadAtlas() {
+  return fetch(`${ATLAS_URL}api/repos.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => {
+      ATLAS = {};
+      for (const [name, r] of Object.entries((d && d.repos) || {})) ATLAS[String(r.full || "").toLowerCase()] = { name, ...r };
+      return ATLAS;
+    })
+    .catch(() => { ATLAS = {}; return ATLAS; });
+}
+function atlasFor(skill) {
+  const m = /github\.com\/([^/]+\/[^/#?]+)/.exec(skill.source || "");
+  return m && ATLAS ? ATLAS[m[1].replace(/\.git$/, "").toLowerCase()] || null : null;
+}
+function renderAtlasLine(skill) {
+  const a = atlasFor(skill);
+  if (!a) return "";
+  const bits = [a.to_fix
+    ? `<span class="atlas-warn">${a.to_fix} to fix</span>`
+    : `<span class="atlas-ok">healthy</span>`];
+  if (a.old_names) bits.push(`<span class="atlas-note">${a.old_names} old message name${a.old_names === 1 ? "" : "s"}</span>`);
+  return `<div class="atlas-line" title="OVOS Atlas, read from its code every night">🧭 Atlas: ${bits.join(" · ")}</div>`;
+}
