@@ -28,7 +28,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 1,
-  "open_issues": 12,
+  "open_issues": 14,
   "on_pypi": false,
   "has_release": false,
   "pipeline": null,
@@ -57,8 +57,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-17T15:34:56Z",
-  "last_updated": "2026-12-20T16:46:19Z",
-  "pushed_at": "2026-12-20T16:46:19Z",
+  "last_updated": "2026-12-20T23:54:12Z",
+  "pushed_at": "2026-12-20T23:54:12Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

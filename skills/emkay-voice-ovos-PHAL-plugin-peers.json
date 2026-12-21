@@ -20,7 +20,7 @@
   "icon_color": "#000000",
   "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
   "package_name": "ovos-PHAL-plugin-peers",
-  "pypi_version": "0.3.0",
+  "pypi_version": "0.3.4",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -67,9 +67,9 @@
   "locale_content": {},
   "in_ovos_localize": true,
   "repo_created_at": "2026-12-03T13:37:34Z",
-  "last_updated": "2026-12-12T00:44:35.263313Z",
-  "pushed_at": "2026-12-19T11:02:11Z",
+  "last_updated": "2026-12-20T23:04:27.024895Z",
+  "pushed_at": "2026-12-20T23:16:28Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
-  "pypi_latest": "0.3.0"
+  "is_recently_updated": false,
+  "pypi_latest": "0.3.4"
 }
