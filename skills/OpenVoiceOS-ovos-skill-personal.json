@@ -209,5 +209,7 @@
         "channel_pinned": true
       }
     }
-  }
+  },
+  "pypi_released": "2025-06-08T21:32:32.357408Z",
+  "pypi_latest_released": "2026-10-15T13:46:30.625950Z"
 }

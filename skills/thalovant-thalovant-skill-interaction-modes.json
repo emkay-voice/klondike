@@ -359,6 +359,9 @@
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.1.13",
+  "pypi_released": "2026-12-01T13:10:15.221234Z",
+  "pypi_latest_released": "2026-12-01T13:10:15.221234Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "thalovant-skill-interaction-modes.thalovant",
     "channels": {

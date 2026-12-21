@@ -218,5 +218,8 @@
   "compat": {
     "badge_id": "ovos-skill-prospector.emkay-voice",
     "channels": {}
-  }
+  },
+  "pypi_released": "2026-12-20T20:56:07.440780Z",
+  "pypi_latest_released": "2026-12-20T20:56:07.440780Z",
+  "requires_python": ">=3.10"
 }

@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 304,
   "forks": 35,
-  "open_issues": 13,
+  "open_issues": 14,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -63,10 +63,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-02-18T13:27:04Z",
   "last_updated": "2025-11-05T00:57:01.408074Z",
-  "pushed_at": "2026-12-14T23:54:07Z",
+  "pushed_at": "2026-12-21T06:23:09Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "3.7.27a1",
+  "pypi_released": "2025-11-05T00:57:01.408074Z",
+  "pypi_latest_released": "2026-12-08T01:41:20.042445Z",
   "compat": {
     "badge_id": "ovos-converse-pipeline-plugin",
     "channels": {

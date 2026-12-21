@@ -37,5 +37,11 @@
   "last_updated": "2025-03-18T16:36:28.053345Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.8.1a2"
+  "pypi_latest": "1.8.1a2",
+  "pypi_released": "2025-03-18T16:36:28.053345Z",
+  "pypi_latest_released": "2025-08-15T17:25:23.815596Z",
+  "pypi_yanked": [
+    "1.6.2",
+    "1.5.0"
+  ]
 }

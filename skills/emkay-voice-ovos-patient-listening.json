@@ -63,5 +63,8 @@
   "pushed_at": "2026-12-19T11:29:20Z",
   "is_new_repo": true,
   "is_recently_updated": true,
-  "pypi_latest": "0.2.0"
+  "pypi_latest": "0.2.0",
+  "pypi_released": "2026-12-11T20:56:57.290722Z",
+  "pypi_latest_released": "2026-12-11T20:56:57.290722Z",
+  "requires_python": ">=3.10"
 }

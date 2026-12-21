@@ -304,5 +304,7 @@
   "pushed_at": "2026-08-26T01:32:23Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.16a1"
+  "pypi_latest": "0.2.16a1",
+  "pypi_released": "2025-06-08T21:55:38.909391Z",
+  "pypi_latest_released": "2026-08-26T01:32:38.901760Z"
 }

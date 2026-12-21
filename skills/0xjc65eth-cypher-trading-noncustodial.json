@@ -35,7 +35,7 @@
   "tier": null,
   "component_type": "Infrastructure",
   "type_group": "Infrastructure",
-  "stars": 0,
+  "stars": 1,
   "forks": 0,
   "open_issues": 0,
   "on_pypi": false,
@@ -65,6 +65,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-05-15T10:07:12Z",
   "last_updated": "2026-05-15T10:38:54Z",
+  "pushed_at": "2026-05-15T10:38:54Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

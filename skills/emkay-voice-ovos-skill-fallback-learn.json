@@ -256,5 +256,8 @@
         "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-12-09T21:31:26.199601Z",
+  "pypi_latest_released": "2026-12-09T21:31:26.199601Z",
+  "requires_python": ">=3.10"
 }

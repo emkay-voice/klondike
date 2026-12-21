@@ -62,5 +62,7 @@
   "last_updated": "2025-06-10T21:19:25.561855Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.2.2"
+  "pypi_latest": "1.2.2",
+  "pypi_released": "2025-06-10T21:19:25.561855Z",
+  "pypi_latest_released": "2025-06-10T21:19:25.561855Z"
 }

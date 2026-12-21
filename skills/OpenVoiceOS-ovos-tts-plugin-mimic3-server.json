@@ -53,5 +53,7 @@
   "pushed_at": "2023-10-16T18:01:13Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.2a4"
+  "pypi_latest": "0.0.2a4",
+  "pypi_released": "2023-03-14T00:28:36.969856Z",
+  "pypi_latest_released": "2023-10-16T18:01:16.656663Z"
 }

@@ -97,5 +97,10 @@
   "pushed_at": "2026-12-15T01:49:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "9.10.21a1"
+  "pypi_latest": "9.10.21a1",
+  "pypi_released": "2025-11-09T17:11:25.044222Z",
+  "pypi_latest_released": "2026-12-12T20:15:01.847393Z",
+  "pypi_yanked": [
+    "0.0.14"
+  ]
 }
