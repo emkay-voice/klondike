@@ -760,11 +760,17 @@ def pypi_info(package_name):
         return None, [], None
 
 
-def pypi_versions(package_name):
+def pypi_versions(package_name, details=None):
     """(version, latest) on PyPI now: PyPI's own version (`info.version`: the
     newest final release when there is one) and the newest release with
     files, pre-releases included - what a device on OVOS' alpha channel
-    runs. (None, None) when it can't be told."""
+    runs. (None, None) when it can't be told.
+
+    Given a dict as `details`, it is filled from the same answer with what
+    PyPI says besides: `pypi_released` and `pypi_latest_released` (when the
+    two were uploaded), `requires_python` (of PyPI's own version) and
+    `pypi_yanked` (the newest releases that were pulled back, at most five).
+    A key PyPI has no value for is left out."""
     from packaging.version import InvalidVersion, Version
     try:
         req = urllib.request.Request(f"https://pypi.org/pypi/{package_name}/json",
@@ -773,17 +779,30 @@ def pypi_versions(package_name):
             data = json.load(resp)
     except Exception:  # noqa: BLE001 - keep what the entry has
         return None, None
-    newest = None
-    for text, files in (data.get("releases") or {}).items():
-        if not files or all(f.get("yanked") for f in files):
-            continue
+    newest, yanked = None, []
+    releases = data.get("releases") or {}
+    for text, files in releases.items():
         try:
             v = Version(text)
         except InvalidVersion:
             continue
+        if files and all(f.get("yanked") for f in files):
+            yanked.append((v, text))
+        if not files or all(f.get("yanked") for f in files):
+            continue
         if newest is None or v > newest[0]:
             newest = (v, text)
-    return data["info"]["version"], newest[1] if newest else None
+    version = data["info"]["version"]
+    latest = newest[1] if newest else None
+    if details is not None:
+        def uploaded(text):
+            times = [f.get("upload_time_iso_8601") for f in releases.get(text) or [] if f.get("upload_time_iso_8601")]
+            return min(times) if times else None
+        found = {"pypi_released": uploaded(version), "pypi_latest_released": uploaded(latest) if latest else None,
+                 "requires_python": data["info"].get("requires_python") or None,
+                 "pypi_yanked": [t for _, t in sorted(yanked, reverse=True)[:5]] or None}
+        details.update({k: v for k, v in found.items() if v})
+    return version, latest
 
 
 def refresh_pypi_versions(entries, workers=16, release_of=None):
@@ -800,9 +819,9 @@ def refresh_pypi_versions(entries, workers=16, release_of=None):
     release_of = release_of or latest_github_release
     todo = [e for e in entries if e.get("package_name") and e.get("tier", 0) is not None]
     with ThreadPoolExecutor(workers) as pool:
-        found = list(pool.map(lambda e: pypi_versions(e["package_name"]), todo))
+        found = list(pool.map(lambda e: (lambda d: (*pypi_versions(e["package_name"], d), d))({}), todo))
     changed = 0
-    for entry, (version, latest) in zip(todo, found):
+    for entry, (version, latest, details) in zip(todo, found):
         if version and not entry.get("on_pypi"):
             entry["on_pypi"] = True
             if not entry.get("has_release"):
@@ -816,6 +835,12 @@ def refresh_pypi_versions(entries, workers=16, release_of=None):
             changed += 1
         if latest:
             entry["pypi_latest"] = latest
+        if version:     # what PyPI says besides, as it says it today
+            for key in ("pypi_released", "pypi_latest_released", "requires_python", "pypi_yanked"):
+                if key in details:
+                    entry[key] = details[key]
+                else:
+                    entry.pop(key, None)
     return changed
 
 

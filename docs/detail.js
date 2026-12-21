@@ -558,11 +558,23 @@ function assessmentHeadline(skill) {
   return `<strong>Inferred, Unconfirmed</strong>: no formal manifest was found; what's shown is guessed from the repo's tags, description and code.`;
 }
 
+/** "pkg 1.0.0, 2 Nov 2026 · newest 1.1.0a2, 20 Dec 2026 · Python >=3.9 · pulled back: 1.1.0a1" – what PyPI says. */
+function pypiDetail(skill) {
+  const day = (iso) => { const d = iso ? new Date(iso) : null;
+    return d && !isNaN(d) ? d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : ""; };
+  const parts = [`${skill.package_name} ${skill.pypi_version}${skill.pypi_released ? ", " + day(skill.pypi_released) : ""}`];
+  if (skill.pypi_latest && skill.pypi_latest !== skill.pypi_version)
+    parts.push(`newest ${skill.pypi_latest}${skill.pypi_latest_released ? ", " + day(skill.pypi_latest_released) : ""}`);
+  if (skill.requires_python) parts.push(`Python ${skill.requires_python}`);
+  if (Array.isArray(skill.pypi_yanked) && skill.pypi_yanked.length) parts.push(`pulled back: ${skill.pypi_yanked.join(", ")}`);
+  return parts.join(" · ");
+}
+
 function renderAbout(skill) {
   const infra = skill.component_type === "Infrastructure";
   const facts = [
     ...(!infra ? [
-      { label: "Published on PyPI", ok: skill.on_pypi, detail: skill.on_pypi ? `${skill.package_name} ${skill.pypi_version}` : null },
+      { label: "Published on PyPI", ok: skill.on_pypi, detail: skill.on_pypi ? pypiDetail(skill) : null },
       { label: "Has a GitHub release", ok: skill.has_release },
     ] : []),
     { label: "License", ok: !!skill.license, detail: skill.license || "none declared" },

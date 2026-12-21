@@ -75,3 +75,23 @@ def test_newly_published_is_found_the_same_night(monkeypatch):
     assert not gone["on_pypi"] and gone["tier"] == 2
     assert not infra["on_pypi"] and infra["tier"] is None                      # never touched
     assert asked == ["emkay-voice/ovos-skill-coach", "someone/ovos-skill-band"]
+
+
+def test_what_pypi_says_besides(monkeypatch):
+    """When each was uploaded, the Python it needs, and what was pulled back."""
+    data = {"ovos-skill-dates": {"info": {"version": "1.0.0", "requires_python": ">=3.9"},
+                                 "releases": {"1.0.0": [{"yanked": False, "upload_time_iso_8601": "2026-11-02T10:00:00Z"},
+                                                        {"yanked": False, "upload_time_iso_8601": "2026-11-01T09:00:00Z"}],
+                                              "1.1.0a2": [{"yanked": False, "upload_time_iso_8601": "2026-12-20T08:00:00Z"}],
+                                              "1.1.0a1": [{"yanked": True, "upload_time_iso_8601": "2026-12-19T08:00:00Z"}]}}}
+
+    def urlopen(req, timeout=None):
+        return io.BytesIO(json.dumps(data[req.full_url.split("/pypi/")[1].split("/")[0]]).encode())
+    monkeypatch.setattr(g.urllib.request, "urlopen", urlopen)
+    d = {}
+    assert g.pypi_versions("ovos-skill-dates", d) == ("1.0.0", "1.1.0a2")
+    assert d == {"pypi_released": "2026-11-01T09:00:00Z", "pypi_latest_released": "2026-12-20T08:00:00Z",
+                 "requires_python": ">=3.9", "pypi_yanked": ["1.1.0a1"]}
+    entry = {"package_name": "ovos-skill-dates", "on_pypi": True, "pypi_version": "1.0.0", "requires_python": ">=3.8"}
+    g.refresh_pypi_versions([entry])
+    assert entry["requires_python"] == ">=3.9" and entry["pypi_yanked"] == ["1.1.0a1"]
