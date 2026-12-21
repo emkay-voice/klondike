@@ -62,10 +62,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2025-06-11T12:42:43Z",
   "last_updated": "2025-06-11T16:02:45.712076Z",
-  "pushed_at": "2026-11-27T14:45:23Z",
+  "pushed_at": "2026-12-21T19:17:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.1a8",
+  "pypi_released": "2025-06-11T16:02:45.712076Z",
+  "pypi_latest_released": "2026-11-27T14:45:31.043492Z",
   "compat": {
     "badge_id": "ovos-hivemind-pipeline-plugin",
     "channels": {
@@ -94,7 +96,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2025-06-11T16:02:45.712076Z",
-  "pypi_latest_released": "2026-11-27T14:45:31.043492Z"
+  }
 }

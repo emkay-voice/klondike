@@ -10,7 +10,10 @@
     "what is element 300121",
     "which colours does part 3023 come in",
     "which sets have part 3001",
-    "how many parts are in set 10266"
+    "how many parts are in set 10266",
+    "put it on my brick list",
+    "print my brick list",
+    "what can i build"
   ],
   "tags": [
     "emkay",
@@ -25,7 +28,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-bricks",
   "package_name": "ovos-skill-bricks",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a5",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -34,7 +37,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 6,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -56,10 +59,38 @@
   "gui": "basic",
   "setup_notes": [],
   "languages": [
+    "ca-es",
     "da-dk",
-    "en-us"
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
+    "ca-es": {
+      "name": "Peces",
+      "description": "Troba peces de LEGO amb la veu: com es diu una pe\u00e7a, de quins colors existeix, en quins sets surt i el n\u00famero d'element per buscar a Pick a Brick. Amb una llista de peces i un full de comanda per imprimir.",
+      "examples": [
+        "necessito un ma\u00f3 vermell de dos per quatre",
+        "busca una placa gris fosc d'un per dos amb clip",
+        "qu\u00e8 \u00e9s la pe\u00e7a 3001",
+        "qu\u00e8 \u00e9s l'element 300121",
+        "de quins colors existeix la pe\u00e7a 3023",
+        "quins sets tenen la pe\u00e7a 3001",
+        "quantes peces t\u00e9 el set 10266",
+        "posa-la a la meva llista de peces",
+        "imprimeix la meva llista de peces",
+        "qu\u00e8 puc construir"
+      ]
+    },
     "da-dk": {
       "name": "Klodser",
       "description": "Find LEGO-klodser med stemmen: hvad en del hedder, hvilke farver den findes i, hvilke s\u00e6t den er med i, og elementnummeret du skal s\u00f8ge efter i Pick a Brick.",
@@ -70,19 +101,198 @@
         "hvad er element 300121",
         "hvilke farver findes del 3023 i",
         "hvilke s\u00e6t har del 3001",
-        "hvor mange dele er der i s\u00e6t 10266"
+        "hvor mange dele er der i s\u00e6t 10266",
+        "s\u00e6t den p\u00e5 min klodsliste",
+        "udskriv min klodsliste",
+        "hvad kan jeg bygge"
+      ]
+    },
+    "de-de": {
+      "name": "Steine",
+      "description": "Finde LEGO-Steine mit der Stimme: wie ein Teil hei\u00dft, in welchen Farben es es gibt, in welchen Sets es vorkommt und die Elementnummer f\u00fcr Pick a Brick. Dazu eine Steineliste und ein Bestellzettel zum Ausdrucken.",
+      "examples": [
+        "ich brauche einen roten zwei mal vier stein",
+        "finde eine dunkelgraue eins mal zwei platte mit clip",
+        "was ist teil 3001",
+        "was ist element 300121",
+        "in welchen farben gibt es teil 3023",
+        "welche sets haben teil 3001",
+        "wie viele teile hat set 10266",
+        "setz ihn auf meine steineliste",
+        "drucke meine steineliste",
+        "was kann ich bauen"
+      ]
+    },
+    "es-es": {
+      "name": "Piezas",
+      "description": "Encuentra piezas de LEGO con la voz: c\u00f3mo se llama una pieza, en qu\u00e9 colores existe, en qu\u00e9 sets est\u00e1 y el n\u00famero de elemento que buscar en Pick a Brick. Con una lista de piezas y una hoja de pedido para imprimir.",
+      "examples": [
+        "necesito un ladrillo rojo de dos por cuatro",
+        "busca una placa gris oscuro de uno por dos con clip",
+        "qu\u00e9 es la pieza 3001",
+        "qu\u00e9 es el elemento 300121",
+        "en qu\u00e9 colores existe la pieza 3023",
+        "qu\u00e9 sets tienen la pieza 3001",
+        "cu\u00e1ntas piezas tiene el set 10266",
+        "ponla en mi lista de piezas",
+        "imprime mi lista de piezas",
+        "qu\u00e9 puedo construir"
+      ]
+    },
+    "eu-es": {
+      "name": "Piezak",
+      "description": "Aurkitu LEGO piezak ahotsarekin: nola deitzen den pieza bat, zein koloretan dagoen, zein multzotan agertzen den eta Pick a Brick-en bilatzeko elementu-zenbakia. Pieza zerrenda bat eta inprimatzeko eskaera orri bat ere bai.",
+      "examples": [
+        "bi bider lauko adreilu gorri bat behar dut",
+        "bilatu plaka gris ilun bat bat bider bikoa klip batekin",
+        "zer da pieza 3001",
+        "zer da elementua 300121",
+        "zein koloretan dago pieza 3023",
+        "zein multzotan dago pieza 3001",
+        "zenbat pieza ditu multzoa 10266",
+        "jarri nire pieza zerrendan",
+        "inprimatu nire pieza zerrenda",
+        "zer eraiki dezaket"
+      ]
+    },
+    "fr-fr": {
+      "name": "Briques",
+      "description": "Trouve des briques LEGO \u00e0 la voix : le nom d'une pi\u00e8ce, ses couleurs, les sets o\u00f9 elle se trouve et le num\u00e9ro d'\u00e9l\u00e9ment \u00e0 chercher dans Pick a Brick. Avec une liste de briques et un bon de commande \u00e0 imprimer.",
+      "examples": [
+        "j'ai besoin d'une brique rouge deux par quatre",
+        "trouve une plaque gris fonc\u00e9 un par deux avec un clip",
+        "c'est quoi la pi\u00e8ce 3001",
+        "c'est quoi l'\u00e9l\u00e9ment 300121",
+        "en quelles couleurs existe la pi\u00e8ce 3023",
+        "quels sets ont la pi\u00e8ce 3001",
+        "combien de pi\u00e8ces dans le set 10266",
+        "mets-la sur ma liste de briques",
+        "imprime ma liste de briques",
+        "qu'est-ce que je peux construire"
+      ]
+    },
+    "gl-es": {
+      "name": "Pezas",
+      "description": "Atopa pezas de LEGO coa voz: como se chama unha peza, en que cores existe, en que sets est\u00e1 e o n\u00famero de elemento para buscar en Pick a Brick. Cunha lista de pezas e unha folla de pedido para imprimir.",
+      "examples": [
+        "necesito un ladrillo vermello de dous por catro",
+        "busca unha placa gris escuro de un por dous con clip",
+        "que \u00e9 a peza 3001",
+        "que \u00e9 o elemento 300121",
+        "en que cores existe a peza 3023",
+        "que sets te\u00f1en a peza 3001",
+        "cantas pezas ten o set 10266",
+        "ponma na mi\u00f1a lista de pezas",
+        "imprime a mi\u00f1a lista de pezas",
+        "que podo constru\u00edr"
+      ]
+    },
+    "it-it": {
+      "name": "Mattoncini",
+      "description": "Trova mattoncini LEGO con la voce: come si chiama un pezzo, in quali colori esiste, in quali set si trova e il numero di elemento da cercare in Pick a Brick. Con una lista dei mattoncini e un foglio d'ordine da stampare.",
+      "examples": [
+        "mi serve un mattoncino rosso due per quattro",
+        "trova una piastra grigio scuro uno per due con clip",
+        "cos'\u00e8 il pezzo 3001",
+        "cos'\u00e8 l'elemento 300121",
+        "in quali colori esiste il pezzo 3023",
+        "quali set hanno il pezzo 3001",
+        "quanti pezzi ha il set 10266",
+        "mettilo nella mia lista dei mattoncini",
+        "stampa la mia lista dei mattoncini",
+        "cosa posso costruire"
+      ]
+    },
+    "nb-no": {
+      "name": "Klosser",
+      "description": "Finn LEGO-klosser med stemmen: hva en del heter, hvilke farger den finnes i, hvilke sett den er med i og elementnummeret du s\u00f8ker etter i Pick a Brick. Pluss en klosseliste og en bestillingslapp \u00e5 skrive ut.",
+      "examples": [
+        "jeg trenger en r\u00f8d to ganger fire kloss",
+        "finn en m\u00f8rkegr\u00e5 en ganger to plate med klips",
+        "hva er del 3001",
+        "hva er element 300121",
+        "hvilke farger finnes del 3023 i",
+        "hvilke sett har del 3001",
+        "hvor mange deler er det i sett 10266",
+        "sett den p\u00e5 klosselisten min",
+        "skriv ut klosselisten min",
+        "hva kan jeg bygge"
+      ]
+    },
+    "nl-nl": {
+      "name": "Stenen",
+      "description": "Vind LEGO-stenen met je stem: hoe een onderdeel heet, in welke kleuren het bestaat, in welke sets het zit en het elementnummer om in Pick a Brick te zoeken. Met een stenenlijst en een bestelbriefje om te printen.",
+      "examples": [
+        "ik heb een rode twee bij vier steen nodig",
+        "zoek een donkergrijze een bij twee plaat met clip",
+        "wat is onderdeel 3001",
+        "wat is element 300121",
+        "in welke kleuren bestaat onderdeel 3023",
+        "welke sets hebben onderdeel 3001",
+        "hoeveel onderdelen heeft set 10266",
+        "zet hem op mijn stenenlijst",
+        "print mijn stenenlijst",
+        "wat kan ik bouwen"
+      ]
+    },
+    "pt-br": {
+      "name": "Pe\u00e7as",
+      "description": "Encontre pe\u00e7as LEGO com a voz: como uma pe\u00e7a se chama, em que cores ela existe, em que sets ela est\u00e1 e o n\u00famero do elemento para procurar no Pick a Brick. Com uma lista de pe\u00e7as e uma folha de pedido para imprimir.",
+      "examples": [
+        "preciso de um tijolo vermelho de dois por quatro",
+        "procure uma placa cinza escuro de um por dois com clip",
+        "o que \u00e9 a pe\u00e7a 3001",
+        "o que \u00e9 o elemento 300121",
+        "em que cores existe a pe\u00e7a 3023",
+        "quais sets t\u00eam a pe\u00e7a 3001",
+        "quantas pe\u00e7as tem o set 10266",
+        "coloque na minha lista de pe\u00e7as",
+        "imprima minha lista de pe\u00e7as",
+        "o que eu posso construir"
+      ]
+    },
+    "pt-pt": {
+      "name": "Pe\u00e7as",
+      "description": "Encontra pe\u00e7as LEGO com a voz: como se chama uma pe\u00e7a, em que cores existe, em que sets est\u00e1 e o n\u00famero de elemento para procurar no Pick a Brick. Com uma lista de pe\u00e7as e uma folha de encomenda para imprimir.",
+      "examples": [
+        "preciso de um tijolo vermelho de dois por quatro",
+        "procura uma placa cinzento escuro de um por dois com clip",
+        "o que \u00e9 a pe\u00e7a 3001",
+        "o que \u00e9 o elemento 300121",
+        "em que cores existe a pe\u00e7a 3023",
+        "que sets t\u00eam a pe\u00e7a 3001",
+        "quantas pe\u00e7as tem o set 10266",
+        "p\u00f5e-na na minha lista de pe\u00e7as",
+        "imprime a minha lista de pe\u00e7as",
+        "o que posso construir"
+      ]
+    },
+    "sv-se": {
+      "name": "Klossar",
+      "description": "Hitta LEGO-klossar med r\u00f6sten: vad en del heter, vilka f\u00e4rger den finns i, vilka set den \u00e4r med i och elementnumret du s\u00f6ker efter i Pick a Brick. Plus en klosslista och en best\u00e4llningslapp att skriva ut.",
+      "examples": [
+        "jag beh\u00f6ver en r\u00f6d tv\u00e5 g\u00e5nger fyra kloss",
+        "hitta en m\u00f6rkgr\u00e5 ett g\u00e5nger tv\u00e5 platta med clips",
+        "vad \u00e4r del 3001",
+        "vad \u00e4r element 300121",
+        "vilka f\u00e4rger finns del 3023 i",
+        "vilka set har del 3001",
+        "hur m\u00e5nga delar finns det i set 10266",
+        "s\u00e4tt den p\u00e5 min klosslista",
+        "skriv ut min klosslista",
+        "vad kan jag bygga"
       ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-21T14:03:42Z",
-  "last_updated": "2026-12-21T14:56:28.767974Z",
-  "pushed_at": "2026-12-21T14:55:31Z",
+  "last_updated": "2026-12-21T19:37:07.795110Z",
+  "pushed_at": "2026-12-21T19:36:11Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-21T14:56:28.767974Z",
-  "pypi_latest_released": "2026-12-21T14:56:28.767974Z",
+  "pypi_latest": "0.1.0a5",
+  "pypi_released": "2026-12-21T19:37:07.795110Z",
+  "pypi_latest_released": "2026-12-21T19:37:07.795110Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-bricks.emkay-voice",
