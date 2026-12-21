@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-home-panel",
   "package_name": "ovos-skill-home-panel",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a4",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -30,7 +30,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 0,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -177,16 +177,45 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-20T19:59:32Z",
-  "last_updated": "2026-12-20T20:22:34.406740Z",
-  "pushed_at": "2026-12-20T23:15:29Z",
+  "last_updated": "2026-12-21T14:30:35.353197Z",
+  "pushed_at": "2026-12-21T14:29:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
+  "pypi_latest": "0.1.0a4",
+  "pypi_released": "2026-12-21T14:30:35.353197Z",
+  "pypi_latest_released": "2026-12-21T14:30:35.353197Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-home-panel.emkay-voice",
-    "channels": {}
-  },
-  "pypi_released": "2026-12-20T20:22:34.406740Z",
-  "pypi_latest_released": "2026-12-20T20:22:34.406740Z",
-  "requires_python": ">=3.10"
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-21T09:45:20+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 3/3 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-21T09:42:33+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 3,
+          "counted": 3
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-21T09:38:42+00:00",
+        "channel_pinned": false
+      }
+    }
+  }
 }

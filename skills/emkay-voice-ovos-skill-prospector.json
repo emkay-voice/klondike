@@ -217,7 +217,36 @@
   "pypi_latest": "0.1.0a1",
   "compat": {
     "badge_id": "ovos-skill-prospector.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-21T09:45:36+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 27/28 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-21T09:42:48+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 27,
+          "counted": 28
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-21T09:41:00+00:00",
+        "channel_pinned": false
+      }
+    }
   },
   "pypi_released": "2026-12-20T20:56:07.440780Z",
   "pypi_latest_released": "2026-12-20T20:56:07.440780Z",

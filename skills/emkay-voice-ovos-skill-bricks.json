@@ -1,0 +1,91 @@
+{
+  "id": "emkay-voice-ovos-skill-bricks",
+  "skill_id": "ovos-skill-bricks.emkay-voice",
+  "name": "Bricks",
+  "description": "Find LEGO bricks by voice: what a part is called, which colours it comes in, which sets have it, and the element number to look for in Pick a Brick.",
+  "examples": [
+    "I need a red two by four brick",
+    "find a dark grey one by two plate with a clip",
+    "what is part 3001",
+    "what is element 300121",
+    "which colours does part 3023 come in",
+    "which sets have part 3001",
+    "how many parts are in set 10266"
+  ],
+  "tags": [
+    "emkay",
+    "lego",
+    "bricks",
+    "rebrickable",
+    "family"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bricks/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-bricks",
+  "package_name": "ovos-skill-bricks",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 6,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "pick_a_brick",
+      "type": "checkbox",
+      "label": "Show the element number for Pick a Brick on the screen"
+    },
+    {
+      "name": "data_url",
+      "type": "text",
+      "label": "Where the LEGO data comes from (bricks-data)"
+    }
+  ],
+  "settings": "fields",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "da-dk",
+    "en-us"
+  ],
+  "locale_content": {
+    "da-dk": {
+      "name": "Klodser",
+      "description": "Find LEGO-klodser med stemmen: hvad en del hedder, hvilke farver den findes i, hvilke s\u00e6t den er med i, og elementnummeret du skal s\u00f8ge efter i Pick a Brick.",
+      "examples": [
+        "jeg mangler en r\u00f8d to gange fire klods",
+        "find en m\u00f8rkegr\u00e5 en gange to plade med klips",
+        "hvad er del 3001",
+        "hvad er element 300121",
+        "hvilke farver findes del 3023 i",
+        "hvilke s\u00e6t har del 3001",
+        "hvor mange dele er der i s\u00e6t 10266"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-21T14:03:42Z",
+  "last_updated": "2026-12-21T14:56:28.767974Z",
+  "pushed_at": "2026-12-21T14:55:31Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-21T14:56:28.767974Z",
+  "pypi_latest_released": "2026-12-21T14:56:28.767974Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-bricks.emkay-voice",
+    "channels": {}
+  }
+}
