@@ -18,7 +18,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-store",
   "package_name": "ovos-skill-store",
-  "pypi_version": "0.1.2",
+  "pypi_version": "0.2.0",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -184,7 +184,7 @@
   "pushed_at": "2026-12-19T11:00:17Z",
   "is_new_repo": false,
   "is_recently_updated": true,
-  "pypi_latest": "0.1.2",
+  "pypi_latest": "0.2.0",
   "compat": {
     "badge_id": "ovos-skill-store.emkay-voice",
     "channels": {
@@ -218,7 +218,7 @@
       }
     }
   },
-  "pypi_released": "2026-12-09T21:16:01.703615Z",
-  "pypi_latest_released": "2026-12-09T21:16:01.703615Z",
+  "pypi_released": "2026-12-22T17:54:14.575027Z",
+  "pypi_latest_released": "2026-12-22T17:54:14.575027Z",
   "requires_python": ">=3.10"
 }

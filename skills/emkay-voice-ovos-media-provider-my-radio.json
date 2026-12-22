@@ -19,7 +19,7 @@
   "icon_color": "#5D8233",
   "source": "https://github.com/emkay-voice/ovos-media-provider-my-radio",
   "package_name": "ovos-media-provider-my-radio",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -61,8 +61,8 @@
   "pushed_at": "2026-12-22T15:50:48Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0",
-  "pypi_released": "2026-12-22T15:51:51.913510Z",
-  "pypi_latest_released": "2026-12-22T15:51:51.913510Z",
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-22T20:55:29.348529Z",
+  "pypi_latest_released": "2026-12-22T20:55:29.348529Z",
   "requires_python": ">=3.10"
 }

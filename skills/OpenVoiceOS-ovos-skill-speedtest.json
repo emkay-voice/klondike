@@ -212,9 +212,9 @@
   "pushed_at": "2026-12-22T16:28:16Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.10.0a8",
+  "pypi_latest": "0.10.1a1",
   "pypi_released": "2025-06-08T22:03:28.960882Z",
-  "pypi_latest_released": "2026-11-26T20:38:16.085082Z",
+  "pypi_latest_released": "2026-12-22T18:15:43.224781Z",
   "compat": {
     "badge_id": "ovos-skill-speedtest.openvoiceos",
     "channels": {

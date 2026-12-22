@@ -14,9 +14,9 @@
     "wake-word"
   ],
   "category": "Other",
-  "icon": null,
-  "icon_source": null,
-  "icon_color": null,
+  "icon": "https://raw.githubusercontent.com/emkay-voice/design/main/icons/wakeword.png",
+  "icon_source": "readme",
+  "icon_color": "#000000",
   "source": "https://github.com/emkay-voice/hey-emkay-wakeword",
   "package_name": null,
   "pypi_version": null,
@@ -42,8 +42,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-16T16:34:49Z",
-  "last_updated": "2026-12-21T14:54:18Z",
-  "pushed_at": "2026-12-21T14:54:18Z",
+  "last_updated": "2026-12-22T22:35:52Z",
+  "pushed_at": "2026-12-22T22:35:52Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

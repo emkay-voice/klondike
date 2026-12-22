@@ -37,7 +37,7 @@
   "setup_notes": [
     {
       "heading": "Installation",
-      "content": "### HACS (custom repository)\n\n1. Add `https://github.com/JarbasHiveMind/hivemind-homeassistant` as a custom\n   repository (category *Integration*).\n2. Install **HiveMind**.\n3. Restart Home Assistant.\n\n### Manual\n\n1. Copy the `hivemind` folder into your Home Assistant\n   `custom_components` directory:\n\n   mkdir -p /config/custom_components\n   cp -r custom_components/hivemind /config/custom_components/\n\n2. Restart Home Assistant.\n\n### Prerelease requirement\n\nThis integration depends on prerelease packages. Its dependency closure pulls in\n`poorman-handshake`, whose required version is a prerelease, so the integration\nmust be installed in an environment where prerelease resolution is enabled. A\nstock Home Assistant add flow, or a plain `pip install` that does not enable\nprereleases, fails to r\u2026"
+      "content": "### HACS (custom repository)\n\n1. Add `https://github.com/JarbasHiveMind/hivemind-homeassistant` as a custom\n   repository (category *Integration*).\n2. Install **HiveMind**.\n3. Restart Home Assistant.\n\n### Manual\n\n1. Copy the `hivemind` folder into your Home Assistant\n   `custom_components` directory:\n\n   mkdir -p /config/custom_components\n   cp -r custom_components/hivemind /config/custom_components/\n\n2. Restart Home Assistant.\n\n### Prerelease requirement\n\nThe integration requires `hivemind_bus_client>=1.2.11a2` and\n`ovos_utils>=0.15.4a1`, both prerelease floors. Home Assistant installs them\nwhen you add the integration. To install them by hand, plain `pip` and `uv` do\nnot need a prerelease flag, because each requirement names a prerelease:\n\npip install \"hivemind_bus_client>=1.2.11a2\" \"ovo\u2026"
     },
     {
       "heading": "Configuration fields",
@@ -48,8 +48,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-04-26T18:29:10Z",
-  "last_updated": "2026-11-13T08:44:05Z",
-  "pushed_at": "2026-11-13T08:44:05Z",
+  "last_updated": "2026-12-22T22:47:37Z",
+  "pushed_at": "2026-12-22T22:47:37Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

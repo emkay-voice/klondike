@@ -1,0 +1,295 @@
+{
+  "id": "emkay-voice-ovos-skill-inside-voice",
+  "skill_id": "ovos-skill-inside-voice.emkay-voice",
+  "name": "Inside Voice",
+  "description": "How loud are we? Ask how many decibels it is, or let it keep an eye on the noise \u2013 in a class, or at home in the evening \u2013 and say kindly when we should keep it down a little. Only how loud it is gets measured; nothing is recorded.",
+  "examples": [
+    "how loud are we",
+    "how many decibels is it",
+    "keep an eye on the noise",
+    "use inside voices for ten minutes",
+    "it is group work now",
+    "silent work for ten minutes",
+    "have we been quiet",
+    "use inside voices after 20",
+    "stop watching the noise",
+    "calibrate the noise meter to 55 decibels"
+  ],
+  "tags": [
+    "emkay",
+    "noise",
+    "decibel",
+    "classroom",
+    "family"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-inside-voice/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-inside-voice",
+  "package_name": "ovos-skill-inside-voice",
+  "pypi_version": "0.1.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-inside-voice\n\nThis also installs the plugin that listens, but OVOS only runs it once it is named in `mycroft.conf`:\n\n{\n  \"audio_transformers\": {\n    \"ovos-audio-transformer-plugin-noise-level\": {}\n  }\n}\n\n(On an older OpenVoiceOS the section belongs inside `\"listener\"`.)\n\nWithout it the skill says that it isn't listening to the room."
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Veu baixa",
+      "description": "Fem molt soroll? Pregunta quants decibels hi ha, o deixa que vigili el soroll \u2013 a classe, o a casa al vespre \u2013 i que avisi amablement quan convingui abaixar una mica la veu. Nom\u00e9s es mesura el volum; no s'enregistra res.",
+      "examples": [
+        "quant soroll fem",
+        "quants decibels hi ha",
+        "vigila el soroll",
+        "parlem amb veu baixa durant deu minuts",
+        "ara toca treball en grup",
+        "treball en silenci durant deu minuts",
+        "hem estat en silenci",
+        "parlem amb veu baixa despr\u00e9s de les 20",
+        "deixa de vigilar el soroll",
+        "calibra el mesurador de soroll a 55 decibels"
+      ]
+    },
+    "da-dk": {
+      "name": "Indestemme",
+      "description": "Hvor meget larmer vi? Sp\u00f8rg, hvor mange decibel der er, eller lad den holde \u00f8je med st\u00f8jen \u2013 i klassen eller hjemme om aftenen \u2013 og sige venligt til, n\u00e5r vi skal d\u00e6mpe os lidt. Kun hvor h\u00f8jt der er, bliver m\u00e5lt; intet bliver optaget.",
+      "examples": [
+        "hvor meget larmer vi",
+        "hvor mange decibel er der",
+        "hold \u00f8je med st\u00f8jen",
+        "brug indestemme i ti minutter",
+        "nu er det gruppearbejde",
+        "stillearbejde i ti minutter",
+        "har vi v\u00e6ret stille",
+        "brug indestemme efter klokken 20",
+        "hold op med at holde \u00f8je med st\u00f8jen",
+        "kalibrer st\u00f8jm\u00e5leren til 55 decibel"
+      ]
+    },
+    "de-de": {
+      "name": "Zimmerlautst\u00e4rke",
+      "description": "Wie laut sind wir? Frag, wie viel Dezibel es sind, oder lass es auf den L\u00e4rm achten \u2013 in der Klasse oder abends zu Hause \u2013 und freundlich Bescheid sagen, wenn wir etwas leiser sein sollten. Nur die Lautst\u00e4rke wird gemessen; nichts wird aufgenommen.",
+      "examples": [
+        "wie laut sind wir",
+        "wie viel dezibel sind es",
+        "achte auf den l\u00e4rm",
+        "zehn minuten zimmerlautst\u00e4rke",
+        "jetzt ist gruppenarbeit",
+        "zehn minuten stillarbeit",
+        "waren wir leise",
+        "zimmerlautst\u00e4rke ab 20 uhr",
+        "achte nicht mehr auf den l\u00e4rm",
+        "kalibriere den l\u00e4rmmesser auf 55 dezibel"
+      ]
+    },
+    "es-es": {
+      "name": "Voz bajita",
+      "description": "\u00bfHacemos mucho ruido? Pregunta cu\u00e1ntos decibelios hay, o deja que vigile el ruido \u2013 en clase, o en casa por la noche \u2013 y que avise con amabilidad cuando convenga bajar un poco la voz. Solo se mide el volumen; no se graba nada.",
+      "examples": [
+        "cu\u00e1nto ruido hacemos",
+        "cu\u00e1ntos decibelios hay",
+        "vigila el ruido",
+        "usemos la voz bajita durante diez minutos",
+        "ahora toca trabajo en grupo",
+        "trabajo en silencio durante diez minutos",
+        "hemos estado en silencio",
+        "usemos la voz bajita despu\u00e9s de las 20",
+        "deja de vigilar el ruido",
+        "calibra el medidor de ruido a 55 decibelios"
+      ]
+    },
+    "eu-es": {
+      "name": "Ahots baxua",
+      "description": "Zarata handia ateratzen ari gara? Galdetu zenbat dezibel dauden, edo utzi zarata zaintzen \u2013 ikasgelan, edo etxean gauez \u2013 eta adeitasunez esaten ahotsa pixka bat jaistea komeni denean. Bolumena bakarrik neurtzen da; ez da ezer grabatzen.",
+      "examples": [
+        "zenbat zarata ateratzen ari gara",
+        "zenbat dezibel daude",
+        "zaindu zarata",
+        "hitz egin dezagun ahots baxuan hamar minutuz",
+        "orain talde lana da",
+        "isileko lana hamar minutuz",
+        "isilik egon gara",
+        "erabili ahots baxua 20 ondoren",
+        "utzi zarata zaintzeari",
+        "kalibratu zarata neurgailua 55 dezibeletan"
+      ]
+    },
+    "fr-fr": {
+      "name": "Voix douce",
+      "description": "Est-ce qu'on fait trop de bruit ? Demande combien de d\u00e9cibels il y a, ou laisse-la surveiller le bruit \u2013 en classe, ou le soir \u00e0 la maison \u2013 et dire gentiment quand il faut baisser un peu la voix. Seul le volume est mesur\u00e9 ; rien n'est enregistr\u00e9.",
+      "examples": [
+        "est-ce qu'on fait beaucoup de bruit",
+        "combien de d\u00e9cibels il y a",
+        "surveille le bruit",
+        "parlons \u00e0 voix douce pendant dix minutes",
+        "c'est le travail de groupe maintenant",
+        "travail en silence pendant dix minutes",
+        "est-ce qu'on a \u00e9t\u00e9 silencieux",
+        "parlons \u00e0 voix douce apr\u00e8s 20 heures",
+        "arr\u00eate de surveiller le bruit",
+        "calibre le sonom\u00e8tre \u00e0 55 d\u00e9cibels"
+      ]
+    },
+    "gl-es": {
+      "name": "Voz baixi\u00f1a",
+      "description": "Facemos moito ru\u00eddo? Pregunta cantos decibelios hai, ou deixa que vix\u00ede o ru\u00eddo \u2013 na clase, ou na casa pola noite \u2013 e que avise con amabilidade cando conve\u00f1a baixar un pouco a voz. S\u00f3 se mide o volume; non se grava nada.",
+      "examples": [
+        "canto ru\u00eddo facemos",
+        "cantos decibelios hai",
+        "vix\u00eda o ru\u00eddo",
+        "usemos a voz baixi\u00f1a durante dez minutos",
+        "agora toca traballo en grupo",
+        "traballo en silencio durante dez minutos",
+        "estivemos en silencio",
+        "usemos a voz baixi\u00f1a despois das 20",
+        "deixa de vixiar o ru\u00eddo",
+        "calibra o medidor de ru\u00eddo a 55 decibelios"
+      ]
+    },
+    "it-it": {
+      "name": "Voce bassa",
+      "description": "Stiamo facendo troppo rumore? Chiedi quanti decibel ci sono, o lascia che tenga d'occhio il rumore \u2013 in classe, o a casa la sera \u2013 e che avvisi gentilmente quando \u00e8 meglio abbassare un po' la voce. Si misura solo il volume; non viene registrato nulla.",
+      "examples": [
+        "quanto rumore stiamo facendo",
+        "quanti decibel ci sono",
+        "tieni d'occhio il rumore",
+        "parliamo a voce bassa per dieci minuti",
+        "adesso c'\u00e8 il lavoro di gruppo",
+        "lavoro in silenzio per dieci minuti",
+        "siamo stati in silenzio",
+        "parliamo a voce bassa dopo le 20",
+        "smetti di tenere d'occhio il rumore",
+        "calibra il misuratore di rumore a 55 decibel"
+      ]
+    },
+    "nb-no": {
+      "name": "Innestemme",
+      "description": "Hvor mye br\u00e5ker vi? Sp\u00f8r hvor mange desibel det er, eller la den f\u00f8lge med p\u00e5 st\u00f8yen \u2013 i klassen eller hjemme om kvelden \u2013 og si vennlig fra n\u00e5r vi b\u00f8r dempe oss litt. Bare hvor h\u00f8yt det er, blir m\u00e5lt; ingenting blir tatt opp.",
+      "examples": [
+        "hvor mye br\u00e5ker vi",
+        "hvor mange desibel er det",
+        "f\u00f8lg med p\u00e5 st\u00f8yen",
+        "bruk innestemme i ti minutter",
+        "n\u00e5 er det gruppearbeid",
+        "stillearbeid i ti minutter",
+        "har vi v\u00e6rt stille",
+        "bruk innestemme etter klokken 20",
+        "slutt \u00e5 f\u00f8lge med p\u00e5 st\u00f8yen",
+        "kalibrer st\u00f8ym\u00e5leren til 55 desibel"
+      ]
+    },
+    "nl-nl": {
+      "name": "Binnenstem",
+      "description": "Hoe hard praten we? Vraag hoeveel decibel het is, of laat het op het geluid letten \u2013 in de klas of 's avonds thuis \u2013 en vriendelijk zeggen wanneer het wat zachter mag. Alleen hoe hard het is wordt gemeten; er wordt niets opgenomen.",
+      "examples": [
+        "hoe luid zijn we",
+        "hoeveel decibel is het",
+        "let op het lawaai",
+        "tien minuten binnenstem gebruiken",
+        "het is nu groepswerk",
+        "tien minuten stilwerken",
+        "zijn we stil geweest",
+        "gebruik je binnenstem na 20 uur",
+        "let niet meer op het lawaai",
+        "kalibreer de geluidsmeter op 55 decibel"
+      ]
+    },
+    "pt-br": {
+      "name": "Voz baixinha",
+      "description": "Estamos fazendo muito barulho? Pergunte quantos decib\u00e9is h\u00e1, ou deixe que ele fique de olho no barulho \u2013 na aula, ou em casa \u00e0 noite \u2013 e avise com gentileza quando for melhor baixar um pouco a voz. S\u00f3 o volume \u00e9 medido; nada \u00e9 gravado.",
+      "examples": [
+        "quanto barulho estamos fazendo",
+        "quantos decib\u00e9is tem",
+        "fique de olho no barulho",
+        "vamos usar a voz baixinha por dez minutos",
+        "agora \u00e9 trabalho em grupo",
+        "trabalho em sil\u00eancio por dez minutos",
+        "ficamos em sil\u00eancio",
+        "vamos usar a voz baixinha depois das 20",
+        "pare de ficar de olho no barulho",
+        "calibre o medidor de ru\u00eddo para 55 decib\u00e9is"
+      ]
+    },
+    "pt-pt": {
+      "name": "Voz baixinha",
+      "description": "Estamos a fazer muito barulho? Pergunta quantos decib\u00e9is h\u00e1, ou deixa-o vigiar o barulho \u2013 na aula, ou em casa \u00e0 noite \u2013 e avisar com simpatia quando for melhor baixar um pouco a voz. S\u00f3 o volume \u00e9 medido; nada \u00e9 gravado.",
+      "examples": [
+        "quanto barulho estamos a fazer",
+        "quantos decib\u00e9is h\u00e1",
+        "vigia o barulho",
+        "vamos usar a voz baixinha durante dez minutos",
+        "agora \u00e9 trabalho de grupo",
+        "trabalho em sil\u00eancio durante dez minutos",
+        "estivemos em sil\u00eancio",
+        "vamos usar a voz baixinha depois das 20",
+        "deixa de vigiar o barulho",
+        "calibra o medidor de ru\u00eddo para 55 decib\u00e9is"
+      ]
+    },
+    "sv-se": {
+      "name": "Innerr\u00f6st",
+      "description": "Hur mycket l\u00e5ter vi? Fr\u00e5ga hur m\u00e5nga decibel det \u00e4r, eller l\u00e5t den h\u00e5lla koll p\u00e5 ljudniv\u00e5n \u2013 i klassrummet eller hemma p\u00e5 kv\u00e4llen \u2013 och s\u00e4ga till v\u00e4nligt n\u00e4r vi borde d\u00e4mpa oss lite. Bara hur h\u00f6gt det l\u00e5ter m\u00e4ts; ingenting spelas in.",
+      "examples": [
+        "hur mycket l\u00e5ter vi",
+        "hur m\u00e5nga decibel \u00e4r det",
+        "h\u00e5ll koll p\u00e5 ljudniv\u00e5n",
+        "anv\u00e4nd innerr\u00f6st i tio minuter",
+        "nu \u00e4r det grupparbete",
+        "tyst arbete i tio minuter",
+        "har vi varit tysta",
+        "anv\u00e4nd innerr\u00f6st efter klockan 20",
+        "sluta h\u00e5lla koll p\u00e5 ljudniv\u00e5n",
+        "kalibrera bullerm\u00e4taren till 55 decibel"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-22T17:32:30Z",
+  "last_updated": "2026-12-22T18:36:45.386057Z",
+  "pushed_at": "2026-12-22T18:29:25Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-22T18:36:45.386057Z",
+  "pypi_latest_released": "2026-12-22T18:36:45.386057Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-inside-voice.emkay-voice",
+    "channels": {}
+  }
+}
