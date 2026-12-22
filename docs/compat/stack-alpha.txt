@@ -39,28 +39,28 @@ model2vec-rs==0.6.1
 narwhals==2.31.0
 nebulento @ git+https://github.com/OpenVoiceOS/nebulento@f487ecf9f697b90b413b68ba49ce3fc9665fcea6
 numpy==2.4.6
-numtag==4.32.0a1
-ovos-audio==2.3.2a2
+numtag==4.32.1a1
+ovos-audio==2.3.3a1
 ovos-bidirectional-translation-plugin==0.1.6a1
 ovos-bus-client==2.12.1a1
-ovos-config==3.9.1a1
+ovos-config==3.9.1a2
 ovos-core==3.7.27a1
-ovos-date-parser==22.0.1a10
-ovos-dinkum-listener==0.11.3a1
+ovos-date-parser==22.0.1a11
+ovos-dinkum-listener==0.11.4a1
 ovos-gui==1.6.0a1
 ovos-gui-api-client==0.1.0
 ovos-lang-parser==0.8.0a3
 ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
-ovos-media==4.2.10a1
+ovos-media==4.2.14a1
 ovos-media-classifier==0.2.5a1
 ovos-number-parser==1.0.0a1
-ovos-option-matcher-fuzzy-plugin==0.0.4a1
+ovos-option-matcher-fuzzy-plugin==0.0.5a1
 ovos-persona==0.9.4a1
 ovos-plugin-manager==3.2.5a1
 ovos-skill-count==0.7.3a2
 ovos-skill-fallback-unknown==0.3.2a1
 ovos-skill-hello-world==0.6.1a1
-ovos-skill-parrot==0.11.1a3
+ovos-skill-parrot==0.11.2a1
 ovos-spec-tools==1.20.0a1
 ovos-translate-server-plugin==0.0.11a1
 ovos-typed-slots-transformer==0.0.1a7
@@ -73,7 +73,7 @@ ovos_adapt_parser==1.6.8a2
 ovos_color_parser==0.12.8a3
 ovos_common_query_pipeline_plugin==1.1.21a1
 ovos_m2v_pipeline==0.38.2a1
-ovos_ocp_pipeline_plugin==1.5.8a1
+ovos_ocp_pipeline_plugin==1.5.9a2
 ovos_openai_plugin==2.0.14a1
 ovos_padatious==2.3.3a2
 ovos_solver_failure_plugin==1.0.1a2

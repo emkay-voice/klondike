@@ -37,7 +37,7 @@ ovos-config==2.1.1
 ovos-dinkum-listener==0.5.0
 ovos-gui-api-client==0.1.0
 ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
-ovos-media==4.2.10a1
+ovos-media==4.2.14a1
 ovos-number-parser==0.19.13
 ovos-plugin-manager==2.2.0
 ovos-skill-count==0.0.2

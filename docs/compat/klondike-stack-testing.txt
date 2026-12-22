@@ -28,7 +28,7 @@ defusedxml==0.7.1
 dnspython==2.9.2
 fann2==1.0.7
 feedparser==6.0.14
-feedparser-sgmllib==2.1.0
+feedparser-sgmllib==2.2.0
 filelock==4.7.0
 flatbuffers==26.12.11
 flexcache==0.3
@@ -77,9 +77,10 @@ narwhals==2.31.0
 nebulento @ git+https://github.com/OpenVoiceOS/nebulento@f487ecf9f697b90b413b68ba49ce3fc9665fcea6
 nltk==3.10.4
 numpy==2.4.6
-numtag==4.32.0a1
+numtag==4.32.1a1
 ovos-audio==1.2.0
 ovos-audio-transformer-plugin-autovolume==0.1.3
+ovos-bus-names==0.1.0a1
 ovos-common-reading-pipeline-plugin==0.3.2
 ovos-config==2.1.1
 ovos-date-parser==0.45.2a2
@@ -88,19 +89,20 @@ ovos-gui-api-client==0.1.0
 ovos-lang-parser==0.0.2
 ovos-mark1-utils==0.0.1
 ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
-ovos-media==4.2.10a1
+ovos-media==4.2.14a1
 ovos-number-parser==0.32.2a2
 ovos-patient-listening==0.2.0
 ovos-PHAL-plugin-home==0.2.10
 ovos-phal-plugin-midi==0.3.4
-ovos-PHAL-plugin-peers==0.3.4
+ovos-PHAL-plugin-peers==0.3.5
 ovos-PHAL-plugin-sync==0.1.5
 ovos-plugin-manager==2.2.0
+ovos-prospector==0.1.0a1
 ovos-skill-1001-nights==0.1.3
 ovos-skill-365tomorrows-stories==0.2.1
 ovos-skill-about-emkay==0.1.2
 ovos-skill-adventure==0.1.3
-ovos-skill-ai-teacher==0.1.0a10
+ovos-skill-ai-teacher==0.1.0a11
 ovos-skill-alerts==0.1.28
 ovos-skill-andersen-tales==0.2.2
 ovos-skill-andrew-lang-tales==0.2.2
@@ -147,12 +149,13 @@ ovos-skill-geography-practice==0.1.5
 ovos-skill-geometry==0.1.2
 ovos-skill-geometry-practice==0.1.5
 ovos-skill-grimm-tales==0.2.2
-ovos-skill-guardian==0.1.4
+ovos-skill-guardian==0.1.5
 ovos-skill-hangup==1.0.3
 ovos-skill-health-teacher==0.1.2
 ovos-skill-hello-world==0.2.1
 ovos-skill-holidays==0.0.3
 ovos-skill-home==0.1.6
+ovos-skill-home-panel==0.1.0a2
 ovos-skill-horoscope-readings==0.2.2
 ovos-skill-hygge==0.2.0
 ovos-skill-icanhazdadjokes==0.3.7
@@ -190,6 +193,7 @@ ovos-skill-personal==0.1.19
 ovos-skill-photo-frame==0.1.0a3
 ovos-skill-pixman==0.1.0
 ovos-skill-pokepedia==0.1.4
+ovos-skill-prospector==0.1.0a1
 ovos-skill-pyradios==0.1.5
 ovos-skill-randomness==0.1.2
 ovos-skill-reading-teacher==0.1.0a9
