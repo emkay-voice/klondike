@@ -309,9 +309,9 @@
   "pushed_at": "2026-12-22T05:34:03Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.7.4a1",
+  "pypi_latest": "0.7.4a3",
   "pypi_released": "2025-06-08T23:21:30.100946Z",
-  "pypi_latest_released": "2026-10-29T23:16:21.663971Z",
+  "pypi_latest_released": "2026-12-22T14:08:53.678344Z",
   "compat": {
     "badge_id": "ovos-skill-moviemaster.openvoiceos",
     "channels": {
@@ -336,7 +336,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.7.4a1",
-        "tested_at": "2026-12-21T09:37:58+00:00",
+        "tested_at": "2026-12-22T09:31:56+00:00",
         "channel_pinned": true
       }
     }

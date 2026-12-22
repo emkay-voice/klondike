@@ -1,0 +1,213 @@
+{
+  "id": "andlo-ovos-skill-fart-blocks",
+  "skill_id": null,
+  "name": "ovos-skill-fart-blocks",
+  "description": "The fart skill once more, made of blocks: an example of an OpenVoiceOS skill built in Emkay Blocks",
+  "examples": [],
+  "tags": [
+    "emkay",
+    "emkay-block",
+    "emkay-blocks",
+    "emkay-skill",
+    "example",
+    "fun",
+    "openvoiceos",
+    "ovos",
+    "ovos-skill"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/andlo/ovos-skill-fart-blocks/main/icon.svg",
+  "icon_source": "readme",
+  "icon_color": "#3fb47a",
+  "source": "https://github.com/andlo/ovos-skill-fart-blocks",
+  "package_name": "ovos-skill-fart-blocks",
+  "pypi_version": null,
+  "license": "GPL-3.0",
+  "archived": false,
+  "author": "andlo",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": false,
+  "has_release": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "lie_first",
+      "type": "checkbox",
+      "label": "Lies first"
+    },
+    {
+      "name": "minutes",
+      "type": "number",
+      "label": "A random fart about every \u2026 minutes"
+    }
+  ],
+  "settings": "page",
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install git+https://github.com/andlo/ovos-skill-fart-blocks"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Pet (Blocks)",
+      "description": "Fa que el teu assistent de veu es tiri pets, quan l'hi demanes o a l'atzar, i que despr\u00e9s ho negui tot. Funciona sense connexi\u00f3.",
+      "examples": [
+        "tira't un pet",
+        "t'has tirat un pet",
+        "tira't pets a l'atzar",
+        "deixa de tirar-te pets"
+      ]
+    },
+    "da-dk": {
+      "name": "Prut (Blocks)",
+      "description": "F\u00e5r din stemmeassistent til at prutte - p\u00e5 kommando eller helt tilf\u00e6ldigt - og ben\u00e6gte alt bagefter. K\u00f8rer helt offline.",
+      "examples": [
+        "prut",
+        "var det dig der pruttede",
+        "prut tilf\u00e6ldigt",
+        "stop med at prutte"
+      ]
+    },
+    "de-de": {
+      "name": "Pups (Blocks)",
+      "description": "L\u00e4sst deinen Sprachassistenten pupsen - auf Befehl oder zuf\u00e4llig - und danach alles abstreiten. Komplett offline.",
+      "examples": [
+        "pups",
+        "hast du gepupst",
+        "pups zuf\u00e4llig",
+        "h\u00f6r auf zu pupsen"
+      ]
+    },
+    "es-es": {
+      "name": "Pedo (Blocks)",
+      "description": "Hace que tu asistente de voz se tire pedos, cuando se lo pidas o al azar, y que luego lo niegue todo. Funciona sin conexi\u00f3n.",
+      "examples": [
+        "t\u00edrate un pedo",
+        "te has tirado un pedo",
+        "t\u00edrate pedos al azar",
+        "deja de tirarte pedos"
+      ]
+    },
+    "eu-es": {
+      "name": "Puzkerra (Blocks)",
+      "description": "Zure ahots laguntzaileak puzkerrak botako ditu, eskatzen diozunean edo ausaz, eta gero dena ukatuko du. Konexiorik gabe dabil.",
+      "examples": [
+        "bota puzker bat",
+        "puzkerra bota duzu",
+        "bota puzkerrak ausaz",
+        "utzi puzkerrak botatzeari"
+      ]
+    },
+    "fr-fr": {
+      "name": "Pet (Blocks)",
+      "description": "Fait p\u00e9ter ton assistant vocal, sur demande ou au hasard, puis il nie tout. Fonctionne enti\u00e8rement hors ligne.",
+      "examples": [
+        "p\u00e8te",
+        "c'est toi qui as p\u00e9t\u00e9",
+        "p\u00e8te au hasard",
+        "arr\u00eate de p\u00e9ter"
+      ]
+    },
+    "gl-es": {
+      "name": "Peido (Blocks)",
+      "description": "Fai que o teu asistente de voz bote peidos, cando llo pides ou ao chou, e que despois o negue todo. Funciona sen conexi\u00f3n.",
+      "examples": [
+        "bota un peido",
+        "botaches un peido",
+        "bota peidos ao chou",
+        "deixa de botar peidos"
+      ]
+    },
+    "it-it": {
+      "name": "Scoreggia (Blocks)",
+      "description": "Fa scoreggiare il tuo assistente vocale, su richiesta o a caso, e poi nega tutto. Funziona completamente offline.",
+      "examples": [
+        "scoreggia",
+        "hai scoreggiato",
+        "scoreggia a caso",
+        "smetti di scoreggiare"
+      ]
+    },
+    "nb-no": {
+      "name": "Promp (Blocks)",
+      "description": "F\u00e5r stemmeassistenten din til \u00e5 prompe - p\u00e5 kommando eller helt tilfeldig - og nekte for alt etterp\u00e5. Fungerer helt uten nett.",
+      "examples": [
+        "promp",
+        "var det du som prompet",
+        "promp tilfeldig",
+        "slutt \u00e5 prompe"
+      ]
+    },
+    "nl-nl": {
+      "name": "Scheet (Blocks)",
+      "description": "Laat je spraakassistent scheten laten - op commando of willekeurig - en daarna alles ontkennen. Werkt volledig offline.",
+      "examples": [
+        "laat een scheet",
+        "heb jij een scheet gelaten",
+        "laat willekeurig scheten",
+        "stop met scheten laten"
+      ]
+    },
+    "pt-br": {
+      "name": "Pum (Blocks)",
+      "description": "Faz o seu assistente de voz soltar puns, quando voc\u00ea pede ou ao acaso, e depois negar tudo. Funciona totalmente offline.",
+      "examples": [
+        "solta um pum",
+        "voc\u00ea soltou um pum",
+        "solta puns ao acaso",
+        "para de soltar puns"
+      ]
+    },
+    "pt-pt": {
+      "name": "Pum (Blocks)",
+      "description": "Faz o teu assistente de voz dar puns, a pedido ou ao acaso, e depois negar tudo. Funciona totalmente offline.",
+      "examples": [
+        "d\u00e1 um pum",
+        "deste um pum",
+        "d\u00e1 puns ao acaso",
+        "para de dar puns"
+      ]
+    },
+    "sv-se": {
+      "name": "Fis (Blocks)",
+      "description": "F\u00e5r din r\u00f6stassistent att fisa - p\u00e5 beg\u00e4ran eller helt slumpm\u00e4ssigt - och neka till allt efter\u00e5t. Fungerar helt offline.",
+      "examples": [
+        "fis",
+        "var det du som fes",
+        "fis slumpm\u00e4ssigt",
+        "sluta fisa"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-22T13:44:05Z",
+  "last_updated": "2026-12-22T14:27:15Z",
+  "pushed_at": "2026-12-22T14:27:15Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

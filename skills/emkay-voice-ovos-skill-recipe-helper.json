@@ -222,10 +222,13 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-18T14:53:06Z",
   "last_updated": "2026-10-01T10:11:23.200389Z",
-  "pushed_at": "2026-12-19T11:10:39Z",
+  "pushed_at": "2026-12-22T16:12:26Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.0a5",
+  "pypi_latest": "0.2.0a6",
+  "pypi_released": "2026-10-01T10:11:23.200389Z",
+  "pypi_latest_released": "2026-12-22T16:15:48.238179Z",
+  "requires_python": ">=3.9",
   "compat": {
     "badge_id": "ovos-skill-recipe-helper.andlo",
     "channels": {
@@ -258,12 +261,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.1",
-        "tested_at": "2026-12-21T09:41:26+00:00",
+        "tested_at": "2026-12-22T09:37:11+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-10-01T10:11:23.200389Z",
-  "pypi_latest_released": "2026-12-09T21:53:20.774347Z",
-  "requires_python": ">=3.9"
+  }
 }

@@ -22,7 +22,7 @@
   "type_group": "Infrastructure",
   "stars": 2,
   "forks": 7,
-  "open_issues": 40,
+  "open_issues": 42,
   "on_pypi": false,
   "has_release": false,
   "pipeline": null,
@@ -39,5 +39,5 @@
   "last_updated": "2026-12-20T21:11:39Z",
   "pushed_at": "2026-12-20T21:11:39Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": true
 }

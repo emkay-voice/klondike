@@ -20,7 +20,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-spec-tools",
   "package_name": "ovos-spec-tools",
-  "pypi_version": "1.20.0a1",
+  "pypi_version": "1.20.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -55,8 +55,8 @@
   "pushed_at": "2026-12-09T02:54:10Z",
   "is_new_repo": false,
   "is_recently_updated": true,
-  "pypi_latest": "1.20.0a1",
-  "pypi_released": "2026-12-07T23:39:14.008890Z",
-  "pypi_latest_released": "2026-12-07T23:39:14.008890Z",
+  "pypi_latest": "1.20.0a2",
+  "pypi_released": "2026-12-22T13:26:11.330827Z",
+  "pypi_latest_released": "2026-12-22T13:26:11.330827Z",
   "requires_python": ">=3.10"
 }

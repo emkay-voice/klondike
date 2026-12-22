@@ -350,9 +350,9 @@
   "pushed_at": "2026-12-22T05:05:24Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.11.1a3",
+  "pypi_latest": "0.11.2a1",
   "pypi_released": "2025-06-10T02:18:07.477724Z",
-  "pypi_latest_released": "2026-10-28T01:14:35.143275Z",
+  "pypi_latest_released": "2026-12-22T08:01:36.478277Z",
   "compat": {
     "badge_id": "ovos-skill-parrot.openvoiceos",
     "channels": {
@@ -376,8 +376,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.11.1a3",
-        "tested_at": "2026-12-21T09:40:51+00:00",
+        "version_tested": "0.11.2a1",
+        "tested_at": "2026-12-22T09:34:59+00:00",
         "channel_pinned": true
       }
     }

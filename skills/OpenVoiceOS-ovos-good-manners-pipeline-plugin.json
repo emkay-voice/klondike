@@ -81,6 +81,9 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.3a1",
+  "pypi_released": "2026-10-03T12:01:36.600168Z",
+  "pypi_latest_released": "2026-12-07T23:36:07.684953Z",
+  "requires_python": ">=3.9",
   "compat": {
     "badge_id": "ovos-good-manners-pipeline-plugin",
     "channels": {
@@ -107,8 +110,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-10-03T12:01:36.600168Z",
-  "pypi_latest_released": "2026-12-07T23:36:07.684953Z",
-  "requires_python": ">=3.9"
+  }
 }

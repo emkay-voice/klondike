@@ -27,7 +27,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-when",
   "package_name": "ovos-skill-when",
-  "pypi_version": "0.1.0a8",
+  "pypi_version": "0.1.0a9",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -224,11 +224,14 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-14T18:22:35Z",
-  "last_updated": "2026-12-14T21:49:27.567369Z",
-  "pushed_at": "2026-12-19T10:59:32Z",
+  "last_updated": "2026-12-22T16:19:13.199647Z",
+  "pushed_at": "2026-12-22T16:14:53Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
-  "pypi_latest": "0.1.0a8",
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a9",
+  "pypi_released": "2026-12-22T16:19:13.199647Z",
+  "pypi_latest_released": "2026-12-22T16:19:13.199647Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-when.emkay-voice",
     "channels": {
@@ -256,12 +259,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.0a8",
-        "tested_at": "2026-12-21T09:41:20+00:00",
+        "tested_at": "2026-12-22T09:35:42+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-14T21:49:27.567369Z",
-  "pypi_latest_released": "2026-12-14T21:49:27.567369Z",
-  "requires_python": ">=3.10"
+  }
 }

@@ -296,6 +296,35 @@
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-bricks.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a5",
+        "tested_at": "2026-12-22T09:38:11+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 25/29 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.1.0a5",
+        "tested_at": "2026-12-22T09:36:57+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 25,
+          "counted": 29
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a5",
+        "tested_at": "2026-12-22T09:31:05+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

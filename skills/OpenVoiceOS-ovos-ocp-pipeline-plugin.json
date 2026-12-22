@@ -63,9 +63,9 @@
   "pushed_at": "2026-12-22T06:41:04Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.5.9a2",
+  "pypi_latest": "1.5.9a3",
   "pypi_released": "2025-11-05T00:41:36.237265Z",
-  "pypi_latest_released": "2026-12-22T05:06:57.451042Z",
+  "pypi_latest_released": "2026-12-22T12:54:58.105297Z",
   "compat": {
     "badge_id": "ovos-ocp-pipeline-plugin",
     "channels": {
@@ -89,8 +89,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.5.8a1",
-        "tested_at": "2026-12-13T16:41:08+00:00",
+        "version_tested": "1.5.9a2",
+        "tested_at": "2026-12-22T09:30:56+00:00",
         "channel_pinned": true
       }
     }

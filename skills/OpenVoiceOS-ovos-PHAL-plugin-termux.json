@@ -28,7 +28,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 1,
+  "open_issues": 2,
   "on_pypi": false,
   "has_release": false,
   "pipeline": null,
@@ -52,6 +52,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-09-06T18:53:48Z",
   "last_updated": "2026-07-30T20:27:26Z",
+  "pushed_at": "2026-07-30T20:27:26Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

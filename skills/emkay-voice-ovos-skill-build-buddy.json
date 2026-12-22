@@ -27,7 +27,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-build-buddy",
   "package_name": "ovos-skill-build-buddy",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -254,16 +254,45 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-21T14:03:48Z",
-  "last_updated": "2026-12-21T19:55:47.981445Z",
-  "pushed_at": "2026-12-21T19:54:38Z",
-  "is_new_repo": false,
+  "last_updated": "2026-12-22T16:17:02.736257Z",
+  "pushed_at": "2026-12-22T16:15:50Z",
+  "is_new_repo": true,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-21T19:55:47.981445Z",
-  "pypi_latest_released": "2026-12-21T19:55:47.981445Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-22T16:17:02.736257Z",
+  "pypi_latest_released": "2026-12-22T16:17:02.736257Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-build-buddy.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-22T09:38:42+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads \u00b7 6/8 golden",
+        "state": "warn",
+        "level": 2,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-22T09:37:49+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 6,
+          "counted": 8
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a1",
+        "tested_at": "2026-12-22T09:31:36+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }
