@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/NeonJarbas/ovos-vlc-plugin",
   "package_name": "ovos-media-plugin-vlc",
-  "pypi_version": "1.0.1a2",
+  "pypi_version": "1.0.3a1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "NeonJarbas",
@@ -43,10 +43,11 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2022-08-05T12:02:19Z",
-  "last_updated": "2026-12-07T12:09:19.079816Z",
+  "last_updated": "2026-12-22T05:38:06.779253Z",
+  "pushed_at": "2024-01-11T01:55:01Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
-  "pypi_latest": "1.0.1a2",
-  "pypi_released": "2026-12-07T12:09:19.079816Z",
-  "pypi_latest_released": "2026-12-07T12:09:19.079816Z"
+  "is_recently_updated": false,
+  "pypi_latest": "1.0.3a1",
+  "pypi_released": "2026-12-22T05:38:06.779253Z",
+  "pypi_latest_released": "2026-12-22T05:38:06.779253Z"
 }

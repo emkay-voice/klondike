@@ -51,6 +51,7 @@
     "gl-es",
     "it-it",
     "kab",
+    "nb-no",
     "nl-nl",
     "pl-pl",
     "pt-br",
@@ -197,6 +198,18 @@
         "Ini-yi-d ugar"
       ]
     },
+    "nb-no": {
+      "name": "Wikipedia",
+      "description": "Sp\u00f8r Wikipedia for \u00e5 f\u00e5 svar p\u00e5 alle sp\u00f8rsm\u00e5lene dine. F\u00e5 bare et sammendrag, eller be om mer for \u00e5 f\u00e5 utfyllende informasjon.",
+      "examples": [
+        "Fortell meg om Roald Amundsen p\u00e5 Wikipedia",
+        "Hva sier Wikipedia om b\u00f8nner",
+        "Sjekk Wikipedia for b\u00f8nner",
+        "Sl\u00e5 opp Pembroke Welsh Corgi p\u00e5 Wikipedia",
+        "S\u00f8k p\u00e5 Wikipedia etter sjokolade",
+        "Fortell meg mer"
+      ]
+    },
     "nl-nl": {
       "name": "Wikipedia",
       "description": "Vraag Wikipedia om antwoorden op al je vragen. Krijg een samenvatting, of vraag om meer voor diepgaande informatie.",
@@ -279,10 +292,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2020-12-05T16:12:35Z",
   "last_updated": "2025-06-08T22:32:49.328946Z",
-  "pushed_at": "2026-12-15T00:11:29Z",
+  "pushed_at": "2026-12-22T05:34:17Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.19.1a2",
+  "pypi_released": "2025-06-08T22:32:49.328946Z",
+  "pypi_latest_released": "2026-12-15T00:11:01.453179Z",
   "compat": {
     "badge_id": "ovos-skill-wikipedia.openvoiceos",
     "channels": {
@@ -310,7 +325,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_released": "2025-06-08T22:32:49.328946Z",
-  "pypi_latest_released": "2026-12-15T00:11:01.453179Z"
+  }
 }

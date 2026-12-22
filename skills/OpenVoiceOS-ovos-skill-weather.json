@@ -83,6 +83,7 @@
     "hu-hu",
     "it-it",
     "kab",
+    "nb-no",
     "nl-nl",
     "oc-fr",
     "pl-pl",
@@ -421,6 +422,28 @@
         "ad d-ye\u0263li udfel"
       ]
     },
+    "nb-no": {
+      "name": "V\u00e6r",
+      "description": "F\u00e5 v\u00e6rforhold, v\u00e6rmeldinger, ventet nedb\u00f8r og mye mer! Du kan ogs\u00e5 sp\u00f8rre om andre byer rundt om i verden. Aktuelle forhold og v\u00e6rmeldinger kommer fra OpenMeteo",
+      "examples": [
+        "Er lufta t\u00f8rr eller fuktig",
+        "Blir det kaldt i Oslo?",
+        "M\u00e5 jeg sikre ting ute p\u00e5 grunn av vinden",
+        "fortell meg n\u00e5r det kommer til \u00e5 regne",
+        "n\u00e5r st\u00e5r sola opp",
+        "n\u00e5r g\u00e5r sola ned",
+        "hvor varmt er det",
+        "er det noen farevarsler i helgen",
+        "Er det gr\u00e5tt ute",
+        "Trenger jeg en luftfukter i dag",
+        "Trenger jeg jakke i Bergen?",
+        "bl\u00e5ser det i dag",
+        "n\u00e5r er neste nedb\u00f8r",
+        "blir det frost p\u00e5 l\u00f8rdag",
+        "hvordan blir v\u00e6ret i morgen i Troms\u00f8",
+        "er det meldt t\u00e5ke i natt i Oslo"
+      ]
+    },
     "nl-nl": {
       "name": "Weer",
       "description": "Ontvang de weersvoorspellingen, verwachte neerslag en meer! Je kunt ook vragen naar het weerbeeld in andere steden over de hele wereld. Huidige weergegevens en voorspellingen komen van OpenMeteo",
@@ -641,10 +664,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-06-08T08:00:33Z",
   "last_updated": "2025-07-30T16:46:48.043142Z",
-  "pushed_at": "2026-12-11T11:03:11Z",
+  "pushed_at": "2026-12-22T05:45:54Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.5.9a5",
+  "pypi_released": "2025-07-30T16:46:48.043142Z",
+  "pypi_latest_released": "2026-12-05T08:49:09.988871Z",
   "compat": {
     "badge_id": "ovos-skill-weather.openvoiceos",
     "channels": {
@@ -673,7 +698,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_released": "2025-07-30T16:46:48.043142Z",
-  "pypi_latest_released": "2026-12-05T08:49:09.988871Z"
+  }
 }

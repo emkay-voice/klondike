@@ -42,9 +42,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-02-08T23:00:39Z",
   "last_updated": "2026-07-02T01:03:37.105517Z",
+  "pushed_at": "2026-07-02T01:03:27Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.1.0",
+  "pypi_released": "2026-07-02T01:03:37.105517Z",
+  "pypi_latest_released": "2026-07-02T01:03:37.105517Z",
   "compat": {
     "badge_id": "skill-data_controls.neongeckocom",
     "channels": {
@@ -70,7 +73,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-07-02T01:03:37.105517Z",
-  "pypi_latest_released": "2026-07-02T01:03:37.105517Z"
+  }
 }

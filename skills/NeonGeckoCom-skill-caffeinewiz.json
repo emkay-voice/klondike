@@ -43,9 +43,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2017-10-11T00:44:52Z",
   "last_updated": "2026-06-30T22:43:48.030742Z",
+  "pushed_at": "2026-06-30T22:43:36Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "3.0.0",
+  "pypi_released": "2026-06-30T22:43:48.030742Z",
+  "pypi_latest_released": "2026-06-30T22:43:48.030742Z",
   "compat": {
     "badge_id": "skill-caffeinewiz.neongeckocom",
     "channels": {
@@ -71,7 +74,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-06-30T22:43:48.030742Z",
-  "pypi_latest_released": "2026-06-30T22:43:48.030742Z"
+  }
 }

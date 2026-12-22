@@ -30,7 +30,7 @@
   "type_group": "Skill",
   "stars": 1,
   "forks": 3,
-  "open_issues": 5,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -121,10 +121,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-03-06T18:18:18Z",
   "last_updated": "2025-06-08T23:41:56.135664Z",
-  "pushed_at": "2026-11-16T07:31:30Z",
+  "pushed_at": "2026-12-22T04:12:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.10.4a1",
+  "pypi_released": "2025-06-08T23:41:56.135664Z",
+  "pypi_latest_released": "2026-11-16T07:32:01.406584Z",
   "compat": {
     "badge_id": "ovos-skill-days-in-history.openvoiceos",
     "channels": {
@@ -153,7 +155,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_released": "2025-06-08T23:41:56.135664Z",
-  "pypi_latest_released": "2026-11-16T07:32:01.406584Z"
+  }
 }

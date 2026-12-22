@@ -41,9 +41,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-08-04T00:21:27Z",
   "last_updated": "2026-07-01T02:27:54.776116Z",
+  "pushed_at": "2026-07-01T02:27:46Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.0.0",
+  "pypi_released": "2026-07-01T02:27:54.776116Z",
+  "pypi_latest_released": "2026-07-01T02:27:54.776116Z",
   "compat": {
     "badge_id": "skill-speed_test.neongeckocom",
     "channels": {
@@ -69,7 +72,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-07-01T02:27:54.776116Z",
-  "pypi_latest_released": "2026-07-01T02:27:54.776116Z"
+  }
 }

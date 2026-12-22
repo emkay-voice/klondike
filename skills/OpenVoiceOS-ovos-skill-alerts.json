@@ -43,7 +43,7 @@
   "type_group": "Skill",
   "stars": 2,
   "forks": 5,
-  "open_issues": 23,
+  "open_issues": 22,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -74,6 +74,7 @@
     "hu-hu",
     "it-it",
     "kab",
+    "nb-no",
     "nl-nl",
     "pl-pl",
     "pt-br",
@@ -346,6 +347,23 @@
         "d acu i d-yeqqimen deg timer"
       ]
     },
+    "nb-no": {
+      "name": "Alarmer og p\u00e5minnelser",
+      "description": "En ferdighet for alarmer, timere, p\u00e5minnelser, hendelser og gj\u00f8rem\u00e5l, som ogs\u00e5 kan synkroniseres med en CalDAV-tjeneste.",
+      "examples": [
+        "Still en alarm til klokka 8.",
+        "Start en timer p\u00e5 30 minutter.",
+        "Lag en avtale om tennis p\u00e5 fredag klokka 14.",
+        "Still en alarm klokka 8 p\u00e5 l\u00f8rdager.",
+        "Minn meg p\u00e5 \u00e5 ta ut s\u00f8pla hver torsdag og s\u00f8ndag klokka 19.",
+        "Vekk meg klokka 8 med musikk.",
+        "N\u00e5r er neste alarm?",
+        "Hvilke p\u00e5minnelser har jeg?",
+        "Avlys alle alarmer.",
+        "Avlys alle timere.",
+        "Hva gikk jeg glipp av?"
+      ]
+    },
     "nl-nl": {
       "name": "Herinneringen en meldingen",
       "description": "Een skill om wekkers, timers, herinneringen, agenda-afspraken en taken te plannen en te beheren. En deze eventueel te synchroniseren met een CalDAV-service.",
@@ -470,7 +488,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2023-02-09T21:13:49Z",
   "last_updated": "2025-12-15T00:19:54.660158Z",
-  "pushed_at": "2026-12-21T14:41:16Z",
+  "pushed_at": "2026-12-22T05:35:43Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.13.5a1",

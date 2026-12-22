@@ -22,11 +22,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Skill",
-  "type_group": "Skill",
+  "component_type": "Persona",
+  "type_group": "Plugin",
   "stars": 4,
   "forks": 8,
-  "open_issues": 4,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,7 +34,7 @@
   "requires_api_key": false,
   "settings_fields": [],
   "settings": null,
-  "gui": "basic",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -202,39 +202,10 @@
   "in_ovos_localize": true,
   "repo_created_at": "2018-01-23T09:41:23Z",
   "last_updated": "2025-06-08T22:04:04.795081Z",
-  "pushed_at": "2026-12-11T10:57:02Z",
+  "pushed_at": "2026-12-22T05:05:36Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.7.3a3",
-  "compat": {
-    "badge_id": "ovos-skill-wikihow.openvoiceos",
-    "channels": {
-      "stable": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.3.3",
-        "tested_at": "2026-10-04T11:17:21+00:00",
-        "channel_pinned": true
-      },
-      "testing": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.3.3",
-        "tested_at": "2026-10-04T10:57:35+00:00",
-        "channel_pinned": true
-      },
-      "alpha": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.7.3a3",
-        "tested_at": "2026-12-21T09:41:52+00:00",
-        "channel_pinned": true
-      }
-    }
-  },
   "pypi_released": "2025-06-08T22:04:04.795081Z",
   "pypi_latest_released": "2026-10-29T18:32:22.550044Z"
 }
