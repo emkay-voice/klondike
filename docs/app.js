@@ -341,7 +341,7 @@ function renderTestChart(list) {
 }
 
 const GOLDEN_SEGMENTS = [
-  { key: "with", label: "Golden utterances in its release", color: "#1f7ae0" },
+  { key: "with", label: "Golden utterances in its release", color: "var(--accent)" },
   { key: "without", label: "None, so routing can't be measured", color: "var(--border)" },
 ];
 
@@ -381,7 +381,7 @@ function renderLanguageChart(list) {
   const rows = sorted.map(([base, count]) => `
       <div class="chart-row">
         <div class="chart-label" title="${escapeHtml(base)}">${escapeHtml(languageName(base) || base)}</div>
-        <div class="chart-track-bg"><div class="chart-track" style="width:${(count / max) * 100}%"><div class="chart-fill" style="width:100%;background:#5b3fb8"></div></div></div>
+        <div class="chart-track-bg"><div class="chart-track" style="width:${(count / max) * 100}%"><div class="chart-fill" style="width:100%;background:var(--accent)"></div></div></div>
         <div class="chart-value">${count}</div>
       </div>`).join("");
   return `

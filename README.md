@@ -388,3 +388,5 @@ Ask, share an idea or show what you made in [Store & Skills](https://github.com/
 ## License
 
 GPL-3.0 – see [LICENSE](https://github.com/emkay-voice/klondike/blob/main/LICENSE). Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+The headings' typeface is Abril Fatface by TypeTogether, under the SIL Open Font License 1.1.

@@ -21,6 +21,8 @@ on:
       - "docs/detail.js"
       - "docs/shared.js"
       - "docs/style.css"
+      - "docs/nugget.js"
+      - "docs/abril.woff2"
       - "docs/theme.js"
   workflow_dispatch: {}
 

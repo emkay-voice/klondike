@@ -1,40 +1,43 @@
+/* The headings' face, the same as OVOS Klondike Nugget's (SIL Open Font License). */
+@font-face { font-family: Abril; src: url(abril.woff2); font-display: swap; }
+
 :root {
-  --bg: #f7f8fa;
-  --card-bg: #ffffff;
-  --text: #1b1e24;
-  --muted: #5b6472;
-  --accent: #1f7ae0;
-  --border: #e2e5ea;
+  --bg: #f4ead0;
+  --card-bg: #fffaeb;
+  --text: #1d180d;
+  --muted: #62573d;
+  --accent: #855000;
+  --border: #dccda3;
   --radius: 14px;
-  --gold: #b5680b;
-  --subtle: #f1f2f4;
-  --faint: #9aa2ae;
-  --shadow: rgba(0, 0, 0, 0.04);
-  --green: #1e8a4c; --green-bg: #eafbf0; --green-border: #bfe9cf;
-  --red: #c73e35; --red-bg: #fdeceb; --red-border: #f5c9c5; --red-strong: #c0392b;
-  --amber-bg: #fff4e5;
-  --gold-text: #8a5a00; --gold-bg: #fdf3dc; --gold-border: #efd391;
-  --hint-bg: #fff8e8; --hint-border: #f1dcae;
+  --gold: #8a4f05;
+  --subtle: #efe3c3;
+  --faint: #9a8c68;
+  --shadow: rgba(70, 48, 10, 0.08);
+  --green: #1a7440; --green-bg: #eafbf0; --green-border: #bfe9cf;
+  --red: #b8342b; --red-bg: #fdeceb; --red-border: #f5c9c5; --red-strong: #c0392b;
+  --amber-bg: #fbe8c4;
+  --gold-text: #7a4e00; --gold-bg: #fbe7b2; --gold-border: #efd391;
+  --hint-bg: #fdf0cc; --hint-border: #f1dcae;
   --blue-text: #1d5fb8; --blue-bg: #eaf4ff; --blue-border: #b9d3f5;
   --indigo: #3a4a9e; --indigo-bg: #eef2fd;
   --purple: #5b3fb8; --purple-bg: #f1eefc;
-  --olive: #5b7a12; --olive-bg: #f4f9e6; --olive-border: #dbe9b5;
-  --on-accent: #ffffff;
+  --olive: #526c10; --olive-bg: #f4f9e6; --olive-border: #dbe9b5;
+  --on-accent: #fffaeb;
   color-scheme: light;
 }
-/* Dark theme, in Emkay's colours (emkay-voice/design): the default (theme.js sets data-theme="dark"
+/* Dark theme, lamplight on old wood: the default (theme.js sets data-theme="dark"
    unless the visitor picked another with the theme button). */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-  --bg: #05070a;
-  --card-bg: #141b24;
-  --text: #e6edf5;
-  --muted: #8a96a8;
-  --accent: #22a7f0;
-  --border: #232c38;
+  --bg: #17110a;
+  --card-bg: #241a10;
+  --text: #f3e8cf;
+  --muted: #b5a586;
+  --accent: #f3b91c;
+  --border: #403120;
   --gold: #ffb347;
-  --subtle: #0c1118;
-  --faint: #5f6b7c;
+  --subtle: #19120a;
+  --faint: #85765a;
   --shadow: rgba(0, 0, 0, 0.35);
   --green: #3ecf8e; --green-bg: rgba(46, 160, 90, 0.16); --green-border: rgba(111, 211, 155, 0.35);
   --red: #f08a82; --red-bg: rgba(220, 70, 60, 0.16); --red-border: rgba(240, 138, 130, 0.35); --red-strong: #e5675c;
@@ -45,20 +48,20 @@
   --indigo: #a3b0f0; --indigo-bg: rgba(130, 145, 230, 0.16);
   --purple: #bba6f5; --purple-bg: rgba(160, 130, 240, 0.16);
   --olive: #b8d36a; --olive-bg: rgba(160, 200, 70, 0.14); --olive-border: rgba(184, 211, 106, 0.35);
-  --on-accent: #05070a;
+  --on-accent: #17110a;
   color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #05070a;
-  --card-bg: #141b24;
-  --text: #e6edf5;
-  --muted: #8a96a8;
-  --accent: #22a7f0;
-  --border: #232c38;
+  --bg: #17110a;
+  --card-bg: #241a10;
+  --text: #f3e8cf;
+  --muted: #b5a586;
+  --accent: #f3b91c;
+  --border: #403120;
   --gold: #ffb347;
-  --subtle: #0c1118;
-  --faint: #5f6b7c;
+  --subtle: #19120a;
+  --faint: #85765a;
   --shadow: rgba(0, 0, 0, 0.35);
   --green: #3ecf8e; --green-bg: rgba(46, 160, 90, 0.16); --green-border: rgba(111, 211, 155, 0.35);
   --red: #f08a82; --red-bg: rgba(220, 70, 60, 0.16); --red-border: rgba(240, 138, 130, 0.35); --red-strong: #e5675c;
@@ -69,7 +72,7 @@
   --indigo: #a3b0f0; --indigo-bg: rgba(130, 145, 230, 0.16);
   --purple: #bba6f5; --purple-bg: rgba(160, 130, 240, 0.16);
   --olive: #b8d36a; --olive-bg: rgba(160, 200, 70, 0.14); --olive-border: rgba(184, 211, 106, 0.35);
-  --on-accent: #05070a;
+  --on-accent: #17110a;
   color-scheme: dark;
 }
 
@@ -85,6 +88,7 @@
 :where(:root[data-theme="dark"]) a { color: var(--accent); }
 :where(:root[data-theme="dark"]) img[src^="data:image/svg+xml"] { filter: invert(0.85) hue-rotate(180deg); }
 
+:where(a) { color: var(--accent); }
 
 * { box-sizing: border-box; }
 
@@ -104,8 +108,41 @@ header {
 }
 
 h1 { margin: 0 0 0.5rem; font-size: 2rem; font-weight: 500; }
-h1.brand { display: flex; align-items: center; justify-content: center; gap: 14px; letter-spacing: .01em; }
-h1.brand img { width: 56px; height: 56px; border-radius: 12px; }
+
+/* The sign over the door: gold in both themes */
+h1.brand {
+  display: inline-block;
+  margin: 0 0 1.4rem;
+  padding: 1rem clamp(1.1rem, 4vw, 2.6rem) 1.25rem;
+  background: #f3b91c;
+  color: #16130c;
+  outline: 3px double #16130c;
+  outline-offset: -9px;
+  border-radius: 4px;
+  box-shadow: 0 3px 10px var(--shadow);
+  font: 400 clamp(2rem, 8.2vw, 4.1rem)/1 Abril, Georgia, serif;
+}
+h1.brand small {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  margin-bottom: 0.2em;
+  font-size: max(0.3em, 1rem);
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+}
+h1.brand small::before, h1.brand small::after { content: ""; width: 3.2em; border-top: 3px double; }
+
+.group-title, .new-subtitle, .guide-title, .detail-subhead {
+  font-family: Abril, Georgia, serif;
+  font-weight: 400;
+}
+.guide-title { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.1; }
+
+/* The newest story from OVOS Klondike Nugget; hidden until its feed is read (nugget.js) */
+.nugget-line { max-width: 640px; margin: 0 auto 1.25rem; font-size: 0.88rem; color: var(--muted); }
+.nugget-line a { color: var(--accent); font-weight: 600; }
 
 .subtitle {
   color: var(--muted);
@@ -386,12 +423,13 @@ h1.brand img { width: 56px; height: 56px; border-radius: 12px; }
 }
 
 .new-subtitle {
-  font-size: 1rem;
+  font-size: 1.45rem;
   color: var(--gold);
   margin: 0 0 0.75rem;
 }
 
 .new-count {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color: var(--muted);
   font-weight: 400;
   font-size: 0.8rem;
@@ -408,7 +446,7 @@ main {
 }
 
 .group-title {
-  font-size: 1.1rem;
+  font-size: 1.45rem;
   margin: 0 0 0.25rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--border);
@@ -789,7 +827,7 @@ footer a { color: var(--accent); }
 }
 
 .detail-subhead {
-  font-size: 1rem;
+  font-size: 1.2rem;
   margin: 1.5rem 0 0.75rem;
   padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--border);
@@ -841,8 +879,9 @@ footer a { color: var(--accent); }
 }
 
 .guide-note {
-  background: var(--blue-bg);
-  color: var(--blue-text);
+  background: var(--hint-bg);
+  color: var(--text);
+  border: 1px solid var(--hint-border);
   border-radius: 10px;
   padding: 0.85rem 1.05rem;
   font-size: 0.88rem;
