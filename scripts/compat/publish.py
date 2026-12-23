@@ -271,7 +271,13 @@ def publish_profile_files(docs, channel, spec):
             f"# run `ovos-tui --set-channel {channel}` once more, then set the pipeline from klondike-mycroft-"
             + channel + ".json in mycroft.conf.",
             "# Without ovos-tui: pip install -c https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/"
-            f"constraints-{channel}.txt -r klondike-profile-{channel}.txt", ""]
+            f"constraints-{channel}.txt -r klondike-profile-{channel}.txt",
+            "#",
+            "# To reproduce a Klondike result exactly, install the job's own stack instead",
+            "# (the same versions, plus every skill the job routed in the same core):",
+            f"#   pip install -r klondike-stack-{channel}.txt",
+            "# then restart OVOS and run the skill's golden utterances with ovos-tui-client:",
+            "#   ovos-tui --run <skill_id> --report -", ""]
     (comp / f"klondike-profile-{channel}.txt").write_text("\n".join(head + list(spec["requirements"])) + "\n")
     (comp / f"klondike-mycroft-{channel}.json").write_text(
         json.dumps({"intents": {"pipeline": list(spec["pipeline"])}}, indent=2) + "\n")
