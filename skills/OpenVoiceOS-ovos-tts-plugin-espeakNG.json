@@ -20,19 +20,20 @@
   "license": "GPL-3.0",
   "archived": false,
   "author": "OpenVoiceOS",
-  "tier": 2,
+  "tier": 1,
   "component_type": "TTS Plugin",
   "type_group": "Plugin",
   "stars": 2,
   "forks": 2,
-  "open_issues": 13,
+  "open_issues": 9,
   "on_pypi": true,
-  "has_release": false,
-  "in_ovos_store": false,
+  "has_release": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -48,6 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-06-22T01:10:44Z",
   "last_updated": "2021-09-02T02:32:02.788927Z",
+  "pushed_at": "2026-12-23T02:52:07Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.3a2",
+  "pypi_released": "2021-09-02T02:32:02.788927Z",
+  "pypi_latest_released": "2026-12-23T02:49:54.477539Z"
 }

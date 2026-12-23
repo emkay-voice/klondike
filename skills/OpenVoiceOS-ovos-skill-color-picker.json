@@ -24,14 +24,15 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 3,
-  "open_issues": 4,
+  "open_issues": 1,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "own",
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -45,6 +46,7 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "nl-nl",
     "pl-pl",
     "pt-br",
@@ -52,12 +54,108 @@
     "ru-ru",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "examples": [
+        "mostra'm el color verd"
+      ]
+    },
+    "da-dk": {
+      "examples": [
+        "vis mig farven gr\u00f8n"
+      ]
+    },
+    "de-de": {
+      "examples": [
+        "zeig mir die Farbe Gr\u00fcn"
+      ]
+    },
+    "es-co": {
+      "examples": [
+        "Mu\u00e9strame el color verde"
+      ]
+    },
+    "es-es": {
+      "examples": [
+        "Mu\u00e9strame el color verde"
+      ]
+    },
+    "eu-es": {
+      "examples": [
+        "erakutsi kolore berdea"
+      ]
+    },
+    "fa-ir": {
+      "name": "Color Picker",
+      "description": "Look up a color by name and hear its hex and RGB values.",
+      "examples": [
+        "show me the color green"
+      ]
+    },
+    "fr-fr": {
+      "examples": [
+        "montre-moi la couleur verte"
+      ]
+    },
+    "gl-es": {
+      "examples": [
+        "m\u00f3strame a cor verde"
+      ]
+    },
+    "it-it": {
+      "examples": [
+        "Mostra il colore verde"
+      ]
+    },
+    "kab": {
+      "examples": [
+        "sken-iyi-d ini adal"
+      ]
+    },
+    "nl-nl": {
+      "examples": [
+        "laat me de kleur groen zien"
+      ]
+    },
+    "pl-pl": {
+      "name": "Color Picker",
+      "description": "Look up a color by name and hear its hex and RGB values.",
+      "examples": [
+        "show me the color green"
+      ]
+    },
+    "pt-br": {
+      "examples": [
+        "mostre a cor verde"
+      ]
+    },
+    "pt-pt": {
+      "examples": [
+        "mostra-me a cor verde"
+      ]
+    },
+    "ru-ru": {
+      "name": "Color Picker",
+      "description": "Look up a color by name and hear its hex and RGB values.",
+      "examples": [
+        "show me the color green"
+      ]
+    },
+    "sv-se": {
+      "examples": [
+        "visa mig f\u00e4rgen gr\u00f6n"
+      ]
+    }
+  },
   "in_ovos_localize": true,
   "repo_created_at": "2024-03-15T03:21:44Z",
   "last_updated": "2025-02-28T01:39:28.501868Z",
+  "pushed_at": "2026-10-29T18:30:47Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.7.4a1",
+  "pypi_released": "2025-02-28T01:39:28.501868Z",
+  "pypi_latest_released": "2026-10-29T18:30:47.993903Z",
   "compat": {
     "badge_id": "ovos-skill-color-picker.krisgesling",
     "channels": {
@@ -66,7 +164,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.0.7",
-        "tested_at": "2026-10-02T06:27:41+00:00",
+        "tested_at": "2026-10-04T10:57:27+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -74,15 +172,15 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.0.7",
-        "tested_at": "2026-10-02T06:35:24+00:00",
+        "tested_at": "2026-10-04T10:31:45+00:00",
         "channel_pinned": true
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.7.2a1",
-        "tested_at": "2026-10-02T06:53:42+00:00",
+        "version_tested": "0.7.4a1",
+        "tested_at": "2026-12-23T09:04:06+00:00",
         "channel_pinned": true
       }
     }

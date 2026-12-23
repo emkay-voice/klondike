@@ -32,11 +32,12 @@
   "open_issues": 1,
   "on_pypi": false,
   "has_release": false,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -61,6 +62,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T17:15:29Z",
   "last_updated": "2026-10-01T16:20:36Z",
+  "pushed_at": "2026-10-01T16:20:36Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

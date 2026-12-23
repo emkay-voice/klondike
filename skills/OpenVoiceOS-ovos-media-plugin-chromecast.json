@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-media-plugin-chromecast",
   "skill_id": null,
   "name": "ovos-media-plugin-chromecast",
-  "description": "This plugin adds Chromecast support to ovos-audio and ovos-media.",
+  "description": "covers: what the plugin does, install, the smallest working config, links into docs/",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -10,6 +10,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-chromecast",
   "package_name": "ovos_media_plugin_chromecast",
   "pypi_version": "0.1.3",
@@ -20,23 +22,24 @@
   "component_type": "Audio Plugin",
   "type_group": "Plugin",
   "stars": 0,
-  "forks": 2,
-  "open_issues": 5,
+  "forks": 3,
+  "open_issues": 12,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "lan",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-plugin-chromecast"
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-chromecast\novos-chromecast-autoconfigure\n\nReal playback needs a Chromecast that is on and on the same local network. See [System requirements](docs/requirements.md)."
     },
     {
-      "heading": "Configuration",
-      "content": "Run the `ovos-chromecast-autoconfigure` command to configure your Chromecast devices automatically.\n\n$ ovos-chromecast-autoconfigure\nThis script will auto configure chromecast devices under your mycroft.conf\nMake sure your devices are turned on and connected to the same Wifi as you, otherwise discovery will fail\n\nScanning...\n    - Found Chromecast: Bedroom TV - 192.168.1.17:8009\n\nFound devices: ['Bedroom TV']\n\nmycroft.conf updated!"
+      "heading": "Smallest config",
+      "content": "`ovos-chromecast-autoconfigure` writes entries like this one to `~/.config/mycroft/mycroft.conf`. `Living Room TV` is the name that the Chromecast announces.\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"chromecast-living-room-tv\"],\n    \"audio_players\": {\n      \"chromecast-living-room-tv\": {\n        \"module\": \"ovos-media-audio-plugin-chromecast\",\n        \"identifier\": \"Living Room TV\"\n      }\n    }\n  }\n}\n\nThe backend is remote, so ovos-media loads it only from an `audio_players` or `video_players` entry. The name in `preferred_audio_services` is the key of that entry."
     }
   ],
   "languages": [],
@@ -44,6 +47,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-02-06T19:20:28Z",
   "last_updated": "2025-11-05T01:07:37.933719Z",
+  "pushed_at": "2026-12-23T04:27:50Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "1.0.5a1",
+  "pypi_released": "2025-11-05T01:07:37.933719Z",
+  "pypi_latest_released": "2026-12-23T04:24:20.042189Z"
 }

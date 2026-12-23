@@ -7,40 +7,47 @@
   "tags": [],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-cli",
   "package_name": "ovos-media-plugin-cli",
-  "pypi_version": "0.0.6a1",
+  "pypi_version": "1.0.4a1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
-  "tier": 2,
+  "tier": 1,
   "component_type": "Audio Plugin",
   "type_group": "Plugin",
   "stars": 0,
-  "forks": 0,
-  "open_issues": 2,
+  "forks": 1,
+  "open_issues": 6,
   "on_pypi": true,
-  "has_release": false,
-  "in_ovos_store": false,
+  "has_release": true,
   "pipeline": null,
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-plugin-cli\n\nInstall `sox` too. It gives the widest format and URL coverage when the\nplugin auto-detects a player."
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-cli\n\nReal playback needs a command-line player on the system. See [System requirements](docs/requirements.md)."
     },
     {
-      "heading": "Configuration",
-      "content": "New `ovos-media`:\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"mplayer\", \"vlc\", \"cli\"],\n    \"audio_players\": {\n      \"cli\": {\n        \"module\": \"ovos-media-audio-plugin-cli\",\n        \"aliases\": [\"Command line\", \"CLI Player\"],\n        \"active\": true,\n        \"command\": \"mpv --no-terminal\"\n      }\n    }\n  }\n}\n\nOmit `command` to auto-detect. Legacy `ovos-audio`:\n\n{\n  \"Audio\": {\n    \"backends\": {\n      \"cli\": { \"type\": \"cli\", \"active\": true, \"command\": \"mpv --no-terminal\" }\n    }\n  }\n}\n\n### Keys\n\n| Key | Type | Default | Description |\n|-----|------|---------|-------------|\n| `command` (alias `play_cmd`) | str | _auto-detect_ | CLI player command. The plugin appends the URI as the last argument. |\n| `active` | bool | `true` | Enable or disable this backend instance. |"
+      "heading": "Smallest config",
+      "content": "Put this block in `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"cli\"],\n    \"audio_players\": {\n      \"cli\": {\"module\": \"ovos-media-audio-plugin-cli\", \"command\": \"mpv --no-terminal\"}\n    }\n  }\n}\n\nThe name `cli` in `preferred_audio_services` works because the `audio_players` entry has the key `cli`. Without that entry, use the entry-point name `ovos-media-audio-plugin-cli`. Remove `command` to let the plugin find a player."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-25T17:01:29Z",
-  "last_updated": "2026-09-09T00:16:59.109955Z",
+  "last_updated": "2026-12-23T04:27:56.089209Z",
+  "pushed_at": "2026-12-23T04:30:06Z",
   "is_new_repo": false,
-  "is_recently_updated": true
+  "is_recently_updated": false,
+  "pypi_latest": "1.0.4a1",
+  "pypi_released": "2026-12-23T04:27:56.089209Z",
+  "pypi_latest_released": "2026-12-23T04:27:56.089209Z"
 }

@@ -1,0 +1,214 @@
+{
+  "id": "emkay-voice-ovos-adventure-plugin-cloak-of-darkness",
+  "skill_id": "ovos-adventure-plugin-cloak-of-darkness.emkay-voice",
+  "name": "Cloak of Darkness",
+  "description": "A tiny adventure in an opera house \u2013 the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+  "examples": [
+    "play Cloak of Darkness",
+    "go west",
+    "hang the cloak on the hook",
+    "go east",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-cloak-of-darkness",
+  "package_name": "ovos-adventure-plugin-cloak-of-darkness",
+  "pypi_version": "0.1.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "La capa de foscor",
+      "description": "Una aventura petitona en un teatre de l'\u00f2pera: el primer exemple cl\u00e0ssic de ficci\u00f3 interactiva, segons Cloak of Darkness de Roger Firth.",
+      "examples": [
+        "juga a La capa de foscor",
+        "ves cap a l'oest",
+        "penja la capa al penjador",
+        "ves cap a l'est",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "M\u00f8rkets kappe",
+      "description": "Et lillebitte eventyr i et operahus \u2013 det klassiske f\u00f8rste eksempel p\u00e5 interaktiv fiktion, efter Roger Firths Cloak of Darkness.",
+      "examples": [
+        "spil M\u00f8rkets kappe",
+        "g\u00e5 vest",
+        "h\u00e6ng kappen p\u00e5 knagen",
+        "g\u00e5 \u00f8st",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Der Mantel der Dunkelheit",
+      "description": "Ein winziges Abenteuer in einem Opernhaus \u2013 das klassische erste Beispiel f\u00fcr interaktive Fiktion, nach Roger Firths Cloak of Darkness.",
+      "examples": [
+        "spiel Der Mantel der Dunkelheit",
+        "geh nach westen",
+        "h\u00e4ng den mantel an den haken",
+        "geh nach osten",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "La capa de oscuridad",
+      "description": "Una aventura diminuta en un teatro de la \u00f3pera: el primer ejemplo cl\u00e1sico de ficci\u00f3n interactiva, seg\u00fan Cloak of Darkness de Roger Firth.",
+      "examples": [
+        "juega a La capa de oscuridad",
+        "ve al oeste",
+        "cuelga la capa en el gancho",
+        "ve al este",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Iluntasunaren kapa",
+      "description": "Opera antzoki bateko abentura txiki-txiki bat: fikzio interaktiboaren lehen adibide klasikoa, Roger Firthen Cloak of Darkness-en arabera.",
+      "examples": [
+        "jolastu Iluntasunaren kapa",
+        "joan mendebaldera",
+        "zintzilikatu kapa esekigailuan",
+        "joan ekialdera",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "La cape des t\u00e9n\u00e8bres",
+      "description": "Une toute petite aventure dans un op\u00e9ra \u2013 le premier exemple classique de fiction interactive, d'apr\u00e8s Cloak of Darkness de Roger Firth.",
+      "examples": [
+        "joue \u00e0 La cape des t\u00e9n\u00e8bres",
+        "va vers l'ouest",
+        "accroche la cape \u00e0 la pat\u00e8re",
+        "va vers l'est",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "A capa da escuridade",
+      "description": "Unha aventura pequeni\u00f1a nun teatro da \u00f3pera: o primeiro exemplo cl\u00e1sico de ficci\u00f3n interactiva, segundo Cloak of Darkness de Roger Firth.",
+      "examples": [
+        "xoga a A capa da escuridade",
+        "vai cara ao oeste",
+        "colga a capa no colgadoiro",
+        "vai cara ao leste",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "Il mantello dell'oscurit\u00e0",
+      "description": "Una minuscola avventura in un teatro dell'opera: il primo esempio classico di narrativa interattiva, da Cloak of Darkness di Roger Firth.",
+      "examples": [
+        "gioca a Il mantello dell'oscurit\u00e0",
+        "vai a ovest",
+        "appendi il mantello al gancio",
+        "vai a est",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "M\u00f8rkets kappe",
+      "description": "Et bitte lite eventyr i et operahus \u2013 det klassiske f\u00f8rste eksempelet p\u00e5 interaktiv fiksjon, etter Roger Firths Cloak of Darkness.",
+      "examples": [
+        "spill M\u00f8rkets kappe",
+        "g\u00e5 vest",
+        "heng kappen p\u00e5 knaggen",
+        "g\u00e5 \u00f8st",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "De mantel van duisternis",
+      "description": "Een piepklein avontuur in een operagebouw \u2013 het klassieke eerste voorbeeld van interactieve fictie, naar Cloak of Darkness van Roger Firth.",
+      "examples": [
+        "speel De mantel van duisternis",
+        "ga naar het westen",
+        "hang de mantel aan de haak",
+        "ga naar het oosten",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "A capa da escurid\u00e3o",
+      "description": "Uma aventura min\u00fascula em um teatro de \u00f3pera \u2013 o primeiro exemplo cl\u00e1ssico de fic\u00e7\u00e3o interativa, segundo Cloak of Darkness de Roger Firth.",
+      "examples": [
+        "jogar A capa da escurid\u00e3o",
+        "v\u00e1 para oeste",
+        "pendure a capa no gancho",
+        "v\u00e1 para leste",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "A capa da escurid\u00e3o",
+      "description": "Uma aventura min\u00fascula num teatro de \u00f3pera \u2013 o primeiro exemplo cl\u00e1ssico de fic\u00e7\u00e3o interativa, segundo Cloak of Darkness de Roger Firth.",
+      "examples": [
+        "jogar A capa da escurid\u00e3o",
+        "vai para oeste",
+        "pendura a capa no cabide",
+        "vai para este",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "M\u00f6rkrets kappa",
+      "description": "Ett pyttelitet \u00e4ventyr i ett operahus \u2013 det klassiska f\u00f6rsta exemplet p\u00e5 interaktiv fiktion, efter Roger Firths Cloak of Darkness.",
+      "examples": [
+        "spela M\u00f6rkrets kappa",
+        "g\u00e5 v\u00e4ster",
+        "h\u00e4ng kappan p\u00e5 kroken",
+        "g\u00e5 \u00f6ster",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-12-05T22:26:44Z",
+  "last_updated": "2026-12-09T21:08:29.169774Z",
+  "pushed_at": "2026-12-13T20:51:41Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-09T21:08:29.169774Z",
+  "pypi_latest_released": "2026-12-09T21:08:29.169774Z",
+  "requires_python": ">=3.10"
+}

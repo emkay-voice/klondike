@@ -24,23 +24,24 @@
   "icon_color": null,
   "source": "https://github.com/OscillateLabsLLC/skill-homeassistant",
   "package_name": "skill-homeassistant",
-  "pypi_version": "1.4.3",
+  "pypi_version": "1.4.9",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OscillateLabsLLC",
   "tier": 1,
   "component_type": "Skill",
   "type_group": "Skill",
-  "stars": 21,
+  "stars": 22,
   "forks": 7,
   "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Installation on Neon",
@@ -56,6 +57,8 @@
     "en-us",
     "es-es",
     "fr-fr",
+    "it-it",
+    "kab-dz",
     "pl-pl",
     "sv-se"
   ],
@@ -87,6 +90,16 @@
         "Change la couleur de la lampe de chevet en bleu"
       ]
     },
+    "it-it": {
+      "name": "skill-homeassistant",
+      "description": "Controlla i dispositivi Home\u202fAssistant con la voce \u2013 100\u202f% offline tramite OpenVoiceOS.",
+      "examples": [
+        "D\u00ec a Home Assistant di accendi le luci del soggiorno",
+        "Chiedi a Home Assistant imposta la temperatura a 22 gradi",
+        "Chiedi a Home Assistant qual \u00e8 lo stato della porta d\u2019ingresso?",
+        "Ordina a Home Assistant Avvia lo script 'Buona notte'"
+      ]
+    },
     "pl-pl": {
       "name": "skill-homeassistant",
       "description": "skill-homeassistant",
@@ -108,9 +121,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2025-03-17T02:00:51Z",
-  "last_updated": "2026-09-06T01:08:15.789361Z",
+  "last_updated": "2026-11-26T19:00:54.617935Z",
   "is_new_repo": false,
   "is_recently_updated": true,
+  "pypi_latest": "1.4.9",
   "compat": {
     "badge_id": "skill-homeassistant.oscillatelabsllc",
     "channels": {
@@ -118,27 +132,29 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.4.3",
-        "tested_at": "2026-10-02T06:27:04+00:00",
+        "version_tested": "1.4.9",
+        "tested_at": "2026-12-12T17:28:59+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.4.3",
-        "tested_at": "2026-10-02T06:42:50+00:00",
+        "version_tested": "1.4.9",
+        "tested_at": "2026-12-12T17:25:47+00:00",
         "channel_pinned": false
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "stop": "stops",
-        "version_tested": "1.4.3",
-        "tested_at": "2026-10-02T07:16:10+00:00",
+        "version_tested": "1.4.9",
+        "tested_at": "2026-12-23T09:22:08+00:00",
         "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-12-12T16:48:06.157274Z",
+  "pypi_latest_released": "2026-12-12T16:48:06.157274Z",
+  "requires_python": "<4.0,>=3.10"
 }

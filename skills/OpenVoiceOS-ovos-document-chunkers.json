@@ -9,6 +9,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-document-chunkers",
   "package_name": "ovos-document-chunkers",
   "pypi_version": "0.1.1",
@@ -20,18 +22,19 @@
   "type_group": "Tool",
   "stars": 1,
   "forks": 0,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-document-chunkers"
+      "content": "pip install ovos-document-chunkers\n\nThe default install reads plain text, Markdown, HTML and DOCX, and includes the PySBD segmenter. The other formats and segmenters are optional extras:\n\n| Extra      | Adds                        | Also needs                                             |\n| ---------- | --------------------------- | ------------------------------------------------------ |\n| `pdf`      | the PDF splitters           | nothing; uses `pdftotext` when it is installed         |\n| `doc`      | the Microsoft DOC splitters | the `antiword` program                                 |\n| `wtpsplit` | the SaT and WtP segmenters  | `torch`; the WtP BERT models use `onnxruntime` instead |\n\npip install 'ovos-document-chunkers[pdf,doc]'\n\nA splitter without its extra raises an `ImportError` t\u2026"
     }
   ],
   "languages": [],
@@ -39,6 +42,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-07-24T15:16:57Z",
   "last_updated": "2025-07-13T17:55:37.337077Z",
+  "pushed_at": "2026-12-23T04:55:24Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "1.0.0a1",
+  "pypi_released": "2025-07-13T17:55:37.337077Z",
+  "pypi_latest_released": "2026-12-23T04:51:25.203333Z"
 }

@@ -12,6 +12,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/JarbasHiveMind/hivemind-plugin-manager",
   "package_name": "hivemind-plugin-manager",
   "pypi_version": "0.5.0",
@@ -23,14 +25,15 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 1,
-  "open_issues": 3,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Installation",
@@ -42,6 +45,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-12-28T15:18:52Z",
   "last_updated": "2026-05-18T19:25:54.867366Z",
+  "pushed_at": "2026-12-15T02:00:41Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.11.2a2",
+  "pypi_released": "2026-05-18T19:25:54.867366Z",
+  "pypi_latest_released": "2026-12-22T13:50:14.567871Z"
 }

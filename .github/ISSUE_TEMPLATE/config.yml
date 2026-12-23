@@ -1,0 +1,17 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 🔄 My repo's listing is out of date
+    url: https://emkay.ai/klondike/
+    about: Open its page on Klondike and press "Request update" – it is re-read within three hours.
+  - name: 🚩 Something listed shouldn't be
+    url: https://emkay.ai/klondike/
+    about: Open its page on Klondike and press "Flag" – a maintainer looks at it before anything changes.
+  - name: 📖 Getting my repo found and listed right
+    url: https://emkay.ai/klondike/for-maintainers.html
+    about: The checklist – topics, skill.json, PyPI, releases, tests on OVOS' channels.
+  - name: 💬 A question or an idea
+    url: https://github.com/orgs/emkay-voice/discussions/categories/store-skills
+    about: Ask, suggest or show what you made in Store & Skills in Emkay's discussions – reading needs no account.
+  - name: 🗺️ How a repo talks to the rest of OVOS
+    url: https://emkay.ai/atlas/
+    about: OVOS Atlas – every repo listed here, read from the code every night.

@@ -9,7 +9,9 @@
     "plugin"
   ],
   "category": "Other",
-  "icon": null,
+  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/robot.svg",
+  "icon_source": "readme",
+  "icon_color": "#40DBB0",
   "source": "https://github.com/OpenVoiceOS/ovos-openai-plugin",
   "package_name": "ovos_openai_plugin",
   "pypi_version": "2.0.6",
@@ -21,18 +23,19 @@
   "type_group": "Plugin",
   "stars": 9,
   "forks": 8,
-  "open_issues": 7,
+  "open_issues": 9,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-openai-plugin"
+      "content": "pip install --pre ovos-openai-plugin"
     }
   ],
   "languages": [],
@@ -40,6 +43,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-02-04T23:18:15Z",
   "last_updated": "2025-11-05T01:05:20.363229Z",
+  "pushed_at": "2026-12-22T16:58:41Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "2.0.14a1",
+  "pypi_released": "2025-11-05T01:05:20.363229Z",
+  "pypi_latest_released": "2026-10-20T18:11:29.327792Z"
 }

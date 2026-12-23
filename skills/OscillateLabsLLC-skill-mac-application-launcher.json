@@ -14,23 +14,24 @@
   "icon_color": "#22a7f0",
   "source": "https://github.com/OscillateLabsLLC/skill-mac-application-launcher",
   "package_name": "skill-mac-application-launcher",
-  "pypi_version": "1.0.4",
+  "pypi_version": "1.0.7",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OscillateLabsLLC",
   "tier": 1,
   "component_type": "Skill",
   "type_group": "Skill",
-  "stars": 0,
+  "stars": 1,
   "forks": 1,
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Configuration via `settings.json`",
@@ -84,9 +85,11 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2025-06-08T21:50:46Z",
-  "last_updated": "2026-09-06T01:09:08.533293Z",
+  "last_updated": "2026-12-12T16:48:36.614972Z",
+  "pushed_at": "2026-12-12T18:21:40Z",
   "is_new_repo": false,
   "is_recently_updated": true,
+  "pypi_latest": "1.0.7",
   "compat": {
     "badge_id": "skill-mac-application-launcher.oscillatelabsllc",
     "channels": {
@@ -94,24 +97,27 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.0.4",
-        "tested_at": "2026-10-02T06:30:51+00:00",
+        "version_tested": "1.0.7",
+        "tested_at": "2026-12-12T17:32:56+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:45:44+00:00",
+        "tested_at": "2026-12-12T17:29:16+00:00",
         "channel_pinned": false
       },
       "alpha": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T07:17:04+00:00",
+        "tested_at": "2026-12-23T09:23:19+00:00",
         "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-12-12T16:48:36.614972Z",
+  "pypi_latest_released": "2026-12-12T16:48:36.614972Z",
+  "requires_python": ">=3.11"
 }

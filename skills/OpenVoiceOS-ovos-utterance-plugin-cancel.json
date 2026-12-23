@@ -26,11 +26,12 @@
   "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Installation",
@@ -50,6 +51,7 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "nl-nl",
     "pt-br",
     "pt-pt"
@@ -58,6 +60,11 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-01-18T00:46:39Z",
   "last_updated": "2026-04-17T16:14:20.154307Z",
+  "pushed_at": "2026-12-03T15:53:00Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.3.5a1",
+  "pypi_released": "2026-04-17T16:14:20.154307Z",
+  "pypi_latest_released": "2026-12-03T15:53:05.974589Z",
+  "requires_python": ">=3.10"
 }

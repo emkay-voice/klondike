@@ -14,7 +14,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-wikipedia-plugin",
   "package_name": "ovos-wikipedia-plugin",
-  "pypi_version": "1.1.2a2",
+  "pypi_version": "1.1.2a5",
   "license": null,
   "archived": false,
   "author": "OpenVoiceOS",
@@ -22,15 +22,16 @@
   "component_type": "Toolbox Plugin",
   "type_group": "Plugin",
   "stars": 1,
-  "forks": 0,
-  "open_issues": 2,
+  "forks": 2,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Installation",
@@ -41,7 +42,12 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-03-26T20:58:41Z",
-  "last_updated": "2026-09-26T15:13:32.724408Z",
+  "last_updated": "2026-11-17T15:20:56.406268Z",
+  "pushed_at": "2026-12-22T16:48:01Z",
   "is_new_repo": false,
-  "is_recently_updated": true
+  "is_recently_updated": false,
+  "pypi_latest": "1.1.2a5",
+  "pypi_released": "2026-11-17T15:20:56.406268Z",
+  "pypi_latest_released": "2026-11-17T15:20:56.406268Z",
+  "requires_python": ">=3.10"
 }

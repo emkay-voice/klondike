@@ -25,11 +25,12 @@
   "open_issues": 1,
   "on_pypi": false,
   "has_release": false,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "brew install poetry # If you don't have it",

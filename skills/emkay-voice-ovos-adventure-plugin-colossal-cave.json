@@ -1,0 +1,214 @@
+{
+  "id": "emkay-voice-ovos-adventure-plugin-colossal-cave",
+  "skill_id": "ovos-adventure-plugin-colossal-cave.emkay-voice",
+  "name": "Colossal Cave",
+  "description": "Somewhere nearby is Colossal Cave, where others have found fortunes in treasure and gold. The first text adventure of them all, by Will Crowther and Don Woods.",
+  "examples": [
+    "play Colossal Cave",
+    "go in",
+    "take the lamp",
+    "take the keys",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-colossal-cave/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-colossal-cave",
+  "package_name": "ovos-adventure-plugin-colossal-cave",
+  "pypi_version": "0.1.1",
+  "license": "BSD-2-Clause",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "La cova colossal",
+      "description": "A prop d'aqu\u00ed hi ha la Cova Colossal, on altres han trobat fortunes en tresors i or. La primer\u00edssima aventura de text, de Will Crowther i Don Woods.",
+      "examples": [
+        "juga a La cova colossal",
+        "ves dins",
+        "agafa el llum",
+        "agafa les claus",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "Den kolossale grotte",
+      "description": "Et sted i n\u00e6rheden ligger Den kolossale grotte, hvor andre har fundet formuer i skatte og guld. Det allerf\u00f8rste teksteventyr, af Will Crowther og Don Woods.",
+      "examples": [
+        "spil Den kolossale grotte",
+        "g\u00e5 ind",
+        "tag lampen",
+        "tag n\u00f8glerne",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Die kolossale H\u00f6hle",
+      "description": "Irgendwo in der N\u00e4he liegt die Kolossale H\u00f6hle, in der andere Verm\u00f6gen an Sch\u00e4tzen und Gold gefunden haben. Das allererste Textabenteuer, von Will Crowther und Don Woods.",
+      "examples": [
+        "spiel Die kolossale H\u00f6hle",
+        "geh rein",
+        "nimm die lampe",
+        "nimm die schl\u00fcssel",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "La cueva colosal",
+      "description": "Cerca de aqu\u00ed est\u00e1 la Cueva Colosal, donde otros han encontrado fortunas en tesoros y oro. La primer\u00edsima aventura de texto, de Will Crowther y Don Woods.",
+      "examples": [
+        "juega a La cueva colosal",
+        "ve dentro",
+        "coge la l\u00e1mpara",
+        "coge las llaves",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Kobazulo erraldoia",
+      "description": "Hemendik gertu dago Kobazulo Erraldoia, non beste batzuek altxorretan eta urretan fortunak aurkitu dituzten. Testu-abentura guztien lehena, Will Crowther eta Don Woodsena.",
+      "examples": [
+        "jolastu Kobazulo erraldoia",
+        "joan barrura",
+        "hartu lanpara",
+        "hartu giltzak",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "La caverne colossale",
+      "description": "Non loin d'ici se trouve la Caverne colossale, o\u00f9 d'autres ont trouv\u00e9 des fortunes en tr\u00e9sors et en or. La toute premi\u00e8re aventure textuelle, de Will Crowther et Don Woods.",
+      "examples": [
+        "joue \u00e0 La caverne colossale",
+        "va dedans",
+        "prends la lampe",
+        "prends les cl\u00e9s",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "A cova colosal",
+      "description": "Preto de aqu\u00ed est\u00e1 a Cova Colosal, onde outros atoparon fortunas en tesouros e ouro. A primeir\u00edsima aventura de texto, de Will Crowther e Don Woods.",
+      "examples": [
+        "xoga a A cova colosal",
+        "vai dentro",
+        "colle a l\u00e1mpada",
+        "colle as chaves",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "La caverna colossale",
+      "description": "Qui vicino c'\u00e8 la Caverna Colossale, dove altri hanno trovato fortune in tesori e oro. La primissima avventura testuale, di Will Crowther e Don Woods.",
+      "examples": [
+        "gioca a La caverna colossale",
+        "vai dentro",
+        "prendi la lampada",
+        "prendi le chiavi",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Den kolossale grotten",
+      "description": "Et sted i n\u00e6rheten ligger Den kolossale grotten, der andre har funnet formuer i skatter og gull. Det aller f\u00f8rste teksteventyret, av Will Crowther og Don Woods.",
+      "examples": [
+        "spill Den kolossale grotten",
+        "g\u00e5 inn",
+        "ta lampen",
+        "ta n\u00f8klene",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "De kolossale grot",
+      "description": "Ergens in de buurt ligt de Kolossale Grot, waar anderen fortuinen aan schatten en goud hebben gevonden. Het allereerste tekstavontuur, van Will Crowther en Don Woods.",
+      "examples": [
+        "speel De kolossale grot",
+        "ga naar binnen",
+        "pak de lamp",
+        "pak de sleutels",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "A caverna colossal",
+      "description": "Perto daqui fica a Caverna Colossal, onde outros encontraram fortunas em tesouros e ouro. A primeir\u00edssima aventura de texto, de Will Crowther e Don Woods.",
+      "examples": [
+        "jogar A caverna colossal",
+        "v\u00e1 para dentro",
+        "pegue a l\u00e2mpada",
+        "pegue as chaves",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "A caverna colossal",
+      "description": "Perto daqui fica a Caverna Colossal, onde outros encontraram fortunas em tesouros e ouro. A primeir\u00edssima aventura de texto, de Will Crowther e Don Woods.",
+      "examples": [
+        "jogar A caverna colossal",
+        "vai para dentro",
+        "apanha a l\u00e2mpada",
+        "apanha as chaves",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "Den kolossala grottan",
+      "description": "N\u00e5gonstans i n\u00e4rheten ligger Den kolossala grottan, d\u00e4r andra har hittat f\u00f6rm\u00f6genheter i skatter och guld. Det allra f\u00f6rsta text\u00e4ventyret, av Will Crowther och Don Woods.",
+      "examples": [
+        "spela Den kolossala grottan",
+        "g\u00e5 in",
+        "ta lampan",
+        "ta nycklarna",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-12-05T23:08:12Z",
+  "last_updated": "2026-12-09T21:08:29.119092Z",
+  "pushed_at": "2026-12-13T20:51:43Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-09T21:08:29.119092Z",
+  "pypi_latest_released": "2026-12-09T21:08:29.119092Z",
+  "requires_python": ">=3.10"
+}

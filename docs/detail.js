@@ -74,6 +74,7 @@ function renderArchivedWarning(skill) {
       issue responses are expected. Everything shown here reflects
       its last state before archiving - it may still work exactly as
       described, just isn't being maintained.
+      ${installerChannels(skill).length ? `<br><strong>${escapeHtml(installerNote(skill))}</strong>` : ""}
     </div>
   `;
 }
@@ -83,9 +84,9 @@ function renderStatRow(label, value) {
   return `<div class="stat-row"><span class="stat-label">${escapeHtml(label)}</span><span class="stat-value">${value}</span></div>`;
 }
 
-const REPO_URL = "https://github.com/andlo/ovos-klondike-mercantile";
+const REPO_URL = "https://github.com/emkay-voice/klondike";
 
-const PAGES_URL = "https://andlo.github.io/ovos-klondike-mercantile";
+const PAGES_URL = "https://emkay.ai/klondike";
 
 let compatDoc = null; // docs/compat/results.json, loaded beside skills.json
 
@@ -150,7 +151,11 @@ function renderInstall(skill) {
   const notes = asArray(skill.setup_notes);
   const fields = asArray(skill.settings_fields);
   const other = notPipInstallable(skill);
-  if (!install && !other && !notes.length && !fields.length) return "";
+  // its own control-panel page (controlpanel.json, #77)
+  const page = skill.settings === "page"
+    ? `<div class="facts-list"><div class="fact-row"><span class="fact-icon">🧩</span><span>Brings its own page to the control panel <span class="fact-detail">(<code>controlpanel.json</code>)</span></span></div></div>`
+    : "";
+  if (!install && !other && !notes.length && !fields.length && !page) return "";
 
   const notesHtml = notes.map((s) => `
     <div class="setup-section">
@@ -165,6 +170,7 @@ function renderInstall(skill) {
 
   return section(install ? "Install" : "Setup", `
     ${other}
+    ${page}
     ${install ? `
       <div class="install-box">
         <div class="install-label">${escapeHtml(install.label)}</div>
@@ -256,11 +262,17 @@ function stageTook(stage) {
   return !!stage && !/fallback|^last message|stop-pipeline/.test(stage);
 }
 
-function renderRoutingRun(title, r, takenBy = "a default skill") {
+function renderRoutingRun(title, r, takenBy = "a default skill", graded = true) {
   if (!r) return "";
   if (r.status !== "ok") {
     return renderStatRow(title, escapeHtml(r.reason || "not run"));
   }
+  // Per-language counts (#67): en-US decides level 3, the rest is coverage.
+  const by = r.by_lang && typeof r.by_lang === "object" ? r.by_lang : null;
+  const en = level3Counts(r);
+  const head = !by ? "" : en
+    ? `${en.hit}/${en.counted} in ${COMPAT_LEVEL3_LANG} reach the skill${graded ? " (this decides level 3)" : ""}`
+    : `no ${COMPAT_LEVEL3_LANG} golden utterances, and level 3 is decided on ${COMPAT_LEVEL3_LANG}`;
   const parts = [`${r.hit}/${r.counted} reach the skill`];
   if (r.asked) parts.push(`${r.asked} of them ask a follow-up question (answered with “cancel”)`);
   if (r.via_ocp) parts.push(`${r.via_ocp} of them through OCP's search (the skill answers “play …”)`);
@@ -269,7 +281,10 @@ function renderRoutingRun(title, r, takenBy = "a default skill") {
   if (r.unhandled) parts.push(`${r.unhandled} not handled by a skill`);
   if (r.hang) parts.push(`${r.hang} stuck in a later stage`);
   if (r.manual) parts.push(`${r.manual} need a human (skipped)`);
-  const langs = asArray(r.langs).map((l) => `<code>${escapeHtml(l)}</code>`).join(" ");
+  const langs = asArray(r.langs).map((l) => {
+    const c = by && by[l];
+    return `<code>${escapeHtml(l)}</code>${c ? ` ${c.hit}/${c.counted}` : ""}`;
+  }).join(by ? " · " : " ");
   const notRouted = asArray(r.langs_not_routed);
   if (asArray(r.langs_partial).length) parts.push(`run stopped early in ${r.langs_partial.join(", ")}`);
   const misses = asArray(r.misses).map((m) =>
@@ -277,7 +292,8 @@ function renderRoutingRun(title, r, takenBy = "a default skill") {
   const collisions = asArray(r.collisions).map((m) =>
     `<li><code>${escapeHtml(m.lang || "")}</code> “${escapeHtml(m.utterance)}” went to <code>${escapeHtml(m.taken_by || "?")}</code></li>`).join("");
   return `
-    ${renderStatRow(title, escapeHtml(parts.join(" · ")))}
+    ${head ? renderStatRow(title, escapeHtml(head)) : ""}
+    ${renderStatRow(head ? "All languages routed" : title, escapeHtml(parts.join(" · ")))}
     ${langs ? renderStatRow("Languages routed", langs + (notRouted.length ? ` <span class="setup-note">(not routed this run: ${escapeHtml(notRouted.join(", "))})</span>` : "")) : ""}
     ${misses ? `<ul class="compat-misses">${misses}</ul>` : ""}
     ${collisions ? `<p class="setup-note">Also collided with another skill tested in the same run (not counted, as neither is a default skill):</p><ul class="compat-misses">${collisions}</ul>` : ""}`;
@@ -306,7 +322,11 @@ function renderRouting(rec, meta) {
   const rows = [];
   if (routing.install) rows.push(renderStatRow("Routing", escapeHtml(routing.install)));
   if (routing.error) rows.push(renderStatRow("Routing", escapeHtml(`not run: ${routing.error}`)));
-  rows.push(renderRoutingRun("Golden utterances", routing.golden));
+  if (isLastResort(rec)) {
+    const t = takenCounts(routing.golden);
+    rows.push(renderStatRow("Graded by level 2", escapeHtml(`${COMPAT_LAST_RESORT_NOTE} (${t.taken} of its ${t.counted} ${COMPAT_LEVEL3_LANG} golden utterances went to another skill or stage)`)));
+  }
+  rows.push(renderRoutingRun("Golden utterances", routing.golden, undefined, !isLastResort(rec)));
   if (COMPAT_PUBLIC_GENERATED) rows.push(renderRoutingRun("Generated utterances", routing.generated));
   const against = [
     asArray(route.baseline_requirements).join(", "),
@@ -319,9 +339,9 @@ function renderRouting(rec, meta) {
   if (routing.ref) rows.push(renderStatRow("Utterances from", `<code>${escapeHtml(routing.ref)}</code>`));
   const stopRow = renderStopCheck(routing.stop);
   if (stopRow) rows.push(stopRow);
-  const g = routing.golden || {};
-  const chip = (rec.level || 0) >= 3 && g.counted
-    ? qualityChip("routes", `${g.hit}/${g.counted} of its golden utterances reach it on ${rec.channel} (level 3)`) : "";
+  const g = level3Counts(routing.golden);
+  const chip = (rec.level || 0) >= 3 && g
+    ? qualityChip("routes", `${g.hit}/${g.counted} of its ${COMPAT_LEVEL3_LANG} golden utterances reach it on ${rec.channel} (level 3)`) : "";
   return `<h4 class="compat-subhead">Routing (level 3)${chip}</h4><div class="compat-facts">${rows.join("")}</div>`;
 }
 
@@ -338,9 +358,71 @@ function collisionList(items, text) {
     `<li><code>${escapeHtml(c.lang || "")}</code> “${escapeHtml(c.utterance || "")}” ${text(c)}</li>`).join("");
 }
 
+// A pipeline plugin's routing in the row head and one line under it, so
+// it is seen without opening the test details (#52).
+// Whether this pipeline plugin runs in the Klondike test at all: its stage
+// is added by the profile, or it is part of the installer's own pipeline.
+function pipelineInKlondike(rec, p) {
+  if (!p) return false;
+  if (p.inProfile) return true;
+  const kmeta = klondikeMeta(rec.channel) || {};
+  const installer = new Set(asArray((kmeta.profile || {}).pipeline).map((s) => s.replace(/-(high|medium|low)$/, "")));
+  return asArray(rec.plugin_ids).some((i) => installer.has(i));
+}
+
+function pipelineHead(c, rec) {
+  const p = c && c.pipeline_route;
+  return p && pipelineGold(c)
+    ? qualityChip("klondike", `took ${p.reaches} sentences for their skills and none from another skill, in the Klondike test on ${rec.channel}`) : "";
+}
+
+function pipelineLine(c, rec) {
+  const p = c && c.pipeline_route;
+  // Nothing to say where it does not install, or is not in the test at all.
+  if (!p || !["pass", "warn"].includes(c.state) || !pipelineInKlondike(rec, p)) return "";
+  if (!p.measured) return `<p class="setup-note">Routing in the Klondike test: not measurable on this channel.</p>`;
+  return `<p class="setup-note">Routing in the Klondike test: reaches ${p.reaches} · ${p.takes
+    ? `<span class="compat-fail-text">takes ${p.takes}</span> (the test details say which)` : "takes none"}.</p>`;
+}
+
+// Level 3 for a pipeline plugin (#52): what it did to everyone else's
+// sentences in the channel's Klondike test.
+function renderPipelineKlondike(rec, kmeta) {
+  const p = pipelineRoute(compatDoc, rec.channel, rec.plugin_ids);
+  if (!p) return "";
+  const inTest = pipelineInKlondike(rec, p);
+  const where = p.inProfile ? "yes, the profile adds its stage to the installer's pipeline"
+    : inTest ? "yes, it is part of the installer's own pipeline"
+    : "no";
+  const rows = [renderStatRow("In the profile", escapeHtml(where))];
+  if (!inTest) {
+    rows.push(`<p class="setup-note">This plugin is not in the Klondike profile, so the Klondike test does not load it and its routing is not measured. It is tested at levels 1 and 2 above; <a href="for-maintainers.html#klondike-profile">how an entry gets into the profile</a>.</p>`);
+    return `<h4 class="compat-subhead">Routing on a well-equipped install (Klondike test)</h4>
+    <div class="compat-facts">${rows.join("")}</div>`;
+  }
+  if (!p.measured) {
+    rows.push(renderStatRow("Routing", escapeHtml("not measurable on this channel: its ovos-core does not say which pipeline plugin matched a sentence (ovos-core 3, on alpha, does)")));
+  } else {
+    rows.push(renderStatRow("Reaches", escapeHtml(`${p.reaches} sentences, handed to the skill they belong to`)));
+    rows.push(renderStatRow("Takes", p.takes
+      ? `<span class="compat-fail-text">${escapeHtml(`${p.takes} sentences from the skill they belong to`)}</span>`
+      : escapeHtml("none")));
+    const ex = asArray(p.examples).map((x) =>
+      `<li>“${escapeHtml(x.utterance || "")}” (a sentence of <code>${escapeHtml(x.from || "?")}</code>${x.taken_by ? `, given to <code>${escapeHtml(x.taken_by)}</code>` : ""})</li>`).join("");
+    if (ex) rows.push(`<p class="setup-note">Sentences it took:</p><ul class="compat-misses">${ex}</ul>`);
+  }
+  rows.push(renderStatRow("How it is measured", `<a href="for-maintainers.html#routing-pipelines">level 3 for pipeline plugins</a>`));
+  const gold = pipelineGold({ pipeline_route: p, state: rec.status === "pass" ? "pass" : "fail" })
+    ? qualityChip("klondike", `took ${p.reaches} sentences for their skills and none from another skill, on ${rec.channel}`) : "";
+  return `<h4 class="compat-subhead">Routing on a well-equipped install (Klondike test)${gold}</h4>
+    <p class="setup-note">Every sentence of the Klondike test is traced to the pipeline plugin that matched it.</p>
+    <div class="compat-facts">${rows.join("")}</div>`;
+}
+
 function renderKlondike(rec, meta) {
   const kmeta = klondikeMeta(rec.channel);
   if (!kmeta) return "";
+  if (rec.kind === "pipeline") return rec.status === "pass" ? renderPipelineKlondike(rec, kmeta) : "";
   const job = kmeta.job || {};
   const res = (job.results || {})[rec.id];
   const refused = (job.refused || {})[rec.id];
@@ -410,8 +492,7 @@ function renderKlondike(rec, meta) {
     rows.push(renderStatRow("Reproduce on a device",
       `<code>pip install -r ${escapeHtml(PAGES_URL)}/compat/klondike-stack-${ch}.txt</code>, `
       + `the <a href="compat/klondike-mycroft-${ch}.json">pipeline</a> in mycroft.conf, restart OVOS, then `
-      + `<code>ovos-tui --run ${escapeHtml(sid)}</code>`
-      + ` <span class="setup-note">(until #48 the device's judge can still differ in edge cases)</span>`));
+      + `<code>ovos-tui --run ${escapeHtml(sid)}</code>`));
   }
   const kg = k.golden || {};
   const gold = (rec.level || 0) >= 3 && kg.counted && kg.hit / kg.counted >= COMPAT_LEVEL3_RATIO
@@ -459,10 +540,10 @@ function renderWorksWith(skill) {
       <div class="compat-row">
         <div class="compat-row-head">
           <strong>${escapeHtml(ch)}</strong>
-          <span class="compat-label compat-${escapeHtml(state)}">${escapeHtml(text)}</span>
+          <span class="compat-label compat-${escapeHtml(state)}">${escapeHtml(text)}</span>${pipelineHead(c, rec)}
           <span class="compat-meta">${escapeHtml(meta)}</span>
         </div>
-        ${compatSummaryLine(rec)}
+        ${compatSummaryLine(rec)}${pipelineLine(c, rec)}
         ${fold("Test details", compatDetails(rec, channelsMeta[ch] || {}))}
         ${renderPeopleReports(skill, ch)}
       </div>`;
@@ -483,21 +564,31 @@ function assessmentHeadline(skill) {
   }
   if (skill.tier === 1) {
     if (skill.on_pypi && skill.has_release) return `<strong>Looks Complete</strong>: a confirmed manifest, published on PyPI, with a GitHub release.`;
-    if (skill.in_ovos_store) return `<strong>Looks Complete</strong>: listed in OVOS's own upcoming Skill Store, which a maintainer reviewed.`;
     return `<strong>Looks Complete</strong>.`;
   }
   if (skill.tier === 2) return `<strong>Incomplete</strong>: a confirmed manifest, but not everything is published (see below).`;
   return `<strong>Inferred, Unconfirmed</strong>: no formal manifest was found; what's shown is guessed from the repo's tags, description and code.`;
 }
 
+/** "pkg 1.0.0, 2 Nov 2026 · newest 1.1.0a2, 20 Dec 2026 · Python >=3.9 · pulled back: 1.1.0a1" – what PyPI says. */
+function pypiDetail(skill) {
+  const day = (iso) => { const d = iso ? new Date(iso) : null;
+    return d && !isNaN(d) ? d.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : ""; };
+  const parts = [`${skill.package_name} ${skill.pypi_version}${skill.pypi_released ? ", " + day(skill.pypi_released) : ""}`];
+  if (skill.pypi_latest && skill.pypi_latest !== skill.pypi_version)
+    parts.push(`newest ${skill.pypi_latest}${skill.pypi_latest_released ? ", " + day(skill.pypi_latest_released) : ""}`);
+  if (skill.requires_python) parts.push(`Python ${skill.requires_python}`);
+  if (Array.isArray(skill.pypi_yanked) && skill.pypi_yanked.length) parts.push(`pulled back: ${skill.pypi_yanked.join(", ")}`);
+  return parts.join(" · ");
+}
+
 function renderAbout(skill) {
   const infra = skill.component_type === "Infrastructure";
   const facts = [
     ...(!infra ? [
-      { label: "Published on PyPI", ok: skill.on_pypi, detail: skill.on_pypi ? `${skill.package_name} ${skill.pypi_version}` : null },
+      { label: "Published on PyPI", ok: skill.on_pypi, detail: skill.on_pypi ? pypiDetail(skill) : null },
       { label: "Has a GitHub release", ok: skill.has_release },
     ] : []),
-    { label: "In OVOS's upcoming Skill Store", ok: skill.in_ovos_store },
     { label: "License", ok: !!skill.license, detail: skill.license || "none declared" },
     { label: "Not archived", ok: !skill.archived },
   ];
@@ -571,7 +662,7 @@ function renderDetail(skill) {
   const fallbackIcon = genericIconFor(skill);
   const icon = skill.icon || fallbackIcon;
   const untranslatedNote = (currentSiteLang !== "en-us" && !localized.translated)
-    ? `<div class="untranslated-note">Not yet translated - showing English</div>` : "";
+    ? `<div class="untranslated-note">No translation in this language yet - showing English${skill.in_ovos_localize ? ` · <a href="https://openvoiceos.github.io/ovos-localize/" target="_blank" rel="noopener">help translate</a>` : ""}</div>` : "";
 
   detailRoot.innerHTML = `
     <div class="detail-card">
@@ -580,7 +671,7 @@ function renderDetail(skill) {
              onerror="this.onerror=null;this.className='detail-icon';this.removeAttribute('style');this.src='${fallbackIcon}'">
         <div>
           <h1>${escapeHtml(localized.name)}</h1>
-          <div class="byline">by ${escapeHtml(skill.author)}${versionLabel(skill) ? ` · ${escapeHtml(versionLabel(skill))}` : ""}</div>
+          <div class="byline">by <a href="https://github.com/${encodeURIComponent(skill.author)}" target="_blank" rel="noopener">${escapeHtml(skill.author)}</a>${versionLabel(skill) ? ` · ${escapeHtml(versionLabel(skill))}` : ""}</div>
           ${renderLanguageFlags(skill, currentSiteLang)}
           ${renderLocaleCodeNote(skill)}
           ${untranslatedNote}
@@ -606,6 +697,67 @@ function renderDetail(skill) {
     </div>
   `;
   wireReportBox(skill);
+  linkAtlas(skill);
+  atlasSection(skill);
+}
+
+// What OVOS Atlas read from its code last night: health, lint, old names, each channel, shared
+// sentences – with a link to its page there and README badges.
+function atlasSection(skill) {
+  const m = /github\.com\/([^/]+\/[^/#?]+)/.exec(skill.source || "");
+  if (!m) return;
+  (ATLAS ? Promise.resolve(ATLAS) : loadAtlas()).then(() => {
+    const a = atlasFor(skill);
+    if (!a) return null;
+    return fetch(`${ATLAS_URL}api/repos/${encodeURIComponent(a.name)}.json`).then((r) => (r.ok ? r.json() : null));
+  }).then((r) => {
+    const root = document.getElementById("detail-root");
+    if (!r || !root || root.querySelector(".atlas-section")) return;
+    const ch = Object.entries(r.channels || {}).filter(([, v]) => v.installs);
+    const word = { inside: "today's version is in it", newer: "today's code is ahead", older: "today's version is older" };
+    const rows = [
+      ["Health", r.health.to_fix ? `<span class="atlas-warn">${r.health.to_fix} to fix</span>, ${r.health.to_look_at} to look at`
+                                 : `<span class="atlas-ok">nothing to fix</span>${r.health.to_look_at ? `, ${r.health.to_look_at} to look at` : ""}`],
+      ...(r.lint ? [["ovos-spec-lint", r.lint.errors || r.lint.warnings ? `${r.lint.errors} errors, ${r.lint.warnings} warnings in locale/` : `<span class="atlas-ok">clean</span>`]] : []),
+      ...(r.old_names.length ? [["Old message names", `${r.old_names.length} to move to their <code>ovos.*</code> names`]] : []),
+      ["OVOS channels", ch.length ? ch.map(([c, v]) => `${escapeHtml(c)} <code>${escapeHtml(v.installs)}</code>` +
+        (v.held_back ? ` – <span class="atlas-note">held back</span>` : word[v.today] ? ` – ${word[v.today]}` : "")).join("<br>")
+        : "no channel installs it"],
+      ...(r.shared_sentences.length ? [["Shared sentences", `${r.shared_sentences.length} with other skills – ${[...new Set(r.shared_sentences.map((s) => s.repo))].slice(0, 3).map(escapeHtml).join(", ")}`]] : []),
+      ["Messages", `sends ${r.sends.length}, hears ${r.hears.length}`],
+    ];
+    const md = `[![OVOS Atlas](https://img.shields.io/endpoint?url=${ATLAS_URL}api/badge/${r.name}-health.json)](${r.page})`;
+    const html = `<section class="detail-section atlas-section"><h2 class="detail-subhead">In OVOS Atlas</h2>
+      <p class="assessment-text">Read from its code last night (${escapeHtml(r.made || "")}).
+        <a href="${escapeHtml(r.page)}" target="_blank" rel="noopener">Its page in the atlas →</a></p>
+      <div class="stat-grid stat-grid-compact">${rows.map(([k, v]) => `<div class="stat-row"><span class="stat-label">${escapeHtml(k)}</span><span class="stat-value">${v}</span></div>`).join("")}</div>
+      <details class="atlas-badge"><summary>A badge for its README</summary><pre><code>${escapeHtml(md)}</code></pre></details>
+    </section>`;
+    const about = [...root.querySelectorAll(".detail-section")].find((s) => /About this listing/.test(s.textContent));
+    (about || root.lastElementChild).insertAdjacentHTML("afterend", html);
+  }).catch(() => {});
+}
+
+// OVOS Atlas (emkay.ai/atlas) has a page for most repos: their bus messages, settings and who
+// they talk to, read from the code every night. Its repos.json says which page; no page, no button.
+let atlasRepos = null;
+function linkAtlas(skill) {
+  const m = /github\.com\/([^/]+\/[^/#?]+)/.exec(skill.source || "");
+  if (!m) return;
+  atlasRepos = atlasRepos || fetch("https://emkay.ai/atlas/repos.json").then(r => r.ok ? r.json() : {}).catch(() => ({}));
+  atlasRepos.then(pages => {
+    const page = pages[m[1].replace(/\.git$/, "").toLowerCase()];
+    const links = document.querySelector(".detail-links");
+    if (!page || !links || links.querySelector(".detail-link-atlas")) return;
+    const a = document.createElement("a");
+    a.href = "https://emkay.ai/atlas/" + page;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.className = "detail-link-btn detail-link-atlas";
+    a.title = "Its bus messages, settings and who it talks to – OVOS Atlas, made from the code every night";
+    a.textContent = "See it in OVOS Atlas";
+    links.appendChild(a);
+  });
 }
 
 // ?skill=<skill_id>: many entries have no skill_id (only when their

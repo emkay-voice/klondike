@@ -20,7 +20,7 @@
   "icon_color": null,
   "source": "https://github.com/andlo/ovos-skill-tuning-fork",
   "package_name": "ovos-skill-tuning-fork",
-  "pypi_version": "0.0.3",
+  "pypi_version": "0.0.4",
   "license": "GPL-3.0",
   "archived": false,
   "author": "andlo",
@@ -32,11 +32,12 @@
   "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -60,48 +61,50 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T17:15:09Z",
-  "last_updated": "2026-10-01T10:11:06.182146Z",
+  "last_updated": "2026-10-02T10:20:16.901415Z",
+  "pushed_at": "2026-10-02T10:19:16Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.0.4",
   "compat": {
     "badge_id": "ovos-skill-tuning-fork.andlo",
     "channels": {
       "stable": {
-        "label": "\u2713 loads \u00b7 2/12 golden",
+        "label": "\u2713 loads \u00b7 4/6 golden",
         "state": "warn",
         "level": 2,
-        "version_tested": "0.0.3",
-        "tested_at": "2026-10-02T06:31:54+00:00",
+        "stop": "stuck",
+        "version_tested": "0.0.4",
+        "tested_at": "2026-10-04T11:11:34+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 2,
-          "counted": 12
+          "hit": 4,
+          "counted": 6
         }
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 2/12 golden",
+        "label": "\u2713 loads \u00b7 4/6 golden",
         "state": "warn",
         "level": 2,
-        "version_tested": "0.0.3",
-        "tested_at": "2026-10-02T06:52:12+00:00",
+        "version_tested": "0.0.4",
+        "tested_at": "2026-10-04T10:55:38+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 2,
-          "counted": 12
+          "hit": 4,
+          "counted": 6
         }
       },
       "alpha": {
-        "label": "\u2713 loads \u00b7 6/12 golden",
-        "state": "warn",
+        "label": "\u2713 loads",
+        "state": "pass",
         "level": 2,
-        "version_tested": "0.0.3",
-        "tested_at": "2026-10-02T07:28:13+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 6,
-          "counted": 12
-        }
+        "version_tested": "0.0.4",
+        "tested_at": "2026-12-23T09:27:28+00:00",
+        "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-10-02T10:20:16.901415Z",
+  "pypi_latest_released": "2026-10-02T10:20:16.901415Z",
+  "requires_python": ">=3.9"
 }

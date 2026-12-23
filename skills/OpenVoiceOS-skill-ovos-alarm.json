@@ -14,12 +14,12 @@
   "icon_source": "readme",
   "icon_color": "#5B6984",
   "source": "https://github.com/OpenVoiceOS/skill-ovos-alarm",
-  "package_name": null,
+  "package_name": "ovos-skill-alarm",
   "pypi_version": null,
   "license": "Apache-2.0",
   "archived": true,
   "author": "OpenVoiceOS",
-  "tier": 3,
+  "tier": 2,
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 0,
@@ -27,7 +27,6 @@
   "open_issues": 1,
   "on_pypi": false,
   "has_release": false,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
@@ -43,6 +42,8 @@
       "label": "Start Quietly, Grow Louder"
     }
   ],
+  "settings": "fields",
+  "gui": "own",
   "setup_notes": [],
   "languages": [
     "ca-es",

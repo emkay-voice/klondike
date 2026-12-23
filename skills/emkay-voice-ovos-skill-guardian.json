@@ -1,0 +1,272 @@
+{
+  "id": "emkay-voice-ovos-skill-guardian",
+  "skill_id": "ovos-skill-guardian.emkay-voice",
+  "name": "Guardian",
+  "description": "Your privacy by voice: what the assistant sent out today, who hears what you say, and going offline so nothing you say leaves the device.",
+  "examples": [
+    "What did you send out today?",
+    "Who hears what I say?",
+    "What just happened?",
+    "Go offline",
+    "Are you online?",
+    "Show me how you understood it"
+  ],
+  "tags": [
+    "privacy",
+    "network",
+    "emkay"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-guardian/main/res/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-guardian",
+  "package_name": "ovos-skill-guardian",
+  "pypi_version": "0.1.5",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 1,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "offline",
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "log_path",
+      "type": "text",
+      "label": "Where the network log is"
+    },
+    {
+      "name": "offer_online_retry",
+      "type": "checkbox",
+      "label": "Offer to go online for one question that needs the internet"
+    }
+  ],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Guardi\u00e0",
+      "description": "La teva privacitat amb la veu: qu\u00e8 ha enviat avui l'assistent, qui sent el que dius i el mode desconnectat perqu\u00e8 res del que dius surti del dispositiu.",
+      "examples": [
+        "Qu\u00e8 has enviat fora avui?",
+        "Qui sent el que dic?",
+        "Qu\u00e8 acaba de passar?",
+        "Desconnecta't",
+        "Est\u00e0s connectat?",
+        "Mostra'm com ho has ent\u00e8s"
+      ]
+    },
+    "da-dk": {
+      "name": "Vogter",
+      "description": "Dit privatliv med stemmen: hvad assistenten har sendt ud i dag, hvem der h\u00f8rer, hvad du siger, og offline-tilstand, s\u00e5 intet af det du siger forlader enheden.",
+      "examples": [
+        "Hvad har du sendt ud i dag?",
+        "Hvem h\u00f8rer hvad jeg siger?",
+        "Hvad skete der lige?",
+        "G\u00e5 offline",
+        "Er du online?",
+        "Vis mig hvordan du forstod det"
+      ]
+    },
+    "de-de": {
+      "name": "W\u00e4chter",
+      "description": "Deine Privatsph\u00e4re per Stimme: was der Assistent heute nach drau\u00dfen geschickt hat, wer h\u00f6rt, was du sagst, und offline gehen, damit nichts, was du sagst, das Ger\u00e4t verl\u00e4sst.",
+      "examples": [
+        "Was hast du heute nach drau\u00dfen geschickt?",
+        "Wer h\u00f6rt, was ich sage?",
+        "Was ist gerade passiert?",
+        "Geh offline",
+        "Bist du online?",
+        "Zeig mir, wie du es verstanden hast"
+      ]
+    },
+    "es-es": {
+      "name": "Guardi\u00e1n",
+      "description": "Tu privacidad con la voz: qu\u00e9 ha enviado hoy el asistente, qui\u00e9n oye lo que dices y el modo sin conexi\u00f3n para que nada de lo que dices salga del dispositivo.",
+      "examples": [
+        "\u00bfQu\u00e9 has enviado fuera hoy?",
+        "\u00bfQui\u00e9n oye lo que digo?",
+        "\u00bfQu\u00e9 acaba de pasar?",
+        "Descon\u00e9ctate",
+        "\u00bfEst\u00e1s conectado?",
+        "Mu\u00e9strame c\u00f3mo lo entendiste"
+      ]
+    },
+    "eu-es": {
+      "name": "Zaindaria",
+      "description": "Zure pribatutasuna ahotsez: laguntzaileak gaur kanpora bidali duena, esaten duzuna nork entzuten duen, eta deskonektatzea, esaten duzun ezer gailutik atera ez dadin.",
+      "examples": [
+        "Zer bidali duzu kanpora gaur?",
+        "Nork entzuten du esaten dudana?",
+        "Zer gertatu da oraintxe?",
+        "Deskonektatu",
+        "Konektatuta zaude?",
+        "Erakutsi nola ulertu duzun"
+      ]
+    },
+    "fr-fr": {
+      "name": "Gardien",
+      "description": "Ta vie priv\u00e9e \u00e0 la voix : ce que l'assistant a envoy\u00e9 aujourd'hui, qui entend ce que tu dis, et le mode hors ligne pour que rien de ce que tu dis ne quitte l'appareil.",
+      "examples": [
+        "Qu'as-tu envoy\u00e9 dehors aujourd'hui ?",
+        "Qui entend ce que je dis ?",
+        "Que vient-il de se passer ?",
+        "Passe hors ligne",
+        "Es-tu en ligne ?",
+        "Montre-moi comment tu l'as compris"
+      ]
+    },
+    "gl-es": {
+      "name": "Garda",
+      "description": "A t\u00faa privacidade coa voz: que enviou hoxe o asistente, quen oe o que dis e o modo sen conexi\u00f3n para que nada do que dis saia do dispositivo.",
+      "examples": [
+        "Que enviaches f\u00f3ra hoxe?",
+        "Quen oe o que digo?",
+        "Que acaba de pasar?",
+        "Descon\u00e9ctate",
+        "Est\u00e1s conectado?",
+        "Am\u00f3same como o entendiches"
+      ]
+    },
+    "it-it": {
+      "name": "Guardiano",
+      "description": "La tua privacy, a voce: cosa ha inviato oggi l'assistente, chi sente quello che dici e la modalit\u00e0 offline, perch\u00e9 niente di quello che dici esca dal dispositivo.",
+      "examples": [
+        "Cosa hai inviato oggi?",
+        "Chi sente quello che dico?",
+        "Cosa \u00e8 appena successo?",
+        "Vai offline",
+        "Sei online?",
+        "Mostrami come l'hai capito"
+      ]
+    },
+    "nb-no": {
+      "name": "Vokter",
+      "description": "Personvernet ditt med stemmen: hva assistenten har sendt ut i dag, hvem som h\u00f8rer hva du sier, og \u00e5 g\u00e5 av nett s\u00e5 ingenting av det du sier, forlater enheten.",
+      "examples": [
+        "Hva har du sendt ut i dag?",
+        "Hvem h\u00f8rer hva jeg sier?",
+        "Hva skjedde n\u00e5?",
+        "G\u00e5 av nett",
+        "Er du p\u00e5 nett?",
+        "Vis meg hvordan du forsto det"
+      ]
+    },
+    "nl-nl": {
+      "name": "Wachter",
+      "description": "Je privacy met je stem: wat de assistent vandaag naar buiten stuurde, wie hoort wat je zegt, en offline gaan zodat niets van wat je zegt het apparaat verlaat.",
+      "examples": [
+        "Wat heb je vandaag naar buiten gestuurd?",
+        "Wie hoort wat ik zeg?",
+        "Wat gebeurde er net?",
+        "Ga offline",
+        "Ben je online?",
+        "Laat zien hoe je het begreep"
+      ]
+    },
+    "pt-br": {
+      "name": "Guardi\u00e3o",
+      "description": "Sua privacidade por voz: o que o assistente enviou hoje, quem ouve o que voc\u00ea diz e o modo offline, para que nada do que voc\u00ea diz saia do aparelho.",
+      "examples": [
+        "O que voc\u00ea enviou para fora hoje?",
+        "Quem ouve o que eu digo?",
+        "O que acabou de acontecer?",
+        "Fique offline",
+        "Voc\u00ea est\u00e1 online?",
+        "Me mostre como voc\u00ea entendeu isso"
+      ]
+    },
+    "pt-pt": {
+      "name": "Guardi\u00e3o",
+      "description": "A tua privacidade por voz: o que o assistente enviou hoje, quem ouve o que dizes e o modo offline, para que nada do que dizes saia do dispositivo.",
+      "examples": [
+        "O que enviaste para fora hoje?",
+        "Quem ouve o que eu digo?",
+        "O que acabou de acontecer?",
+        "Fica offline",
+        "Est\u00e1s online?",
+        "Mostra-me como entendeste isso"
+      ]
+    },
+    "sv-se": {
+      "name": "V\u00e4ktare",
+      "description": "Din integritet med r\u00f6sten: vad assistenten har skickat ut i dag, vem som h\u00f6r vad du s\u00e4ger, och att g\u00e5 offline s\u00e5 att inget av det du s\u00e4ger l\u00e4mnar enheten.",
+      "examples": [
+        "Vad har du skickat ut i dag?",
+        "Vem h\u00f6r vad jag s\u00e4ger?",
+        "Vad h\u00e4nde nyss?",
+        "G\u00e5 offline",
+        "\u00c4r du online?",
+        "Visa mig hur du f\u00f6rstod det"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-11-16T22:12:30Z",
+  "last_updated": "2026-12-20T20:24:28.295509Z",
+  "pushed_at": "2026-12-20T23:15:44Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.5",
+  "compat": {
+    "badge_id": "ovos-skill-guardian.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.5",
+        "tested_at": "2026-12-21T09:45:06+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 21/21 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.5",
+        "tested_at": "2026-12-21T09:42:21+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 21,
+          "counted": 21
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.5",
+        "tested_at": "2026-12-23T09:03:25+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-20T20:24:28.295509Z",
+  "pypi_latest_released": "2026-12-20T20:24:28.295509Z",
+  "requires_python": ">=3.10"
+}

@@ -36,10 +36,9 @@
   "type_group": "Skill",
   "stars": 3,
   "forks": 3,
-  "open_issues": 3,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
@@ -50,6 +49,8 @@
       "label": "Max number of dice to roll at once"
     }
   ],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -66,14 +67,19 @@
     "eu-es",
     "fr-fr",
     "gl-es",
+    "kab",
     "sv-se"
   ],
   "locale_content": {},
   "in_ovos_localize": true,
   "repo_created_at": "2024-02-09T03:28:09Z",
   "last_updated": "2026-08-19T00:31:58.581157Z",
+  "pushed_at": "2026-12-15T01:49:38Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "2.0.2a8",
+  "pypi_released": "2026-08-19T00:31:58.581157Z",
+  "pypi_latest_released": "2026-10-16T01:42:31.868108Z",
   "compat": {
     "badge_id": "skill-ovos-randomness.openvoiceos",
     "channels": {
@@ -82,7 +88,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.2",
-        "tested_at": "2026-10-02T06:26:13+00:00",
+        "tested_at": "2026-10-04T11:10:15+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -90,15 +96,15 @@
         "state": "pass",
         "level": 2,
         "version_tested": "1.1.0",
-        "tested_at": "2026-10-02T06:40:34+00:00",
+        "tested_at": "2026-10-04T10:47:30+00:00",
         "channel_pinned": true
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "2.0.2a7",
-        "tested_at": "2026-10-02T07:10:19+00:00",
+        "version_tested": "2.0.2a8",
+        "tested_at": "2026-12-23T09:19:42+00:00",
         "channel_pinned": true
       }
     }

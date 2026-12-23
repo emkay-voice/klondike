@@ -1,0 +1,214 @@
+{
+  "id": "emkay-voice-ovos-adventure-plugin-night-watch",
+  "skill_id": "ovos-adventure-plugin-night-watch.emkay-voice",
+  "name": "The Night Watch",
+  "description": "Your first night as the museum's night guard \u2013 and at midnight the exhibits wake up. Get through all fourteen halls to the director's office before morning, with the right thing for each of them.",
+  "examples": [
+    "play The Night Watch",
+    "take the flashlight",
+    "look at the note",
+    "look at the box",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-night-watch/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-night-watch",
+  "package_name": "ovos-adventure-plugin-night-watch",
+  "pypi_version": "0.1.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "La Gu\u00e0rdia de Nit",
+      "description": "La teva primera nit com a vigilant de nit del museu \u2013 i a mitjanit les peces exposades es desperten. Travessa les catorze sales fins al despatx de la directora abans de l'alba, amb la cosa adequada per a cadascuna.",
+      "examples": [
+        "juga a La Gu\u00e0rdia de Nit",
+        "agafa la llanterna",
+        "mira la nota",
+        "mira la caixa",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "Nattevagten",
+      "description": "Din f\u00f8rste nat som nattevagt p\u00e5 museet \u2013 og ved midnat v\u00e5gner udstillingerne. Kom gennem alle fjorten sale til direkt\u00f8rens kontor inden morgen, med den rigtige ting til hver af dem.",
+      "examples": [
+        "spil Nattevagten",
+        "tag lommelygten",
+        "kig p\u00e5 sedlen",
+        "kig p\u00e5 kassen",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Die Nachtwache",
+      "description": "Deine erste Nacht als Nachtw\u00e4chter im Museum \u2013 und um Mitternacht erwachen die Ausstellungsst\u00fccke. Schaff es durch alle vierzehn S\u00e4le bis ins B\u00fcro der Direktorin, bevor es Morgen wird, mit dem richtigen Ding f\u00fcr jeden von ihnen.",
+      "examples": [
+        "spiel Die Nachtwache",
+        "nimm die taschenlampe",
+        "lies den zettel",
+        "untersuche die kiste",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "La Guardia Nocturna",
+      "description": "Tu primera noche como guarda nocturna del museo \u2013 y a medianoche las piezas expuestas se despiertan. Cruza las catorce salas hasta el despacho de la directora antes del amanecer, con lo justo para cada una de ellas.",
+      "examples": [
+        "juega a La Guardia Nocturna",
+        "coge la linterna",
+        "lee la nota",
+        "mira la caja",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Gaueko Zaindaria",
+      "description": "Museoko gaueko zaindari gisa zure lehen gaua \u2013 eta gauerdian erakusketako piezak esnatzen dira. Zeharkatu hamalau aretoak zuzendariaren bulegoraino egunsentia baino lehen, bakoitzarentzat gauza egokiarekin.",
+      "examples": [
+        "jolastu Gaueko Zaindaria",
+        "hartu linterna",
+        "irakurri oharra",
+        "begiratu kutxa",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "La Garde de Nuit",
+      "description": "Ta premi\u00e8re nuit comme gardienne de nuit au mus\u00e9e \u2013 et \u00e0 minuit, les objets expos\u00e9s se r\u00e9veillent. Traverse les quatorze salles jusqu'au bureau de la directrice avant le matin, avec la bonne chose pour chacun d'eux.",
+      "examples": [
+        "joue \u00e0 La Garde de Nuit",
+        "prends la lampe de poche",
+        "lis le mot",
+        "regarde la caisse",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "A Garda Nocturna",
+      "description": "A t\u00faa primeira noite como garda nocturna do museo \u2013 e \u00e1 medianoite as pezas expostas espertan. Cruza as catorce salas ata o despacho da directora antes do amencer, co axeitado para cada unha delas.",
+      "examples": [
+        "xoga a A Garda Nocturna",
+        "colle a lanterna",
+        "mira a nota",
+        "mira a caixa",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "La Guardia Notturna",
+      "description": "La tua prima notte come guardiana notturna del museo \u2013 e a mezzanotte i reperti si svegliano. Attraversa tutte e quattordici le sale fino all'ufficio della direttrice prima del mattino, con la cosa giusta per ognuno di loro.",
+      "examples": [
+        "gioca a La Guardia Notturna",
+        "prendi la torcia",
+        "leggi il biglietto",
+        "guarda la scatola",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Nattevakten",
+      "description": "Din f\u00f8rste natt som nattevakt p\u00e5 museet \u2013 og ved midnatt v\u00e5kner utstillingene. Kom deg gjennom alle fjorten salene til direkt\u00f8rens kontor f\u00f8r morgenen, med riktig ting til hver av dem.",
+      "examples": [
+        "spill Nattevakten",
+        "ta lommelykta",
+        "se p\u00e5 lappen",
+        "se p\u00e5 kassa",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "De Nachtwacht",
+      "description": "Je eerste nacht als nachtwaker in het museum \u2013 en om middernacht worden de tentoonstellingen wakker. Kom door alle veertien zalen naar het kantoor van de directeur voor het ochtend wordt, met het juiste ding voor elk van hen.",
+      "examples": [
+        "speel De Nachtwacht",
+        "pak de zaklamp",
+        "bekijk het briefje",
+        "bekijk de doos",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "O Vigia Noturno",
+      "description": "Sua primeira noite como vigia noturna do museu \u2013 e \u00e0 meia-noite as pe\u00e7as em exposi\u00e7\u00e3o acordam. Atravesse as catorze salas at\u00e9 o escrit\u00f3rio da diretora antes do amanhecer, com a coisa certa para cada uma delas.",
+      "examples": [
+        "jogar O Vigia Noturno",
+        "pegue a lanterna",
+        "leia o bilhete",
+        "olhe a caixa",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "O Vigilante Nocturno",
+      "description": "A sua primeira noite como vigilante noturna do museu \u2013 e \u00e0 meia-noite as pe\u00e7as em exposi\u00e7\u00e3o acordam. Atravesse as catorze salas at\u00e9 o escrit\u00f3rio da diretora antes do amanhecer, com a coisa certa para cada uma delas.",
+      "examples": [
+        "jogar O Vigilante Nocturno",
+        "apanha a lanterna",
+        "l\u00ea o bilhete",
+        "olha a caixa",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "Nattvakten",
+      "description": "Din f\u00f6rsta natt som nattvakt p\u00e5 museet \u2013 och vid midnatt vaknar utst\u00e4llningarna. Ta dig genom alla fjorton salar till direkt\u00f6rens kontor f\u00f6re morgonen, med r\u00e4tt sak till var och en av dem.",
+      "examples": [
+        "spela Nattvakten",
+        "ta ficklampan",
+        "titta p\u00e5 lappen",
+        "titta p\u00e5 l\u00e5dan",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-12-06T02:09:10Z",
+  "last_updated": "2026-12-09T21:09:47.926976Z",
+  "pushed_at": "2026-12-13T20:51:54Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-09T21:09:47.926976Z",
+  "pypi_latest_released": "2026-12-09T21:09:47.926976Z",
+  "requires_python": ">=3.10"
+}

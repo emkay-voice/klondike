@@ -1,0 +1,152 @@
+{
+  "id": "emkay-voice-ovos-skill-horoscope-readings",
+  "skill_id": "ovos-skill-horoscope-readings.emkay-voice",
+  "name": "Horoscope Readings (provider)",
+  "description": "Reads daily zodiac horoscopes aloud. Provider for ovos-common-reading-pipeline-plugin - no standalone voice interface.",
+  "examples": [
+    "Tell me a horoscope about leo",
+    "Read me a horoscope about taurus"
+  ],
+  "tags": [
+    "entertainment",
+    "horoscope",
+    "astrology",
+    "zodiac",
+    "provider"
+  ],
+  "category": "Entertainment",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-horoscope-readings/main/book-512.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-horoscope-readings",
+  "package_name": "ovos-skill-horoscope-readings",
+  "pypi_version": "0.2.2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 2,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": "ovos-common-reading-pipeline-plugin",
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-horoscope-readings ovos-common-reading-pipeline-plugin"
+    }
+  ],
+  "languages": [
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "fr-fr",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "da-dk": {
+      "name": "Horoskop (udbyder)",
+      "description": "L\u00e6ser dagens stjernetegns-horoskop h\u00f8jt. Udbyder til ovos-common-reading-pipeline-plugin. Ingen selvst\u00e6ndig stemmegr\u00e6nseflade.",
+      "examples": [
+        "L\u00e6s horoskopet for l\u00f8ven",
+        "L\u00e6s v\u00e6dderens horoskop"
+      ]
+    },
+    "de-de": {
+      "name": "Horoskop (Anbieter)",
+      "description": "Liest das t\u00e4gliche Sternzeichen-Horoskop vor. Anbieter f\u00fcr ovos-common-reading-pipeline-plugin. Keine eigenst\u00e4ndige Sprachschnittstelle."
+    },
+    "es-es": {
+      "name": "Hor\u00f3scopo (proveedor)",
+      "description": "Lee en voz alta el hor\u00f3scopo diario del zod\u00edaco. Proveedor para ovos-common-reading-pipeline-plugin. Sin interfaz de voz independiente."
+    },
+    "fr-fr": {
+      "name": "Horoscope (fournisseur)",
+      "description": "Lit \u00e0 voix haute l'horoscope quotidien du zodiaque. Fournisseur pour ovos-common-reading-pipeline-plugin. Pas d'interface vocale autonome."
+    },
+    "it-it": {
+      "name": "Oroscopo (fornitore)",
+      "description": "Legge ad alta voce l'oroscopo zodiacale del giorno. Fornitore per ovos-common-reading-pipeline-plugin. Nessuna interfaccia vocale autonoma."
+    },
+    "nb-no": {
+      "name": "Horoskop (leverand\u00f8r)",
+      "description": "Leser dagens horoskop for stjernetegnene h\u00f8yt. Leverand\u00f8r til ovos-common-reading-pipeline-plugin. Ingen egen stemmegrensesnitt.",
+      "examples": [
+        "Les horoskopet for l\u00f8ven",
+        "Les v\u00e6rens horoskop"
+      ]
+    },
+    "nl-nl": {
+      "name": "Horoscoop (aanbieder)",
+      "description": "Leest de dagelijkse sterrenbeeldhoroscoop hardop voor. Aanbieder voor ovos-common-reading-pipeline-plugin. Geen zelfstandige spraakinterface."
+    },
+    "pt-pt": {
+      "name": "Hor\u00f3scopo (fornecedor)",
+      "description": "L\u00ea em voz alta o hor\u00f3scopo di\u00e1rio do zod\u00edaco. Fornecedor para ovos-common-reading-pipeline-plugin. Sem interface de voz aut\u00f3noma."
+    },
+    "sv-se": {
+      "name": "Horoskop (leverant\u00f6r)",
+      "description": "L\u00e4ser upp dagens horoskop f\u00f6r stj\u00e4rntecknen. Leverant\u00f6r till ovos-common-reading-pipeline-plugin. Inget eget r\u00f6stgr\u00e4nssnitt.",
+      "examples": [
+        "L\u00e4s horoskopet f\u00f6r lejonet",
+        "L\u00e4s v\u00e4duren horoskop"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-07-22T15:31:53Z",
+  "last_updated": "2026-12-09T21:19:32.156113Z",
+  "pushed_at": "2026-12-19T10:55:23Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "0.2.2",
+  "compat": {
+    "badge_id": "ovos-skill-horoscope-readings.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-10T17:54:21+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 2/2 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-10T17:23:44+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 2,
+          "counted": 2
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-23T09:04:32+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-09T21:19:32.156113Z",
+  "pypi_latest_released": "2026-12-09T21:19:32.156113Z",
+  "requires_python": ">=3.10"
+}

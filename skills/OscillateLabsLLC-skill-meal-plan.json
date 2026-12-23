@@ -24,7 +24,7 @@
   "icon_color": null,
   "source": "https://github.com/OscillateLabsLLC/skill-meal-plan",
   "package_name": "skill-meal-plan",
-  "pypi_version": "2.2.2",
+  "pypi_version": "2.2.5",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OscillateLabsLLC",
@@ -36,11 +36,12 @@
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [],
   "languages": [
     "da-dk",
@@ -49,6 +50,17 @@
     "sv-se"
   ],
   "locale_content": {
+    "da-dk": {
+      "name": "skill-meal-plan",
+      "description": "En OVOS stemmeskill til m\u00e5ltidsforslag",
+      "examples": [
+        "Hvad skal jeg lave til aftensmad?",
+        "Hvad skal jeg spise?",
+        "Hvad skal jeg spise i aften?",
+        "Jeg er sulten",
+        "Hvad skal vi have til aften?"
+      ]
+    },
     "fr-fr": {
       "name": "Plan de repas",
       "description": "Un skill OVOS qui sugg\u00e8re un repas et vous aide \u00e0 g\u00e9rer votre liste de repas.",
@@ -59,13 +71,25 @@
         "Supprime un repas de ma liste",
         "Quels sont mes repas ?"
       ]
+    },
+    "sv-se": {
+      "name": "skill-meal-plan",
+      "description": "En OVOS r\u00f6stskill f\u00f6r m\u00e5ltidsf\u00f6rslag",
+      "examples": [
+        "Vad ska jag laga till middag?",
+        "Vad ska jag \u00e4ta?",
+        "Vad ska jag \u00e4ta ikv\u00e4ll?",
+        "Jag \u00e4r hungrig",
+        "Vad blir det till middag?"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2022-05-22T02:33:47Z",
-  "last_updated": "2026-09-06T01:06:25.874814Z",
+  "last_updated": "2026-11-04T03:27:21.291511Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "2.2.5",
   "compat": {
     "badge_id": "skill_meal_plan.oscillatelabsllc",
     "channels": {
@@ -73,23 +97,26 @@
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:31:10+00:00",
+        "tested_at": "2026-12-12T17:33:15+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:45:46+00:00",
+        "tested_at": "2026-12-12T17:29:19+00:00",
         "channel_pinned": false
       },
       "alpha": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T07:17:08+00:00",
+        "tested_at": "2026-12-23T09:23:23+00:00",
         "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-12-12T16:47:40.207960Z",
+  "pypi_latest_released": "2026-12-12T16:47:40.207960Z",
+  "requires_python": ">=3.10"
 }

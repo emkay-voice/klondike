@@ -1,0 +1,158 @@
+{
+  "id": "emkay-voice-ovos-skill-arxiv-papers",
+  "skill_id": "ovos-skill-arxiv-papers.emkay-voice",
+  "name": "arXiv Papers (provider)",
+  "description": "Reads arXiv paper abstracts aloud. Provider for ovos-common-reading-pipeline-plugin - no standalone voice interface.",
+  "examples": [
+    "Read latest paper from arxiv",
+    "Read an article from arxiv"
+  ],
+  "tags": [
+    "science",
+    "research",
+    "arxiv",
+    "papers",
+    "provider",
+    "information"
+  ],
+  "category": "Information",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-arxiv-papers/main/book-512.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-arxiv-papers",
+  "package_name": "ovos-skill-arxiv-papers",
+  "pypi_version": "0.2.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": "ovos-common-reading-pipeline-plugin",
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-arxiv-papers ovos-common-reading-pipeline-plugin"
+    }
+  ],
+  "languages": [
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "fr-fr",
+    "it-it",
+    "nl-nl",
+    "pt-pt"
+  ],
+  "locale_content": {
+    "da-dk": {
+      "name": "arXiv Artikler (udbyder)",
+      "description": "L\u00e6ser resum\u00e9er af arXiv-artikler h\u00f8jt. Udbyder til ovos-common-reading-pipeline-plugin. Ingen selvst\u00e6ndig stemmegr\u00e6nseflade.",
+      "examples": [
+        "L\u00e6s mig seneste artikel fra arxiv"
+      ]
+    },
+    "de-de": {
+      "name": "arXiv Artikel (Anbieter)",
+      "description": "Liest arXiv-Artikelzusammenfassungen vor. Anbieter f\u00fcr ovos-common-reading-pipeline-plugin. Keine eigenst\u00e4ndige Sprachschnittstelle.",
+      "examples": [
+        "Erz\u00e4hl mir eine Geschichte von arxiv",
+        "Lies mir eine Geschichte von arxiv"
+      ]
+    },
+    "es-es": {
+      "name": "Art\u00edculos de arXiv (proveedor)",
+      "description": "Lee en voz alta los res\u00famenes de art\u00edculos de arXiv. Proveedor para ovos-common-reading-pipeline-plugin. Sin interfaz de voz independiente.",
+      "examples": [
+        "Cu\u00e9ntame un cuento de arxiv",
+        "L\u00e9eme un cuento de arxiv"
+      ]
+    },
+    "fr-fr": {
+      "name": "Articles arXiv (fournisseur)",
+      "description": "Lit \u00e0 voix haute les r\u00e9sum\u00e9s d'articles arXiv. Fournisseur pour ovos-common-reading-pipeline-plugin. Pas d'interface vocale autonome.",
+      "examples": [
+        "Raconte-moi une histoire de arxiv",
+        "Lis-moi une histoire de arxiv"
+      ]
+    },
+    "it-it": {
+      "name": "Articoli arXiv (fornitore)",
+      "description": "Legge ad alta voce gli abstract degli articoli arXiv. Fornitore per ovos-common-reading-pipeline-plugin. Nessuna interfaccia vocale autonoma.",
+      "examples": [
+        "Raccontami una storia di arxiv",
+        "Leggimi una storia di arxiv"
+      ]
+    },
+    "nl-nl": {
+      "name": "arXiv Artikelen (aanbieder)",
+      "description": "Leest samenvattingen van arXiv-artikelen hardop voor. Aanbieder voor ovos-common-reading-pipeline-plugin. Geen zelfstandige spraakinterface.",
+      "examples": [
+        "Vertel me een verhaal van arxiv",
+        "Lees me een verhaal van arxiv"
+      ]
+    },
+    "pt-pt": {
+      "name": "Artigos arXiv (fornecedor)",
+      "description": "L\u00ea em voz alta os resumos de artigos arXiv. Fornecedor para ovos-common-reading-pipeline-plugin. Sem interface de voz aut\u00f3noma.",
+      "examples": [
+        "Conta-me uma hist\u00f3ria de arxiv",
+        "L\u00ea-me uma hist\u00f3ria de arxiv"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-07-21T18:24:40Z",
+  "last_updated": "2026-12-09T21:16:22.773849Z",
+  "pushed_at": "2026-12-19T10:56:11Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "0.2.1",
+  "compat": {
+    "badge_id": "ovos-skill-arxiv-papers.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.2.1",
+        "tested_at": "2026-12-10T17:49:44+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 2/2 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.2.1",
+        "tested_at": "2026-12-10T17:21:08+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 2,
+          "counted": 2
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.2.1",
+        "tested_at": "2026-12-23T09:03:50+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-09T21:16:22.773849Z",
+  "pypi_latest_released": "2026-12-09T21:16:22.773849Z",
+  "requires_python": ">=3.10"
+}

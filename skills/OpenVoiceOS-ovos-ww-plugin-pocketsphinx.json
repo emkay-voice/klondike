@@ -25,14 +25,15 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 1,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -44,6 +45,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-06-07T19:28:06Z",
   "last_updated": "2024-09-11T02:34:18.621496Z",
+  "pushed_at": "2026-11-03T22:32:50Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.4",
+  "pypi_released": "2024-09-11T02:34:18.621496Z",
+  "pypi_latest_released": "2024-09-11T02:34:18.621496Z"
 }

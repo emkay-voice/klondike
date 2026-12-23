@@ -22,18 +22,19 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "STT Plugin",
+  "type_group": "Plugin",
   "stars": 0,
-  "forks": 1,
-  "open_issues": 7,
+  "forks": 2,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -49,6 +50,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-01-31T21:24:09Z",
   "last_updated": "2026-01-31T21:27:01.008902Z",
+  "pushed_at": "2026-12-22T19:51:02Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.0.4a1",
+  "pypi_released": "2026-01-31T21:27:01.008902Z",
+  "pypi_latest_released": "2026-12-22T19:51:11.824858Z"
 }

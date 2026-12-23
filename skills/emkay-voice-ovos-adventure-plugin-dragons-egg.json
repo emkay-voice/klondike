@@ -1,0 +1,214 @@
+{
+  "id": "emkay-voice-ovos-adventure-plugin-dragons-egg",
+  "skill_id": "ovos-adventure-plugin-dragons-egg.emkay-voice",
+  "name": "The Dragon's Egg",
+  "description": "A lonely dragon has shut all the world's voices inside an egg. Find the three keys, calm the dragon and bring the voices home.",
+  "examples": [
+    "play The Dragon's Egg",
+    "take the lantern",
+    "look at the baker",
+    "take the bread",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-dragons-egg/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-dragons-egg",
+  "package_name": "ovos-adventure-plugin-dragons-egg",
+  "pypi_version": "0.1.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "L'Ou a la cova del drac",
+      "description": "Un drac solitari ha tancat totes les veus del m\u00f3n dins d'un ou. Troba les tres claus, calma el drac i porta les veus a casa.",
+      "examples": [
+        "juga a L'Ou a la cova del drac",
+        "agafa el fanal",
+        "mira la fornera",
+        "agafa el pa",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "\u00c6gget i dragens hule",
+      "description": "En ensom drage har lukket alle verdens stemmer inde i et \u00e6g. Find de tre n\u00f8gler, fald dragen til ro og bring stemmerne hjem.",
+      "examples": [
+        "spil \u00c6gget i dragens hule",
+        "tag lygten",
+        "kig p\u00e5 bageren",
+        "tag br\u00f8det",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Das Ei in der Drachenh\u00f6hle",
+      "description": "Ein einsamer Drache hat alle Stimmen der Welt in einem Ei eingesperrt. Finde die drei Schl\u00fcssel, beruhige den Drachen und bring die Stimmen nach Hause.",
+      "examples": [
+        "spiel Das Ei in der Drachenh\u00f6hle",
+        "nimm die laterne",
+        "untersuche die b\u00e4ckerin",
+        "nimm das brot",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "El Huevo en la cueva del drag\u00f3n",
+      "description": "Un drag\u00f3n solitario ha encerrado todas las voces del mundo dentro de un huevo. Encuentra las tres llaves, calma al drag\u00f3n y lleva las voces a casa.",
+      "examples": [
+        "juega a El Huevo en la cueva del drag\u00f3n",
+        "coge el farol",
+        "mira a la panadera",
+        "coge el pan",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Arrautza herensugearen leizean",
+      "description": "Herensuge bakarti batek munduko ahots guztiak arrautza batean itxi ditu. Aurkitu hiru giltzak, lasaitu herensugea eta eraman ahotsak etxera.",
+      "examples": [
+        "jolastu Arrautza herensugearen leizean",
+        "hartu farola",
+        "begiratu okina",
+        "hartu ogia",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "L'\u0152uf dans l'antre du dragon",
+      "description": "Un dragon solitaire a enferm\u00e9 toutes les voix du monde dans un \u0153uf. Trouve les trois cl\u00e9s, calme le dragon et ram\u00e8ne les voix \u00e0 la maison.",
+      "examples": [
+        "joue \u00e0 L'\u0152uf dans l'antre du dragon",
+        "prends la lanterne",
+        "regarde la boulang\u00e8re",
+        "prends le pain",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "O Ovo na cova do drag\u00f3n",
+      "description": "Un drag\u00f3n solitario pechou todas as voces do mundo dentro dun ovo. Atopa as tres chaves, calma o drag\u00f3n e leva as voces para casa.",
+      "examples": [
+        "xoga a O Ovo na cova do drag\u00f3n",
+        "colle o farol",
+        "mira a panadeira",
+        "colle o pan",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "L'Uovo nella tana del drago",
+      "description": "Un drago solitario ha chiuso tutte le voci del mondo dentro un uovo. Trova le tre chiavi, calma il drago e riporta le voci a casa.",
+      "examples": [
+        "gioca a L'Uovo nella tana del drago",
+        "prendi la lanterna",
+        "guarda la fornaia",
+        "prendi il pane",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Egget i dragens hule",
+      "description": "En ensom drage har stengt alle verdens stemmer inne i et egg. Finn de tre n\u00f8klene, f\u00e5 dragen til \u00e5 roe seg og ta stemmene med hjem.",
+      "examples": [
+        "spill Egget i dragens hule",
+        "ta lykten",
+        "se p\u00e5 bakeren",
+        "ta br\u00f8det",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "Het Ei in de Drakengrot",
+      "description": "Een eenzame draak heeft alle stemmen van de wereld opgesloten in een ei. Vind de drie sleutels, kalmeer de draak en breng de stemmen naar huis.",
+      "examples": [
+        "speel Het Ei in de Drakengrot",
+        "pak de lantaarn",
+        "bekijk de bakker",
+        "pak het brood",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "O Ovo na caverna do drag\u00e3o",
+      "description": "Um drag\u00e3o solit\u00e1rio trancou todas as vozes do mundo dentro de um ovo. Encontre as tr\u00eas chaves, acalme o drag\u00e3o e leve as vozes para casa.",
+      "examples": [
+        "jogar O Ovo na caverna do drag\u00e3o",
+        "pegue a lanterna",
+        "olhe a padeira",
+        "pegue o p\u00e3o",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "O Ovo na caverna do drag\u00e3o",
+      "description": "Um drag\u00e3o solit\u00e1rio fechou todas as vozes do mundo dentro de um ovo. Encontra as tr\u00eas chaves, acalma o drag\u00e3o e leva as vozes para casa.",
+      "examples": [
+        "jogar O Ovo na caverna do drag\u00e3o",
+        "apanha a lanterna",
+        "olha para a padeira",
+        "apanha o p\u00e3o",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "\u00c4gget i drakens grotta",
+      "description": "En ensam drake har st\u00e4ngt in alla v\u00e4rldens r\u00f6ster i ett \u00e4gg. Hitta de tre nycklarna, lugna draken och ta hem r\u00f6sterna.",
+      "examples": [
+        "spela \u00c4gget i drakens grotta",
+        "ta lyktan",
+        "titta p\u00e5 bagaren",
+        "ta br\u00f6det",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-12-06T00:07:14Z",
+  "last_updated": "2026-12-09T21:08:43.423834Z",
+  "pushed_at": "2026-12-13T20:51:46Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-09T21:08:43.423834Z",
+  "pypi_latest_released": "2026-12-09T21:08:43.423834Z",
+  "requires_python": ">=3.10"
+}

@@ -31,6 +31,9 @@ session, `ovos.intent.unmatched` means nobody, else the first
   hang       nobody claimed it and a pipeline stage did not return within
              --timeout (typically a common-query provider that blocks); a
              miss, with the stage it was stuck in
+  taken      (not an outcome of its own) baseline rows, plus unhandled
+             rows a stage other than the fallbacks took (persona, common
+             query): what a fallback of last resort is judged by (#75)
   asked      (not an outcome of its own) the skill that took the row asked
              a follow-up question; it is answered with "cancel" in the
              row's session (see ASK_ENABLE) and the row is judged as usual,
@@ -73,6 +76,7 @@ import argparse
 import itertools
 import json
 import os
+import re
 import sys
 import threading
 import time
@@ -80,7 +84,18 @@ import traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from probe import boot, modern_driver, same_language  # noqa: E402
+from probe import boot, intent_service, modern_driver, same_language  # noqa: E402
+
+# The verdict comes from ovos-routing-judge (issue #48), the judge
+# ovos-tui-client uses too, so a row reads the same on a device. It is
+# installed next to the stack, not in it (setup_channel.sh, --target), so it
+# never shows up in the frozen stack a device reproduces; appended, not
+# prepended, so it can never shadow a package of the stack under test.
+_JUDGE_DIR = os.environ.get("ROUTING_JUDGE_DIR")
+if _JUDGE_DIR and _JUDGE_DIR not in sys.path:
+    sys.path.append(_JUDGE_DIR)
+from ovos_routing_judge import Claim as JudgeClaim, intent_matches, judge as judge_row  # noqa: E402
+from ovos_routing_judge import __version__ as JUDGE_VERSION  # noqa: E402
 
 EOF_TYPES = {"ovos.utterance.handled", "mycroft.skill.handler.complete",
              "complete_intent_failure", "ovos.intent.unmatched"}
@@ -151,6 +166,33 @@ def available_stages(pipeline):
                 base = stage[: -len(suffix)]
                 break
         (keep if base in installed else dropped).append(stage)
+    return keep, dropped
+
+
+def loaded_stages(croft, pipeline):
+    """(stages whose plugin the intent service actually loaded, the rest).
+    available_stages() only sees that a plugin is installed; one whose
+    constructor fails (ovos-m2v-pipeline 0.0.9 on testing: "Converting a
+    legacy pipeline requires scikit-learn and skops") is skipped by
+    ovos-core with an ERROR line and nothing else, so the run went on as if
+    the installer's pipeline were complete (#52). Unknown when the service
+    does not list its plugins: then everything is kept."""
+    try:
+        loaded = set(getattr(intent_service(croft), "pipeline_plugins", None) or {})
+    except Exception:  # noqa: BLE001
+        loaded = set()
+    if not loaded:
+        return list(pipeline), []
+    keep, dropped = [], []
+    for stage in pipeline:
+        base = stage
+        for suffix in ("-high", "-medium", "-low"):
+            if stage.endswith(suffix):
+                base = stage[: -len(suffix)]
+                break
+        (keep if base in loaded else dropped).append(stage)
+    for stage in dropped:
+        print(f"warning: pipeline stage {stage} did not load; left out of the row sessions", file=sys.stderr)
     return keep, dropped
 
 
@@ -244,7 +286,7 @@ def capture(croft, utterance, lang, pipeline, timeout):
     finally:
         croft.bus.remove("message", rec)
     kept = list(recs)[:cut] if cut is not None else list(recs)
-    return [m for m in kept if _session_of(m) in ("", session_id)], hung, asked
+    return [m for m in kept if _session_of(m) in ("", session_id)], hung, asked, session_id
 
 
 def open_question(recs, session_id):
@@ -383,91 +425,41 @@ def end_speech(croft, recs, session_id, done):
     return len(speaks)
 
 
-# "<prefix><provider skill_id>": the topic a pipeline plugin sends to the
-# provider it chose (ovos-common-reading-pipeline-plugin's fetch request).
-PROVIDER_PICKED = ("ovos.common_reading.fetch_content.",)
-
-# OCP (the common play pipeline) takes "play ..." / "start ..." sentences
-# before padatious. A skill that answers OCP's search never fires an intent:
-# OCP picks the best result and plays it ("ovos.common_play.play"), or,
-# without a player in the core under test, only lists the results with the
-# best one first ("ovos.common_play.search.populate", key "playlist"). The skill_id of that
-# first track is the skill OCP chose. A golden row says it goes through OCP
-# with `"intent_type": "ocp"` (see expected_fired).
-OCP_PICKED = ("ovos.common_play.play", "ovos.common_play.search.populate")
+# Who took a sentence is ovos-routing-judge's call (issue #48): OCP picks,
+# pipeline plugins' providers, common query and fallbacks included. These
+# wrappers keep the names the stop check and the tests use.
 OCP_FIRED = "ocp:play"
-OCP_ROUTE = "ocp"
 
 
-def ocp_pick(msg):
-    """skill_id of the track OCP picked in a play/populate message, or None."""
-    data = msg.data or {}
-    tracks = data.get("tracks") or data.get("playlist") or []
-    first = tracks[0] if tracks else None
-    if isinstance(first, dict):
-        return first.get("skill_id")
-    return getattr(first, "skill_id", None)
-
-
-def claimant(recs, known_ids):
-    """(skill_id or None, fired topics of that skill)."""
-    types = {m.msg_type for m in recs}
-    if "ovos.intent.unmatched" in types:
-        return None, []
-    who = None
-    for m in recs:
-        if ":" in m.msg_type and m.msg_type.split(":", 1)[0] in known_ids:
-            who = m.msg_type.split(":", 1)[0]
-            break
-    if who is None:
-        # A provider for a pipeline plugin never fires an intent of its own:
-        # the plugin picks it and asks it for the content (the plugin then
-        # speaks under its own id). Being asked is taking the utterance.
-        for m in recs:
-            for prefix in PROVIDER_PICKED:
-                if m.msg_type.startswith(prefix) and m.msg_type[len(prefix):] in known_ids:
-                    who = m.msg_type[len(prefix):]
-                    break
-            if who:
-                break
-    via_ocp = False
-    if who is None:
-        for name in OCP_PICKED:
-            sid = next((ocp_pick(m) for m in recs if m.msg_type == name and ocp_pick(m)), None)
-            if sid in known_ids:
-                who, via_ocp = sid, True
-                break
-    if who is None:
-        for m in recs:
-            sid = (m.context or {}).get("skill_id")
-            # ovos-core 3 (alpha) speaks on "ovos.utterance.speak"
-            if sid in known_ids and m.msg_type in ("speak", "ovos.utterance.speak"):
-                who = sid
-                break
-    if who is None:
-        return None, []
-    fired = [m.msg_type for m in recs if m.msg_type.startswith(f"{who}:")]
-    fired += [str(m.data.get("name")) for m in recs if m.msg_type == "mycroft.skill.handler.start"
-              and str(m.data.get("name", "")).startswith(f"{who}:")]
-    if via_ocp:
-        fired.append(OCP_FIRED)
-    return who, fired
+def claimant(recs, known_ids, session_id=None):
+    """(skill_id or None, what fired for that skill) - the shared judge's taker."""
+    claim = JudgeClaim.from_messages(recs, known_ids, session_id=session_id)
+    who = claim.taker(known_ids)
+    return who, (claim.fired(who) if who else [])
 
 
 def expected_fired(own, expected, fired, intent_type=None):
-    """Did the row's own skill take it the way the row says?
-
-    A row with `"intent_type": "ocp"` (a provenance field `ovoscope golden`
-    tolerates) must go through OCP's search; its intent_label still names
-    the intent the same sentence reaches where OCP does not take it. A row
-    without it is also met when OCP handed the sentence to the skill: the
-    skill gets it either way, and golden files written before a skill
-    answered OCP name only its intent."""
-    if str(intent_type or "").lower() == OCP_ROUTE:
+    """Did the fired topics meet the row? The shared judge's rule."""
+    if str(intent_type or "").lower() == "ocp":
         return OCP_FIRED in fired
-    if not expected:
-        return True
-    return OCP_FIRED in fired or any(f in label_forms(own, expected) for f in fired)
+    intents = [f for f in fired if f != OCP_FIRED]
+    return not expected or OCP_FIRED in fired or not intents or intent_matches(expected, intents, own)
+
+
+def matched_pipeline(recs):
+    """The pipeline plugin that matched the sentence (#52), as ovos-core 3
+    attributes it: the ``ovos.intent.matched`` notification, or the
+    ``pipeline_id`` stamped on the dispatch. None on a core that does not
+    say (ovos-core 2.x on testing, 1.x on stable): attribution is then not
+    measurable there, which is not the same as "no plugin took it"."""
+    for m in recs:
+        if m.msg_type == "ovos.intent.matched" and (m.data or {}).get("pipeline_id"):
+            return str(m.data["pipeline_id"])[:80]
+    for m in recs:
+        pid = (m.context or {}).get("pipeline_id")
+        if pid:
+            return str(pid)[:80]
+    return None
 
 
 def stage_of(recs):
@@ -484,16 +476,33 @@ def stage_of(recs):
     return None
 
 
-def _bare(name):
-    return name[:-len(".intent")] if name.endswith(".intent") else name
+def stage_took(stage):
+    """A stage other than the fallbacks (persona, common query ...) took the
+    sentence, though no skill answered it. With `baseline` rows this is
+    `taken`: what a fallback of last resort is judged by (#75). Same rule as
+    stageTook() in docs/detail.js."""
+    return bool(stage) and not re.search(r"fallback|^last message|stop-pipeline", stage)
 
 
-def label_forms(skill_id, expected):
-    """Both spellings of the expected intent topic. ovos-workshop 1.x (stable)
-    dispatches padatious intents as `skill:Name.intent`, current versions as
-    `skill:Name`; a row may name it either way."""
-    name = _bare(expected.split(":", 1)[1] if ":" in expected else expected)
-    return {f"{skill_id}:{name}", f"{skill_id}:{name}.intent"}
+def waiting_on(recs):
+    """Who a hung row was still waiting for (issue #59): common-query
+    providers that said they were searching and never said they were done,
+    and fallback skills that were asked and never answered. Sorted ids, at
+    most 5."""
+    searching = {}
+    for m in recs:
+        data = m.data or {}
+        if m.msg_type == "question:query.response" and data.get("skill_id"):
+            searching[data["skill_id"]] = bool(data.get("searching"))
+    asked, answered = set(), set()
+    for m in recs:
+        t = m.msg_type
+        if t.startswith("ovos.skills.fallback.") and t.endswith(".request"):
+            asked.add(t[len("ovos.skills.fallback."):-len(".request")])
+        elif t.startswith("ovos.skills.fallback.") and t.endswith(".response"):
+            answered.add(t[len("ovos.skills.fallback."):-len(".response")])
+    pending = {sid for sid, busy in searching.items() if busy} | (asked - answered)
+    return sorted(pending)[:5]
 
 
 def boot_route(ids, lang, pipeline, max_wait):
@@ -514,6 +523,9 @@ def boot_route(ids, lang, pipeline, max_wait):
             if not legacy_train(croft, max_wait):
                 dropped = dropped + ["(padatious did not confirm training)"]
         time.sleep(2.0)
+        if keep:
+            keep, more = loaded_stages(croft, keep)
+            dropped += more
         if keep:
             keep, more = warm_models(croft, keep)
             dropped += more
@@ -569,7 +581,8 @@ def main():
     args = ap.parse_args()
 
     man = json.load(open(args.manifest))
-    out = {"lang": args.lang, "status": "running", "results": {}}
+    out = {"lang": args.lang, "status": "running", "results": {}, "judge": JUDGE_VERSION,
+           "timeout": args.timeout}
 
     row_times = []
 
@@ -624,7 +637,7 @@ def main():
                 raise BudgetReached(f"routing budget reached; {left} rows not run")
             res = out["results"].setdefault(item["id"], {}).setdefault(run, {
                 "hit": 0, "wrong_intent": 0, "baseline": 0, "unhandled": 0, "neighbour": 0,
-                "hang": 0, "manual": 0, "not_loaded": 0, "total": 0, "asked": 0,
+                "hang": 0, "manual": 0, "not_loaded": 0, "total": 0, "asked": 0, "taken": 0,
                 "misses": [], "collisions": []})
             res["total"] += 1
             if row.get("needs_manual"):
@@ -639,29 +652,52 @@ def main():
             out["current"] = {"id": item["id"], "run": run, "utterance": row["utterance"][:200]}
             flush()
             t_row = time.monotonic()
-            recs, hung, asked = capture(croft, row["utterance"], row["lang"], session_pipeline, args.timeout)
+            recs, hung, asked, row_session = capture(croft, row["utterance"], row["lang"],
+                                                     session_pipeline, args.timeout)
             row_times.append(time.monotonic() - t_row)
-            who, fired = claimant(recs, known)
             expected = row.get("expected_intent", row.get("intent_label"))
+            verdict = judge_row(JudgeClaim.from_messages(recs, known, session_id=row_session),
+                                [own],
+                                expected=expected, intent_type=row.get("intent_type"),
+                                hung=hung, known_ids=known)
+            who, fired = verdict.taker, list(verdict.fired)
             entry = {"utterance": row["utterance"][:200], "expected": expected, "taken_by": who}
+            # Which pipeline plugin took it (#52): per run, hits and misses
+            # by plugin, so a plugin's reach and what it takes from the
+            # skills the rows belong to can be counted.
+            pid = matched_pipeline(recs)
+            if pid:
+                out["attribution"] = True
+                by = res.setdefault("by_pipeline", {}).setdefault(pid, {"hit": 0, "miss": 0})
+                # Its own skill on another intent is not taken from it.
+                if verdict.kind == "hit":
+                    by["hit"] += 1
+                elif verdict.kind not in ("wrong_intent", "captured"):
+                    by["miss"] += 1
+                entry["pipeline"] = pid
             if asked is not None:
                 # Whoever asked handled the sentence: the verdict below is
                 # the usual one. `asked` counts the hits among them.
                 entry["asked"] = True
                 if asked is False:
                     out["questions_not_released"] = out.get("questions_not_released", 0) + 1
-            if hung and who is None:
+            if verdict.kind == "hang":
                 # Nobody claimed it and a pipeline stage never returned: the
                 # sentence got past every intent stage to one that blocks.
                 res["hang"] += 1
                 if len(res["misses"]) < MAX_MISSES:
-                    res["misses"].append({**entry, "kind": "hang", "stage": stage_of(recs)})
+                    res["misses"].append({**entry, "kind": "hang", "stage": stage_of(recs),
+                                          "waiting_on": waiting_on(recs)})
                 continue
-            if who == own:
-                if not expected_fired(own, expected, fired, row.get("intent_type")):
+            if verdict.kind in ("hit", "wrong_intent", "captured"):
+                if verdict.kind != "hit":
+                    # captured: its pending question took the sentence as the
+                    # answer - its own skill, but not the intent the row names
                     res["wrong_intent"] += 1
                     entry["fired"] = sorted(set(fired))[:3]
                     entry["kind"] = "wrong_intent"
+                    if verdict.kind == "captured":
+                        entry["captured"] = True
                 else:
                     res["hit"] += 1
                     if OCP_FIRED in fired:
@@ -678,6 +714,7 @@ def main():
                 continue
             elif who is not None:
                 res["baseline"] += 1
+                res["taken"] += 1
                 entry["kind"] = "baseline"
                 # Which stage matched says why (padatious, adapt, m2v, common
                 # query ...): a skill winning through m2v only when many
@@ -687,6 +724,8 @@ def main():
                 res["unhandled"] += 1
                 entry["kind"] = "unhandled"
                 entry["stage"] = stage_of(recs)
+                if stage_took(entry["stage"]):
+                    res["taken"] += 1
             if len(res["misses"]) < MAX_MISSES:
                 res["misses"].append(entry)
         out.pop("current", None)

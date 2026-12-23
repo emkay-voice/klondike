@@ -21,21 +21,22 @@
   "package_name": "ovos-skill-pyradios",
   "pypi_version": "0.1.5",
   "license": "Apache-2.0",
-  "archived": true,
+  "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 4,
   "forks": 2,
-  "open_issues": 6,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -55,10 +56,52 @@
     "sv-fi",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "fr-fr": {
+      "name": "Pyradios",
+      "description": "Permet d'\u00e9couter des radios du monde entier via Radio Browser.",
+      "examples": [
+        "Joue TSF Jazz Radio",
+        "Joue TSF Jazz sur Pyradios"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2024-05-26T12:41:47Z",
   "last_updated": "2025-06-08T23:11:08.317168Z",
+  "pushed_at": "2026-12-23T04:53:57Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.7a1",
+  "pypi_released": "2025-06-08T23:11:08.317168Z",
+  "pypi_latest_released": "2026-12-23T04:49:36.325250Z",
+  "compat": {
+    "badge_id": "ovos-skill-pyradios.openvoiceos",
+    "channels": {
+      "stable": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.5",
+        "tested_at": "2026-10-04T11:16:43+00:00",
+        "channel_pinned": true
+      },
+      "testing": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.5",
+        "tested_at": "2026-10-04T10:56:57+00:00",
+        "channel_pinned": true
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.7a1",
+        "tested_at": "2026-12-23T09:19:35+00:00",
+        "channel_pinned": true
+      }
+    }
+  }
 }

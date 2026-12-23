@@ -6,10 +6,12 @@
   <title>OVOS Klondike Mercantile</title>
   <meta name="description" content="A global, automatically-discovered directory of OVOS skills across all of GitHub.">
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.svg">
+  <script src="theme.js"></script>
 </head>
 <body>
   <header>
-    <h1>⛏️ OVOS Klondike Mercantile</h1>
+    <h1 class="brand"><small>OVOS</small> Klondike Mercantile</h1>
     <p class="subtitle">
       Every OVOS skill, plugin, addon or tool we could dig up across GitHub.<br>
       <strong>Found</strong> automatically · <strong>tested</strong> on <em>testing</em>, <em>alpha</em> and <em>stable</em> ·
@@ -17,6 +19,7 @@
     </p>
     <p class="stats-line" id="stats-line"></p>
     <p class="queue-line" id="queue-line" hidden></p>
+    <p class="nugget-line" id="nugget-line" hidden></p>
 
     <div class="info-group">
     <details class="legend">
@@ -26,8 +29,7 @@
         <ul>
           <li><strong>🔎 What we found</strong>: GitHub is searched every few hours
             (code, topics, repo names) and each repo is checked against PyPI, its
-            GitHub releases and OVOS's own
-            <a href="https://openvoiceos.github.io/OVOS-skills-store/">upcoming Skill Store</a>.
+            GitHub releases and OVOS Localize.
             That gives the badges such as <em>Looks Complete</em>. They describe the
             repo, not whether it works.</li>
           <li><strong>🧪 What we tested</strong>: every Looks Complete skill and pipeline
@@ -38,6 +40,11 @@
             device, and reports from users' own setups, shown next to our result, never
             as it. <a href="for-maintainers.html#device-reports">Maintainer and user reports</a></li>
         </ul>
+        <p><strong>🗺️ How it all fits together</strong>:
+          <a href="https://emkay.ai/atlas/">OVOS Atlas</a> reads every repo listed here, and all of
+          OpenVoiceOS, from the code every night – the bus messages each one sends and hears, its
+          settings, and a map of the whole ecosystem. Klondike says what exists; the atlas shows how it
+          works. A card's <em>See it in OVOS Atlas</em> goes to its page there.</p>
         <p>The release channels, each with its own label on every card:</p>
         <ul>
           <li><strong>testing</strong>: what the OVOS installer installs by default, so
@@ -49,11 +56,13 @@
           channel's live version list, and a skill is tested again when that list or the skill's own release changes.</p>
         <p><strong>Maintainer?</strong> Add the <code>ovos</code> topic to get found, a
           <code>skill.json</code> to get classified, a PyPI package and a GitHub release to
-          reach Looks Complete and get tested. <a href="for-maintainers.html">📖 Guide for maintainers</a></p>
+          reach Looks Complete and get tested. <a href="for-maintainers.html">📖 Guide for maintainers</a>
+          · <a href="profiles.html">📊 Test overview by install profile</a></p>
         <p class="setup-note">Why "Klondike"? A hand-built list once tried to catalog the
           Mycroft/OVOS skills; it went stale and is gone. This one digs itself.
-          <a href="https://github.com/andlo/ovos-klondike-mercantile/releases">Release notes</a> ·
-          <a href="https://github.com/andlo/ovos-klondike-mercantile/issues/new?title=Idea%3A+&labels=enhancement&body=%3C%21--+what+would+you+like+to+see%3F+--%3E">Suggest an idea</a></p>
+          <a href="https://github.com/emkay-voice/klondike/releases">Release notes</a> ·
+          <a href="https://github.com/orgs/emkay-voice/discussions/categories/store-skills">Questions and ideas</a> ·
+          <a href="https://github.com/emkay-voice/klondike/issues">Something wrong?</a></p>
       </div>
     </details>
 
@@ -71,7 +80,7 @@
       <h3 class="legend-subhead">🔎 What we found (badges)</h3>
       <dl>
         <dt><span class="badge badge-verified">Looks Complete</span></dt>
-        <dd>Has a proper <code>skill.json</code>/entry-point declaration, is published on PyPI, and has a GitHub release - OR is already listed in OVOS's own upcoming Skill Store (not yet officially launched; a stronger signal on its own, since that store doesn't require PyPI or a release either). Not the same as confirmed working: see <em>What we tested</em> above.</dd>
+        <dd>Has a proper <code>skill.json</code>/entry-point declaration, is published on PyPI, and has a GitHub release. Not the same as confirmed working: see <em>What we tested</em> above.</dd>
 
         <dt><span class="badge badge-partial">Incomplete</span></dt>
         <dd>Has a <code>skill.json</code>, but is missing a PyPI release and/or a GitHub release.</dd>
@@ -91,11 +100,14 @@
         <dt><span class="badge badge-online">Needs Internet (WAN)</span></dt>
         <dd>Fetches content from the internet to function.</dd>
 
-        <dt><span class="badge badge-store">OVOS Store</span></dt>
-        <dd>Also listed in OVOS's own upcoming Skill Store (not yet officially launched).</dd>
-
         <dt><span class="badge badge-key">API key</span></dt>
         <dd>Requires an API key or similar credential to configure.</dd>
+
+        <dt><span class="badge badge-type">Control panel page</span> <span class="badge badge-type">Settings</span></dt>
+        <dd>Brings its own page to ovos-control-panel (<code>controlpanel.json</code>), or has settings the control panel can show (<code>settingsmeta.json</code>).</dd>
+
+        <dt><span class="badge badge-type">Own GUI</span> <span class="badge badge-type">Uses the screen</span></dt>
+        <dd>Ships its own GUI pages (<code>.qml</code>), or shows text and pictures through OVOS' shared GUI pages. Read from the code, not tried on a screen.</dd>
 
         <dt><span class="badge badge-warn">Not on PyPI / No release / No license</span></dt>
         <dd>Exactly what it says - shown as a plain fact, not a reason to exclude the skill.</dd>
@@ -125,9 +137,9 @@
             <option value="newest">Newest</option>
           </select>
         </label>
-        <label class="toolbar-select site-lang-switcher">
-          <span aria-hidden="true">🌐</span>
-          <select id="site-lang" aria-label="Display language"></select>
+        <label class="toolbar-select site-lang-switcher" title="Shows skill names, descriptions and example sentences in this language where the skill has a translation (English otherwise). The store itself stays in English.">
+          <span>Skill text</span>
+          <select id="site-lang" aria-label="Language for skill text"></select>
         </label>
       </div>
     </div>
@@ -162,7 +174,9 @@
   <footer>
     <p>
       <a href="for-maintainers.html">Want your repo listed or classified correctly?</a> ·
+      <a href="profiles.html">Test overview</a> ·
       <a href="skills.json">Raw JSON feed</a> ·
+      <a href="https://emkay.ai/atlas/">OVOS Atlas</a> – how it all fits together ·
       Regenerated automatically via GitHub Actions, every few hours.
     </p>
   </footer>
@@ -171,5 +185,6 @@
   <script src="legend.js"></script>
   <script src="filters.js"></script>
   <script src="app.js"></script>
+  <script src="nugget.js"></script>
 </body>
 </html>

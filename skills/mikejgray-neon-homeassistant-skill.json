@@ -29,7 +29,7 @@
   "license": "Apache-2.0",
   "archived": false,
   "author": "mikejgray",
-  "tier": 1,
+  "tier": 2,
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 8,
@@ -37,11 +37,12 @@
   "open_issues": 3,
   "on_pypi": true,
   "has_release": false,
-  "in_ovos_store": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Installation on Neon",
@@ -55,35 +56,18 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-01-23T04:50:44Z",
   "last_updated": "2025-01-29T02:26:15.220908Z",
+  "pushed_at": "2025-07-03T01:55:41Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "compat": {
-    "badge_id": "neon_homeassistant_skill.mikejgray",
-    "channels": {
-      "stable": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.0.24",
-        "tested_at": "2026-10-02T06:28:37+00:00",
-        "channel_pinned": false
-      },
-      "testing": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.0.24",
-        "tested_at": "2026-10-02T06:39:21+00:00",
-        "channel_pinned": false
-      },
-      "alpha": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.0.24",
-        "tested_at": "2026-10-02T06:59:37+00:00",
-        "channel_pinned": false
-      }
-    }
-  }
+  "pypi_latest": "0.0.24",
+  "pypi_released": "2025-01-29T02:26:15.220908Z",
+  "pypi_latest_released": "2025-01-29T02:26:15.220908Z",
+  "requires_python": "<4.0,>=3.9",
+  "pypi_yanked": [
+    "0.0.12a9",
+    "0.0.12a8",
+    "0.0.12a7",
+    "0.0.12a6",
+    "0.0.12a5"
+  ]
 }

@@ -16,6 +16,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/JarbasHiveMind/hivemind-audio-binary-protocol",
   "package_name": "hivemind-audio-binary-protocol",
   "pypi_version": "2.1.5",
@@ -26,15 +28,16 @@
   "component_type": "Tool",
   "type_group": "Tool",
   "stars": 0,
-  "forks": 0,
-  "open_issues": 3,
+  "forks": 1,
+  "open_issues": 9,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -50,6 +53,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-10-24T10:23:15Z",
   "last_updated": "2026-03-04T19:09:21.305984Z",
+  "pushed_at": "2026-12-22T15:43:29Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "2.3.0a1",
+  "pypi_released": "2026-03-04T19:09:21.305984Z",
+  "pypi_latest_released": "2026-12-22T17:24:44.891929Z"
 }

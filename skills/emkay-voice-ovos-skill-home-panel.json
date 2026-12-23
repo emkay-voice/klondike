@@ -1,0 +1,221 @@
+{
+  "id": "emkay-voice-ovos-skill-home-panel",
+  "skill_id": "ovos-skill-home-panel.emkay-voice",
+  "name": "Home buttons",
+  "description": "The home's buttons on the screen: the room you are in first, then what matters right now, the scenes, the other rooms and the whole house \u2013 swipe between them and tap to turn things on and off. Can come by itself as a screensaver.",
+  "examples": [
+    "Show the home buttons",
+    "Show the buttons in the kitchen",
+    "Show the house"
+  ],
+  "tags": [
+    "home",
+    "smart home",
+    "buttons",
+    "screen",
+    "emkay"
+  ],
+  "category": "Home",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-home-panel/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-home-panel",
+  "package_name": "ovos-skill-home-panel",
+  "pypi_version": "0.1.0a7",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 2,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "own",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Botons de la casa",
+      "description": "Els botons de la casa a la pantalla: primer l'habitaci\u00f3 on ets, despr\u00e9s el que importa ara, les escenes, les altres habitacions i tota la casa \u2013 llisca entre elles i toca per encendre i apagar. Pot venir sol com a estalvi de pantalla.",
+      "examples": [
+        "Mostra els botons de la casa",
+        "Mostra els botons de la cuina",
+        "Mostra la casa"
+      ]
+    },
+    "da-dk": {
+      "name": "Husets knapper",
+      "description": "Hjemmets knapper p\u00e5 sk\u00e6rmen: det rum, du st\u00e5r i, f\u00f8rst, s\u00e5 det, der er v\u00e6rd at se lige nu, scenerne, de andre rum og hele huset \u2013 swipe mellem dem, og tryk for at t\u00e6nde og slukke. Kan komme af sig selv som pausesk\u00e6rm.",
+      "examples": [
+        "Vis husets knapper",
+        "Vis knapperne i k\u00f8kkenet",
+        "Vis huset"
+      ]
+    },
+    "de-de": {
+      "name": "Hauskn\u00f6pfe",
+      "description": "Die Kn\u00f6pfe deines Zuhauses auf dem Bildschirm: zuerst der Raum, in dem du bist, dann was gerade wichtig ist, die Szenen, die anderen R\u00e4ume und das ganze Haus \u2013 wische zwischen ihnen und tippe zum Ein- und Ausschalten. Kann von selbst als Bildschirmschoner kommen.",
+      "examples": [
+        "Zeige die Hauskn\u00f6pfe",
+        "Zeige die Kn\u00f6pfe in der K\u00fcche",
+        "Zeig das Haus"
+      ]
+    },
+    "es-es": {
+      "name": "Botones de la casa",
+      "description": "Los botones de la casa en la pantalla: primero la habitaci\u00f3n en la que est\u00e1s, luego lo que importa ahora, las escenas, las dem\u00e1s habitaciones y toda la casa \u2013 desliza entre ellas y toca para encender y apagar. Puede venir solo como salvapantallas.",
+      "examples": [
+        "Muestra los botones de la casa",
+        "Muestra los botones de la cocina",
+        "Muestra la casa"
+      ]
+    },
+    "eu-es": {
+      "name": "Etxeko botoiak",
+      "description": "Etxeko botoiak pantailan: lehenik zauden gela, gero orain garrantzitsua dena, eszenak, beste gelak eta etxe osoa \u2013 irristatu haien artean eta ukitu gauzak pizteko eta itzaltzeko. Pantaila-babesle gisa bere kabuz etor daiteke.",
+      "examples": [
+        "Erakutsi etxeko botoiak",
+        "Erakutsi sukaldea pantailan",
+        "Erakutsi etxea"
+      ]
+    },
+    "fr-fr": {
+      "name": "Boutons de la maison",
+      "description": "Les boutons de la maison \u00e0 l'\u00e9cran : d'abord la pi\u00e8ce o\u00f9 tu es, puis ce qui compte maintenant, les sc\u00e8nes, les autres pi\u00e8ces et toute la maison \u2013 glisse entre elles et touche pour allumer et \u00e9teindre. Peut venir tout seul comme \u00e9conomiseur d'\u00e9cran.",
+      "examples": [
+        "Montre les boutons de la maison",
+        "Montre les boutons de la cuisine",
+        "Montre la maison"
+      ]
+    },
+    "gl-es": {
+      "name": "Bot\u00f3ns da casa",
+      "description": "Os bot\u00f3ns da casa na pantalla: primeiro a habitaci\u00f3n na que est\u00e1s, despois o que importa agora, as escenas, as outras habitaci\u00f3ns e toda a casa \u2013 esvara entre elas e toca para acender e apagar. Pode vir s\u00f3 como protector de pantalla.",
+      "examples": [
+        "Amosa os bot\u00f3ns da casa",
+        "Amosa os bot\u00f3ns da coci\u00f1a",
+        "Amosa a casa"
+      ]
+    },
+    "it-it": {
+      "name": "Pulsanti della casa",
+      "description": "I pulsanti della casa sullo schermo: prima la stanza in cui sei, poi ci\u00f2 che conta adesso, le scene, le altre stanze e tutta la casa \u2013 scorri tra loro e tocca per accendere e spegnere. Pu\u00f2 arrivare da solo come salvaschermo.",
+      "examples": [
+        "Mostra i pulsanti della casa",
+        "Mostra i pulsanti della cucina",
+        "Mostra la casa"
+      ]
+    },
+    "nb-no": {
+      "name": "Husets knapper",
+      "description": "Hjemmets knapper p\u00e5 skjermen: rommet du st\u00e5r i f\u00f8rst, s\u00e5 det som er verdt \u00e5 se akkurat n\u00e5, scenene, de andre rommene og hele huset \u2013 sveip mellom dem og trykk for \u00e5 sl\u00e5 av og p\u00e5. Kan komme av seg selv som skjermsparer.",
+      "examples": [
+        "Vis husets knapper",
+        "Vis knappene p\u00e5 kj\u00f8kkenet",
+        "Vis huset"
+      ]
+    },
+    "nl-nl": {
+      "name": "Huisknoppen",
+      "description": "De knoppen van je huis op het scherm: eerst de kamer waar je bent, dan wat er nu toe doet, de sc\u00e8nes, de andere kamers en het hele huis \u2013 veeg ertussen en tik om dingen aan en uit te zetten. Kan vanzelf komen als schermbeveiliging.",
+      "examples": [
+        "Toon de huisknoppen",
+        "Toon de knoppen in de keuken",
+        "Laat het huis zien"
+      ]
+    },
+    "pt-br": {
+      "name": "Bot\u00f5es da casa",
+      "description": "Os bot\u00f5es da casa na tela: primeiro o c\u00f4modo onde voc\u00ea est\u00e1, depois o que importa agora, as cenas, os outros c\u00f4modos e a casa toda \u2013 deslize entre eles e toque para ligar e desligar. Pode vir sozinho como protetor de tela.",
+      "examples": [
+        "Mostre os bot\u00f5es da casa",
+        "Mostre os bot\u00f5es da cozinha",
+        "Mostre a casa"
+      ]
+    },
+    "pt-pt": {
+      "name": "Bot\u00f5es da casa",
+      "description": "Os bot\u00f5es da casa no ecr\u00e3: primeiro a divis\u00e3o onde est\u00e1s, depois o que importa agora, as cenas, as outras divis\u00f5es e a casa toda \u2013 desliza entre elas e toca para ligar e desligar. Pode vir sozinho como prote\u00e7\u00e3o de ecr\u00e3.",
+      "examples": [
+        "Mostra os bot\u00f5es da casa",
+        "Mostra os bot\u00f5es da cozinha",
+        "Mostra a casa"
+      ]
+    },
+    "sv-se": {
+      "name": "Husets knappar",
+      "description": "Hemmets knappar p\u00e5 sk\u00e4rmen: rummet du st\u00e5r i f\u00f6rst, sedan det som \u00e4r v\u00e4rt att se just nu, scenerna, de andra rummen och hela huset \u2013 svep mellan dem och tryck f\u00f6r att t\u00e4nda och sl\u00e4cka. Kan komma av sig sj\u00e4lv som sk\u00e4rmsl\u00e4ckare.",
+      "examples": [
+        "Visa husets knappar",
+        "Visa knapparna i k\u00f6ket",
+        "Visa huset"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-20T19:59:32Z",
+  "last_updated": "2026-12-21T14:30:35.353197Z",
+  "pushed_at": "2026-12-21T14:29:29Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a7",
+  "pypi_released": "2026-12-23T00:01:30.577097Z",
+  "pypi_latest_released": "2026-12-23T00:01:30.577097Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-home-panel.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-23T09:31:22+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 3/3 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-23T09:30:14+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 3,
+          "counted": 3
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a7",
+        "tested_at": "2026-12-23T09:04:22+00:00",
+        "channel_pinned": false
+      }
+    }
+  }
+}

@@ -11,6 +11,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-messagebus",
   "package_name": "ovos-messagebus",
   "pypi_version": "0.0.10",
@@ -22,14 +24,15 @@
   "type_group": "Tool",
   "stars": 1,
   "forks": 3,
-  "open_issues": 3,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -41,6 +44,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-12-01T14:45:41Z",
   "last_updated": "2025-03-19T13:41:58.251600Z",
+  "pushed_at": "2026-12-22T16:15:10Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.7a1",
+  "pypi_released": "2025-03-19T13:41:58.251600Z",
+  "pypi_latest_released": "2026-12-07T22:17:18.598955Z"
 }

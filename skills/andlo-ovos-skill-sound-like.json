@@ -33,7 +33,6 @@
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "hybrid",
   "requires_api_key": true,
@@ -44,6 +43,8 @@
       "label": "freesound.org API key (optional)"
     }
   ],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -68,47 +69,48 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T17:10:48Z",
   "last_updated": "2026-10-01T10:11:05.126376Z",
+  "pushed_at": "2026-10-01T16:20:38Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.0.3",
   "compat": {
     "badge_id": "ovos-skill-sound-like.andlo",
     "channels": {
       "stable": {
-        "label": "\u2713 loads \u00b7 3/6 golden",
-        "state": "warn",
-        "level": 2,
-        "version_tested": "0.0.3",
-        "tested_at": "2026-10-02T06:31:29+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 3,
-          "counted": 6
-        }
-      },
-      "testing": {
-        "label": "\u2713 loads \u00b7 3/6 golden",
-        "state": "warn",
-        "level": 2,
-        "version_tested": "0.0.3",
-        "tested_at": "2026-10-02T06:45:58+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 3,
-          "counted": 6
-        }
-      },
-      "alpha": {
-        "label": "\u2713 6/6 golden",
+        "label": "\u2713 3/3 golden",
         "state": "pass",
         "level": 3,
         "version_tested": "0.0.3",
-        "tested_at": "2026-10-02T07:17:33+00:00",
+        "tested_at": "2026-10-04T11:10:35+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 6,
-          "counted": 6
+          "hit": 3,
+          "counted": 3
         }
+      },
+      "testing": {
+        "label": "\u2713 3/3 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.0.3",
+        "tested_at": "2026-10-04T10:52:23+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 3,
+          "counted": 3
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.0.3",
+        "tested_at": "2026-12-23T09:20:55+00:00",
+        "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-10-01T10:11:05.126376Z",
+  "pypi_latest_released": "2026-10-01T10:11:05.126376Z",
+  "requires_python": ">=3.9"
 }

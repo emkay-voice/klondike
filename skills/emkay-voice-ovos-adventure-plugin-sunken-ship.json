@@ -1,0 +1,214 @@
+{
+  "id": "emkay-voice-ovos-adventure-plugin-sunken-ship",
+  "skill_id": "ovos-adventure-plugin-sunken-ship.emkay-voice",
+  "name": "The sunken ship",
+  "description": "Trapped in a wreck at the bottom of the sea \u2013 find a way out. Based on \u00c5ke Forslund's Underwater Adventure.",
+  "examples": [
+    "play The sunken ship",
+    "take the torch",
+    "go out",
+    "look at the plaque",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-sunken-ship/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-sunken-ship",
+  "package_name": "ovos-adventure-plugin-sunken-ship",
+  "pypi_version": "0.1.1",
+  "license": "GPL-3.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "El vaixell enfonsat",
+      "description": "Atrapat en un derelicte al fons del mar: troba una sortida. Basat en Underwater Adventure d'\u00c5ke Forslund.",
+      "examples": [
+        "juga a El vaixell enfonsat",
+        "agafa la llanterna",
+        "ves fora",
+        "mira el cartell",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "Det sunkne skib",
+      "description": "Fanget i et vrag p\u00e5 havets bund \u2013 find en vej ud. Bygget p\u00e5 \u00c5ke Forslunds Underwater Adventure.",
+      "examples": [
+        "spil Det sunkne skib",
+        "tag lygten",
+        "g\u00e5 ud",
+        "kig p\u00e5 plakaten",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Das versunkene Schiff",
+      "description": "Gefangen in einem Wrack am Meeresgrund \u2013 finde einen Weg hinaus. Nach \u00c5ke Forslunds Underwater Adventure.",
+      "examples": [
+        "spiel Das versunkene Schiff",
+        "nimm die taschenlampe",
+        "geh raus",
+        "untersuche das plakat",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "El barco hundido",
+      "description": "Atrapado en un pecio en el fondo del mar: encuentra una salida. Basado en Underwater Adventure de \u00c5ke Forslund.",
+      "examples": [
+        "juega a El barco hundido",
+        "coge la linterna",
+        "ve fuera",
+        "mira el cartel",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Itsasontzi hondoratua",
+      "description": "Itsas hondoko ontzi hondakin batean harrapatuta: aurkitu irteera bat. \u00c5ke Forslunden Underwater Adventure-n oinarritua.",
+      "examples": [
+        "jolastu Itsasontzi hondoratua",
+        "hartu linterna",
+        "joan kanpora",
+        "begiratu kartela",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "Le navire englouti",
+      "description": "Prisonnier d'une \u00e9pave au fond de la mer \u2013 trouvez une issue. D'apr\u00e8s Underwater Adventure d'\u00c5ke Forslund.",
+      "examples": [
+        "joue \u00e0 Le navire englouti",
+        "prends la lampe",
+        "va dehors",
+        "regarde l'affiche",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "O barco afundido",
+      "description": "Atrapado nun pecio no fondo do mar: atopa unha sa\u00edda. Baseado en Underwater Adventure de \u00c5ke Forslund.",
+      "examples": [
+        "xoga a O barco afundido",
+        "colle a lanterna",
+        "vai f\u00f3ra",
+        "mira o cartaz",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "La nave affondata",
+      "description": "Intrappolato in un relitto sul fondo del mare: trova una via d'uscita. Basato su Underwater Adventure di \u00c5ke Forslund.",
+      "examples": [
+        "gioca a La nave affondata",
+        "prendi la torcia",
+        "vai fuori",
+        "guarda il manifesto",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Det sunkne skipet",
+      "description": "Fanget i et vrak p\u00e5 havbunnen \u2013 finn en vei ut. Bygget p\u00e5 \u00c5ke Forslunds Underwater Adventure.",
+      "examples": [
+        "spill Det sunkne skipet",
+        "ta lykten",
+        "g\u00e5 ut",
+        "se p\u00e5 plakaten",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "Het gezonken schip",
+      "description": "Opgesloten in een wrak op de zeebodem \u2013 vind een uitweg. Gebaseerd op Underwater Adventure van \u00c5ke Forslund.",
+      "examples": [
+        "speel Het gezonken schip",
+        "pak de zaklamp",
+        "ga naar buiten",
+        "bekijk de poster",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "O navio afundado",
+      "description": "Preso em um naufr\u00e1gio no fundo do mar: encontre uma sa\u00edda. Baseado em Underwater Adventure, de \u00c5ke Forslund.",
+      "examples": [
+        "jogar O navio afundado",
+        "pegue a lanterna",
+        "v\u00e1 para fora",
+        "olhe o cartaz",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "O navio afundado",
+      "description": "Preso num naufr\u00e1gio no fundo do mar: encontra uma sa\u00edda. Baseado em Underwater Adventure, de \u00c5ke Forslund.",
+      "examples": [
+        "jogar O navio afundado",
+        "apanha a lanterna",
+        "vai para fora",
+        "olha para o cartaz",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "Det sjunkna skeppet",
+      "description": "Inst\u00e4ngd i ett vrak p\u00e5 havets botten \u2013 hitta en v\u00e4g ut. Bygger p\u00e5 \u00c5ke Forslunds Underwater Adventure.",
+      "examples": [
+        "spela Det sjunkna skeppet",
+        "ta lampan",
+        "g\u00e5 ut",
+        "titta p\u00e5 affischen",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-12-05T21:15:12Z",
+  "last_updated": "2026-12-09T21:08:56.999602Z",
+  "pushed_at": "2026-12-13T20:51:56Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-09T21:08:56.999602Z",
+  "pypi_latest_released": "2026-12-09T21:08:56.999602Z",
+  "requires_python": ">=3.10"
+}

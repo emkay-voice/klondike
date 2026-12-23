@@ -22,12 +22,13 @@
   "forks": 0,
   "open_issues": 7,
   "on_pypi": false,
-  "has_release": false,
-  "in_ovos_store": false,
+  "has_release": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Configuration",
@@ -48,6 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-06-01T01:56:20Z",
   "last_updated": "2026-02-10T19:23:09Z",
+  "pushed_at": "2026-02-10T19:23:09Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

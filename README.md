@@ -1,4 +1,4 @@
-# ⛏️ OVOS Klondike Mercantile
+# <img src='https://raw.githubusercontent.com/emkay-voice/klondike/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> OVOS Klondike Mercantile
 
 A global, automatically-discovered directory of **OVOS skills,
 plugins, addons, and tools across all of GitHub** - not just one
@@ -7,10 +7,16 @@ is a curated personal store, this is the mercantile at the edge of
 town: everything that might be gold gets a place on the shelf,
 clearly labeled by how sure we are it's the real thing.
 
-**Live site**: [andlo.github.io/ovos-klondike-mercantile](https://andlo.github.io/ovos-klondike-mercantile/)
+**Live site**: [emkay.ai/klondike](https://emkay.ai/klondike/)
+
+It lives with Emkay ([emkay-voice](https://github.com/emkay-voice)) and digs for all of OpenVoiceOS.
+Its sibling [OVOS Atlas](https://emkay.ai/atlas/) reads every repo found here from the code every
+night and shows how it all fits together – Klondike says what exists, the atlas how it works.
+(It used to be `andlo/ovos-klondike-mercantile` at `andlo.github.io/ovos-klondike-mercantile/`;
+the old pages send you on, and the data files are still served there for programs that read them.)
 
 **Maintaining an OVOS repo and want it listed or correctly classified?**
-See [Getting your repo found and correctly listed](https://andlo.github.io/ovos-klondike-mercantile/for-maintainers.html)
+See [Getting your repo found and correctly listed](https://emkay.ai/klondike/for-maintainers.html)
 for the actual, practical checklist - what follows below is the
 deeper technical explanation for anyone curious how the discovery
 itself works.
@@ -77,11 +83,7 @@ manifest** was found for its actual type - not specifically
 
 - **Looks Complete** (tier 1): has a confirmed manifest for its type
   (`skill.json` for Skills, or a declared entry-points group for
-  Plugins), published on PyPI, has a GitHub release - **or** is
-  already listed in OVOS's own [upcoming Skill Store](https://openvoiceos.github.io/OVOS-skills-store/)
-  (not yet officially launched), which is treated as an even
-  stronger completeness signal (a maintainer reviewed and merged it)
-  since that store doesn't require PyPI or a release either.
+  Plugins), published on PyPI and has a GitHub release.
   Deliberately *not* called "Verified" - this checks that the
   expected pieces are present, not that the thing actually works.
 - **Incomplete** (tier 2): has a confirmed manifest, but is missing
@@ -101,9 +103,6 @@ manifest** was found for its actual type - not specifically
 Each entry is checked against:
 - **PyPI** - latest version, release date, and dependencies (the
   latter feeds the offline/hybrid/online badge - see below).
-- **OVOS's own upcoming Skill Store** (not yet officially launched) -
-  entries already listed there get an "OVOS Store" badge (and the
-  tier-1 override above).
 - **[OVOS Localize](https://openvoiceos.github.io/ovos-localize/)** -
   the official translation platform's own tracked-repo list. Entries
   it tracks get a right-aligned "Translate"/"Help Translate" link.
@@ -178,7 +177,7 @@ offered by the installer today; kept for the next stable release)
 (issue #6, phases 1-2):
 
 - **Level 1, installs:** `pip install` under the channel's own
-  `constraints-<channel>.txt` from OpenVoiceOS/ovos-releases (the file the
+  `constraints-<channel>.txt` from OpenVoiceOS/OpenVoiceOS (the file the
   installer itself uses), fetched live.
   When the channel pins the package itself, that pinned version is tested.
 - **Level 2, loads:** booted in MiniCroft with every language the
@@ -231,6 +230,25 @@ translate/lang-detect plugins, and a test driver (ovoscope) whose own
 declared requirements accept the channel. On stable that is ovoscope
 0.6.0, driven through the same boot helper.
 
+A real device can be brought onto the same stack with ovos-tui-client's
+`ovos-tui --set-channel <channel>` (0.3.0a6 or newer), run on the device after
+the OVOS installer (in its OVOS venv, as the user that owns it);
+`scripts/compat/device_setup.sh <channel>` does the same for a device without
+ovos-tui-client, and is where it was prototyped. An installer
+install is not always the channel: it resolves in separate batches, and
+on alpha with pre-releases allowed for everything, so a device can end up
+below the channel's floors, with third-party betas (httpx 1.0.dev6 broke
+huggingface_hub and with it ovos-m2v-pipeline, OpenVoiceOS/ovos-installer#635)
+and with plugins whose caps conflict with the core. The script does what
+this store does: the channel's stack packages by name under the live
+constraints (pip, no `--pre`), the `LOCKED_STACK` pinned, everything else
+the channel names upgraded under constraints and lock, and pre-releases
+outside the channel moved to final releases unless a dependent asks for
+one. What cannot follow the channel is reported, never downgraded into
+place. On a Mark II this gave the same versions as `klondike-stack-alpha.txt`.
+The two must keep the same rules: `LOCKED_STACK` here, `setchannel.LOCKED_STACK`
+there.
+
 Results that are not the package's fault are never shown as a failure:
 `error` (infrastructure trouble, retried next run), `unsupported`
 (stable's ovos-core has no loader for third-party pipeline plugins) and
@@ -253,7 +271,7 @@ fails 0, untested 1, loads 2, golden routing 3 plus the share routed; ties
 by stars), a section on the detail page
 (level, date, versions tested against, failure reason, log excerpt,
 languages), and a README badge via a shields.io endpoint on Pages:
-`https://img.shields.io/endpoint?url=https://andlo.github.io/ovos-klondike-mercantile/badges/<skill_id>/<channel>.json`.
+`https://img.shields.io/endpoint?url=https://emkay.ai/klondike/badges/<skill_id>/<channel>.json`.
 The badge id is the id the skill registers under (from its entry point),
 falling back to the entry id if two entries would share it.
 
@@ -357,7 +375,18 @@ discovery search.
 - [andlo/ovos-skills-directory](https://github.com/andlo/ovos-skills-directory) -
   andlo's own curated, personal skill directory (higher bar: PyPI-published
   only, no tiers).
-- [OpenVoiceOS/OVOS-skills-store](https://github.com/OpenVoiceOS/OVOS-skills-store) -
-  OVOS's own upcoming, PR-reviewed Skill Store (not yet officially launched).
+- [OVOS Atlas](https://emkay.ai/atlas/) ([emkay-voice/atlas](https://github.com/emkay-voice/atlas)) -
+  every repo listed here and all of OpenVoiceOS, read from the code every night: bus messages,
+  settings, OVOS' release channels and a map of the whole ecosystem.
 - [OpenVoiceOS/ovos-localize](https://github.com/OpenVoiceOS/ovos-localize) -
   the official translation platform.
+
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Store & Skills](https://github.com/orgs/emkay-voice/discussions/categories/store-skills) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/klondike/issues).
+
+## License
+
+GPL-3.0 – see [LICENSE](https://github.com/emkay-voice/klondike/blob/main/LICENSE). Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
+
+The headings' typeface is Abril Fatface by TypeTogether, under the SIL Open Font License 1.1.

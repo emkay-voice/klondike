@@ -1,0 +1,214 @@
+{
+  "id": "emkay-voice-ovos-adventure-plugin-hatchery",
+  "skill_id": "ovos-adventure-plugin-hatchery.emkay-voice",
+  "name": "The Hatchery",
+  "description": "You have just hatched as a brand new voice skill. Find your words, catch the Message Bus and get installed on a real device.",
+  "examples": [
+    "play The Hatchery",
+    "take the light ring",
+    "look at the egg",
+    "take the intents",
+    "help"
+  ],
+  "tags": [
+    "emkay",
+    "adventure",
+    "game"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-adventure-plugin-hatchery/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-adventure-plugin-hatchery",
+  "package_name": "ovos-adventure-plugin-hatchery",
+  "pypi_version": "0.1.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Adventure Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "La Incubadora",
+      "description": "Acabes de n\u00e9ixer com una skill de veu nova de trinca. Troba les teves paraules, agafa l'autob\u00fas dels missatges i fes que t'instal\u00b7lin en un dispositiu de deb\u00f2.",
+      "examples": [
+        "juga a La Incubadora",
+        "agafa l'anell de llum",
+        "mira l'ou",
+        "agafa els intents",
+        "ajuda"
+      ]
+    },
+    "da-dk": {
+      "name": "Rugeriet",
+      "description": "Du er lige kl\u00e6kket som en splinterny stemmeskill. Find dine ord, n\u00e5 Message Bussen og bliv installeret p\u00e5 en rigtig enhed.",
+      "examples": [
+        "spil Rugeriet",
+        "tag lysringen",
+        "kig p\u00e5 \u00e6gget",
+        "tag intents",
+        "hj\u00e6lp"
+      ]
+    },
+    "de-de": {
+      "name": "Die Br\u00fcterei",
+      "description": "Du bist gerade als brandneuer Sprach-Skill geschl\u00fcpft. Finde deine W\u00f6rter, erwische den Message-Bus und lass dich auf einem echten Ger\u00e4t installieren.",
+      "examples": [
+        "spiel Die Br\u00fcterei",
+        "nimm den lichtring",
+        "untersuche das ei",
+        "nimm die intents",
+        "Hilfe"
+      ]
+    },
+    "es-es": {
+      "name": "La Incubadora",
+      "description": "Acabas de nacer como una skill de voz nuevecita. Encuentra tus palabras, coge el autob\u00fas de los mensajes y haz que te instalen en un dispositivo de verdad.",
+      "examples": [
+        "juega a La Incubadora",
+        "coge el anillo de luz",
+        "mira el huevo",
+        "coge los intents",
+        "ayuda"
+      ]
+    },
+    "eu-es": {
+      "name": "Txitoldegia",
+      "description": "Ahots-skill berri-berri gisa jaio berri zara. Aurkitu zure hitzak, hartu mezuen autobusa eta lortu benetako gailu batean instalatzea.",
+      "examples": [
+        "jolastu Txitoldegia",
+        "hartu argi eraztuna",
+        "begiratu arrautza",
+        "hartu intentak",
+        "laguntza"
+      ]
+    },
+    "fr-fr": {
+      "name": "La Couveuse",
+      "description": "Tu viens d'\u00e9clore : tu es une toute nouvelle skill vocale. Trouve tes mots, attrape le bus des messages et fais-toi installer sur un vrai appareil.",
+      "examples": [
+        "joue \u00e0 La Couveuse",
+        "prends l'anneau lumineux",
+        "regarde l'\u0153uf",
+        "prends les intents",
+        "aide"
+      ]
+    },
+    "gl-es": {
+      "name": "A Incubadora",
+      "description": "Acabas de nacer coma unha skill de voz nov\u00ed\u00f1a. Atopa as t\u00faas palabras, colle o autob\u00fas das mensaxes e fai que te instalen nun dispositivo de verdade.",
+      "examples": [
+        "xoga a A Incubadora",
+        "colle o anel de luz",
+        "mira o ovo",
+        "colle os intents",
+        "axuda"
+      ]
+    },
+    "it-it": {
+      "name": "L'Incubatrice",
+      "description": "Sei appena nata: una skill vocale nuova di zecca. Trova le tue parole, prendi il bus dei messaggi e fatti installare su un vero dispositivo.",
+      "examples": [
+        "gioca a L'Incubatrice",
+        "prendi l'anello luminoso",
+        "guarda l'uovo",
+        "prendi gli intent",
+        "aiuto"
+      ]
+    },
+    "nb-no": {
+      "name": "Rugeriet",
+      "description": "Du har akkurat klekket som en splitter ny stemmeskill. Finn ordene dine, rekk Message-bussen og bli installert p\u00e5 en ekte enhet.",
+      "examples": [
+        "spill Rugeriet",
+        "ta lysringen",
+        "se p\u00e5 egget",
+        "ta intentene",
+        "hjelp"
+      ]
+    },
+    "nl-nl": {
+      "name": "De Broederij",
+      "description": "Je bent net uitgekomen als gloednieuwe spraakskill. Vind je woorden, haal de Message-bus en laat je installeren op een echt apparaat.",
+      "examples": [
+        "speel De Broederij",
+        "pak de lichtring",
+        "bekijk het ei",
+        "pak de intents",
+        "help"
+      ]
+    },
+    "pt-br": {
+      "name": "A Chocadeira",
+      "description": "Voc\u00ea acabou de nascer como uma skill de voz novinha em folha. Encontre suas palavras, pegue o \u00f4nibus das mensagens e seja instalada num dispositivo de verdade.",
+      "examples": [
+        "jogar A Chocadeira",
+        "pegue o anel de luz",
+        "olhe o ovo",
+        "pegue os intents",
+        "ajuda"
+      ]
+    },
+    "pt-pt": {
+      "name": "A Chocadeira",
+      "description": "Acabaste de nascer como uma skill de voz novinha em folha. Encontra as tuas palavras, apanha o autocarro das mensagens e faz com que te instalem num dispositivo a s\u00e9rio.",
+      "examples": [
+        "jogar A Chocadeira",
+        "apanha o anel de luz",
+        "olha para o ovo",
+        "apanha os intents",
+        "ajuda"
+      ]
+    },
+    "sv-se": {
+      "name": "Kl\u00e4ckeriet",
+      "description": "Du har just kl\u00e4ckts som en helt ny r\u00f6stskill. Hitta dina ord, hinn med Message-bussen och bli installerad p\u00e5 en riktig enhet.",
+      "examples": [
+        "spela Kl\u00e4ckeriet",
+        "ta ljusringen",
+        "titta p\u00e5 \u00e4gget",
+        "ta intenterna",
+        "hj\u00e4lp"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-12-05T23:41:07Z",
+  "last_updated": "2026-12-09T21:08:57.678633Z",
+  "pushed_at": "2026-12-13T20:51:53Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-09T21:08:57.678633Z",
+  "pypi_latest_released": "2026-12-09T21:08:57.678633Z",
+  "requires_python": ">=3.10"
+}

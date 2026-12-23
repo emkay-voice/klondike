@@ -1,0 +1,310 @@
+{
+  "id": "emkay-voice-ovos-skill-dance-teacher",
+  "skill_id": "ovos-skill-dance-teacher.emkay-voice",
+  "name": "Dance Teacher",
+  "description": "Learn to dance at home, by voice: footprints that light up on the beat, a dancing figure and Emkay counting the dance's own counts, with the jam band playing the music. Waltz, cha-cha, swing, salsa and a line dance to start with.",
+  "examples": [
+    "Teach me to dance.",
+    "Can you teach me the waltz?",
+    "School time!",
+    "What shall we learn today?",
+    "let's dance the cha-cha",
+    "what dances do you know?",
+    "mirror it",
+    "just the feet",
+    "again"
+  ],
+  "tags": [
+    "dance",
+    "music",
+    "fun",
+    "exercise"
+  ],
+  "category": "Music",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-dance-teacher/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-dance-teacher",
+  "package_name": "ovos-skill-dance-teacher",
+  "pypi_version": "0.2.2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Professor de ball",
+      "description": "Apr\u00e8n a ballar a casa, amb la veu: petjades que s'encenen al ritme, una figura que balla i l'Emkay comptant els temps del ball, mentre la jam band toca la m\u00fasica. Per comen\u00e7ar, vals, txa-txa-txa, swing, salsa i un ball en l\u00ednia.",
+      "examples": [
+        "Ensenya'm ball.",
+        "Em pots ensenyar el vals?",
+        "\u00c9s hora d'anar a l'escola!",
+        "Qu\u00e8 aprendrem avui?",
+        "ballem el txa-txa-txa",
+        "mostra'm com es balla la salsa",
+        "quins balls saps?",
+        "mirall",
+        "nom\u00e9s els peus",
+        "un altre cop"
+      ]
+    },
+    "da-dk": {
+      "name": "Dansetr\u00e6ner",
+      "description": "L\u00e6r at danse derhjemme med stemmen: fodspor der lyser op i takt, en dansende figur og Emkay, der t\u00e6ller dansens egne tal, mens jambandet spiller musikken. Vals, cha-cha-cha, swing, salsa og en linedance til at begynde med.",
+      "examples": [
+        "L\u00e6r mig at danse.",
+        "Kan du l\u00e6re mig vals?",
+        "Skoletid!",
+        "Hvad skal vi l\u00e6re i dag?",
+        "lad os danse cha-cha-cha",
+        "hvilke danse kan du?",
+        "spejlvend",
+        "kun f\u00f8dderne",
+        "igen"
+      ]
+    },
+    "de-de": {
+      "name": "Tanzlehrer",
+      "description": "Tanzen lernen zu Hause, mit der Stimme: Fu\u00dfspuren, die im Takt aufleuchten, eine tanzende Figur und Emkay, der die Schritte z\u00e4hlt, w\u00e4hrend die Jam Band die Musik spielt. Zum Anfang Walzer, Cha-Cha-Cha, Swing, Salsa und ein Line Dance.",
+      "examples": [
+        "Bring mir Tanzen bei.",
+        "Kannst du mir Walzer beibringen?",
+        "Es ist Schulzeit!",
+        "Was lernen wir heute?",
+        "lass uns Cha-Cha-Cha tanzen",
+        "zeig mir wie man Salsa tanzt",
+        "welche T\u00e4nze kannst du?",
+        "spiegeln",
+        "nur die F\u00fc\u00dfe",
+        "noch mal"
+      ]
+    },
+    "es-es": {
+      "name": "Profesor de baile",
+      "description": "Aprende a bailar en casa, con la voz: huellas que se iluminan al ritmo, una figura que baila y Emkay contando los tiempos del baile, mientras la jam band toca la m\u00fasica. Para empezar, vals, chachach\u00e1, swing, salsa y un baile en l\u00ednea.",
+      "examples": [
+        "Ens\u00e9\u00f1ame baile.",
+        "\u00bfMe ense\u00f1as el vals?",
+        "\u00a1Es hora de clase!",
+        "\u00bfQu\u00e9 aprendemos hoy?",
+        "vamos a bailar chachach\u00e1",
+        "mu\u00e9strame c\u00f3mo se baila la salsa",
+        "\u00bfqu\u00e9 bailes sabes?",
+        "espejo",
+        "solo los pies",
+        "otra vez"
+      ]
+    },
+    "eu-es": {
+      "name": "Dantza irakaslea",
+      "description": "Ikasi etxean dantzatzen, ahotsarekin: erritmoan pizten diren oinatzak, dantzan ari den irudi bat eta Emkay dantzaren denborak zenbatzen, jam bandak musika jotzen duen bitartean. Hasteko, baltsa, txa-txa-txa, swinga, salsa eta lerroko dantza bat.",
+      "examples": [
+        "Irakatsi iezadazu dantza.",
+        "Baltsa irakatsiko al didazu?",
+        "Eskola ordua da!",
+        "Zer ikasiko dugu gaur?",
+        "irakatsi baltsa",
+        "dantza dezagun txa-txa-txa",
+        "erakutsi salsa nola dantzatzen den",
+        "irakatsi lerroko dantza",
+        "zein dantza dakizkizu?",
+        "ispilua",
+        "oinak bakarrik",
+        "berriro"
+      ]
+    },
+    "fr-fr": {
+      "name": "Professeur de danse",
+      "description": "Apprendre \u00e0 danser \u00e0 la maison, \u00e0 la voix : des empreintes qui s'allument en rythme, une figure qui danse et Emkay qui compte les temps de la danse, pendant que le jam band joue la musique. Pour commencer, valse, cha-cha-cha, swing, salsa et une line dance.",
+      "examples": [
+        "Apprends-moi danse.",
+        "Tu peux m'apprendre la valse ?",
+        "C'est l'heure de l'\u00e9cole !",
+        "Qu'est-ce qu'on apprend aujourd'hui ?",
+        "dansons le cha-cha-cha",
+        "montre-moi comment danser la salsa",
+        "quelles danses connais-tu ?",
+        "miroir",
+        "juste les pieds",
+        "encore"
+      ]
+    },
+    "gl-es": {
+      "name": "Profesor de baile",
+      "description": "Aprende a bailar na casa, coa voz: pegadas que se acenden ao ritmo, unha figura que baila e Emkay contando os tempos do baile, mentres a jam band toca a m\u00fasica. Para comezar, valsa, chachach\u00e1, swing, salsa e un baile en li\u00f1a.",
+      "examples": [
+        "Ens\u00edname baile.",
+        "Podes ensinarme a valsa?",
+        "\u00c9 hora da escola!",
+        "Que imos aprender hoxe?",
+        "imos bailar chachach\u00e1",
+        "am\u00f3same como se baila a salsa",
+        "que bailes sabes?",
+        "espello",
+        "s\u00f3 os p\u00e9s",
+        "outra vez"
+      ]
+    },
+    "it-it": {
+      "name": "Maestro di ballo",
+      "description": "Imparare a ballare a casa, con la voce: impronte che si illuminano a tempo, una figura che balla ed Emkay che conta i tempi del ballo, mentre la jam band suona la musica. Per cominciare valzer, cha cha cha, swing, salsa e un line dance.",
+      "examples": [
+        "Insegnami ballo.",
+        "Mi insegni il valzer?",
+        "Facciamo qualche esercizio del cha cha cha?",
+        "\u00c8 ora di scuola!",
+        "balliamo il cha cha cha",
+        "fammi vedere come si balla la salsa",
+        "quali balli conosci?",
+        "specchio",
+        "solo i piedi",
+        "ancora"
+      ]
+    },
+    "nb-no": {
+      "name": "Dansetrener",
+      "description": "L\u00e6r \u00e5 danse hjemme, med fotspor som lyser opp i takt, en dansende figur og Emkay som teller \u2013 vals, cha-cha, swing, salsa, linedans, tango og flere, med jambandet som spiller.",
+      "examples": [
+        "L\u00e6r meg \u00e5 danse.",
+        "Kan du l\u00e6re meg valsen?",
+        "Det er skoletid!",
+        "Hva skal vi l\u00e6re i dag?",
+        "La oss danse cha-cha",
+        "Hvilke danser kan du?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Dansleraar",
+      "description": "Thuis leren dansen, met je stem: voetstappen die oplichten op de tel, een dansend poppetje en Emkay die de tellen van de dans telt, terwijl de jamband de muziek speelt. Om te beginnen wals, cha-cha-cha, swing, salsa en een line dance.",
+      "examples": [
+        "Leer me dansen.",
+        "Kun je me de wals leren?",
+        "Het is schooltijd!",
+        "Wat gaan we vandaag leren?",
+        "laten we de cha-cha-cha dansen",
+        "laat zien hoe je salsa danst",
+        "welke dansen ken je?",
+        "spiegel het",
+        "alleen de voeten",
+        "opnieuw"
+      ]
+    },
+    "pt-br": {
+      "name": "Professor de dan\u00e7a",
+      "description": "Aprenda a dan\u00e7ar em casa, com a voz: pegadas que acendem no ritmo, uma figura dan\u00e7ando e Emkay contando os tempos da dan\u00e7a, enquanto a jam band toca a m\u00fasica. Para come\u00e7ar, valsa, ch\u00e1-ch\u00e1-ch\u00e1, swing, salsa e uma dan\u00e7a em linha.",
+      "examples": [
+        "Me ensina dan\u00e7a.",
+        "Voc\u00ea pode me ensinar a valsa?",
+        "Hora da escola!",
+        "O que a gente vai aprender hoje?",
+        "vamos dan\u00e7ar ch\u00e1-ch\u00e1-ch\u00e1",
+        "me mostre como se dan\u00e7a salsa",
+        "que dan\u00e7as voc\u00ea sabe?",
+        "espelho",
+        "s\u00f3 os p\u00e9s",
+        "de novo"
+      ]
+    },
+    "pt-pt": {
+      "name": "Professor de dan\u00e7a",
+      "description": "Aprende a dan\u00e7ar em casa, com a voz: pegadas que se acendem ao ritmo, uma figura a dan\u00e7ar e o Emkay a contar os tempos da dan\u00e7a, enquanto a jam band toca a m\u00fasica. Para come\u00e7ar, valsa, ch\u00e1-ch\u00e1-ch\u00e1, swing, salsa e uma dan\u00e7a em linha.",
+      "examples": [
+        "Ensina-me dan\u00e7a.",
+        "Podes ensinar-me a valsa?",
+        "\u00c9 hora da escola!",
+        "O que vamos aprender hoje?",
+        "vamos dan\u00e7ar ch\u00e1-ch\u00e1-ch\u00e1",
+        "mostra-me como se dan\u00e7a salsa",
+        "que dan\u00e7as sabes?",
+        "espelho",
+        "s\u00f3 os p\u00e9s",
+        "de novo"
+      ]
+    },
+    "sv-se": {
+      "name": "Dansl\u00e4rare",
+      "description": "L\u00e4r dig dansa hemma, med fotsp\u00e5r som lyser upp i takt, en dansande figur och Emkay som r\u00e4knar \u2013 vals, cha-cha, swing, salsa, linedans, tango och fler, med jambandet som spelar.",
+      "examples": [
+        "L\u00e4r mig att dansa.",
+        "Kan du l\u00e4ra mig valsen?",
+        "Skoldags!",
+        "Vad ska vi l\u00e4ra oss idag?",
+        "Nu dansar vi cha-cha",
+        "Vilka danser kan du?"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-12-02T15:00:12Z",
+  "last_updated": "2026-12-13T16:55:16.129497Z",
+  "pushed_at": "2026-12-19T11:29:40Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.2.2",
+  "compat": {
+    "badge_id": "ovos-skill-dance-teacher.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-14T18:03:21+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 7/8 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-14T18:02:25+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 7,
+          "counted": 8
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-23T09:05:09+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-13T16:55:16.129497Z",
+  "pypi_latest_released": "2026-12-13T16:55:16.129497Z",
+  "requires_python": ">=3.10"
+}

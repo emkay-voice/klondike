@@ -36,11 +36,12 @@
   "open_issues": 0,
   "on_pypi": false,
   "has_release": false,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Setup",

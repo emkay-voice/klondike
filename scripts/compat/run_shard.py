@@ -89,6 +89,55 @@ def excerpt(text, anchor_patterns=("Traceback (most recent call last)", "ERROR",
     return out[-MAX_EXCERPT:]
 
 
+# The channel's own OVOS stack, as setup_channel.sh installed it into the
+# base venv, is locked to those exact versions in every later install: a
+# package that needs an older ovos-core or ovos-workshop must fail as
+# "does not install next to the channel's versions", not quietly downgrade
+# the core it is then tested on (ovos-skill-pokepedia 0.1.4 needs
+# ovos-workshop<9 and took the alpha Klondike profile from ovos-core 3.7.2a2
+# to 2.2.4a1). Only the packages that define the channel are locked, and
+# only as released on PyPI: the harness installs some engines from git
+# without deps (padacioso 2.4.3a1 next to testing's ovos-workshop 7.0.6,
+# which wants padacioso<2), and locking those froze an install no testing
+# device has, so nearly everything failed at level 0 on testing (#61).
+LOCKED_STACK = ("ovos-core", "ovos-workshop", "ovos-bus-client", "ovos-plugin-manager", "ovos-config",
+                "ovos-utils")
+
+
+def write_stack_lock(base_python, path):
+    """Pin the base venv's LOCKED_STACK versions in a constraints file;
+    returns {normalized name: version} of what was locked."""
+    # direct_url.json marks a git/URL install; those are never locked.
+    listed = subprocess.run([base_python, "-c",
+                             "import json; from importlib.metadata import distributions as d; "
+                             "print(json.dumps({x.metadata['Name']: x.version for x in d() "
+                             "if not x.read_text('direct_url.json')}))"],
+                            capture_output=True, text=True)
+    try:
+        installed = json.loads(listed.stdout or "{}")
+    except ValueError:
+        installed = {}
+    locked = {normalize(n): v for n, v in installed.items() if normalize(n) in LOCKED_STACK}
+    Path(path).write_text("".join(f"{n}=={v}\n" for n, v in sorted(locked.items())))
+    return locked
+
+
+def pip_install_cmd(py, args, own=()):
+    """pip install under the channel constraints and the stack lock. A
+    package under test that is itself part of the stack (a pipeline plugin)
+    is left out of the lock: its own resolved version is what is tested."""
+    cmd = [py, "-m", "pip", "install", "--disable-pip-version-check", "-c", args.constraints]
+    if getattr(args, "stack_lock", None):
+        own = {normalize(o) for o in own}
+        if own & set(args.stack_locked):
+            lock = Path(args.stack_lock).with_name("stack-lock-" + "-".join(sorted(own))[:60] + ".txt")
+            lock.write_text("".join(f"{n}=={v}\n" for n, v in sorted(args.stack_locked.items()) if n not in own))
+            cmd += ["-c", str(lock)]
+        else:
+            cmd += ["-c", args.stack_lock]
+    return cmd
+
+
 def pip_reason(output):
     """One line saying WHY pip gave up, e.g. "neon-skill-about 1.0.4 depends
     on ovos-workshop~=0.0; channel pins ovos-workshop<3.5.0,>=3.4.0"."""
@@ -165,8 +214,7 @@ def test_item(item, args, workroot):
         # release, still under the channel constraints.
         spec = item["package"] if item.get("channel_pinned") or not item.get("version") \
             else f"{item['package']}=={item['version']}"
-        rc, out = run([py, "-m", "pip", "install", "--disable-pip-version-check",
-                       "-c", args.constraints, spec],
+        rc, out = run(pip_install_cmd(py, args, [item["package"]]) + [spec],
                       args.install_timeout, Path(workroot) / "install.log")
         if rc != 0:
             if rc is None:
@@ -231,7 +279,7 @@ def test_item(item, args, workroot):
 
         rec["version_tested"] = probe.get("version_installed")
         for k in ("plugin_ids", "registrations", "intents_by_lang", "languages_booted",
-                  "languages_missing", "warnings", "stages", "boot_seconds", "driver"):
+                  "languages_missing", "warnings", "stages", "boot_seconds", "driver", "fallback_priority"):
             if probe.get(k) not in (None, [], {}):
                 rec[k] = probe[k]
         if probe.get("status") in ("unsupported", "needs_device"):
@@ -257,7 +305,7 @@ def test_item(item, args, workroot):
 
 
 ROUTE = HERE / "route.py"
-from feed import LEVEL3_RATIO  # noqa: E402
+from feed import LEVEL3_RATIO, level3_counts  # noqa: E402
 # Languages routed per shard. Golden files often cover 15-25 languages and
 # every language is a boot of its own with the whole baseline training
 # (see route.py), so a shard routes en-US plus the languages most of its
@@ -325,7 +373,7 @@ def build_route_venv(args, workroot, candidates, requirements, name="route-venv"
         shutil.rmtree(venv)
     shutil.copytree(args.base_venv, venv, symlinks=True)
     py = str(venv / "bin" / "python")
-    base_cmd = [py, "-m", "pip", "install", "--disable-pip-version-check", "-c", args.constraints]
+    base_cmd = pip_install_cmd(py, args)
     rc, out = run(base_cmd + list(requirements), args.install_timeout, Path(workroot) / f"{name}-baseline.log")
     if rc != 0:
         raise RuntimeError(f"{label} did not install under the channel constraints: "
@@ -390,7 +438,13 @@ def prepare_shard(items, results, args, workroot):
 
 BOOT_FIELDS = ("lang", "status", "reason", "driver", "pipeline", "pipeline_dropped", "baseline_ids",
                "not_loaded", "boot_seconds", "seconds", "log_excerpt", "questions_not_released",
-               "row_seconds", "budget_skipped")
+               "row_seconds", "budget_skipped",
+               # the routing judge's version (issue #48)
+               "judge",
+               # the core says which pipeline plugin matched each row (#52)
+               "attribution",
+               # the per-row timeout of level 3 (#59)
+               "timeout")
 
 
 def route_pass(routable, all_runs, spec, field, args, workroot, deadline, label, budget_min):
@@ -519,11 +573,11 @@ def normalize(name):
 def install_items(py, args, workroot, candidates, label):
     """Install the tested skills into a venv that already has a baseline.
     Returns {id: reason} for those that would not install next to it."""
-    base_cmd = [py, "-m", "pip", "install", "--disable-pip-version-check", "-c", args.constraints]
     refused = {}
     for item, rec in candidates:
         spec = item["package"] if item.get("channel_pinned") else f"{item['package']}=={rec['version_tested']}"
-        rc, out = run(base_cmd + [spec], args.install_timeout, Path(workroot) / "klondike-install.log")
+        rc, out = run(pip_install_cmd(py, args, [item["package"]]) + [spec], args.install_timeout,
+                      Path(workroot) / "klondike-install.log")
         if rc != 0:
             refused[item["id"]] = (f"does not install next to {label}: "
                                    + (pip_reason(out) if rc is not None else "timed out"))
@@ -609,7 +663,7 @@ def klondike_job(args, workroot, deadline):
 
 
 COUNTS = ("hit", "wrong_intent", "baseline", "unhandled", "neighbour", "hang", "manual", "not_loaded", "total",
-          "asked")
+          "asked", "taken")
 
 
 def aggregate(routable, boots, langs, skipped, field="routing"):
@@ -632,6 +686,16 @@ def aggregate(routable, boots, langs, skipped, field="routing"):
                     agg.setdefault("langs_partial", []).append(b["lang"])
                 for k in COUNTS:
                     agg[k] += r.get(k, 0)
+                # Per language, so channels that routed different languages
+                # can be compared on the ones they share.
+                lc = r.get("total", 0) - r.get("manual", 0) - r.get("neighbour", 0) - r.get("not_loaded", 0)
+                if lc > 0:
+                    agg.setdefault("by_lang", {})[b["lang"]] = {"hit": r.get("hit", 0), "counted": lc,
+                                                                "taken": r.get("taken", 0)}
+                for pid, c in (r.get("by_pipeline") or {}).items():
+                    tot = agg.setdefault("by_pipeline", {}).setdefault(pid, {"hit": 0, "miss": 0})
+                    tot["hit"] += c.get("hit", 0)
+                    tot["miss"] += c.get("miss", 0)
                 for m in r.get("misses", []):
                     agg["misses"].append({**m, "lang": b["lang"]})
                 for m in r.get("collisions", []):
@@ -654,8 +718,9 @@ def aggregate(routable, boots, langs, skipped, field="routing"):
             if isinstance(stop, dict) and stop.get("result"):
                 routing["stop"] = {**stop, "lang": b.get("lang")}
                 break
-        g = routing.get("golden", {})
-        if field == "routing" and g.get("status") == "ok" and g["hit"] / g["counted"] >= LEVEL3_RATIO:
+        # Level 3 from the en-US rows (#67); publish re-derives it the same way.
+        c = level3_counts(routing.get("golden"))
+        if field == "routing" and c and c[0] / c[1] >= LEVEL3_RATIO:
             rec["level"] = 3
 
 
@@ -725,6 +790,11 @@ def main():
     ap.add_argument("--deadline-minutes", type=float, default=300,
                     help="no new routing boot starts after this many minutes (job time limit)")
     args = ap.parse_args()
+    # The routing judge setup_channel.sh put next to the stack (issue #48);
+    # route.py reads ROUTING_JUDGE_DIR, child processes inherit it.
+    judge_dir = Path(args.constraints).resolve().parent / "routing-judge"
+    if judge_dir.is_dir():
+        os.environ.setdefault("ROUTING_JUDGE_DIR", str(judge_dir))
     started_at = time.monotonic()
     baseline = json.loads(args.baseline) if args.baseline else None
     args.baseline = (baseline or {}).get("requirements") or []
@@ -735,6 +805,9 @@ def main():
     items = json.loads(Path(args.items).read_text())
     results = []
     with tempfile.TemporaryDirectory(prefix="compat-") as workroot:
+        args.stack_lock = str(Path(workroot) / "stack-lock.txt")
+        args.stack_locked = write_stack_lock(str(Path(args.base_venv) / "bin" / "python"), args.stack_lock)
+        print("stack lock: " + ", ".join(f"{n}=={v}" for n, v in sorted(args.stack_locked.items())), flush=True)
         # Canary: an empty MiniCroft on the untouched base venv. If the test
         # driver itself cannot boot on this channel, no package is to blame,
         # so every item becomes "error" (retried, never published as a ✗).

@@ -11,6 +11,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-core",
   "package_name": "ovos-core",
   "pypi_version": "2.1.1",
@@ -20,20 +22,21 @@
   "tier": 1,
   "component_type": "Pipeline Plugin",
   "type_group": "Plugin",
-  "stars": 295,
-  "forks": 30,
-  "open_issues": 15,
+  "stars": 303,
+  "forks": 35,
+  "open_issues": 18,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
-      "heading": "Installing OVOS",
-      "content": "If you have an existing system, use the [ovos-installer](https://github.com/OpenVoiceOS/ovos-installer) to install OVOS and its dependencies in one step.\n\nFor Raspberry Pi users, the [RaspOVOS](https://github.com/OpenVoiceOS/RaspOVOS) image runs in headless mode (no GUI) and targets Raspberry Pi 3B or higher.\n\nFor embedded systems, [ovos-buildroot](https://github.com/OpenVoiceOS/ovos-buildroot) builds a custom Linux distribution for minimal setups.\n\nMore detailed documentation is available in the [ovos-technical-manual](https://openvoiceos.github.io/ovos-technical-manual) and in [`docs/`](docs/index.md). See [docs/prerelease-quirks.md](docs/prerelease-quirks.md) for what changed since the last stable release.\n\nDevelopers can install `ovos-core` standalone:\n\npip install ovos-core\n\nThis incl\u2026"
+      "heading": "Install",
+      "content": "A full assistant needs audio, a listener and a GUI as well. The [ovos-installer](https://github.com/OpenVoiceOS/ovos-installer) and the [RaspOVOS](https://github.com/OpenVoiceOS/RaspOVOS) image install all of them. To install only this service:\n\nuv pip install --prerelease=allow ovos-core ovos-messagebus"
     }
   ],
   "languages": [
@@ -42,12 +45,13 @@
     "de-de",
     "en-us",
     "es-es",
-    "eu",
     "eu-es",
     "fa-ir",
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
+    "kab-dz",
     "nl-be",
     "nl-nl",
     "pl-pl",
@@ -59,8 +63,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-02-18T13:27:04Z",
   "last_updated": "2025-11-05T00:57:01.408074Z",
+  "pushed_at": "2026-12-23T05:09:36Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "3.8.1a1",
+  "pypi_released": "2025-11-05T00:57:01.408074Z",
+  "pypi_latest_released": "2026-12-23T05:09:24.190231Z",
   "compat": {
     "badge_id": "ovos-converse-pipeline-plugin",
     "channels": {
@@ -69,7 +77,7 @@
         "state": "unsupported",
         "level": 1,
         "version_tested": "1.3.1",
-        "tested_at": "2026-10-02T06:27:29+00:00",
+        "tested_at": "2026-10-14T08:36:53+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -77,15 +85,15 @@
         "state": "pass",
         "level": 2,
         "version_tested": "2.1.1",
-        "tested_at": "2026-10-02T06:40:40+00:00",
+        "tested_at": "2026-10-14T08:38:46+00:00",
         "channel_pinned": true
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "3.7.2a2",
-        "tested_at": "2026-10-02T07:01:58+00:00",
+        "version_tested": "3.8.1a1",
+        "tested_at": "2026-12-23T09:16:25+00:00",
         "channel_pinned": true
       }
     }

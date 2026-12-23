@@ -1,0 +1,240 @@
+{
+  "id": "emkay-voice-ovos-skill-karaoke",
+  "skill_id": "ovos-skill-karaoke.emkay-voice",
+  "name": "Karaoke",
+  "description": "Sings songs with the device's own voice, autotuned onto the melody with a band behind it - or plays karaoke for you, with the words, chords and melody on the screen. Runs on the device; your own .kar files welcome.",
+  "examples": [
+    "sing Daisy Bell",
+    "karaoke Jingle Bells",
+    "sing a song",
+    "what songs can you sing"
+  ],
+  "tags": [
+    "karaoke",
+    "singing",
+    "music",
+    "fun"
+  ],
+  "category": "Music",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-karaoke/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-karaoke",
+  "package_name": "ovos-skill-karaoke",
+  "pypi_version": "0.2.9",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-karaoke"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Karaoke",
+      "description": "Canta can\u00e7ons amb la veu del mateix dispositiu, afinada sobre la melodia i amb una banda, o fa karaoke per a tu amb la lletra, els acords i la melodia a la pantalla. Funciona al dispositiu; els teus fitxers .kar s\u00f3n benvinguts.",
+      "examples": [
+        "canta Daisy Bell",
+        "karaoke Jingle Bells",
+        "canta una can\u00e7\u00f3",
+        "busca una can\u00e7\u00f3 sobre el Nadal"
+      ]
+    },
+    "da-dk": {
+      "name": "Karaoke",
+      "description": "Synger sange med enhedens egen stemme, autotunet p\u00e5 melodien med et band bagved - eller spiller karaoke for dig, med tekst, akkorder og melodi p\u00e5 sk\u00e6rmen. K\u00f8rer p\u00e5 enheden; dine egne .kar-filer er velkomne.",
+      "examples": [
+        "syng Daisy Bell",
+        "karaoke Jingle Bells",
+        "syng en sang",
+        "hvilke sange kan du synge"
+      ]
+    },
+    "de-de": {
+      "name": "Karaoke",
+      "description": "Singt Lieder mit der eigenen Stimme des Ger\u00e4ts, automatisch auf die Melodie gestimmt und mit Band \u2013 oder spielt Karaoke f\u00fcr dich, mit Text, Akkorden und Melodie auf dem Bildschirm. L\u00e4uft auf dem Ger\u00e4t; eigene .kar-Dateien willkommen.",
+      "examples": [
+        "sing Daisy Bell",
+        "Karaoke Jingle Bells",
+        "sing ein Lied",
+        "finde ein Lied \u00fcber Weihnachten"
+      ]
+    },
+    "es-es": {
+      "name": "Karaoke",
+      "description": "Canta canciones con la propia voz del dispositivo, afinada sobre la melod\u00eda y con una banda detr\u00e1s, o hace karaoke para ti con la letra, los acordes y la melod\u00eda en pantalla. Funciona en el dispositivo; tus propios archivos .kar son bienvenidos.",
+      "examples": [
+        "canta Daisy Bell",
+        "karaoke Jingle Bells",
+        "canta una canci\u00f3n",
+        "busca una canci\u00f3n sobre la Navidad"
+      ]
+    },
+    "eu-es": {
+      "name": "Karaokea",
+      "description": "Gailuaren ahotsarekin abestiak abesten ditu, melodiara egokituta eta talde batekin, edo karaokea egiten du zuretzat, letra, akordeak eta melodia pantailan. Gailuan bertan dabil; zure .kar fitxategiak ongi etorriak dira.",
+      "examples": [
+        "abestu Daisy Bell",
+        "karaokea Jingle Bells",
+        "abestu abesti bat",
+        "bilatu Gabonei buruzko abesti bat"
+      ]
+    },
+    "fr-fr": {
+      "name": "Karaok\u00e9",
+      "description": "Chante des chansons avec la propre voix de l'appareil, accord\u00e9e sur la m\u00e9lodie avec un groupe derri\u00e8re, ou fait du karaok\u00e9 pour toi avec les paroles, les accords et la m\u00e9lodie \u00e0 l'\u00e9cran. Fonctionne sur l'appareil ; tes propres fichiers .kar sont les bienvenus.",
+      "examples": [
+        "chante Daisy Bell",
+        "karaok\u00e9 Jingle Bells",
+        "chante une chanson",
+        "trouve une chanson sur No\u00ebl"
+      ]
+    },
+    "gl-es": {
+      "name": "Karaoke",
+      "description": "Canta canci\u00f3ns coa propia voz do dispositivo, afinada na melod\u00eda e cunha banda, ou fai karaoke para ti coa letra, os acordes e a melod\u00eda na pantalla. Funciona no dispositivo; os teus ficheiros .kar son benvidos.",
+      "examples": [
+        "canta Daisy Bell",
+        "karaoke Jingle Bells",
+        "canta unha canci\u00f3n",
+        "busca unha canci\u00f3n sobre o Nadal"
+      ]
+    },
+    "it-it": {
+      "name": "Karaoke",
+      "description": "Canta canzoni con la voce del dispositivo, intonata sulla melodia e con una band, oppure fa il karaoke per te con testo, accordi e melodia sullo schermo. Funziona sul dispositivo; i tuoi file .kar sono i benvenuti.",
+      "examples": [
+        "canta Daisy Bell",
+        "karaoke Jingle Bells",
+        "canta una canzone",
+        "trova una canzone sul Natale"
+      ]
+    },
+    "nb-no": {
+      "name": "Karaoke",
+      "description": "Synger sanger med enhetens egen stemme, autotunet p\u00e5 melodien med et band bak - eller spiller karaoke for deg, med tekst, akkorder og melodi p\u00e5 skjermen. Kj\u00f8rer p\u00e5 enheten; dine egne .kar-filer er velkomne.",
+      "examples": [
+        "syng Daisy Bell",
+        "karaoke Jingle Bells",
+        "syng en sang",
+        "hvilke sanger kan du synge"
+      ]
+    },
+    "nl-nl": {
+      "name": "Karaoke",
+      "description": "Zingt liedjes met de eigen stem van het apparaat, gestemd op de melodie met een band erachter, of doet karaoke voor jou met tekst, akkoorden en melodie op het scherm. Draait op het apparaat; je eigen .kar-bestanden zijn welkom.",
+      "examples": [
+        "zing Daisy Bell",
+        "karaoke Jingle Bells",
+        "zing een liedje",
+        "zoek een liedje over kerst"
+      ]
+    },
+    "pt-br": {
+      "name": "Karaok\u00ea",
+      "description": "Canta m\u00fasicas com a pr\u00f3pria voz do dispositivo, afinada na melodia e com uma banda, ou faz karaok\u00ea para voc\u00ea com a letra, os acordes e a melodia na tela. Roda no dispositivo; seus pr\u00f3prios arquivos .kar s\u00e3o bem-vindos.",
+      "examples": [
+        "canta Daisy Bell",
+        "karaok\u00ea Jingle Bells",
+        "canta uma m\u00fasica",
+        "procura uma m\u00fasica sobre o Natal"
+      ]
+    },
+    "pt-pt": {
+      "name": "Karaoke",
+      "description": "Canta can\u00e7\u00f5es com a pr\u00f3pria voz do dispositivo, afinada na melodia e com uma banda, ou faz karaoke para ti com a letra, os acordes e a melodia no ecr\u00e3. Funciona no dispositivo; os teus ficheiros .kar s\u00e3o bem-vindos.",
+      "examples": [
+        "canta Daisy Bell",
+        "karaoke Jingle Bells",
+        "canta uma can\u00e7\u00e3o",
+        "procura uma can\u00e7\u00e3o sobre o Natal"
+      ]
+    },
+    "sv-se": {
+      "name": "Karaoke",
+      "description": "Sjunger l\u00e5tar med enhetens egen r\u00f6st, autotunad p\u00e5 melodin med ett band bakom - eller spelar karaoke f\u00f6r dig, med text, ackord och melodi p\u00e5 sk\u00e4rmen. K\u00f6rs p\u00e5 enheten; dina egna .kar-filer \u00e4r v\u00e4lkomna.",
+      "examples": [
+        "sjung Daisy Bell",
+        "karaoke Jingle Bells",
+        "sjung en l\u00e5t",
+        "vilka l\u00e5tar kan du sjunga"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-11-20T19:49:19Z",
+  "last_updated": "2026-12-16T14:02:16.279171Z",
+  "pushed_at": "2026-12-19T11:22:08Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.2.10a1",
+  "compat": {
+    "badge_id": "ovos-skill-karaoke.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.2.9",
+        "tested_at": "2026-12-17T08:54:38+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads \u00b7 4/6 golden",
+        "state": "warn",
+        "level": 2,
+        "stop": "stops",
+        "version_tested": "0.2.9",
+        "tested_at": "2026-12-17T08:53:45+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 4,
+          "counted": 6
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.2.9",
+        "tested_at": "2026-12-23T09:03:47+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-16T14:02:16.279171Z",
+  "pypi_latest_released": "2026-12-16T15:40:03.382073Z",
+  "requires_python": ">=3.10"
+}

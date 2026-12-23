@@ -20,14 +20,15 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 0,
-  "open_issues": 2,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -39,6 +40,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-25T13:20:13Z",
   "last_updated": "2026-06-25T13:58:55.455950Z",
+  "pushed_at": "2026-12-22T21:45:20Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "1.0.1a1",
+  "pypi_released": "2026-06-25T13:58:55.455950Z",
+  "pypi_latest_released": "2026-12-22T23:12:10.000616Z",
+  "requires_python": ">=3.10"
 }

@@ -1,0 +1,61 @@
+{
+  "id": "emkay-voice-ovos-ocp-tts-plugin",
+  "skill_id": null,
+  "name": "ovos-ocp-tts-plugin",
+  "description": "OCP stream extractor for text read aloud: tts// uris play as sentences in the device's own voice, rendered by ovos-audio",
+  "examples": [],
+  "tags": [
+    "emkay",
+    "ocp",
+    "openvoiceos",
+    "ovos",
+    "ovos-plugin",
+    "tts"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-ocp-tts-plugin/main/icon.png",
+  "icon_source": "readme",
+  "icon_color": "#26A69A",
+  "source": "https://github.com/emkay-voice/ovos-ocp-tts-plugin",
+  "package_name": "ovos-ocp-tts-plugin",
+  "pypi_version": "0.1.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "OCP Media Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-ocp-tts-plugin\n\nIt is picked up by every player that uses OVOS' stream extractors (`opm.ocp.extractor`), such as ovos-media. ovos-audio\nmust be running, as it always is on an OVOS device."
+    },
+    {
+      "heading": "Configuration",
+      "content": "None needed. In the `media` section of `mycroft.conf`, next to the player's own settings:\n\n| key | default | what it does |\n|---|---|---|\n| `tts_prefetch` | `2` | sentences rendered ahead of the one being played; `0` turns it off |\n| `tts_render_timeout` | `60` | seconds to wait for ovos-audio to render a sentence |\n\nRendered files are kept in `~/.cache/ovos-ocp-tts-plugin` for a day; ovos-audio's own TTS cache is what makes a\nrepeated sentence fast."
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-11-21T10:29:50Z",
+  "last_updated": "2026-12-09T21:20:53.554676Z",
+  "pushed_at": "2026-12-20T23:16:23Z",
+  "is_new_repo": true,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-09T21:20:53.554676Z",
+  "pypi_latest_released": "2026-12-09T21:20:53.554676Z",
+  "requires_python": ">=3.10"
+}

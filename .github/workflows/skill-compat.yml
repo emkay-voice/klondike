@@ -36,6 +36,10 @@ on:
         description: "Re-test everything"
         type: boolean
         default: false
+      route_timeout:
+        description: "Seconds per level 3 utterance (empty = 15; issue #59 tries longer for common query)"
+        required: false
+        default: ""
 
 concurrency:
   group: channel-compat
@@ -54,7 +58,7 @@ env:
   CHANNELS: stable,testing,alpha
   # The installer's own constraints source; install_channel.sh (harness)
   # reads this variable, plan.py uses the same URL.
-  CHANNEL_CONSTRAINTS_BASE_URL: https://raw.githubusercontent.com/OpenVoiceOS/ovos-releases/main
+  CHANNEL_CONSTRAINTS_BASE_URL: https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main
   # `ovoscope generate` (OpenVoiceOS/ovoscope#224, under review) drafts
   # utterances for skills without golden files. Only its CLI and the rows'
   # `source` field are used (scripts/compat/generated.py); an ovoscope
@@ -144,12 +148,14 @@ jobs:
           ITEMS: ${{ toJSON(matrix.items) }}
           BASELINE: ${{ matrix.baseline }}
           KLONDIKE: ${{ matrix.klondike }}
+          ROUTE_TIMEOUT: ${{ inputs.route_timeout }}
         run: |
           printf '%s' "$ITEMS" > items.json
           python3 self/scripts/compat/run_shard.py --channel "${{ matrix.channel }}" \
             --constraints "out/stack/constraints-${{ matrix.channel }}.txt" \
             --base-venv "$RUNNER_TEMP/base" --items items.json --out out/results.json \
             --baseline "$BASELINE" --klondike "$KLONDIKE" --generator "$RUNNER_TEMP/gen/bin/ovoscope" \
+            --route-timeout "${ROUTE_TIMEOUT:-15}" \
             --deadline-minutes 300
       - name: Collect
         if: always()
@@ -201,6 +207,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             python3 scripts/compat/publish.py --plan "$RUNNER_TEMP/artifacts/plan/plan.json" \
               --artifacts "$RUNNER_TEMP/artifacts"
+            python3 scripts/compat/profile_report.py
             git add docs/compat docs/badges
             git diff --cached --quiet && { echo "nothing to commit"; break; }
             git commit -q -m "chore: update channel compat results [automated]"

@@ -20,14 +20,15 @@
   "type_group": "Skill",
   "stars": 1,
   "forks": 2,
-  "open_issues": 6,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Installation",
@@ -35,7 +36,7 @@
     },
     {
       "heading": "Install the skill and test dependencies",
-      "content": "pip install -e . -r test/requirements.txt"
+      "content": "pip install -e '.[test]'"
     }
   ],
   "languages": [
@@ -50,6 +51,7 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "nl-nl",
     "pl-pl",
     "pt-br",
@@ -57,12 +59,175 @@
     "ru-ru",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk contra muk",
+        "pokemon muk",
+        "moviments de muk",
+        "quin tipus \u00e9s el pokemon muk"
+      ]
+    },
+    "da-dk": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "pokemon muk",
+        "angrebsliste for muk",
+        "hvilken type er pokemonen muk"
+      ]
+    },
+    "de-de": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk gegen muk",
+        "pokemon muk",
+        "welcher typ ist das pokemon muk"
+      ]
+    },
+    "es-co": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk vs muk",
+        "pokemon muk"
+      ]
+    },
+    "es-es": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk vs muk",
+        "pokemon muk"
+      ]
+    },
+    "eu-es": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "konparatu muk eta muk",
+        "pokemon muk",
+        "mukren erasoak",
+        "zein motakoa da muk pokemona"
+      ]
+    },
+    "fa-ir": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk vs muk",
+        "\u067e\u0648\u06a9\u062f\u06a9\u0633 muk",
+        "\u062d\u0631\u06a9\u062a \u0627\u0632 muk",
+        "\u0646\u0648\u0639 \u067e\u0648\u06a9\u0645\u0648\u0646 muk"
+      ]
+    },
+    "fr-fr": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "abo vs abo",
+        "pok\u00e9mon abo"
+      ]
+    },
+    "gl-es": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk contra muk",
+        "pokemon muk",
+        "movementos de muk",
+        "que tipo \u00e9 o pokemon muk"
+      ]
+    },
+    "it-it": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk vs muk",
+        "pokemon muk"
+      ]
+    },
+    "kab": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk mgal muk",
+        "pokemon muk",
+        "ti\u0263awsiwin n muk",
+        "pokemon muk d anaw acu-t"
+      ]
+    },
+    "nl-nl": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk tegen muk",
+        "pokemon muk",
+        "aanvallen van muk",
+        "welk type is de pokemon muk"
+      ]
+    },
+    "pl-pl": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk ws muk",
+        "pokedex muk",
+        "ruchy muk",
+        "rodzaj pokemon muk"
+      ]
+    },
+    "pt-br": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk contra muk",
+        "pokemon muk",
+        "golpes de muk",
+        "que tipo \u00e9 o pokemon muk"
+      ]
+    },
+    "pt-pt": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk vs muk",
+        "pokemon muk"
+      ]
+    },
+    "ru-ru": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk \u043f\u0440\u043e\u0442\u0438\u0432 muk",
+        "\u043f\u043e\u043a\u0435\u043c\u043e\u043d muk",
+        "\u0414\u0432\u0438\u0433\u0430\u0439\u0441\u044f. muk",
+        "\u0442\u0438\u043f \u043f\u043e\u043a\u0435\u043c\u043e\u043d\u0430 muk"
+      ]
+    },
+    "sv-se": {
+      "name": "Pokepedia",
+      "description": "Answer questions about Pokemon and compare two of them by type advantage.",
+      "examples": [
+        "muk mot muk",
+        "pokemon muk",
+        "vilken typ \u00e4r pokemonen muk"
+      ]
+    }
+  },
   "in_ovos_localize": true,
   "repo_created_at": "2026-05-12T15:30:53Z",
   "last_updated": "2026-05-12T18:23:26.079186Z",
+  "pushed_at": "2026-12-22T16:45:31Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "1.9.0a1",
+  "pypi_released": "2026-05-12T18:23:26.079186Z",
+  "pypi_latest_released": "2026-11-26T16:56:27.283791Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-pokepedia.openvoiceos",
     "channels": {
@@ -71,7 +236,7 @@
         "state": "fail",
         "level": 1,
         "version_tested": "0.1.4",
-        "tested_at": "2026-10-02T06:25:36+00:00",
+        "tested_at": "2026-10-04T11:09:59+00:00",
         "channel_pinned": false
       },
       "testing": {
@@ -79,15 +244,14 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.4",
-        "tested_at": "2026-10-02T06:39:41+00:00",
+        "tested_at": "2026-10-04T10:47:19+00:00",
         "channel_pinned": false
       },
       "alpha": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.1.4",
-        "tested_at": "2026-10-02T07:09:55+00:00",
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-23T09:19:39+00:00",
         "channel_pinned": false
       }
     }

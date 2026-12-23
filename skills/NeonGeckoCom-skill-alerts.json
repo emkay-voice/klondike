@@ -26,7 +26,9 @@
   ],
   "tags": [],
   "category": "Other",
-  "icon": "logo.svg",
+  "icon": "https://raw.githubusercontent.com/NeonGeckoCom/skill-alerts/dev/logo.svg",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/NeonGeckoCom/skill-alerts",
   "package_name": "neon-skill-alerts",
   "pypi_version": "3.1.0",
@@ -37,15 +39,16 @@
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 5,
-  "forks": 13,
+  "forks": 14,
   "open_issues": 14,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "own",
   "setup_notes": [],
   "languages": [
     "en-us",
@@ -55,8 +58,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-08-03T22:36:13Z",
   "last_updated": "2026-06-26T00:42:25.163866Z",
+  "pushed_at": "2026-09-23T00:21:57Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "3.1.1a1",
+  "pypi_released": "2026-06-26T00:42:25.163866Z",
+  "pypi_latest_released": "2026-09-23T00:22:01.820380Z",
   "compat": {
     "badge_id": "skill-alerts.neongeckocom",
     "channels": {
@@ -64,21 +71,21 @@
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:25:51+00:00",
+        "tested_at": "2026-10-04T11:03:17+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:37:28+00:00",
+        "tested_at": "2026-10-04T10:43:27+00:00",
         "channel_pinned": false
       },
       "alpha": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:57:31+00:00",
+        "tested_at": "2026-12-23T09:14:06+00:00",
         "channel_pinned": false
       }
     }

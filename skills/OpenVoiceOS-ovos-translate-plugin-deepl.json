@@ -27,11 +27,12 @@
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "add this to one of the configuration files (eg ~./config/mycroft/mycroft.conf)",
@@ -43,6 +44,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-04-26T21:59:16Z",
   "last_updated": "2023-05-01T19:21:33.022220Z",
+  "pushed_at": "2023-05-08T21:14:41Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.0.1a2",
+  "pypi_released": "2023-05-01T19:21:33.022220Z",
+  "pypi_latest_released": "2023-05-08T21:14:45.897081Z"
 }

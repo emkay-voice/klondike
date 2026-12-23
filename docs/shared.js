@@ -2,10 +2,6 @@
 // constants and pure rendering helpers with no dependency on either
 // page's specific DOM structure.
 
-const STORE_BADGE_SVG = `<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-  <path fill-rule="evenodd" d="M16.7 5.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0l-3.5-3.5a1 1 0 1 1 1.4-1.4l2.8 2.8 6.3-6.3a1 1 0 0 1 1.4 0z" clip-rule="evenodd"/>
-</svg>`;
-
 // Generic per-type placeholder icons (no external asset, data: URIs)
 // shown when a skill/plugin/tool has no icon of its own, or its icon
 // URL fails to load. One shape per type_group (Skill/Plugin/Tool)
@@ -136,14 +132,16 @@ function renderBadges(skill) {
   const tier = TIER_META[skill.tier];
   if (tier) badges.push(`<span class="badge ${tier.cls}">${tier.label}</span>`);
 
-  if (skill.in_ovos_store) {
-    badges.push(`<span class="badge badge-store">${STORE_BADGE_SVG} OVOS Store</span>`);
-  }
   const conn = CONNECTIVITY_META[skill.connectivity];
   if (conn) badges.push(`<span class="badge ${conn.cls}">${conn.label}</span>`);
   if (skill.requires_api_key) {
     badges.push(`<span class="badge badge-key">API key</span>`);
   }
+  // what it offers besides its intents (crawler's detect_settings_and_gui, #77)
+  const settings = SETTINGS_META[skill.settings];
+  if (settings) badges.push(`<span class="badge badge-type" title="${escapeHtml(settings.title)}">${settings.label}</span>`);
+  const gui = GUI_META[skill.gui];
+  if (gui) badges.push(`<span class="badge badge-type" title="${escapeHtml(gui.title)}">${gui.label}</span>`);
   if (skill.component_type !== "Infrastructure") {
     // "Not on PyPI"/"No release" imply a gap in something that was
     // supposed to be installable - doesn't apply to Infrastructure
@@ -161,10 +159,21 @@ function renderBadges(skill) {
     badges.push(`<span class="badge badge-warn">No license</span>`);
   }
   if (skill.archived) {
-    badges.push(`<span class="badge badge-warn">Archived</span>`);
+    badges.push(installerChannels(skill).length
+      ? `<span class="badge badge-warn" title="${escapeHtml(installerNote(skill))}">Archived · still installed by OVOS</span>`
+      : `<span class="badge badge-warn">Archived</span>`);
   }
   return badges.join("");
 }
+
+const SETTINGS_META = {
+  page: { label: "Control panel page", title: "Brings its own page to ovos-control-panel (controlpanel.json)" },
+  fields: { label: "Settings", title: "Has settings the control panel can show (settingsmeta.json)" },
+};
+const GUI_META = {
+  own: { label: "Own GUI", title: "Ships its own GUI pages (.qml)" },
+  basic: { label: "Uses the screen", title: "Shows text or pictures through OVOS' shared GUI pages" },
+};
 
 // Channel test results (compat field from the crawler, built from
 // docs/compat/results.json by the Channel compat tests workflow). One small
@@ -174,7 +183,7 @@ const COMPAT_LEVEL_TEXT = {
   0: "level 0: does not install under the channel's constraints",
   1: "level 1: installs, but does not load in MiniCroft",
   2: "level 2: installs and loads in MiniCroft",
-  3: "level 3: its golden utterances reach it with the OVOS installer's default skills loaded",
+  3: "level 3: its en-US golden utterances reach it with the OVOS installer's default skills loaded",
 };
 
 // Same switch as PUBLIC_GENERATED in scripts/compat/feed.py: generated
@@ -191,10 +200,42 @@ function stopResult(rec) {
   return ["stops", "keeps_going", "stuck"].includes(r.result) ? r.result : null;
 }
 
-function routingCounts(rec, run, field = "routing") {
-  const r = ((rec && rec[field]) || {})[run] || {};
-  if (r.status !== "ok" || !r.counted) return null;
+// The counts that decide level 3 (#67, feed.py level3_counts): the en-US
+// rows. Which other languages a run routes depends on the shard and the
+// routing budget, so they are language coverage, not the level. A result
+// from before the per-language counts falls back to its totals.
+const COMPAT_LEVEL3_LANG = "en-US";
+function level3Counts(r) {
+  if (!r || r.status !== "ok" || !r.counted) return null;
+  if (r.by_lang && typeof r.by_lang === "object") {
+    const c = r.by_lang[COMPAT_LEVEL3_LANG];
+    return c && c.counted ? { hit: c.hit || 0, counted: c.counted } : null;
+  }
   return { hit: r.hit || 0, counted: r.counted };
+}
+
+function routingCounts(rec, run, field = "routing") {
+  return level3Counts(((rec && rec[field]) || {})[run]);
+}
+
+// A fallback of last resort (#75), same rule as last_resort() in
+// scripts/compat/feed.py and ovos-tui-client 0.3.0a14: a fallback in OVOS's
+// low band (priority above 90, after everything else) whose en-US golden
+// utterances went to another skill or stage at least half the time. They
+// can't measure it on a real install, so it is graded by level 2.
+const COMPAT_LAST_RESORT_ABOVE = 90;
+const COMPAT_LAST_RESORT_LABEL = "✓ loads · last-resort fallback";
+const COMPAT_LAST_RESORT_NOTE = "a fallback of last resort: its golden utterances reach other skills and stages first, as they should, so they don't measure it; graded by level 2";
+function takenCounts(r) {
+  if (!r || r.status !== "ok" || !r.counted) return null;
+  const c = r.by_lang && typeof r.by_lang === "object" ? r.by_lang[COMPAT_LEVEL3_LANG] : r;
+  return c && c.counted && Number.isInteger(c.taken) ? { taken: c.taken, counted: c.counted } : null;
+}
+function isLastResort(rec) {
+  if (!rec || rec.status !== "pass" || (rec.kind || "skill") !== "skill") return false;
+  if (!Number.isInteger(rec.fallback_priority) || rec.fallback_priority <= COMPAT_LAST_RESORT_ABOVE) return false;
+  const c = takenCounts(((rec.routing) || {}).golden);
+  return !!c && c.taken * 2 >= c.counted;
 }
 
 // Same rules as scripts/compat/feed.py label(): one short label and a
@@ -222,7 +263,11 @@ function compatFromRecord(rec) {
       label = `✓ loads · ${booted.length - missing.length}/${booted.length} langs`;
       state = "warn";
     }
-    const golden = routingCounts(rec, "golden");
+    const golden = isLastResort(rec) ? null : routingCounts(rec, "golden");
+    if (isLastResort(rec)) {
+      label = COMPAT_LAST_RESORT_LABEL;
+      state = asArray(rec.warnings).length ? "warn" : "pass";
+    }
     if (golden) {
       if (golden.hit / golden.counted < COMPAT_LEVEL3_RATIO) {
         label = `✓ loads · ${golden.hit}/${golden.counted} golden`;
@@ -233,7 +278,7 @@ function compatFromRecord(rec) {
       }
     }
     // The stop check (#16), shown only when there was something to stop.
-    const stop = stopResult(rec);
+    const stop = isLastResort(rec) ? null : stopResult(rec);
     if (stop === "stops") label += " · stops";
     else if (stop === "keeps_going" || stop === "stuck") {
       label += " · doesn't stop";
@@ -244,6 +289,10 @@ function compatFromRecord(rec) {
   if (stopResult(rec)) out.stop = stopResult(rec);
   for (const k of ["version_tested", "tested_at", "channel_pinned"]) {
     if (rec && rec[k] !== undefined && rec[k] !== null) out[k] = rec[k];
+  }
+  if (isLastResort(rec)) {
+    out.last_resort = true;
+    return out;
   }
   for (const run of COMPAT_PUBLIC_GENERATED ? ["golden", "generated"] : ["golden"]) {
     const c = routingCounts(rec, run);
@@ -324,19 +373,69 @@ function loadReportsIndex(cacheBust) {
     .catch(() => null);
 }
 
+// Channels on which the OVOS installer installs this entry (#54), from
+// compat/results.json "installer", as the last test run read it.
+function installerChannels(skill) {
+  return asArray(skill.installer_channels);
+}
+
+function installerNote(skill) {
+  const chans = installerChannels(skill);
+  const extra = skill.installer_profile === "extra" ? " with extra skills on" : "";
+  return chans.length ? `The OVOS installer still installs it${extra} (${chans.join(", ")}), so it is tested like any other entry.` : "";
+}
+
+// Level 3 for a pipeline plugin (#52), from the channel's Klondike job:
+// the sentences it took and handed to the skill they belong to (reaches)
+// and the ones it took from that skill (takes). measured is false where
+// the channel's ovos-core does not say which plugin matched a sentence;
+// inProfile when the Klondike profile adds its stage (Gold is only given
+// to those: the installer's own stages are what everything is measured on).
+function pipelineRoute(doc, ch, pluginIds) {
+  const k = ((doc && doc.klondike) || {})[ch] || {};
+  const job = k.job || {};
+  // A job from before #52 has no "pipelines": nothing to say yet.
+  if (!job.run_at || !("pipelines" in job)) return null;
+  const ids = asArray(pluginIds);
+  const found = ids.map((i) => (job.pipelines || {})[i]).filter(Boolean);
+  const added = asArray((k.profile || {}).added_stages).map((s) => s.replace(/-(high|medium|low)$/, ""));
+  return {
+    measured: job.attribution === true, channel: ch,
+    reaches: found.reduce((n, f) => n + (f.reaches || 0), 0),
+    takes: found.reduce((n, f) => n + (f.takes || 0), 0),
+    examples: found.flatMap((f) => asArray(f.examples)).slice(0, 5),
+    inProfile: ids.some((i) => added.includes(i)),
+  };
+}
+
+function pipelineGold(c) {
+  const p = c && c.pipeline_route;
+  return !!(p && p.measured && p.inProfile && p.reaches > 0 && p.takes === 0 && ["pass", "warn"].includes(c.state));
+}
+
 function applyCompatResults(skills, doc) {
   const results = (doc && doc.results) || {};
+  const installer = (doc && doc.installer) || {};
   for (const skill of skills) {
+    const chans = COMPAT_CHANNELS.filter((ch) => (installer[ch] || {})[skill.id]);
+    if (chans.length) {
+      skill.installer_channels = chans;
+      skill.installer_profile = installer[chans[0]][skill.id].profile;
+    }
     const perChannel = results[skill.id];
     if (!perChannel) continue;
     const channels = {};
     for (const ch of COMPAT_CHANNELS) {
       if (perChannel[ch]) channels[ch] = compatFromRecord(perChannel[ch]);
+      if (perChannel[ch] && perChannel[ch].kind === "pipeline") {
+        const pr = pipelineRoute(doc, ch, perChannel[ch].plugin_ids);
+        if (pr) channels[ch].pipeline_route = pr;
+      }
       // Level 3 against the Klondike profile (#13), from the channel's
       // Klondike job: a line of its own, never part of the level or badge.
       const kres = ((((doc.klondike || {})[ch] || {}).job || {}).results || {})[skill.id];
       const k = kres && routingCounts(kres, "golden");
-      if (k && channels[ch]) channels[ch].klondike = k;
+      if (k && channels[ch] && !channels[ch].last_resort) channels[ch].klondike = k;
     }
     skill.compat = { ...(skill.compat || {}), channels };
   }
@@ -375,6 +474,7 @@ function matchesCompatFilter(skill, value) {
 function compatTooltip(channel, c) {
   const parts = [`${channel}: ${c.label}`, COMPAT_LEVEL_TEXT[c.level] || ""];
   if (c.state === "unsupported") parts.push("not testable here: see the detail page");
+  if (c.last_resort) parts.push(COMPAT_LAST_RESORT_NOTE);
   if (c.version_tested) parts.push(`tested v${c.version_tested}${c.channel_pinned ? " (the version this channel pins)" : ""}`);
   if (c.tested_at) parts.push(`on ${formatDate(c.tested_at)}`);
   return parts.filter(Boolean).join(" · ");
@@ -389,6 +489,13 @@ const QUALITY_CHANNELS = ["testing", "alpha"];
 
 function qualityLabel(skill) {
   const channels = (skill.compat && skill.compat.channels) || {};
+  // A pipeline plugin of the Klondike profile (#52): Gold when it reaches
+  // skills and takes from none, where that is measured.
+  for (const ch of QUALITY_CHANNELS) {
+    if (pipelineGold(channels[ch])) {
+      return { kind: "klondike", channel: ch, pipeline: channels[ch].pipeline_route };
+    }
+  }
   for (const ch of QUALITY_CHANNELS) {
     const c = channels[ch];
     if (!c || (c.level || 0) < 3 || !c.golden) continue;
@@ -410,7 +517,9 @@ function renderQualityLabel(skill) {
   const q = qualityLabel(skill);
   if (!q) return "";
   const text = (q.kind === "klondike" ? "⛏ Klondike Gold" : "🎯 Routes") + (q.channel === "testing" ? "" : ` · ${q.channel}`);
-  const tip = [`${q.golden.hit}/${q.golden.counted} of its golden utterances reach it on ${q.channel}`,
+  const tip = q.pipeline ? [`In the Klondike test on ${q.channel}: took ${q.pipeline.reaches} sentences for the skills they belong to, and none from another skill`,
+    q.channel === "alpha" ? "measured on alpha: testing's ovos-core does not say which pipeline plugin matched" : ""].filter(Boolean).join(" · ")
+    : [`${q.golden.hit}/${q.golden.counted} of its golden utterances reach it on ${q.channel}`,
     q.klondike ? `${q.klondike.hit}/${q.klondike.counted} with the Klondike profile loaded` : "",
     q.channel === "alpha" ? "alpha changes all the time; testing has no result yet" : ""].filter(Boolean).join(" · ");
   return `<span class="compat-label quality-label quality-${q.kind}" title="${escapeHtml(tip)}">${escapeHtml(text)}</span>`;
@@ -672,4 +781,35 @@ function populateSiteLangSelect(selectEl) {
     selectEl.appendChild(opt);
   }
   selectEl.value = getSiteLanguage();
+}
+
+
+// OVOS Atlas (emkay.ai/atlas) reads every repo listed here from its code every night. Its
+// api/repos.json says, for each, how healthy it is, the old message names it still uses and which
+// OVOS channels install it. Loaded once; the cards and the detail page show it when it has come.
+// Missing or broken never blocks the store.
+const ATLAS_URL = "https://emkay.ai/atlas/";
+let ATLAS = null;
+function loadAtlas() {
+  return fetch(`${ATLAS_URL}api/repos.json`)
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => {
+      ATLAS = {};
+      for (const [name, r] of Object.entries((d && d.repos) || {})) ATLAS[String(r.full || "").toLowerCase()] = { name, ...r };
+      return ATLAS;
+    })
+    .catch(() => { ATLAS = {}; return ATLAS; });
+}
+function atlasFor(skill) {
+  const m = /github\.com\/([^/]+\/[^/#?]+)/.exec(skill.source || "");
+  return m && ATLAS ? ATLAS[m[1].replace(/\.git$/, "").toLowerCase()] || null : null;
+}
+function renderAtlasLine(skill) {
+  const a = atlasFor(skill);
+  if (!a) return "";
+  const bits = [a.to_fix
+    ? `<span class="atlas-warn">${a.to_fix} to fix</span>`
+    : `<span class="atlas-ok">healthy</span>`];
+  if (a.old_names) bits.push(`<span class="atlas-note">${a.old_names} old message name${a.old_names === 1 ? "" : "s"}</span>`);
+  return `<div class="atlas-line" title="OVOS Atlas, read from its code every night">🧭 Atlas: ${bits.join(" · ")}</div>`;
 }

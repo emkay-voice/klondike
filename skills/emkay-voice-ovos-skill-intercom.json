@@ -1,0 +1,246 @@
+{
+  "id": "emkay-voice-ovos-skill-intercom",
+  "skill_id": "ovos-skill-intercom.emkay-voice",
+  "name": "Intercom",
+  "description": "Intercom - send a spoken message to a named device, a room or every device in the house, and get a spoken reply back. Through the house, or the local network. Speak-only, never executes commands on the receiving device.",
+  "examples": [
+    "send a message to the bedroom",
+    "send a message to the bedroom saying dinner is ready",
+    "say it in the kitchen",
+    "say it on all devices"
+  ],
+  "tags": [
+    "intercom",
+    "multi-device",
+    "messaging",
+    "lan",
+    "home",
+    "peers"
+  ],
+  "category": "Home",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-intercom/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-intercom",
+  "package_name": "ovos-skill-intercom",
+  "pypi_version": "0.6.0",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "lan",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [
+    {
+      "heading": "Setup",
+      "content": "**In a house or My Emkay:** nothing. Join the house in the control panel\n(the house page, or Emkay's own menu), and the intercom is offered to the\nothers by itself. Set the room in peers' settings if you want to send to rooms.\n\n**On the local network, without a house** - by voice on each device:\n\"set intercom name to living room\"\n\"set intercom code to four seven two nine\"\nEvery device says the **same code** - not a separate secret per pair. The\nname and code can also be set on the intercom's page in the control panel\n(under *Advanced*), or in the skill's `settings.json` (`intercom_name`,\n`intercom_code`). Without a name, the device uses its name in the house. A\nnew name or code takes effect as soon as the settings are saved."
+    },
+    {
+      "heading": "Install",
+      "content": "The intercom needs [ovos-PHAL-plugin-peers](https://github.com/emkay-voice/ovos-PHAL-plugin-peers)\n0.3 or newer for the house, and pip brings it along. On a normal OVOS that\nincludes aiortc for WebRTC - its pinned versions have wheels for Python\n3.10-3.12.\n\npip install ovos-skill-intercom          # through the house (peers, with aiortc on a normal OVOS)\npip install \"ovos-skill-intercom[lan]\"   # also the local network without a house"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "kab",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Intercomunicador",
+      "description": "Intercomunicador - envia un missatge parlat a un dispositiu amb nom, una habitaci\u00f3 o tots els dispositius de la casa, i rep una resposta parlada. A trav\u00e9s de la casa o de la xarxa local. Nom\u00e9s diu missatges, mai executa ordres al dispositiu que els rep.",
+      "examples": [
+        "envia un missatge al dormitori",
+        "envia un missatge al dormitori dient el sopar \u00e9s a punt",
+        "digues-ho a la cuina",
+        "digues-ho a tots els dispositius"
+      ]
+    },
+    "da-dk": {
+      "name": "Intercom",
+      "description": "Samtaleanl\u00e6g - send en talt besked til en navngiven enhed, et rum eller alle enheder i huset, og f\u00e5 et talt svar tilbage. Gennem huset eller det lokale netv\u00e6rk. Siger kun beskeder og udf\u00f8rer aldrig kommandoer p\u00e5 den modtagende enhed.",
+      "examples": [
+        "send en besked til sovev\u00e6relset",
+        "send en besked til sovev\u00e6relset og sig maden er klar",
+        "sig det i k\u00f8kkenet",
+        "sig det p\u00e5 alle enheder"
+      ]
+    },
+    "de-de": {
+      "name": "Intercom",
+      "description": "Gegensprechanlage - sendet eine gesprochene Nachricht an ein benanntes Ger\u00e4t, einen Raum oder alle Ger\u00e4te im Haus, mit gesprochener Antwort. \u00dcber das Haus oder das lokale Netzwerk. Spricht nur Nachrichten, f\u00fchrt nie Befehle auf dem empfangenden Ger\u00e4t aus.",
+      "examples": [
+        "sende eine nachricht an schlafzimmer",
+        "sende eine nachricht an das schlafzimmer und sag das essen ist fertig",
+        "sag es in der k\u00fcche",
+        "sag es auf allen ger\u00e4ten"
+      ]
+    },
+    "es-es": {
+      "name": "Intercomunicador",
+      "description": "Intercomunicador - env\u00eda un mensaje hablado a un dispositivo con nombre, una habitaci\u00f3n o todos los dispositivos de la casa, con respuesta hablada. A trav\u00e9s de la casa o la red local. Solo dice mensajes, nunca ejecuta \u00f3rdenes en el dispositivo que lo recibe.",
+      "examples": [
+        "env\u00eda un mensaje a dormitorio",
+        "env\u00eda un mensaje a la habitaci\u00f3n diciendo la cena est\u00e1 lista",
+        "dilo en la cocina",
+        "dilo en todos los dispositivos"
+      ]
+    },
+    "eu-es": {
+      "name": "Interfonoa",
+      "description": "Interfonoa - bidali ahozko mezu bat izena duen gailu bati, gela bati edo etxeko gailu guztiei, eta jaso ahozko erantzuna. Etxearen edo sare lokalaren bidez. Mezuak esan besterik ez du egiten, ez du inoiz agindurik exekutatzen jasotzen duen gailuan.",
+      "examples": [
+        "bidali mezu bat logelara",
+        "bidali mezu bat logelara esanez afaria prest dago",
+        "esan hori sukaldean",
+        "esan gailu guztietan"
+      ]
+    },
+    "fr-fr": {
+      "name": "Intercom",
+      "description": "Interphone - envoie un message parl\u00e9 \u00e0 un appareil nomm\u00e9, une pi\u00e8ce ou tous les appareils de la maison, avec une r\u00e9ponse parl\u00e9e. Par la maison ou le r\u00e9seau local. Ne fait que dire des messages, n'ex\u00e9cute jamais de commandes sur l'appareil qui re\u00e7oit.",
+      "examples": [
+        "envoie un message \u00e0 chambre",
+        "envoie un message \u00e0 la chambre disant le d\u00eener est pr\u00eat",
+        "dis-le dans la cuisine",
+        "dis-le sur tous les appareils"
+      ]
+    },
+    "gl-es": {
+      "name": "Intercomunicador",
+      "description": "Intercomunicador - env\u00eda unha mensaxe falada a un dispositivo con nome, un cuarto ou todos os dispositivos da casa, e recibe unha resposta falada. A trav\u00e9s da casa ou da rede local. S\u00f3 di mensaxes, nunca executa ordes no dispositivo que as recibe.",
+      "examples": [
+        "env\u00eda unha mensaxe ao dormitorio",
+        "env\u00eda unha mensaxe ao dormitorio dicindo a cea est\u00e1 lista",
+        "dio na coci\u00f1a",
+        "dio en todos os dispositivos"
+      ]
+    },
+    "it-it": {
+      "name": "Interfono",
+      "description": "Interfono - manda un messaggio parlato a un dispositivo con nome, a una stanza o a tutti i dispositivi della casa, e ricevi una risposta parlata. Tramite la casa o la rete locale. Dice solo messaggi, non esegue mai comandi sul dispositivo che li riceve.",
+      "examples": [
+        "manda un messaggio alla camera da letto",
+        "manda un messaggio alla camera da letto dicendo la cena \u00e8 pronta",
+        "dillo in cucina",
+        "dillo su tutti i dispositivi"
+      ]
+    },
+    "nb-no": {
+      "name": "Intercom",
+      "description": "Samtaleanlegg - send en talt melding til en navngitt enhet, et rom eller alle enheter i huset, og f\u00e5 et talt svar tilbake. Gjennom huset eller det lokale nettverket. Sier bare meldinger og utf\u00f8rer aldri kommandoer p\u00e5 enheten som mottar.",
+      "examples": [
+        "send en melding til soverommet",
+        "send en melding til soverommet og si maten er klar",
+        "si det i stua",
+        "si det p\u00e5 alle enheter"
+      ]
+    },
+    "nl-nl": {
+      "name": "Intercom",
+      "description": "Intercom - stuur een gesproken bericht naar een apparaat met een naam, een kamer of alle apparaten in huis, en krijg een gesproken antwoord terug. Via het huis of het lokale netwerk. Zegt alleen berichten en voert nooit opdrachten uit op het ontvangende apparaat.",
+      "examples": [
+        "stuur een bericht naar de slaapkamer",
+        "stuur een bericht naar de slaapkamer met de tekst het eten is klaar",
+        "zeg het in de keuken",
+        "zeg het op alle apparaten"
+      ]
+    },
+    "pt-br": {
+      "name": "Intercomunicador",
+      "description": "Intercomunicador - envie uma mensagem falada para um dispositivo com nome, um c\u00f4modo ou todos os dispositivos da casa, e receba uma resposta falada. Pela casa ou pela rede local. S\u00f3 fala mensagens, nunca executa comandos no dispositivo que recebe.",
+      "examples": [
+        "envie uma mensagem para o quarto",
+        "envie uma mensagem para o quarto dizendo o jantar est\u00e1 pronto",
+        "fala isso na cozinha",
+        "fala isso em todos os dispositivos"
+      ]
+    },
+    "pt-pt": {
+      "name": "Intercomunicador",
+      "description": "Intercomunicador - envia uma mensagem falada para um dispositivo com nome, uma divis\u00e3o ou todos os dispositivos da casa, e recebe uma resposta falada. Atrav\u00e9s da casa ou da rede local. S\u00f3 diz mensagens, nunca executa comandos no dispositivo que as recebe.",
+      "examples": [
+        "envia uma mensagem para o quarto",
+        "envia uma mensagem para o quarto a dizer o jantar est\u00e1 pronto",
+        "diz isso na cozinha",
+        "diz isso em todos os dispositivos"
+      ]
+    },
+    "sv-se": {
+      "name": "Intercom",
+      "description": "Porttelefon - skicka ett talat meddelande till en namngiven enhet, ett rum eller alla enheter i huset, och f\u00e5 ett talat svar tillbaka. Genom huset eller det lokala n\u00e4tverket. S\u00e4ger bara meddelanden och utf\u00f6r aldrig kommandon p\u00e5 den mottagande enheten.",
+      "examples": [
+        "skicka ett meddelande till sovrummet",
+        "skicka ett meddelande till sovrummet och s\u00e4g maten \u00e4r klar",
+        "s\u00e4g det i k\u00f6ket",
+        "s\u00e4g det p\u00e5 alla enheter"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-08-18T14:51:17Z",
+  "last_updated": "2026-12-13T17:05:00.181339Z",
+  "pushed_at": "2026-12-19T11:08:20Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "0.6.0",
+  "compat": {
+    "badge_id": "ovos-skill-intercom.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.6.0",
+        "tested_at": "2026-12-20T08:49:48+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads \u00b7 2/13 golden",
+        "state": "warn",
+        "level": 2,
+        "version_tested": "0.6.0",
+        "tested_at": "2026-12-20T08:48:46+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 2,
+          "counted": 13
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.6.0",
+        "tested_at": "2026-12-23T09:04:12+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-13T17:05:00.181339Z",
+  "pypi_latest_released": "2026-12-13T17:05:00.181339Z",
+  "requires_python": ">=3.10"
+}

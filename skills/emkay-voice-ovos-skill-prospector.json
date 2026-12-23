@@ -1,0 +1,254 @@
+{
+  "id": "emkay-voice-ovos-skill-prospector",
+  "skill_id": "ovos-skill-prospector.emkay-voice",
+  "name": "Prospector",
+  "description": "OpenVoiceOS' whole ecosystem, asked by voice: which skill would take a sentence, which OVOS channel this device is on, how a skill is doing, what is new, and whether a skill for something exists.",
+  "examples": [
+    "which skill answers what time is it",
+    "which channel are you on",
+    "how is the weather skill doing",
+    "what's new in open voice os",
+    "is there a skill for fairy tales",
+    "what breaks if i remove the weather skill"
+  ],
+  "tags": [
+    "emkay",
+    "openvoiceos",
+    "atlas",
+    "klondike",
+    "developer",
+    "about"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-prospector/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-prospector",
+  "package_name": "ovos-skill-prospector",
+  "pypi_version": "0.1.0a2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Prospector",
+      "description": "Tot OpenVoiceOS preguntat amb la veu: quin skill agafaria una frase, en quin canal d'OVOS \u00e9s el dispositiu, com est\u00e0 un skill, qu\u00e8 hi ha de nou i si hi ha un skill per a alguna cosa.",
+      "examples": [
+        "quin skill respon a quina hora \u00e9s",
+        "quin canal fas servir",
+        "com est\u00e0 el skill del temps",
+        "qu\u00e8 hi ha de nou a open voice os",
+        "hi ha un skill per a acudits"
+      ]
+    },
+    "da-dk": {
+      "name": "Prospector",
+      "description": "Hele OpenVoiceOS spurgt med stemmen: hvilken skill ville tage en s\u00e6tning, hvilken OVOS-kanal enheden er p\u00e5, hvordan en skill har det, hvad der er nyt, og om der findes en skill til noget.",
+      "examples": [
+        "hvilken skill svarer p\u00e5 hvad er klokken",
+        "hvilken kanal er du p\u00e5",
+        "hvordan har vejret skillen det",
+        "hvad er der nyt i open voice os",
+        "findes der en skill til eventyr",
+        "hvad g\u00e5r i stykker hvis jeg fjerner vejret"
+      ]
+    },
+    "de-de": {
+      "name": "Prospector",
+      "description": "Das ganze OpenVoiceOS per Stimme gefragt: welcher Skill einen Satz nehmen w\u00fcrde, auf welchem OVOS-Kanal das Ger\u00e4t ist, wie es einem Skill geht, was neu ist und ob es einen Skill f\u00fcr etwas gibt.",
+      "examples": [
+        "welcher skill beantwortet wie sp\u00e4t ist es",
+        "welchen kanal benutzt du",
+        "wie geht es dem wetter skill",
+        "was gibt es neues in open voice os",
+        "gibt es einen skill f\u00fcr witze"
+      ]
+    },
+    "es-es": {
+      "name": "Prospector",
+      "description": "Todo OpenVoiceOS preguntado con la voz: qu\u00e9 skill tomar\u00eda una frase, en qu\u00e9 canal de OVOS est\u00e1 el dispositivo, c\u00f3mo est\u00e1 un skill, qu\u00e9 hay de nuevo y si existe un skill para algo.",
+      "examples": [
+        "qu\u00e9 skill responde a qu\u00e9 hora es",
+        "qu\u00e9 canal usas",
+        "c\u00f3mo est\u00e1 el skill del tiempo",
+        "qu\u00e9 hay de nuevo en open voice os",
+        "hay un skill para chistes"
+      ]
+    },
+    "eu-es": {
+      "name": "Prospector",
+      "description": "OpenVoiceOS osoa ahotsez galdetuta: zein skillek hartuko lukeen esaldi bat, zein OVOS kanaletan dagoen gailua, nola dagoen skill bat, zer berri dagoen eta zerbaitetarako skillik dagoen.",
+      "examples": [
+        "zein skillek erantzuten dio zer ordu da",
+        "zein kanal erabiltzen duzu",
+        "nola dago eguraldia skilla",
+        "zer berri dago open voice os en",
+        "ba al dago skillik txisteetarako"
+      ]
+    },
+    "fr-fr": {
+      "name": "Prospector",
+      "description": "Tout OpenVoiceOS, demand\u00e9 \u00e0 la voix : quel skill prendrait une phrase, sur quel canal OVOS est l'appareil, comment va un skill, quoi de neuf et s'il existe un skill pour quelque chose.",
+      "examples": [
+        "quel skill r\u00e9pond \u00e0 quelle heure est-il",
+        "quel canal utilises-tu",
+        "comment va le skill m\u00e9t\u00e9o",
+        "quoi de neuf dans open voice os",
+        "y a-t-il un skill pour les blagues"
+      ]
+    },
+    "gl-es": {
+      "name": "Prospector",
+      "description": "Todo OpenVoiceOS preguntado coa voz: que skill coller\u00eda unha frase, en que canle de OVOS est\u00e1 o dispositivo, como est\u00e1 un skill, que hai de novo e se existe un skill para algo.",
+      "examples": [
+        "que skill responde a que hora \u00e9",
+        "que canle usas",
+        "como est\u00e1 o skill do tempo",
+        "que hai de novo en open voice os",
+        "hai un skill para chistes"
+      ]
+    },
+    "it-it": {
+      "name": "Prospector",
+      "description": "Tutto OpenVoiceOS chiesto con la voce: quale skill prenderebbe una frase, su quale canale OVOS \u00e8 il dispositivo, come sta uno skill, cosa c'\u00e8 di nuovo e se esiste uno skill per qualcosa.",
+      "examples": [
+        "quale skill risponde a che ore sono",
+        "quale canale usi",
+        "come sta lo skill meteo",
+        "cosa c'\u00e8 di nuovo in open voice os",
+        "c'\u00e8 uno skill per le barzellette"
+      ]
+    },
+    "nb-no": {
+      "name": "Prospector",
+      "description": "Hele OpenVoiceOS spurt med stemmen: hvilken skill ville tatt en setning, hvilken OVOS-kanal enheten er p\u00e5, hvordan en skill har det, hva som er nytt og om det finnes en skill til noe.",
+      "examples": [
+        "hvilken skill svarer p\u00e5 hva er klokka",
+        "hvilken kanal er du p\u00e5",
+        "hvordan har v\u00e6ret det",
+        "hva er nytt i open voice os",
+        "finnes det en skill til vitser",
+        "hva g\u00e5r i stykker hvis jeg fjerner v\u00e6ret"
+      ]
+    },
+    "nl-nl": {
+      "name": "Prospector",
+      "description": "Heel OpenVoiceOS gevraagd met je stem: welke skill een zin zou nemen, op welk OVOS-kanaal het apparaat zit, hoe het met een skill gaat, wat er nieuw is en of er een skill voor iets bestaat.",
+      "examples": [
+        "welke skill beantwoordt hoe laat is het",
+        "welk kanaal gebruik je",
+        "hoe gaat het met de weer skill",
+        "wat is er nieuw in open voice os",
+        "is er een skill voor grappen"
+      ]
+    },
+    "pt-br": {
+      "name": "Prospector",
+      "description": "Todo o OpenVoiceOS perguntado com a voz: que skill pegaria uma frase, em que canal do OVOS o dispositivo est\u00e1, como est\u00e1 um skill, o que h\u00e1 de novo e se existe um skill para algo.",
+      "examples": [
+        "que skill responde a que horas s\u00e3o",
+        "que canal voc\u00ea usa",
+        "como est\u00e1 o skill do tempo",
+        "o que h\u00e1 de novo no open voice os",
+        "tem um skill para piadas"
+      ]
+    },
+    "pt-pt": {
+      "name": "Prospector",
+      "description": "Todo o OpenVoiceOS perguntado com a voz: que skill apanharia uma frase, em que canal do OVOS est\u00e1 o dispositivo, como est\u00e1 um skill, o que h\u00e1 de novo e se existe um skill para algo.",
+      "examples": [
+        "que skill responde a que horas s\u00e3o",
+        "que canal usas",
+        "como est\u00e1 o skill do tempo",
+        "o que h\u00e1 de novo no open voice os",
+        "h\u00e1 um skill para anedotas"
+      ]
+    },
+    "sv-se": {
+      "name": "Prospector",
+      "description": "Hela OpenVoiceOS fr\u00e5gat med r\u00f6sten: vilken skill skulle ta en mening, vilken OVOS-kanal enheten \u00e4r p\u00e5, hur en skill m\u00e5r, vad som \u00e4r nytt och om det finns en skill f\u00f6r n\u00e5got.",
+      "examples": [
+        "vilken skill svarar p\u00e5 vad \u00e4r klockan",
+        "vilken kanal \u00e4r du p\u00e5",
+        "hur m\u00e5r v\u00e4dret",
+        "vad \u00e4r nytt i open voice os",
+        "finns det en skill f\u00f6r sk\u00e4mt",
+        "vad g\u00e5r s\u00f6nder om jag tar bort v\u00e4dret"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-20T20:31:47Z",
+  "last_updated": "2026-12-20T20:56:07.440780Z",
+  "pushed_at": "2026-12-20T20:54:23Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a2",
+  "compat": {
+    "badge_id": "ovos-skill-prospector.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-23T09:31:45+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 22/26 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-23T09:30:00+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 22,
+          "counted": 26
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-23T09:19:25+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-23T01:50:36.460549Z",
+  "pypi_latest_released": "2026-12-23T01:50:36.460549Z",
+  "requires_python": ">=3.10"
+}

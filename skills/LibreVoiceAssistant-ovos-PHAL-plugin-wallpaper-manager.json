@@ -7,6 +7,8 @@
   "tags": [],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/LibreVoiceAssistant/ovos-PHAL-plugin-wallpaper-manager",
   "package_name": "ovos-PHAL-plugin-wallpaper-manager",
   "pypi_version": "0.2.6",
@@ -14,18 +16,19 @@
   "archived": false,
   "author": "LibreVoiceAssistant",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "PHAL Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 4,
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -41,6 +44,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-02-22T08:51:25Z",
   "last_updated": "2025-11-05T01:07:32.581257Z",
+  "pushed_at": "2023-05-16T20:15:11Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.9a1",
+  "pypi_released": "2025-11-05T01:07:32.581257Z",
+  "pypi_latest_released": "2026-12-22T22:40:08.166909Z"
 }

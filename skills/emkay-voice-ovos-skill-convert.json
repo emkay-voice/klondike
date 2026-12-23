@@ -1,0 +1,222 @@
+{
+  "id": "emkay-voice-ovos-skill-convert",
+  "skill_id": "ovos-skill-convert.emkay-voice",
+  "name": "Unit Converter",
+  "description": "Local, offline unit conversion - no cloud dependency, no API key. Covers length, mass, temperature, time, speed, area, volume, angle, density, pressure, force, energy, power, torque, acceleration, concentration, computer, and flow.",
+  "examples": [
+    "convert 10 centimeters to inches",
+    "how many feet is 2 meters",
+    "convert 100 celsius to fahrenheit",
+    "how many pounds is 5 kilograms"
+  ],
+  "tags": [
+    "utility",
+    "converter",
+    "units",
+    "measurement",
+    "emkay"
+  ],
+  "category": "Utility",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-convert/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-convert",
+  "package_name": "ovos-skill-convert",
+  "pypi_version": "0.1.4",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "offline",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-convert"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "kab",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Convertidor d'unitats",
+      "description": "Un convertidor d'unitats - longitud, pes, volum, temperatura, velocitat i m\u00e9s, amb la veu. Totalment fora de l\u00ednia.",
+      "examples": [
+        "converteix 5 quil\u00f2metres a metres",
+        "quants grams s\u00f3n 2 quilos",
+        "qu\u00e8 s\u00f3n 30 graus celsius en fahrenheit"
+      ]
+    },
+    "da-dk": {
+      "name": "Enhedskonverter",
+      "description": "Lokal, offline enhedskonvertering - ingen cloud-afh\u00e6ngighed, ingen API-n\u00f8gle. D\u00e6kker l\u00e6ngde, masse, temperatur, tid, hastighed, areal, volumen, vinkel, densitet, tryk, kraft, energi, effekt, moment, acceleration, koncentration, computer og flow.",
+      "examples": [
+        "konverter 10 centimeter til tommer",
+        "hvor mange fod er 2 meter",
+        "konverter 100 celsius til fahrenheit",
+        "hvor mange kilogram er 2 ton"
+      ]
+    },
+    "de-de": {
+      "name": "Einheitenumrechner",
+      "description": "Lokale, offline Einheitenumrechnung - keine Cloud-Abh\u00e4ngigkeit, kein API-Schl\u00fcssel. Erster maschinell \u00fcbersetzter Entwurf, noch nicht von Muttersprachlern gepr\u00fcft.",
+      "examples": [
+        "konvertiere 10 Zentimeter in Zoll",
+        "wie viele Fu\u00df sind 2 Meter"
+      ]
+    },
+    "es-es": {
+      "name": "Conversor de unidades",
+      "description": "Conversi\u00f3n de unidades local y offline - sin dependencia de la nube, sin clave de API. Primer borrador con traducci\u00f3n autom\u00e1tica, a\u00fan no verificado por un hablante nativo.",
+      "examples": [
+        "convierte 10 cent\u00edmetros a pulgadas",
+        "cu\u00e1ntos pies son 2 metros"
+      ]
+    },
+    "eu-es": {
+      "name": "Unitate bihurgailua",
+      "description": "Unitate bihurgailu bat - luzera, pisua, bolumena, tenperatura, abiadura eta gehiago, ahotsez. Konexiorik gabe.",
+      "examples": [
+        "bihurtu 5 kilometro metro unitatera",
+        "zenbat gramo dira 2 kilo"
+      ]
+    },
+    "fr-fr": {
+      "name": "Convertisseur d'unit\u00e9s",
+      "description": "Conversion d'unit\u00e9s locale et hors ligne - aucune d\u00e9pendance au cloud, aucune cl\u00e9 API. Premi\u00e8re version traduite automatiquement, pas encore v\u00e9rifi\u00e9e par un locuteur natif.",
+      "examples": [
+        "convertis 10 centim\u00e8tres en pouces",
+        "combien de pieds font 2 m\u00e8tres"
+      ]
+    },
+    "gl-es": {
+      "name": "Conversor de unidades",
+      "description": "Un conversor de unidades - lonxitude, peso, volume, temperatura, velocidade e m\u00e1is, coa voz. Totalmente sen conexi\u00f3n.",
+      "examples": [
+        "converte 5 quil\u00f3metros a metros",
+        "cantos gramos son 2 quilos",
+        "que son 30 graos celsius en fahrenheit"
+      ]
+    },
+    "it-it": {
+      "name": "Convertitore di unit\u00e0",
+      "description": "Conversione di unit\u00e0 locale e offline - nessuna dipendenza dal cloud, nessuna chiave API. Prima bozza tradotta automaticamente, non ancora verificata da un madrelingua.",
+      "examples": [
+        "converti 10 centimetri in pollici",
+        "quanti piedi sono 2 metri"
+      ]
+    },
+    "nb-no": {
+      "name": "Enhetsomregner",
+      "description": "En enhetsomregner \u2013 lengde, vekt, volum, temperatur, fart og mer, med stemmen. Helt uten nett.",
+      "examples": [
+        "konverter 5 kilometer til meter",
+        "hvor mange gram er 2 kilo",
+        "hva er 30 grader celsius i fahrenheit"
+      ]
+    },
+    "nl-nl": {
+      "name": "Eenhedenomrekenaar",
+      "description": "Lokale, offline eenhedenomrekening - geen cloud-afhankelijkheid, geen API-sleutel. Eerste machinaal vertaalde versie, nog niet geverifieerd door een moedertaalspreker.",
+      "examples": [
+        "converteer 10 centimeter naar inch",
+        "hoeveel voet is 2 meter"
+      ]
+    },
+    "pt-br": {
+      "name": "Conversor de unidades",
+      "description": "Um conversor de unidades - comprimento, peso, volume, temperatura, velocidade e mais, por voz. Totalmente offline.",
+      "examples": [
+        "converta 5 quil\u00f4metros para metros",
+        "quantos gramas s\u00e3o 2 quilos",
+        "quanto \u00e9 30 graus celsius em fahrenheit"
+      ]
+    },
+    "pt-pt": {
+      "name": "Conversor de unidades",
+      "description": "Convers\u00e3o de unidades local e offline - sem depend\u00eancia da cloud, sem chave de API. Primeiro rascunho traduzido automaticamente, ainda n\u00e3o verificado por um falante nativo.",
+      "examples": [
+        "converte 10 cent\u00edmetros para polegadas",
+        "quantos p\u00e9s s\u00e3o 2 metros"
+      ]
+    },
+    "sv-se": {
+      "name": "Enhetsomvandlare",
+      "description": "En enhetsomvandlare \u2013 l\u00e4ngd, vikt, volym, temperatur, hastighet och mer, med r\u00f6sten. Helt offline.",
+      "examples": [
+        "konvertera 5 kilometer till meter",
+        "hur m\u00e5nga gram \u00e4r 2 kilo",
+        "vad \u00e4r 30 grader celsius i fahrenheit"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-08-16T14:09:15Z",
+  "last_updated": "2026-12-13T16:00:19.787747Z",
+  "pushed_at": "2026-12-20T23:15:54Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "0.1.4",
+  "compat": {
+    "badge_id": "ovos-skill-convert.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.1.4",
+        "tested_at": "2026-12-23T09:32:02+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 8/8 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.4",
+        "tested_at": "2026-12-23T09:30:13+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 8,
+          "counted": 8
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.4",
+        "tested_at": "2026-12-23T09:27:37+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-23T00:25:52.601147Z",
+  "pypi_latest_released": "2026-12-23T00:25:52.601147Z",
+  "requires_python": ">=3.10"
+}

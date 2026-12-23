@@ -21,7 +21,7 @@
   "icon_color": null,
   "source": "https://github.com/OscillateLabsLLC/skill-monster-scanner",
   "package_name": "skill-monster-scanner",
-  "pypi_version": "2.2.2",
+  "pypi_version": "2.2.5",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OscillateLabsLLC",
@@ -33,11 +33,12 @@
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Configuration",
@@ -78,9 +79,10 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2024-07-05T21:08:54Z",
-  "last_updated": "2026-09-06T01:09:34.794765Z",
+  "last_updated": "2026-11-04T03:25:26.682433Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
+  "pypi_latest": "2.2.5",
   "compat": {
     "badge_id": "skill-monster-scanner.oscillatelabsllc",
     "channels": {
@@ -88,26 +90,29 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "2.2.2",
-        "tested_at": "2026-10-02T06:31:13+00:00",
+        "version_tested": "2.2.5",
+        "tested_at": "2026-12-12T17:27:14+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "2.2.2",
-        "tested_at": "2026-10-02T06:45:48+00:00",
+        "version_tested": "2.2.5",
+        "tested_at": "2026-12-12T17:23:49+00:00",
         "channel_pinned": false
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "2.2.2",
-        "tested_at": "2026-10-02T07:17:12+00:00",
+        "version_tested": "2.2.5",
+        "tested_at": "2026-12-23T09:20:19+00:00",
         "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-12-12T16:47:56.270612Z",
+  "pypi_latest_released": "2026-12-12T16:47:56.270612Z",
+  "requires_python": ">=3.10"
 }

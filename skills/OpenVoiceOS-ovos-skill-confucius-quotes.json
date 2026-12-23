@@ -28,11 +28,12 @@
   "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
@@ -51,6 +52,7 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "nl-nl",
     "pl-pl",
     "pt-br",
@@ -58,12 +60,185 @@
     "ru-ru",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "Cites de Confuci",
+      "description": "Cites de Confuci",
+      "examples": [
+        "Qui \u00e9s Confuci",
+        "Cita de Confuci",
+        "Quan va n\u00e9ixer Confuci",
+        "Quan va morir Confuci"
+      ]
+    },
+    "da-dk": {
+      "name": "Confucius citater",
+      "description": "Citater fra Confucius",
+      "examples": [
+        "Hvem er Confucius",
+        "Citat fra Confucius",
+        "Hvorn\u00e5r blev Confucius f\u00f8dt",
+        "Hvorn\u00e5r d\u00f8de Confucius"
+      ]
+    },
+    "de-de": {
+      "name": "Konfuzius Zitate",
+      "description": "Zitate von Konfuzius",
+      "examples": [
+        "Wer ist Konfuzius",
+        "Zitat von Konfuzius",
+        "Wann wurde Konfuzius geboren",
+        "Wann starb Konfuzius"
+      ]
+    },
+    "es-co": {
+      "name": "Citas de Confucio",
+      "description": "Citas de Confucio",
+      "examples": [
+        "Qui\u00e9n es Confucio",
+        "Cita de Confucio",
+        "Cu\u00e1ndo naci\u00f3 Confucio",
+        "Cu\u00e1ndo muri\u00f3 Confucio"
+      ]
+    },
+    "es-es": {
+      "name": "Citas de Confucio",
+      "description": "Citas de Confucio",
+      "examples": [
+        "Qui\u00e9n es Confucio",
+        "Cita de Confucio",
+        "Cu\u00e1ndo naci\u00f3 Confucio",
+        "Cu\u00e1ndo muri\u00f3 Confucio"
+      ]
+    },
+    "eu-es": {
+      "name": "Konfuzioren esaldiak",
+      "description": "Konfuzioren esaldiak",
+      "examples": [
+        "Nor da Konfuzio",
+        "Konfuzioren esaldi bat",
+        "Noiz jaio zen Konfuzio",
+        "Noiz hil zen Konfuzio"
+      ]
+    },
+    "fa-ir": {
+      "name": "Confucius Quotes",
+      "description": "Quotes from Confucius",
+      "examples": [
+        "Who is Confucius",
+        "Quote from Confucius",
+        "When was Confucius born",
+        "When did Confucius die"
+      ]
+    },
+    "fr-fr": {
+      "name": "Citations de Confucius",
+      "description": "Des citations de Confucius",
+      "examples": [
+        "Qui est Confucius",
+        "Une citation de Confucius",
+        "Quand Confucius est-il n\u00e9",
+        "Quand Confucius est-il mort"
+      ]
+    },
+    "gl-es": {
+      "name": "Citas de Confucio",
+      "description": "Citas de Confucio",
+      "examples": [
+        "Quen \u00e9 Confucio",
+        "Cita de Confucio",
+        "Cando naceu Confucio",
+        "Cando morreu Confucio"
+      ]
+    },
+    "it-it": {
+      "name": "Citazioni di Confucio",
+      "description": "Citazioni di Confucio",
+      "examples": [
+        "Chi \u00e8 Confucio",
+        "Citazione di Confucio",
+        "Quando nacque Confucio",
+        "Quando mor\u00ec Confucio"
+      ]
+    },
+    "kab": {
+      "name": "Awalen n Confucius",
+      "description": "Awalen n Confucius",
+      "examples": [
+        "Anwa Confucius",
+        "Awal n Confucius",
+        "Melmi ilul Confucius",
+        "Melmi yemmut Confucius"
+      ]
+    },
+    "nl-nl": {
+      "name": "Confucius Citaten",
+      "description": "Citaten van Confucius",
+      "examples": [
+        "Wie is Confucius",
+        "Citaat van Confucius",
+        "Wanneer werd Confucius geboren",
+        "Wanneer stierf Confucius"
+      ]
+    },
+    "pl-pl": {
+      "name": "Confucius Quotes",
+      "description": "Quotes from Confucius",
+      "examples": [
+        "co jest konfukcj\u0105 znan\u0105",
+        "kiedy konfiskus \u017cy\u0142",
+        "cytat konfekcyjny"
+      ]
+    },
+    "pt-br": {
+      "name": "Frases de Conf\u00facio",
+      "description": "Frases de Conf\u00facio",
+      "examples": [
+        "Quem \u00e9 Conf\u00facio",
+        "Frase de Conf\u00facio",
+        "Quando Conf\u00facio nasceu",
+        "Quando Conf\u00facio morreu"
+      ]
+    },
+    "pt-pt": {
+      "name": "Cita\u00e7\u00f5es de Conf\u00facio",
+      "description": "Cita\u00e7\u00f5es de Conf\u00facio",
+      "examples": [
+        "Quem \u00e9 Conf\u00facio",
+        "Diz uma cita\u00e7\u00e3o de Conf\u00facio",
+        "Quando nasceu Conf\u00facio",
+        "Quando morreu Conf\u00facio"
+      ]
+    },
+    "ru-ru": {
+      "name": "Confucius Quotes",
+      "description": "Quotes from Confucius",
+      "examples": [
+        "\u043a\u043e\u0442\u043e\u0440\u044b\u0439 \u0441\u043c\u0443\u0449\u0430\u0435\u0442\u0441\u044f.",
+        "\u0434\u0430\u0442\u0430 \u0440\u043e\u0436\u0434\u0435\u043d\u0438\u044f",
+        "\u0421\u043c\u0435\u0448\u043d\u0430\u044f \u0446\u0438\u0442\u0430\u0442\u0430"
+      ]
+    },
+    "sv-se": {
+      "name": "Konfucius Citat",
+      "description": "Citat fr\u00e5n Konfucius",
+      "examples": [
+        "Vem \u00e4r Konfucius",
+        "Citat fr\u00e5n Konfucius",
+        "N\u00e4r f\u00f6ddes Konfucius",
+        "N\u00e4r dog Konfucius"
+      ]
+    }
+  },
   "in_ovos_localize": true,
   "repo_created_at": "2020-06-09T18:48:28Z",
   "last_updated": "2026-03-09T20:10:38.331235Z",
+  "pushed_at": "2026-12-05T01:36:11Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.9.0a1",
+  "pypi_released": "2026-03-09T20:10:38.331235Z",
+  "pypi_latest_released": "2026-12-05T01:36:22.506828Z",
   "compat": {
     "badge_id": "ovos-skill-confucius-quotes.openvoiceos",
     "channels": {
@@ -72,7 +247,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.13",
-        "tested_at": "2026-10-02T06:28:05+00:00",
+        "tested_at": "2026-10-04T10:57:51+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -80,20 +255,16 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.13",
-        "tested_at": "2026-10-02T06:35:49+00:00",
+        "tested_at": "2026-10-04T10:32:19+00:00",
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2713 21/21 golden",
+        "label": "\u2713 loads",
         "state": "pass",
-        "level": 3,
-        "version_tested": "0.8.2a1",
-        "tested_at": "2026-10-02T06:54:36+00:00",
-        "channel_pinned": true,
-        "golden": {
-          "hit": 21,
-          "counted": 21
-        }
+        "level": 2,
+        "version_tested": "0.9.0a1",
+        "tested_at": "2026-12-23T09:04:25+00:00",
+        "channel_pinned": true
       }
     }
   }

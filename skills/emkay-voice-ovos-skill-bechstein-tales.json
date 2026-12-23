@@ -1,0 +1,103 @@
+{
+  "id": "emkay-voice-ovos-skill-bechstein-tales",
+  "skill_id": "ovos-skill-bechstein-tales.emkay-voice",
+  "name": "Bechstein Tales (provider)",
+  "description": "Ludwig Bechstein's German fairy tales provider for ovos-common-reading-pipeline-plugin. German only, no translation.",
+  "examples": [],
+  "tags": [
+    "entertainment",
+    "stories",
+    "fairytales",
+    "bechstein",
+    "german",
+    "provider"
+  ],
+  "category": "Entertainment",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-bechstein-tales/main/story-512.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-bechstein-tales",
+  "package_name": "ovos-skill-bechstein-tales",
+  "pypi_version": "0.2.2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 2,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": "ovos-common-reading-pipeline-plugin",
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-bechstein-tales ovos-common-reading-pipeline-plugin"
+    }
+  ],
+  "languages": [
+    "da-dk",
+    "de-de",
+    "en-us"
+  ],
+  "locale_content": {
+    "da-dk": {
+      "name": "Bechstein Eventyr (udbyder)",
+      "description": "Ludwig Bechsteins tyske eventyr, udbyder til ovos-common-reading-pipeline-plugin. Kun p\u00e5 tysk, ingen overs\u00e6ttelse."
+    },
+    "de-de": {
+      "name": "Bechstein-M\u00e4rchen (Anbieter)",
+      "description": "Anbieter f\u00fcr Ludwig Bechsteins deutsche M\u00e4rchen f\u00fcr ovos-common-reading-pipeline-plugin. Nur auf Deutsch, keine \u00dcbersetzung.",
+      "examples": [
+        "Erz\u00e4hl mir eine Geschichte von bechstein",
+        "Lies mir eine Geschichte von ludwig bechstein"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-07-21T21:45:17Z",
+  "last_updated": "2026-12-10T09:17:19.921892Z",
+  "pushed_at": "2026-12-19T10:56:03Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "0.2.2",
+  "compat": {
+    "badge_id": "ovos-skill-bechstein-tales.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-20T08:49:25+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-20T08:48:29+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.2.2",
+        "tested_at": "2026-12-23T09:04:57+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-10T09:17:19.921892Z",
+  "pypi_latest_released": "2026-12-10T09:17:19.921892Z",
+  "requires_python": ">=3.10"
+}

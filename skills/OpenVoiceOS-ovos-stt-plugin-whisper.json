@@ -29,11 +29,12 @@
   "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -49,6 +50,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-09-29T04:45:05Z",
   "last_updated": "2025-07-30T15:07:49.984221Z",
+  "pushed_at": "2026-12-23T02:41:49Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.5a3",
+  "pypi_released": "2025-07-30T15:07:49.984221Z",
+  "pypi_latest_released": "2026-09-19T13:59:00.661994Z"
 }

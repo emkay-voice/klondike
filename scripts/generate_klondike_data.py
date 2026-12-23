@@ -35,6 +35,7 @@ skill.json, since most of what this store now covers isn't a skill:
   topic alone isn't proof of anything.
 """
 import base64
+import functools
 import json
 import re
 import subprocess
@@ -55,7 +56,6 @@ DOCS_DIR = ROOT / "docs"
 FEED_PATH = DOCS_DIR / "skills.json"
 META_PATH = DOCS_DIR / "meta.json"
 STATE_PATH = ROOT / "state.json"
-OVOS_STORE_FEED_URL = "https://openvoiceos.github.io/OVOS-skills-store/skills.json"
 IGNORE_LIST_PATH = ROOT / "ignore.txt"
 
 # How many ALREADY-KNOWN candidates get refreshed per run, rotating
@@ -77,6 +77,21 @@ BATCH_SIZE = 60
 # lost, just spread out.
 NEW_BATCH_SIZE = 60
 
+# How many KNOWN candidates that changed since Klondike last read them are
+# refreshed first, every run, before the rotation - so a repo that got new
+# languages, a new description or a release shows it within a run or two
+# rather than when the rotation comes round (found the hard way: the
+# Religion Teacher got twelve more languages hours after it was first
+# read, and would have kept showing two for days). Whether a repo changed
+# comes from pushed_at in the repository searches discovery already does,
+# so it costs no extra API calls. Most recently pushed first.
+CHANGED_BATCH_SIZE = 60
+
+# full_name -> pushed_at, from the repository searches (search/code
+# results have no pushed_at; a repo found only that way is refreshed by
+# the rotation as before).
+PUSHED_AT = {}
+
 PROVIDER_PATTERN = re.compile(r"provider for ([\w.-]+)", re.IGNORECASE)
 ONLINE_LIBS = {"requests", "bs4", "beautifulsoup4", "feedparser", "aiohttp", "httpx"}
 # zeroconf is the standard mDNS/LAN-discovery library used across the
@@ -95,7 +110,10 @@ LAN_LIBS = {"zeroconf"}
 # ([project.entry-points."..."]) - many newer OVOS repos have moved
 # to pyproject.toml exclusively, found while investigating why OCP/
 # pipeline/persona components were being skipped entirely.
-ENTRY_POINT_GROUP_PATTERN = re.compile(r'"(ovos\.plugin\.[\w.]+|opm\.[\w.]+)"')
+# Either quote: OVOS's own skill template writes
+# entry_points={'opm.skill': ...} (#54: ovos-skill-hello-world and
+# ovos-skill-fallback-unknown were filed as Infrastructure for it).
+ENTRY_POINT_GROUP_PATTERN = re.compile(r"""["'](ovos\.plugin\.[\w.]+|opm\.[\w.]+|ovos\.adventure)["']""")
 
 # Readable labels for known entry-point group suffixes (prefix
 # "ovos.plugin."/"opm." stripped before matching). Checked as
@@ -120,6 +138,10 @@ KNOWN_COMPONENT_TYPES = {
     "audio": "Audio Plugin",
     "transformer": "Transformer Plugin",
     "microphone": "Microphone Plugin",
+    # ovos-skill-adventure's adventures (entry point group "ovos.adventure"):
+    # data for that skill, with a skill.json per language for the stores -
+    # which must not make them count as skills
+    "adventure": "Adventure Plugin",
 }
 
 # Signs of a real OVOS skill in __init__.py - used as a fallback only
@@ -239,6 +261,25 @@ def save_state(state):
     STATE_PATH.write_text(json.dumps(state, indent=2) + "\n")
 
 
+def pick_changed(known_candidates, pushed_at, previous_entries, cap):
+    """The known candidates pushed to since their entry was built, most
+    recently pushed first, at most cap. An entry from before the entry
+    kept pushed_at is compared with its last_updated instead (the PyPI
+    release or the push it was built from), so it is caught once and
+    then has pushed_at like the rest."""
+    changed = []
+    for full_name in known_candidates:
+        pushed = (pushed_at.get(full_name) or "")[:19]
+        entry = previous_entries.get(full_name.replace("/", "-"))
+        if not pushed or entry is None:
+            continue
+        seen = (entry.get("pushed_at") or entry.get("last_updated") or "")[:19]
+        if pushed > seen:
+            changed.append((pushed, full_name))
+    changed.sort(reverse=True)
+    return [full_name for _, full_name in changed[:cap]]
+
+
 def load_previous_entries():
     """Previous run's output, keyed by id - the merge base for this
     run: candidates NOT selected for reprocessing keep this data
@@ -292,6 +333,8 @@ def search_topic_repos(topic):
             break
         for item in items:
             names.add(item["full_name"])
+            if item.get("pushed_at"):
+                PUSHED_AT[item["full_name"]] = item["pushed_at"]
         if len(items) < 100:
             break
         page += 1
@@ -319,6 +362,8 @@ def search_name_repos(keyword):
             break
         for item in items:
             names.add(item["full_name"])
+            if item.get("pushed_at"):
+                PUSHED_AT[item["full_name"]] = item["pushed_at"]
         if len(items) < 100:
             break
         page += 1
@@ -389,7 +434,7 @@ def fetch_skill_json_for_locale(full_name, locale, locale_prefix=""):
         return None
 
 
-def fetch_locale_content(full_name, languages, locale_prefix=""):
+def fetch_locale_content(full_name, languages, locale_prefix="", dir_names=None):
     """For each non-English language a Skill is already confirmed to
     have (from fetch_locale_languages), fetches THAT language's own
     skill.json and keeps just the user-facing fields worth showing
@@ -408,11 +453,14 @@ def fetch_locale_content(full_name, languages, locale_prefix=""):
     through to fetch_skill_json_for_locale() rather than re-guessed
     from package_name, so this stays correct for skills whose locale/
     directory the package-name guess doesn't predict."""
+    dir_names = dir_names or {}
     content = {}
     for lang in languages:
         if lang.startswith("en"):
             continue
-        data = fetch_skill_json_for_locale(full_name, lang, locale_prefix)
+        # Fetch by the folder's real spelling (da-DK), key by the
+        # lowercased code (da-dk) - see fetch_locale_languages().
+        data = fetch_skill_json_for_locale(full_name, dir_names.get(lang, lang), locale_prefix)
         if not data:
             continue
         entry = {}
@@ -522,6 +570,41 @@ def fetch_settings_fields(full_name, package_name=None):
                 "label": field.get("label") or name,
             })
     return fields
+
+
+#: a skill using OVOS' shared GUI pages: self.gui.show_text/show_image/
+#: show_page/..., or setting GUI values (self.gui["x"] = ...)
+GUI_CODE = re.compile(r"\bgui\.show_\w+\(|\bgui\.(?:show|send_event|clear)\b|\bgui\[[\"']")
+NOT_CODE = re.compile(r"(^|/)(tests?|docs?|examples?|\.github)/", re.I)
+
+
+def detect_settings_and_gui(full_name, branch, package_name, component_type, settings_fields):
+    """(settings, gui) from the repo's files (emkay-voice/klondike#77).
+
+    settings: "page" when it ships a controlpanel.json (its own page in
+    ovos-control-panel, which can also write a plugin's own config), "fields"
+    when it only has a settingsmeta.json, else None.
+    gui: "own" when it ships its own GUI pages (.qml), "basic" when a skill's
+    code uses OVOS' shared pages (show_text, show_image, gui values ...),
+    else None. Costs the tree listing (shared with the icon) and, only for a
+    skill without .qml, its __init__.py."""
+    items = repo_tree(full_name, branch) or []
+    files = [i["path"] for i in items if i.get("type") == "blob" and not NOT_CODE.search(i["path"])]
+    names = {f.rsplit("/", 1)[-1].lower() for f in files}
+    if "controlpanel.json" in names:
+        settings = "page"
+    elif settings_fields or "settingsmeta.json" in names or "settingsmeta.yaml" in names:
+        settings = "fields"
+    else:
+        settings = None
+    if any(f.lower().endswith(".qml") for f in files):
+        gui = "own"
+    elif component_type == "Skill":
+        code = fetch_file_with_package_fallback(full_name, "__init__.py", package_name) or ""
+        gui = "basic" if GUI_CODE.search(code) else None
+    else:
+        gui = None
+    return settings, gui
 
 
 def requires_api_key_from_settings(settings_fields):
@@ -645,6 +728,14 @@ def derive_package_name(setup_text, pyproject_text):
     match = re.search(r"""name\s*=\s*["']([\w.-]+)["']""", setup_text)
     if match:
         return match.group(1)
+    # setup(name=PYPI_NAME) with PYPI_NAME = "..." further up, as OVOS's
+    # skill template does (#54).
+    match = re.search(r"""\bname\s*=\s*([A-Za-z_]\w*)\s*[,)]""", setup_text)
+    if match:
+        const = re.search(r"""^\s*%s\s*=\s*["']([\w.-]+)["']""" % re.escape(match.group(1)),
+                          setup_text, re.MULTILINE)
+        if const:
+            return const.group(1)
     match = re.search(r"""^\s*name\s*=\s*["']([\w.-]+)["']""", pyproject_text, re.MULTILINE)
     return match.group(1) if match else None
 
@@ -669,18 +760,105 @@ def pypi_info(package_name):
         return None, [], None
 
 
-def latest_github_release(full_name):
-    data = gh_ok("api", f"repos/{full_name}/releases/latest")
-    return data.get("tag_name") if data else None
+def pypi_versions(package_name, details=None):
+    """(version, latest) on PyPI now: PyPI's own version (`info.version`: the
+    newest final release when there is one) and the newest release with
+    files, pre-releases included - what a device on OVOS' alpha channel
+    runs. (None, None) when it can't be told.
 
-
-def fetch_ovos_store_package_names():
+    Given a dict as `details`, it is filled from the same answer with what
+    PyPI says besides: `pypi_released` and `pypi_latest_released` (when the
+    two were uploaded), `requires_python` (of PyPI's own version) and
+    `pypi_yanked` (the newest releases that were pulled back, at most five).
+    A key PyPI has no value for is left out."""
+    from packaging.version import InvalidVersion, Version
     try:
-        with urllib.request.urlopen(OVOS_STORE_FEED_URL, timeout=10) as resp:
-            feed = json.load(resp)
-        return {item.get("package_name") for item in feed.get("items", [])}
-    except Exception:
-        return set()
+        req = urllib.request.Request(f"https://pypi.org/pypi/{package_name}/json",
+                                     headers={"User-Agent": "ovos-klondike-mercantile"})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.load(resp)
+    except Exception:  # noqa: BLE001 - keep what the entry has
+        return None, None
+    newest, yanked = None, []
+    releases = data.get("releases") or {}
+    for text, files in releases.items():
+        try:
+            v = Version(text)
+        except InvalidVersion:
+            continue
+        if files and all(f.get("yanked") for f in files):
+            yanked.append((v, text))
+        if not files or all(f.get("yanked") for f in files):
+            continue
+        if newest is None or v > newest[0]:
+            newest = (v, text)
+    version = data["info"]["version"]
+    latest = newest[1] if newest else None
+    if details is not None:
+        def uploaded(text):
+            times = [f.get("upload_time_iso_8601") for f in releases.get(text) or [] if f.get("upload_time_iso_8601")]
+            return min(times) if times else None
+        found = {"pypi_released": uploaded(version), "pypi_latest_released": uploaded(latest) if latest else None,
+                 "requires_python": data["info"].get("requires_python") or None,
+                 "pypi_yanked": [t for _, t in sorted(yanked, reverse=True)[:5]] or None}
+        details.update({k: v for k, v in found.items() if v})
+    return version, latest
+
+
+def refresh_pypi_versions(entries, workers=16, release_of=None):
+    """Every entry's PyPI versions, every run: one cheap request each (no
+    GitHub API), so a new release shows the same night instead of when the
+    entry's rotation slot comes up again (could be several runs away).
+
+    Entries not on PyPI when they were last crawled are asked too: a package
+    published since then is marked on PyPI the same night. If it was tier 2
+    only for that, it becomes tier 1 - its GitHub release is looked up then
+    (one API call, only for these few), as the publish workflow usually makes
+    one together with the upload."""
+    from concurrent.futures import ThreadPoolExecutor
+    release_of = release_of or latest_github_release
+    todo = [e for e in entries if e.get("package_name") and e.get("tier", 0) is not None]
+    with ThreadPoolExecutor(workers) as pool:
+        found = list(pool.map(lambda e: (lambda d: (*pypi_versions(e["package_name"], d), d))({}), todo))
+    changed = 0
+    for entry, (version, latest, details) in zip(todo, found):
+        if version and not entry.get("on_pypi"):
+            entry["on_pypi"] = True
+            if not entry.get("has_release"):
+                repo = (entry.get("source") or "").removeprefix("https://github.com/")
+                entry["has_release"] = bool(repo and release_of(repo))
+            if entry.get("tier") == 2 and entry["has_release"]:
+                entry["tier"] = 1
+            print(f"  NOW ON PYPI {entry['package_name']} {version} [tier {entry.get('tier')}]")
+        if version and entry.get("pypi_version") != version:
+            entry["pypi_version"] = version
+            changed += 1
+        if latest:
+            entry["pypi_latest"] = latest
+        if version:     # what PyPI says besides, as it says it today
+            for key in ("pypi_released", "pypi_latest_released", "requires_python", "pypi_yanked"):
+                if key in details:
+                    entry[key] = details[key]
+                else:
+                    entry.pop(key, None)
+    return changed
+
+
+def latest_github_release(full_name):
+    """Tag of the newest published GitHub release, pre-releases included.
+
+    GitHub's releases/latest skips pre-releases, but most OVOS skills and
+    plugins are released as alpha versions (0.1.0a2), the same versions the
+    PyPI check already accepts - so fall back to the newest non-draft
+    release from the list."""
+    data = gh_ok("api", f"repos/{full_name}/releases/latest")
+    if data and data.get("tag_name"):
+        return data["tag_name"]
+    releases = gh_ok("api", f"repos/{full_name}/releases?per_page=10")
+    for rel in releases if isinstance(releases, list) else []:
+        if not rel.get("draft") and rel.get("tag_name"):
+            return rel["tag_name"]
+    return None
 
 
 OVOS_LOCALIZE_SKILLS_URL = "https://raw.githubusercontent.com/OpenVoiceOS/ovos-localize/dev/skills.txt"
@@ -689,8 +867,7 @@ OVOS_LOCALIZE_SKILLS_URL = "https://raw.githubusercontent.com/OpenVoiceOS/ovos-l
 def fetch_ovos_localize_tracked_repos():
     """Plain-text "owner/repo" list (one per line, "#"-comments
     allowed) of repos the official OVOS Localize translation
-    platform tracks - fetched via a plain HTTP GET, same as
-    fetch_ovos_store_package_names(), so it costs nothing against
+    platform tracks - fetched via a plain HTTP GET, so it costs nothing against
     GitHub's API rate limit regardless of how many entries this
     script processes."""
     try:
@@ -793,12 +970,20 @@ def fetch_locale_languages(full_name, package_name=None):
             if data:
                 locale_prefix = prefix
     if not data:
-        return [], None
-    languages = sorted(set(
-        item["name"].lower() for item in data
-        if item.get("type") == "dir" and LOCALE_DIR_PATTERN.match(item["name"])
-    ))
-    return languages, locale_prefix
+        return [], None, {}
+    # Lowercased code -> the folder name exactly as the repo spells it.
+    # The codes are lowercased for display/filtering, but GitHub paths
+    # are case-sensitive: fetching locale/da-dk/skill.json from a repo
+    # whose folder is da-DK is a 404. fetch_locale_content() must use
+    # the real folder name, or every repo with upper-case regions
+    # (most of OpenVoiceOS) silently gets no translated text.
+    dir_names = {}
+    for item in sorted(data, key=lambda i: i.get("name", "")):
+        name = item.get("name", "")
+        if item.get("type") == "dir" and LOCALE_DIR_PATTERN.match(name):
+            dir_names.setdefault(name.lower(), name)
+    languages = sorted(dir_names)
+    return languages, locale_prefix, dir_names
 
 
 def extract_pipeline(description):
@@ -953,12 +1138,18 @@ def raw_url(full_name, branch, path):
     return f"https://raw.githubusercontent.com/{full_name}/{branch}/{quote(path)}"
 
 
-def icon_from_readme(readme_text):
-    """(url, card_color) from a Mycroft-style README header icon, or (None, None)."""
+def icon_from_readme(readme_text, full_name=None, branch="main"):
+    """(url, card_color) from a Mycroft-style README header icon, or (None, None).
+    A path relative to the repo (<img src='icon.png' card_color=...>, as
+    emkay-voice's READMEs have it) is made a raw GitHub URL when the repo is
+    known."""
     head = "\n".join((readme_text or "").splitlines()[:8])
     for tag in README_IMG.findall(head):
         attrs = {m.group(1).lower(): next(g for g in m.groups()[1:] if g is not None) for m in IMG_ATTR.finditer(tag)}
         src = attrs.get("src", "")
+        if (full_name and src and not src.startswith(("http://", "https://", "data:", "/", "#"))
+                and ".." not in src and ":" not in src.split("/")[0]):
+            src = raw_url(full_name, branch, src)
         if not src.startswith("http") or NOT_ICON_URL.search(src) or not ICON_IMAGE.search(src.split("?")[0]):
             continue
         color = attrs.get("card_color")
@@ -1003,11 +1194,18 @@ def icon_score(path, top_dirs):
     return score
 
 
-def icon_from_tree(full_name, branch):
+@functools.lru_cache(maxsize=8)
+def repo_tree(full_name, branch):
+    """The repo's whole file list (git tree, recursive), fetched once per
+    repo and run - the icon, the settings and the GUI checks all use it."""
     tree = gh_ok("api", f"repos/{full_name}/git/trees/{branch}?recursive=1")
-    if not tree:
+    return tree.get("tree", []) if tree else None
+
+
+def icon_from_tree(full_name, branch):
+    items = repo_tree(full_name, branch)
+    if not items:
         return None
-    items = tree.get("tree", [])
     top_dirs = {i["path"].lower() for i in items if i.get("type") == "tree" and "/" not in i["path"]}
     return raw_url(full_name, branch, pick_icon_path(items, top_dirs)) if pick_icon_path(items, top_dirs) else None
 
@@ -1040,7 +1238,7 @@ def resolve_icon(full_name, branch, declared, readme_text, tree_lookup=None):
             return normalize_icon_url(declared), "skill.json", None
         if declared and not declared.startswith(("data:", "/")) and ".." not in declared:
             return raw_url(full_name, branch, declared), "skill.json", None
-    url, color = icon_from_readme(readme_text)
+    url, color = icon_from_readme(readme_text, full_name, branch)
     if url:
         return normalize_icon_url(url), "readme", color
     url = tree_lookup(full_name, branch)
@@ -1059,7 +1257,7 @@ def days_since(iso_timestamp):
         return None
 
 
-def build_entry(full_name, repo, skill_json, tier, component_type, package_name_override, store_package_names, localize_tracked_repos):
+def build_entry(full_name, repo, skill_json, tier, component_type, package_name_override, localize_tracked_repos):
     owner, name = full_name.split("/", 1)
 
     # Fetched once, used for two things below: a description
@@ -1108,6 +1306,8 @@ def build_entry(full_name, repo, skill_json, tier, component_type, package_name_
     # Fetched for both Skills and Plugins - plugins commonly have
     # real configurable settings too (API keys, endpoints, etc).
     settings_fields = fetch_settings_fields(full_name, package_name)
+    settings, gui = detect_settings_and_gui(full_name, repo.get("default_branch") or "main",
+                                            package_name, component_type, settings_fields)
 
     # Locale/language listing used to be gated on component_type ==
     # "Skill", on the assumption that plugins/tools don't ship
@@ -1123,13 +1323,13 @@ def build_entry(full_name, repo, skill_json, tier, component_type, package_name_
     # genuinely locale-less majority of plugins/tools, so this only
     # costs extra calls for entries that actually have something to
     # find.
-    languages, locale_prefix = fetch_locale_languages(full_name, package_name)
+    languages, locale_prefix, locale_dir_names = fetch_locale_languages(full_name, package_name)
 
     # Translated display content (name/description/examples) for
     # every non-English language listed above - see
     # fetch_locale_content()'s docstring. Languages-gated: an entry
     # with no locale folders at all costs nothing extra here.
-    locale_content = fetch_locale_content(full_name, languages, locale_prefix or "") if languages else {}
+    locale_content = fetch_locale_content(full_name, languages, locale_prefix or "", locale_dir_names) if languages else {}
 
     version, requires_dist, pypi_release_date = pypi_info(package_name)
     github_release = latest_github_release(full_name)
@@ -1180,17 +1380,21 @@ def build_entry(full_name, repo, skill_json, tier, component_type, package_name_
         "open_issues": repo.get("open_issues_count", 0),
         "on_pypi": version is not None,
         "has_release": github_release is not None,
-        "in_ovos_store": package_name in store_package_names if package_name else False,
         "pipeline": extract_pipeline(description),
         "connectivity": connectivity,
         "requires_api_key": requires_api_key_from_settings(settings_fields),
         "settings_fields": settings_fields,
+        "settings": settings,
+        "gui": gui,
         "setup_notes": setup_notes,
         "languages": languages,
         "locale_content": locale_content,
         "in_ovos_localize": full_name in localize_tracked_repos,
         "repo_created_at": repo_created_at,
         "last_updated": last_updated,
+        # The repo's last push when this entry was built - so the next
+        # runs can tell it changed since (pick_changed()).
+        "pushed_at": pushed_at,
         # Two DIFFERENT kinds of "new", deliberately not collapsed
         # into one flag (an earlier version conflated these, which
         # was ambiguous about what "new" even meant): a genuinely new
@@ -1269,6 +1473,8 @@ def main():
     new_candidates = all_new_candidates[:NEW_BATCH_SIZE]
     remaining_new = len(all_new_candidates) - len(new_candidates)
 
+    changed = pick_changed(known_candidates, PUSHED_AT, previous_entries, CHANGED_BATCH_SIZE)
+
     cursor = state.get("cursor", 0)
     if known_candidates:
         cursor = cursor % len(known_candidates)
@@ -1277,20 +1483,25 @@ def main():
             batch += known_candidates[:BATCH_SIZE - len(batch)]
     else:
         batch = []
+    # the rotation still moves as before; a changed repo it would reach
+    # anyway is just not read twice
+    rotation = [c for c in batch if c not in set(changed)]
 
-    to_process = new_candidates + batch
+    to_process = new_candidates + changed + rotation
     print(
         f"Processing {len(to_process)} this run "
         f"({len(new_candidates)} new"
         + (f", {remaining_new} more new waiting for later runs" if remaining_new else "")
-        + f", {len(batch)} refreshed from rotation "
+        + f", {len(changed)} changed since last read"
+        + f", {len(rotation)} refreshed from rotation "
         f"of {len(known_candidates)} known)"
     )
 
-    store_package_names = fetch_ovos_store_package_names()
     localize_tracked_repos = fetch_ovos_localize_tracked_repos()
 
     merged_entries = dict(previous_entries)  # everyone starts carried-over
+    for e in merged_entries.values():  # OVOS's Skill Store is no longer read (it never launched)
+        e.pop("in_ovos_store", None)
 
     for i, full_name in enumerate(to_process):
         if i > 0 and i % 20 == 0:
@@ -1440,23 +1651,10 @@ def main():
         entry = build_entry(
             full_name, repo, skill_json, tier=3,
             component_type=component_type, package_name_override=package_name_override,
-            store_package_names=store_package_names, localize_tracked_repos=localize_tracked_repos,
+            localize_tracked_repos=localize_tracked_repos,
         )
         if has_confirmed_manifest:
             entry["tier"] = 1 if (entry["on_pypi"] and entry["has_release"]) else 2
-        if entry["in_ovos_store"]:
-            # OVOS's own upcoming Skill Store (not yet officially
-            # launched) inclusion means a maintainer reviewed and
-            # merged this - a STRONGER completeness signal than
-            # PyPI+release, since that store doesn't require either
-            # (many OVOS skills install straight from source, not
-            # PyPI). Without this override, a skill could be
-            # reviewed, merged, and actively used there while this
-            # site badged it "Incomplete" - a real, confusing
-            # contradiction found by inspection. The underlying
-            # "Not on PyPI"/"No release" badges still show
-            # independently as plain facts either way.
-            entry["tier"] = 1
         # else: stays tier 3 (last-resort fallback, no formal manifest)
         if component_type == "Infrastructure":
             # No tier at all - not even tier 3. The tier system's
@@ -1496,6 +1694,10 @@ def main():
     for entry in merged_entries.values():
         if entry.get("languages"):
             entry["languages"] = sorted(set(lang.lower() for lang in entry["languages"]))
+
+    # PyPI versions for every entry, not only those reprocessed this run
+    pypi_changed = refresh_pypi_versions(list(merged_entries.values()))
+    print(f"PyPI versions refreshed for every entry ({pypi_changed} changed)")
 
     entries = sorted(merged_entries.values(), key=lambda e: (e["name"] or "").lower())
     # Channel test results (skill-compat.yml) are the source of truth for
@@ -1542,6 +1744,7 @@ def main():
         "processed_this_run": len(to_process),
         "new_candidates_processed_this_run": len(new_candidates),
         "new_candidates_remaining": remaining_new,
+        "changed_candidates_processed_this_run": len(changed),
         "known_candidates_count": len(known_candidates),
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }

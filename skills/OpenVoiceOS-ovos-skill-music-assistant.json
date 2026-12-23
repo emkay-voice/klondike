@@ -19,15 +19,14 @@
   "license": "Apache-2.0",
   "archived": true,
   "author": "OpenVoiceOS",
-  "tier": 2,
+  "tier": 1,
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
   "open_issues": 1,
   "on_pypi": true,
-  "has_release": false,
-  "in_ovos_store": false,
+  "has_release": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": true,
@@ -43,6 +42,8 @@
       "label": "Music Assistant API token"
     }
   ],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Setup",
@@ -58,6 +59,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-09-07T22:37:54Z",
   "last_updated": "2026-09-02T18:40:44.756410Z",
+  "pushed_at": "2026-09-02T18:40:24Z",
   "is_new_repo": false,
-  "is_recently_updated": true
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.0a1",
+  "pypi_released": "2026-09-02T18:40:44.756410Z",
+  "pypi_latest_released": "2026-09-02T18:40:44.756410Z",
+  "requires_python": ">=3.12"
 }

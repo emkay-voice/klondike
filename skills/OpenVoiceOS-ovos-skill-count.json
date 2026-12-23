@@ -23,14 +23,15 @@
   "type_group": "Skill",
   "stars": 2,
   "forks": 3,
-  "open_issues": 5,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -49,6 +50,7 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "nl-nl",
     "oc-fr",
     "pl-pl",
@@ -61,8 +63,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2025-06-15T22:30:35Z",
   "last_updated": "2025-06-15T23:21:29.596074Z",
+  "pushed_at": "2026-12-22T19:47:34Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.7.3a3",
+  "pypi_released": "2025-06-15T23:21:29.596074Z",
+  "pypi_latest_released": "2026-12-22T18:24:18.175954Z",
   "compat": {
     "badge_id": "ovos-skill-count.openvoiceos",
     "channels": {
@@ -72,7 +78,7 @@
         "level": 2,
         "stop": "stops",
         "version_tested": "0.0.2",
-        "tested_at": "2026-10-02T06:27:17+00:00",
+        "tested_at": "2026-10-04T11:07:11+00:00",
         "channel_pinned": false
       },
       "testing": {
@@ -81,21 +87,16 @@
         "level": 2,
         "stop": "stops",
         "version_tested": "0.0.2",
-        "tested_at": "2026-10-02T06:41:01+00:00",
+        "tested_at": "2026-10-04T10:46:20+00:00",
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2713 15/15 golden \u00b7 stops",
+        "label": "\u2713 loads",
         "state": "pass",
-        "level": 3,
-        "stop": "stops",
-        "version_tested": "0.6.1a2",
-        "tested_at": "2026-10-02T07:05:59+00:00",
-        "channel_pinned": true,
-        "golden": {
-          "hit": 15,
-          "counted": 15
-        }
+        "level": 2,
+        "version_tested": "0.7.3a3",
+        "tested_at": "2026-12-23T09:17:18+00:00",
+        "channel_pinned": true
       }
     }
   }

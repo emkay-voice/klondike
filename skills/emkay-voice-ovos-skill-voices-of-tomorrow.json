@@ -1,0 +1,176 @@
+{
+  "id": "emkay-voice-ovos-skill-voices-of-tomorrow",
+  "skill_id": "ovos-skill-voices-of-tomorrow.emkay-voice",
+  "name": "Voices of Tomorrow",
+  "description": "Plays pre-recorded audio readings of 365tomorrows.com flash fiction stories, via OCP. Separate from ovos-skill-365tomorrows-stories, which reads the text aloud via TTS instead.",
+  "examples": [
+    "play voices of tomorrow",
+    "play the 365tomorrows podcast"
+  ],
+  "tags": [
+    "entertainment",
+    "scifi",
+    "podcast",
+    "ocp"
+  ],
+  "category": "Entertainment",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-voices-of-tomorrow/main/ui/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-voices-of-tomorrow",
+  "package_name": "ovos-skill-voices-of-tomorrow",
+  "pypi_version": "0.2.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-voices-of-tomorrow"
+    }
+  ],
+  "languages": [
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "fr-fr",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "da-dk": {
+      "name": "Voices of Tomorrow",
+      "description": "Afspiller forudindspillede opl\u00e6sninger fra 365tomorrows.com via OCP. Adskilt fra ovos-skill-365tomorrows-stories, som i stedet l\u00e6ser teksten h\u00f8jt via TTS.",
+      "examples": [
+        "afspil voices of tomorrow",
+        "afspil 365tomorrows podcasten"
+      ]
+    },
+    "de-de": {
+      "name": "Voices of Tomorrow",
+      "description": "Spielt vorab aufgenommene Lesungen von 365tomorrows.com \u00fcber OCP ab. Getrennt von ovos-skill-365tomorrows-stories, das den Text stattdessen per TTS vorliest.",
+      "examples": [
+        "spiele voices of tomorrow",
+        "spiele den 365tomorrows podcast"
+      ]
+    },
+    "es-es": {
+      "name": "Voices of Tomorrow",
+      "description": "Reproduce lecturas grabadas de 365tomorrows.com a trav\u00e9s de OCP. Independiente de ovos-skill-365tomorrows-stories, que en su lugar lee el texto en voz alta mediante TTS.",
+      "examples": [
+        "reproduce voices of tomorrow",
+        "reproduce el podcast de 365tomorrows"
+      ]
+    },
+    "fr-fr": {
+      "name": "Voices of Tomorrow",
+      "description": "Joue des lectures pr\u00e9enregistr\u00e9es de 365tomorrows.com via OCP. Distinct de ovos-skill-365tomorrows-stories, qui lit le texte \u00e0 voix haute via TTS \u00e0 la place.",
+      "examples": [
+        "joue voices of tomorrow",
+        "joue le podcast 365tomorrows"
+      ]
+    },
+    "it-it": {
+      "name": "Voices of Tomorrow",
+      "description": "Riproduce letture preregistrate da 365tomorrows.com tramite OCP. Separato da ovos-skill-365tomorrows-stories, che invece legge il testo ad alta voce tramite TTS.",
+      "examples": [
+        "riproduci voices of tomorrow",
+        "riproduci il podcast 365tomorrows"
+      ]
+    },
+    "nb-no": {
+      "name": "Voices of Tomorrow",
+      "description": "Spiller forh\u00e5ndsinnspilte opplesninger fra 365tomorrows.com via OCP. Adskilt fra ovos-skill-365tomorrows-stories, som i stedet leser teksten h\u00f8yt via TTS.",
+      "examples": [
+        "spill voices of tomorrow",
+        "spill 365tomorrows-podkasten"
+      ]
+    },
+    "nl-nl": {
+      "name": "Voices of Tomorrow",
+      "description": "Speelt vooraf opgenomen voorlezingen van 365tomorrows.com af via OCP. Los van ovos-skill-365tomorrows-stories, dat de tekst in plaats daarvan hardop voorleest via TTS.",
+      "examples": [
+        "speel voices of tomorrow af",
+        "speel de 365tomorrows podcast af"
+      ]
+    },
+    "pt-pt": {
+      "name": "Voices of Tomorrow",
+      "description": "Reproduz leituras pr\u00e9-gravadas de 365tomorrows.com atrav\u00e9s do OCP. Separado de ovos-skill-365tomorrows-stories, que em vez disso l\u00ea o texto em voz alta via TTS.",
+      "examples": [
+        "reproduz voices of tomorrow",
+        "reproduz o podcast 365tomorrows"
+      ]
+    },
+    "sv-se": {
+      "name": "Voices of Tomorrow",
+      "description": "Spelar f\u00f6rinspelade uppl\u00e4sningar fr\u00e5n 365tomorrows.com via OCP. Separat fr\u00e5n ovos-skill-365tomorrows-stories, som ist\u00e4llet l\u00e4ser texten h\u00f6gt via TTS.",
+      "examples": [
+        "spela voices of tomorrow",
+        "spela 365tomorrows-podden"
+      ]
+    }
+  },
+  "in_ovos_localize": true,
+  "repo_created_at": "2026-07-22T16:25:01Z",
+  "last_updated": "2026-12-09T21:13:07.800395Z",
+  "pushed_at": "2026-12-13T20:55:36Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "0.2.1",
+  "compat": {
+    "badge_id": "ovos-skill-voices-of-tomorrow.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.2.1",
+        "tested_at": "2026-12-10T17:55:33+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 2/2 golden \u00b7 doesn't stop",
+        "state": "warn",
+        "level": 3,
+        "stop": "keeps_going",
+        "version_tested": "0.2.1",
+        "tested_at": "2026-12-10T17:29:29+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 2,
+          "counted": 2
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.2.1",
+        "tested_at": "2026-12-23T09:27:50+00:00",
+        "channel_pinned": false
+      }
+    }
+  },
+  "pypi_released": "2026-12-09T21:13:07.800395Z",
+  "pypi_latest_released": "2026-12-09T21:13:07.800395Z",
+  "requires_python": ">=3.10"
+}

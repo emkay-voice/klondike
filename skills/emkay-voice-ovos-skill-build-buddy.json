@@ -1,0 +1,297 @@
+{
+  "id": "emkay-voice-ovos-skill-build-buddy",
+  "skill_id": "ovos-skill-build-buddy.emkay-voice",
+  "name": "Build Buddy",
+  "description": "Turns the pages of picture instructions \u2013 a LEGO set, an IKEA bookcase \u2013 while your hands are busy, says the safety warnings, and remembers where you got to.",
+  "examples": [
+    "help me build set 10266",
+    "help me build a billy",
+    "next",
+    "go to page 12",
+    "which page am I on",
+    "take a break",
+    "let's continue",
+    "what am I building"
+  ],
+  "tags": [
+    "emkay",
+    "instructions",
+    "assembly",
+    "lego",
+    "ikea",
+    "diy"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-build-buddy/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-build-buddy",
+  "package_name": "ovos-skill-build-buddy",
+  "pypi_version": "0.1.0a2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 3,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "read_warnings",
+      "type": "checkbox",
+      "label": "Say the safety warnings from the instructions before the first page"
+    }
+  ],
+  "settings": "fields",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Company de muntatge",
+      "description": "Passa les p\u00e0gines de les instruccions amb dibuixos \u2013 un set de LEGO, una prestatgeria d'IKEA \u2013 mentre tens les mans ocupades, llegeix els avisos de seguretat i recorda per on anaves.",
+      "examples": [
+        "ajuda'm a construir el set 10266",
+        "ajuda'm a muntar una billy",
+        "seg\u00fcent",
+        "v\u00e9s a la p\u00e0gina 12",
+        "a quina p\u00e0gina s\u00f3c",
+        "fes una pausa",
+        "continuem",
+        "qu\u00e8 estic construint"
+      ]
+    },
+    "da-dk": {
+      "name": "Byggebuddy",
+      "description": "Bladrer i billedvejledninger \u2013 et LEGO-s\u00e6t, en IKEA-reol \u2013 mens du har h\u00e6nderne fulde, siger sikkerhedsadvarslerne og husker, hvor du kom til.",
+      "examples": [
+        "hj\u00e6lp mig med at bygge s\u00e6t 10266",
+        "hj\u00e6lp mig med at bygge en billy",
+        "n\u00e6ste",
+        "g\u00e5 til side 12",
+        "hvilken side er jeg p\u00e5",
+        "hold en pause",
+        "lad os forts\u00e6tte",
+        "hvad er jeg ved at bygge"
+      ]
+    },
+    "de-de": {
+      "name": "Baukumpel",
+      "description": "Bl\u00e4ttert durch Bildanleitungen \u2013 ein LEGO-Set, ein IKEA-Regal \u2013 w\u00e4hrend du die H\u00e4nde voll hast, sagt die Sicherheitshinweise und merkt sich, wo du warst.",
+      "examples": [
+        "hilf mir, set 10266 zu bauen",
+        "hilf mir, ein billy aufzubauen",
+        "weiter",
+        "geh zu seite 12",
+        "auf welcher seite bin ich",
+        "mach eine pause",
+        "lass uns weitermachen",
+        "was baue ich gerade"
+      ]
+    },
+    "es-es": {
+      "name": "Compi de montaje",
+      "description": "Pasa las p\u00e1ginas de las instrucciones con dibujos \u2013 un set de LEGO, una estanter\u00eda de IKEA \u2013 mientras tienes las manos ocupadas, lee los avisos de seguridad y recuerda por d\u00f3nde ibas.",
+      "examples": [
+        "ay\u00fadame a construir el set 10266",
+        "ay\u00fadame a montar una billy",
+        "siguiente",
+        "ve a la p\u00e1gina 12",
+        "en qu\u00e9 p\u00e1gina estoy",
+        "haz una pausa",
+        "sigamos",
+        "qu\u00e9 estoy construyendo"
+      ]
+    },
+    "eu-es": {
+      "name": "Muntaketa laguna",
+      "description": "Marrazkidun argibideen orriak pasatzen ditu \u2013 LEGO multzo bat, IKEA apalategi bat \u2013 eskuak beteta dituzun bitartean, segurtasun-oharrak irakurtzen ditu eta non geratu zinen gogoratzen du.",
+      "examples": [
+        "lagundu 10266 multzoa eraikitzen",
+        "lagundu billy bat muntatzen",
+        "hurrengoa",
+        "joan 12 orrira",
+        "zein orritan nago",
+        "hartu atseden bat",
+        "jarrai dezagun",
+        "zer ari naiz eraikitzen"
+      ]
+    },
+    "fr-fr": {
+      "name": "Copain de montage",
+      "description": "Tourne les pages des notices en images \u2013 un set LEGO, une biblioth\u00e8que IKEA \u2013 pendant que tu as les mains prises, lit les consignes de s\u00e9curit\u00e9 et se souvient o\u00f9 tu en \u00e9tais.",
+      "examples": [
+        "aide-moi \u00e0 construire le set 10266",
+        "aide-moi \u00e0 monter une billy",
+        "suivant",
+        "va \u00e0 la page 12",
+        "je suis \u00e0 quelle page",
+        "fais une pause",
+        "on continue",
+        "qu'est-ce que je construis"
+      ]
+    },
+    "gl-es": {
+      "name": "Compa\u00f1eiro de montaxe",
+      "description": "Pasa as p\u00e1xinas das instruci\u00f3ns con debuxos \u2013 un set de LEGO, un andel de IKEA \u2013 mentres tes as mans ocupadas, le os avisos de seguridade e lembra por onde \u00edas.",
+      "examples": [
+        "ax\u00fadame a constru\u00edr o set 10266",
+        "ax\u00fadame a montar unha billy",
+        "seguinte",
+        "vai \u00e1 p\u00e1xina 12",
+        "en que p\u00e1xina estou",
+        "fai unha pausa",
+        "sigamos",
+        "que estou a constru\u00edr"
+      ]
+    },
+    "it-it": {
+      "name": "Amico del montaggio",
+      "description": "Gira le pagine delle istruzioni illustrate \u2013 un set LEGO, una libreria IKEA \u2013 mentre hai le mani occupate, legge le avvertenze di sicurezza e ricorda dove eri arrivato.",
+      "examples": [
+        "aiutami a costruire il set 10266",
+        "aiutami a montare una billy",
+        "avanti",
+        "vai a pagina 12",
+        "a che pagina sono",
+        "facciamo una pausa",
+        "continuiamo",
+        "cosa sto costruendo"
+      ]
+    },
+    "nb-no": {
+      "name": "Byggekompis",
+      "description": "Blar i bildeveiledninger \u2013 et LEGO-sett, en IKEA-bokhylle \u2013 mens du har hendene fulle, sier sikkerhetsadvarslene og husker hvor du kom til.",
+      "examples": [
+        "hjelp meg \u00e5 bygge sett 10266",
+        "hjelp meg \u00e5 bygge en billy",
+        "neste",
+        "g\u00e5 til side 12",
+        "hvilken side er jeg p\u00e5",
+        "ta en pause",
+        "la oss fortsette",
+        "hva holder jeg p\u00e5 \u00e5 bygge"
+      ]
+    },
+    "nl-nl": {
+      "name": "Bouwmaatje",
+      "description": "Bladert door plaatjeshandleidingen \u2013 een LEGO-set, een IKEA-boekenkast \u2013 terwijl je je handen vol hebt, leest de veiligheidswaarschuwingen voor en onthoudt waar je was.",
+      "examples": [
+        "help me set 10266 te bouwen",
+        "help me een billy in elkaar te zetten",
+        "volgende",
+        "ga naar pagina 12",
+        "op welke pagina ben ik",
+        "neem een pauze",
+        "laten we verder gaan",
+        "wat ben ik aan het bouwen"
+      ]
+    },
+    "pt-br": {
+      "name": "Parceiro de montagem",
+      "description": "Vira as p\u00e1ginas das instru\u00e7\u00f5es com desenhos \u2013 um set LEGO, uma estante IKEA \u2013 enquanto voc\u00ea est\u00e1 com as m\u00e3os ocupadas, l\u00ea os avisos de seguran\u00e7a e lembra onde voc\u00ea parou.",
+      "examples": [
+        "me ajude a construir o set 10266",
+        "me ajude a montar uma billy",
+        "pr\u00f3xima",
+        "v\u00e1 para a p\u00e1gina 12",
+        "em que p\u00e1gina eu estou",
+        "fa\u00e7a uma pausa",
+        "vamos continuar",
+        "o que eu estou construindo"
+      ]
+    },
+    "pt-pt": {
+      "name": "Amigo da montagem",
+      "description": "Vira as p\u00e1ginas das instru\u00e7\u00f5es com desenhos \u2013 um set LEGO, uma estante IKEA \u2013 enquanto tens as m\u00e3os ocupadas, l\u00ea os avisos de seguran\u00e7a e lembra-se de onde ficaste.",
+      "examples": [
+        "ajuda-me a construir o set 10266",
+        "ajuda-me a montar uma billy",
+        "seguinte",
+        "vai para a p\u00e1gina 12",
+        "em que p\u00e1gina estou",
+        "faz uma pausa",
+        "vamos continuar",
+        "o que estou a construir"
+      ]
+    },
+    "sv-se": {
+      "name": "Byggkompis",
+      "description": "Bl\u00e4ddrar i bildinstruktioner \u2013 ett LEGO-set, en IKEA-bokhylla \u2013 medan du har h\u00e4nderna fulla, s\u00e4ger s\u00e4kerhetsvarningarna och kommer ih\u00e5g var du var.",
+      "examples": [
+        "hj\u00e4lp mig bygga set 10266",
+        "hj\u00e4lp mig bygga en billy",
+        "n\u00e4sta",
+        "g\u00e5 till sida 12",
+        "vilken sida \u00e4r jag p\u00e5",
+        "ta en paus",
+        "nu forts\u00e4tter vi",
+        "vad bygger jag p\u00e5"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-21T14:03:48Z",
+  "last_updated": "2026-12-22T16:17:02.736257Z",
+  "pushed_at": "2026-12-22T16:15:50Z",
+  "is_new_repo": true,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-22T16:17:02.736257Z",
+  "pypi_latest_released": "2026-12-22T16:17:02.736257Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-build-buddy.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-23T09:30:58+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 8/8 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-23T09:29:23+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 8,
+          "counted": 8
+        }
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-23T09:05:13+00:00",
+        "channel_pinned": false
+      }
+    }
+  }
+}

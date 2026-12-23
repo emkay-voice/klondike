@@ -20,8 +20,8 @@
   "icon_color": null,
   "source": "https://github.com/andlo/ovos-skill-ovosblog",
   "package_name": "ovos-skill-ovosblog",
-  "pypi_version": "0.1.7",
-  "license": "GPL-3.0",
+  "pypi_version": "0.1.8",
+  "license": "Apache-2.0",
   "archived": false,
   "author": "andlo",
   "tier": 1,
@@ -32,11 +32,12 @@
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": "ovos-common-reading-pipeline-plugin",
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -113,9 +114,11 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-07-21T13:53:14Z",
-  "last_updated": "2026-10-01T10:33:47.937439Z",
+  "last_updated": "2026-10-01T18:38:22.005180Z",
+  "pushed_at": "2026-11-19T19:39:39Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.1.8",
   "compat": {
     "badge_id": "ovos-skill-ovosblog.andlo",
     "channels": {
@@ -124,7 +127,7 @@
         "state": "warn",
         "level": 2,
         "version_tested": "0.1.8",
-        "tested_at": "2026-10-02T06:26:45+00:00",
+        "tested_at": "2026-10-04T11:07:33+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 0,
@@ -137,7 +140,7 @@
         "level": 3,
         "stop": "stops",
         "version_tested": "0.1.8",
-        "tested_at": "2026-10-02T06:39:52+00:00",
+        "tested_at": "2026-10-04T10:45:20+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 2,
@@ -145,18 +148,16 @@
         }
       },
       "alpha": {
-        "label": "\u2713 2/2 golden \u00b7 stops",
+        "label": "\u2713 loads",
         "state": "pass",
-        "level": 3,
-        "stop": "stops",
+        "level": 2,
         "version_tested": "0.1.8",
-        "tested_at": "2026-10-02T07:01:33+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 2,
-          "counted": 2
-        }
+        "tested_at": "2026-12-23T09:15:39+00:00",
+        "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-10-01T18:38:22.005180Z",
+  "pypi_latest_released": "2026-10-01T18:38:22.005180Z",
+  "requires_python": ">=3.9"
 }

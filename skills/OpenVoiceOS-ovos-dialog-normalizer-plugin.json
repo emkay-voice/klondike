@@ -12,6 +12,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-dialog-normalizer-plugin",
   "package_name": "ovos-dialog-normalizer-plugin",
   "pypi_version": "0.0.1",
@@ -23,18 +25,19 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 4,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-dialog-normalizer-plugin"
+      "content": "The plugin needs Python 3.11 or later. text2spoken publishes alpha releases, so pip needs the `--pre` option:\n\npip install --pre ovos-dialog-normalizer-plugin\n\nTo install from a source checkout, run this command in the checkout:\n\npip install --pre ."
     },
     {
       "heading": "Configuration",
@@ -46,6 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-02-27T12:53:27Z",
   "last_updated": "2025-02-27T12:54:59.479992Z",
+  "pushed_at": "2026-11-27T15:51:34Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2025-02-27T12:54:59.479992Z",
+  "pypi_latest_released": "2026-11-27T15:51:40.697680Z"
 }

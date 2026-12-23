@@ -28,10 +28,9 @@
   "type_group": "Skill",
   "stars": 2,
   "forks": 3,
-  "open_issues": 4,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
@@ -57,6 +56,8 @@
       "label": "Assistant Name (defaults to wakeword)"
     }
   ],
+  "settings": "fields",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -74,18 +75,114 @@
     "gl-es",
     "hu-hu",
     "it-it",
+    "kab",
     "nl-nl",
     "pt-br",
     "pt-pt",
     "ru-ru",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "Rerefons de l'assistent",
+      "description": "Coneixeu la hist\u00f2ria i la personalitat de l'assistent. Pregunteu sobre el \"naixement\" i la filiaci\u00f3 de l'assistent de veu i feu un tast de la comunitat que fomenta aquesta intel\u00b7lig\u00e8ncia artificial de codi obert.",
+      "examples": [
+        "Quan et van crear?",
+        "Qu\u00e8 ets?",
+        "On vas n\u00e9ixer?",
+        "Qui et va fer?"
+      ]
+    },
+    "da-dk": {
+      "name": "Assistents baggrund",
+      "description": "L\u00e6r assistentens historie og personlighed. Sp\u00f8rg om stemmeassistentens 'f\u00f8dsel' og for\u00e6ldreskab, og f\u00e5 en smagspr\u00f8ve p\u00e5 det f\u00e6llesskab, der fremmer denne open source kunstige intelligens.",
+      "examples": [
+        "Hvorn\u00e5r blev du skabt?",
+        "Hvad er du?",
+        "Hvor er du f\u00f8dt?",
+        "Hvem har lavet dig?"
+      ]
+    },
+    "de-de": {
+      "name": "Hintergrund des Assistenten",
+      "description": "Erfahre mehr \u00fcber die Geschichte und Pers\u00f6nlichkeit des Assistenten. Frage nach der \u201eGeburt\u201c und Herkunft des Sprachassistenten und erhalte einen Einblick in die Community, die diese Open-Source-k\u00fcnstliche Intelligenz f\u00f6rdert.",
+      "examples": [
+        "Wann wurdest du erschaffen?",
+        "Was bist du?",
+        "Wo wurdest Du geboren?",
+        "Wer hat dich erschaffen?"
+      ]
+    },
+    "es-es": {
+      "name": "Origen del asistente",
+      "description": "Conoce la historia y la personalidad del asistente. Inf\u00f3rmate acerca de su \u201cnacimiento\u201d y procedencia, y descubre la comunidad que impulsa esta inteligencia artificial de c\u00f3digo abierto.",
+      "examples": [
+        "\u00bfCu\u00e1ndo fuiste creado?",
+        "\u00bfQu\u00e9 eres?",
+        "\u00bfD\u00f3nde naciste?",
+        "\u00bfQui\u00e9n te cre\u00f3?"
+      ]
+    },
+    "fr-fr": {
+      "name": "Origines de l'assistant",
+      "description": "D\u00e9couvrez l'histoire et la personnalit\u00e9 de l'assistant. Demandez quand il est n\u00e9, d'o\u00f9 il vient et qui l'a cr\u00e9\u00e9 pour mieux conna\u00eetre la communaut\u00e9 qui fait vivre cette intelligence artificielle open source.",
+      "examples": [
+        "Quand as-tu \u00e9t\u00e9 cr\u00e9\u00e9 ?",
+        "Qu'est-ce que tu es ?",
+        "O\u00f9 es-tu n\u00e9 ?",
+        "Qui t'a cr\u00e9\u00e9 ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Historia do asistente",
+      "description": "Co\u00f1ece a historia e a personalidade do asistente. Pregunta sobre o seu \"nacemento\" e orixe, e descubre a comunidade que est\u00e1 a impulsar esta intelixencia artificial de c\u00f3digo aberto.",
+      "examples": [
+        "Cando te crearon?",
+        "Que es ti?",
+        "Onde naciches?",
+        "Quen te (fixo|creou)?"
+      ]
+    },
+    "kab": {
+      "name": "La\u1e63el n umallal",
+      "description": "Issin amezruy d \u1e6d\u1e6dbi\u025ba n umallal. Steqsi \u0263ef \u00ab tlalit \u00bb d la\u1e63el n umallal-aa ihedd\u1e5ben, ternu\u1e0d ad tessine\u1e0d tarba\u025bt i t-id-yesnulfan s wudem yeldin i yal yiwen.",
+      "examples": [
+        "Melmi i k-id-xedmen?",
+        "D acu-k?",
+        "Anda i d-tlule\u1e0d?",
+        "Anwa i k-id-ixedmen?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Achtergrond van de assistent",
+      "description": "Leer meer over de geschiedenis en persoonlijkheid van de assistent. Vraag naar het \u2018ontstaan\u2019 en de afkomst van de spraakassistent en maak kennis met de gemeenschap die deze open source kunstmatige intelligentie ondersteunt.",
+      "examples": [
+        "Wanneer ben je gemaakt?",
+        "Wat ben jij?",
+        "Waar ben je geboren?",
+        "Wie heeft je gemaakt?"
+      ]
+    },
+    "pt-br": {
+      "name": "Assistant's Background",
+      "description": "Aprenda a hist\u00f3ria e a personalidade do assistente. Pergunte sobre o \"nascimento\" e a ascend\u00eancia do assistente de voz e conhe\u00e7a um pouco da comunidade que est\u00e1 fomentando essa intelig\u00eancia artificial de c\u00f3digo aberto.",
+      "examples": [
+        "Quando voc\u00ea foi criado?",
+        "Quem \u00e9 voc\u00ea?",
+        "Onde voc\u00ea nasceu?",
+        "Quem fez voc\u00ea?"
+      ]
+    }
+  },
   "in_ovos_localize": true,
   "repo_created_at": "2021-06-08T15:04:59Z",
   "last_updated": "2025-06-08T21:32:32.357408Z",
+  "pushed_at": "2026-11-26T21:36:13Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "1.1.0a1",
+  "pypi_released": "2025-06-08T21:32:32.357408Z",
+  "pypi_latest_released": "2026-10-15T13:46:30.625950Z",
   "compat": {
     "badge_id": "ovos-skill-personal.openvoiceos",
     "channels": {
@@ -94,7 +191,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.19",
-        "tested_at": "2026-10-02T06:28:52+00:00",
+        "tested_at": "2026-10-04T10:59:17+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -102,15 +199,15 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.19",
-        "tested_at": "2026-10-02T06:36:36+00:00",
+        "tested_at": "2026-10-04T10:32:47+00:00",
         "channel_pinned": true
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.0.2a6",
-        "tested_at": "2026-10-02T07:02:10+00:00",
+        "version_tested": "1.1.0a1",
+        "tested_at": "2026-12-23T09:03:58+00:00",
         "channel_pinned": true
       }
     }

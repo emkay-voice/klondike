@@ -8,7 +8,9 @@
     "openvoiceos"
   ],
   "category": "Other",
-  "icon": null,
+  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-installer/main/ansible/roles/ovos_hardware_mark2/files/plymouth/ovos/logo.png",
+  "icon_source": "repo",
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-installer",
   "package_name": null,
   "pypi_version": null,
@@ -18,27 +20,29 @@
   "tier": null,
   "component_type": "Infrastructure",
   "type_group": "Infrastructure",
-  "stars": 323,
-  "forks": 61,
-  "open_issues": 8,
+  "stars": 335,
+  "forks": 59,
+  "open_issues": 5,
   "on_pypi": false,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Open Voice OS Installer",
-      "content": "**Your own voice assistant, on your own hardware.** Open source,\nprivacy-focused, and yours to change \u2014 on a Raspberry Pi, a Linux box, or a Mac.\n\n[![Installs reported](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ftelemetry.smartgic.io%2Fovos-installer%2Fdashboard-summary%2F%3Finclude_records%3Dfalse&query=%24.meta.record_count&label=installs%20reported&color=2a78d6&style=flat-square)](https://telemetry.smartgic.io/ovos-installer/dashboard/)\n[![Distributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ftelemetry.smartgic.io%2Fovos-installer%2Fdashboard-summary%2F%3Finclude_records%3Dfalse&query=%24.aggregates.os.length&label=distributions&color=1baf7a&style=flat-square)](https://telemetry.smartgic.io/ovos-installer/dashboard/)\n[![Countries](https://img.shield\u2026"
+      "content": "**Your own voice assistant, on your own hardware.** Open source,\nprivacy-focused, and yours to change \u2014 on a Raspberry Pi, a Linux box, or a Mac.\n\n[![Installs reported](docs/images/telemetry-badge-installs.svg)](https://telemetry.smartgic.io/ovos-installer/dashboard/)\n[![Distributions](docs/images/telemetry-badge-distributions.svg)](https://telemetry.smartgic.io/ovos-installer/dashboard/)\n[![Countries](docs/images/telemetry-badge-countries.svg)](https://telemetry.smartgic.io/ovos-installer/dashboard/)\n\n**New to OVOS? [Start with the setup wizard](https://start.openvoiceos.org).**\nChoose your device and preferences, then copy the command it gives you into your\ndevice's Terminal.\n\nPrefer to answer the setup questions in Terminal? Run:\n\nsudo sh -c \"$(curl -fsSL https://raw.githubusercontent.c\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2023-11-07T20:31:20Z",
-  "last_updated": "2026-09-29T10:44:05Z",
+  "last_updated": "2026-12-23T11:34:21Z",
+  "pushed_at": "2026-12-23T11:34:21Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

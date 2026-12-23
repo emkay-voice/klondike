@@ -23,21 +23,22 @@
   "package_name": "ovos-skill-news",
   "pypi_version": "0.4.6",
   "license": "Apache-2.0",
-  "archived": true,
+  "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 3,
   "forks": 9,
-  "open_issues": 13,
+  "open_issues": 15,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "online",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Classic Core Installation",
@@ -54,12 +55,143 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "pt-pt"
   ],
-  "locale_content": {},
-  "in_ovos_localize": true,
+  "locale_content": {
+    "ca-es": {
+      "name": "Canals de not\u00edcies",
+      "description": "Canals de not\u00edcies d'arreu del m\u00f3n.",
+      "examples": [
+        "posa les not\u00edcies",
+        "posa npr news",
+        "posa euronews",
+        "posa not\u00edcies en catal\u00e0",
+        "posa not\u00edcies en portugu\u00e8s",
+        "posta not\u00edcies en castell\u00e0"
+      ]
+    },
+    "da-dk": {
+      "name": "Nyhedsstr\u00f8mme",
+      "description": "Nyheder fra hele kloden.",
+      "examples": [
+        "afspil nyhederne",
+        "spil npr nyheder",
+        "spil euronews",
+        "afspil catalanske nyheder",
+        "afspil portugisiske nyheder",
+        "afspil nyheder p\u00e5 spansk"
+      ]
+    },
+    "de-de": {
+      "name": "Nachrichten Streams",
+      "description": "Nachrichten-Streams aus der ganzen Welt.",
+      "examples": [
+        "Nachrichten abspielen\nspiele die Nachrichten ",
+        "NPR Nachrichten abspielen\nspiele NPR Nachrichten",
+        "euronews abspielen\nspiele euronews ",
+        "spiele katalanische Nachrichten",
+        "portugiesische Nachrichten abspielen",
+        "Nachrichten auf Spanisch abspielen"
+      ]
+    },
+    "es-es": {
+      "name": "Canales de noticias",
+      "description": "Canales de noticias del mundo entero.",
+      "examples": [
+        "pon las noticias",
+        "pon npr news",
+        "pon euronews",
+        "pon noticias en espa\u00f1ol",
+        "pon noticias en catal\u00e1n",
+        "pon noticias en ingl\u00e9s"
+      ]
+    },
+    "fr-fr": {
+      "name": "Flux d'actualit\u00e9s",
+      "description": "Des flux d'actualit\u00e9s du monde entier.",
+      "examples": [
+        "Joue les actualit\u00e9s",
+        "Joue les actualit\u00e9s de NPR",
+        "Joue Euronews",
+        "Joue les actualit\u00e9s catalanes",
+        "Joue les actualit\u00e9s portugaises",
+        "Joue les actualit\u00e9s en espagnol"
+      ]
+    },
+    "gl-es": {
+      "name": "Canles de Noticias",
+      "description": "Canles de noticias de todo o mundo.",
+      "examples": [
+        "pon as noticias",
+        "pon as noticias da npr",
+        "pon euronews",
+        "pon as noticias catal\u00e1s",
+        "pon as noticias portuguesas",
+        "pon noticias en espa\u00f1ol"
+      ]
+    },
+    "it-it": {
+      "name": "Riproduttore di notizie",
+      "description": "Riproduttore di flussi radio da tutto il mondo",
+      "examples": [
+        "metti il giornale radio",
+        "metti npr news",
+        "metti euronews",
+        "metti il radiogiornale italiano",
+        "metti il giornale radio portoghese",
+        "metti il radiogiornale spagnolo"
+      ]
+    },
+    "pt-pt": {
+      "name": "Not\u00edcias",
+      "description": "Not\u00edcias de todo o mundo.",
+      "examples": [
+        "reproduza as not\u00edcias",
+        "reproduzir not\u00edcias da NPR",
+        "reproduzir euronews",
+        "reproduzir not\u00edcias catal\u00e3s",
+        "reproduzir not\u00edcias portuguesas",
+        "reproduzir not\u00edcias em espanhol"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
   "repo_created_at": "2021-03-14T15:16:53Z",
   "last_updated": "2026-03-04T19:29:58.104307Z",
+  "pushed_at": "2026-12-23T03:21:01Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": false,
+  "pypi_latest": "0.4.10a4",
+  "pypi_released": "2026-03-04T19:29:58.104307Z",
+  "pypi_latest_released": "2026-09-02T18:40:59.380056Z",
+  "compat": {
+    "badge_id": "ovos-skill-news.openvoiceos",
+    "channels": {
+      "stable": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.4.5",
+        "tested_at": "2026-10-04T11:16:22+00:00",
+        "channel_pinned": true
+      },
+      "testing": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.4.6",
+        "tested_at": "2026-10-04T10:56:33+00:00",
+        "channel_pinned": true
+      },
+      "alpha": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.4.10a4",
+        "tested_at": "2026-12-23T09:15:12+00:00",
+        "channel_pinned": true
+      }
+    }
+  }
 }

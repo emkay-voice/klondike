@@ -7,6 +7,8 @@
   "tags": [],
   "category": "Other",
   "icon": "https://0000.us/klatchat/app/files/neon_images/icons/neon_skill.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/NeonGeckoCom/skill-communication",
   "package_name": "neon-skill-communication",
   "pypi_version": "0.2.0",
@@ -21,11 +23,12 @@
   "open_issues": 1,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [],
   "languages": [
     "en-us",
@@ -35,8 +38,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-08-03T22:42:52Z",
   "last_updated": "2025-08-12T01:37:15.045598Z",
+  "pushed_at": "2026-09-10T00:46:46Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.2.1a1",
+  "pypi_released": "2025-08-12T01:37:15.045598Z",
+  "pypi_latest_released": "2026-09-10T00:46:25.016903Z",
   "compat": {
     "badge_id": "skill-communication.neongeckocom",
     "channels": {
@@ -44,21 +51,21 @@
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:25:56+00:00",
+        "tested_at": "2026-10-04T11:03:22+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:37:32+00:00",
+        "tested_at": "2026-10-04T10:43:31+00:00",
         "channel_pinned": false
       },
       "alpha": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-10-02T06:57:40+00:00",
+        "tested_at": "2026-12-23T09:14:13+00:00",
         "channel_pinned": false
       }
     }

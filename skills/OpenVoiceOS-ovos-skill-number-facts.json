@@ -6,11 +6,7 @@
   "examples": [
     "math fact about number 7",
     "fact about number 666",
-    "random number trivia",
-    "fact about yesterday",
-    "curiosity about year 1992",
-    "trivia about next week",
-    "trivia about tomorrow"
+    "random number trivia"
   ],
   "tags": [
     "Trivia"
@@ -30,14 +26,15 @@
   "type_group": "Skill",
   "stars": 1,
   "forks": 3,
-  "open_issues": 4,
+  "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -56,6 +53,7 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "nl-nl",
     "oc-fr",
     "pl-pl",
@@ -64,12 +62,175 @@
     "ru-ru",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "Nombres",
+      "description": "Fets sobre els nombres",
+      "examples": [
+        "un fet matem\u00e0tic sobre el nombre 7",
+        "fet sobre el nombre 666",
+        "preguntes alet\u00f2ries de nombres"
+      ]
+    },
+    "da-dk": {
+      "name": "Numbers",
+      "description": "Fakta om tal",
+      "examples": [
+        "matematisk fakta om nummer 7",
+        "fakta om nummer 666",
+        "trivia tilf\u00e6ldigt tal"
+      ]
+    },
+    "de-de": {
+      "name": "Zahlen",
+      "description": "Fakten \u00fcber Zahlen",
+      "examples": [
+        "mathematischer Fakt \u00fcber die Zahl 7",
+        "Fakt \u00fcber die Zahl 666",
+        "Wissenswertes \u00fcber Zufallszahlen"
+      ]
+    },
+    "es-co": {
+      "name": "N\u00fameros",
+      "description": "Datos sobre n\u00fameros",
+      "examples": [
+        "Dato matem\u00e1tico sobre el n\u00famero 7",
+        "Dato curioso sobre el n\u00famero 666",
+        "curiosidades sobre n\u00fameros aleatorios"
+      ]
+    },
+    "es-es": {
+      "name": "N\u00fameros",
+      "description": "Datos sobre n\u00fameros",
+      "examples": [
+        "Dato matem\u00e1tico sobre el n\u00famero 7",
+        "Dato curioso sobre el n\u00famero 666",
+        "curiosidades sobre n\u00fameros aleatorios"
+      ]
+    },
+    "eu-es": {
+      "name": "Zenbakiak",
+      "description": "Zenbakiei buruzko gertaerak",
+      "examples": [
+        "7 zenbakiari buruzko gertaera matematikoa",
+        "666 zenbakiari buruzko gertaera",
+        "ausazko zenbaki bati buruzko kuriositatea"
+      ]
+    },
+    "fa-ir": {
+      "name": "Numbers",
+      "description": "Facts about numbers",
+      "examples": [
+        "\u062d\u0642\u0627\u06cc\u0642 \u0631\u06cc\u0627\u0636\u06cc",
+        "\u062a\u0639\u062f\u0627\u062f \u062d\u0642\u0627\u06cc\u0642"
+      ]
+    },
+    "fr-fr": {
+      "name": "Nombres",
+      "description": "Des faits et anecdotes sur les nombres",
+      "examples": [
+        "un fait math\u00e9matique sur le nombre 7",
+        "une anecdote sur le nombre 666",
+        "une trivia al\u00e9atoire sur un nombre"
+      ]
+    },
+    "gl-es": {
+      "name": "N\u00fameros",
+      "description": "Curiosidades sobre n\u00fameros",
+      "examples": [
+        "dato matem\u00e1tico sobre o n\u00famero 7",
+        "dato sobre o n\u00famero 666",
+        "trivia sobre n\u00fameros aleatorios"
+      ]
+    },
+    "it-it": {
+      "name": "Numeri",
+      "description": "Curiosit\u00e0 sui numeri",
+      "examples": [
+        "fatto matematico sul numero 7",
+        "fatto sul numero 666",
+        "curiosit\u00e0 a caso sui numeri"
+      ]
+    },
+    "kab": {
+      "name": "Im\u1e0danen",
+      "description": "Tiqsi\u1e0din \u0263ef yim\u1e0danen",
+      "examples": [
+        "taqsi\u1e6d \u0263ef um\u1e0dan 666",
+        "taqsi\u1e6d n yim\u1e0danen"
+      ]
+    },
+    "nl-nl": {
+      "name": "Getallen",
+      "description": "Weetjes over getallen",
+      "examples": [
+        "wiskundig feit over het getal 7",
+        "feit over het getal 666",
+        "willekeurig weetje over getallen"
+      ]
+    },
+    "oc-fr": {
+      "name": "Nombres",
+      "description": "Fachs suls nombres",
+      "examples": [
+        "un fach matematic sul nombre 7",
+        "fach sul nombre 666",
+        "curiositat de nombres a l'azard"
+      ]
+    },
+    "pl-pl": {
+      "name": "Numbers",
+      "description": "Facts about numbers",
+      "examples": [
+        "fakt matematyki",
+        "fakt liczby"
+      ]
+    },
+    "pt-br": {
+      "name": "N\u00fameros",
+      "description": "Curiosidades sobre n\u00fameros",
+      "examples": [
+        "fato matem\u00e1tico sobre o n\u00famero 7",
+        "fato sobre o n\u00famero 666",
+        "curiosidade aleat\u00f3ria sobre n\u00fameros"
+      ]
+    },
+    "pt-pt": {
+      "name": "N\u00fameros",
+      "description": "Factos sobre n\u00fameros",
+      "examples": [
+        "facto matem\u00e1tico sobre o n\u00famero 7",
+        "facto sobre o n\u00famero 666",
+        "curiosidades sobre os n\u00fameros aleat\u00f3rios"
+      ]
+    },
+    "ru-ru": {
+      "name": "Numbers",
+      "description": "Facts about numbers",
+      "examples": [
+        "\u0424\u0430\u043a\u0442 \u043e \u043c\u0430\u0442\u0435\u043c\u0430\u0442\u0438\u043a\u0435",
+        "\u0447\u0438\u0441\u043b\u043e"
+      ]
+    },
+    "sv-se": {
+      "name": "Nummer",
+      "description": "Fakta om nummer",
+      "examples": [
+        "matematiskt fakta om numret 7",
+        "fakta om numret 666",
+        "slumpm\u00e4ssig kuriosa om nummer"
+      ]
+    }
+  },
   "in_ovos_localize": true,
   "repo_created_at": "2018-04-01T02:23:14Z",
   "last_updated": "2025-06-08T23:13:39.080812Z",
+  "pushed_at": "2026-12-23T10:37:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.6.4a1",
+  "pypi_released": "2025-06-08T23:13:39.080812Z",
+  "pypi_latest_released": "2026-12-22T18:13:42.789408Z",
   "compat": {
     "badge_id": "ovos-skill-number-facts.openvoiceos",
     "channels": {
@@ -78,7 +239,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.12",
-        "tested_at": "2026-10-02T06:25:50+00:00",
+        "tested_at": "2026-10-04T11:06:19+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -86,20 +247,16 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.12",
-        "tested_at": "2026-10-02T06:39:07+00:00",
+        "tested_at": "2026-10-04T10:44:29+00:00",
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2713 35/35 golden",
+        "label": "\u2713 loads",
         "state": "pass",
-        "level": 3,
-        "version_tested": "0.5.0a5",
-        "tested_at": "2026-10-02T07:00:32+00:00",
-        "channel_pinned": true,
-        "golden": {
-          "hit": 35,
-          "counted": 35
-        }
+        "level": 2,
+        "version_tested": "0.6.4a1",
+        "tested_at": "2026-12-23T09:15:19+00:00",
+        "channel_pinned": true
       }
     }
   }

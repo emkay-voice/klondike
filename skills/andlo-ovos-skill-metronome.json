@@ -20,7 +20,7 @@
   "icon_color": null,
   "source": "https://github.com/andlo/ovos-skill-metronome",
   "package_name": "ovos-skill-metronome",
-  "pypi_version": "0.0.4",
+  "pypi_version": "0.0.5",
   "license": "GPL-3.0",
   "archived": false,
   "author": "andlo",
@@ -32,11 +32,12 @@
   "open_issues": 1,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -60,51 +61,51 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-16T17:15:13Z",
-  "last_updated": "2026-10-01T10:10:53.933123Z",
+  "last_updated": "2026-10-02T10:20:23.682364Z",
+  "pushed_at": "2026-10-02T10:19:13Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.0.5",
   "compat": {
     "badge_id": "ovos-skill-metronome.andlo",
     "channels": {
       "stable": {
-        "label": "\u2713 loads \u00b7 5/10 golden",
-        "state": "warn",
-        "level": 2,
+        "label": "\u2713 5/5 golden \u00b7 stops",
+        "state": "pass",
+        "level": 3,
         "stop": "stops",
-        "version_tested": "0.0.4",
-        "tested_at": "2026-10-02T06:26:04+00:00",
+        "version_tested": "0.0.5",
+        "tested_at": "2026-10-04T11:01:19+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 5,
-          "counted": 10
+          "counted": 5
         }
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 4/10 golden",
+        "label": "\u2713 4/5 golden \u00b7 stops",
         "state": "warn",
-        "level": 2,
+        "level": 3,
         "stop": "stops",
-        "version_tested": "0.0.4",
-        "tested_at": "2026-10-02T06:36:34+00:00",
+        "version_tested": "0.0.5",
+        "tested_at": "2026-10-04T10:38:25+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 4,
-          "counted": 10
+          "counted": 5
         }
       },
       "alpha": {
-        "label": "\u2713 loads \u00b7 5/10 golden",
-        "state": "warn",
+        "label": "\u2713 loads",
+        "state": "pass",
         "level": 2,
-        "stop": "stops",
-        "version_tested": "0.0.4",
-        "tested_at": "2026-10-02T06:56:31+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 5,
-          "counted": 10
-        }
+        "version_tested": "0.0.5",
+        "tested_at": "2026-12-23T09:03:31+00:00",
+        "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-10-02T10:20:23.682364Z",
+  "pypi_latest_released": "2026-10-02T10:20:23.682364Z",
+  "requires_python": ">=3.9"
 }

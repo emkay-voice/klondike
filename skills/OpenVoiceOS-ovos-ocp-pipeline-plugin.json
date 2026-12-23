@@ -13,6 +13,8 @@
   ],
   "category": "Other",
   "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-ocp-pipeline-plugin",
   "package_name": "ovos_ocp_pipeline_plugin",
   "pypi_version": "1.1.18",
@@ -24,14 +26,15 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 4,
-  "open_issues": 11,
+  "open_issues": 15,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -57,8 +60,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-10-14T03:10:31Z",
   "last_updated": "2025-11-05T00:41:36.237265Z",
+  "pushed_at": "2026-12-23T05:07:04Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "1.5.12a1",
+  "pypi_released": "2025-11-05T00:41:36.237265Z",
+  "pypi_latest_released": "2026-12-23T05:07:30.960651Z",
   "compat": {
     "badge_id": "ovos-ocp-pipeline-plugin",
     "channels": {
@@ -67,7 +74,7 @@
         "state": "unsupported",
         "level": 1,
         "version_tested": "1.1.14",
-        "tested_at": "2026-10-02T06:26:05+00:00",
+        "tested_at": "2026-10-04T11:06:15+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -75,15 +82,15 @@
         "state": "pass",
         "level": 2,
         "version_tested": "1.1.18",
-        "tested_at": "2026-10-02T06:39:50+00:00",
+        "tested_at": "2026-10-04T10:45:34+00:00",
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2717 doesn't load",
-        "state": "fail",
-        "level": 1,
-        "version_tested": "1.5.7a1",
-        "tested_at": "2026-10-02T07:04:51+00:00",
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "1.5.12a1",
+        "tested_at": "2026-12-23T09:16:41+00:00",
         "channel_pinned": true
       }
     }

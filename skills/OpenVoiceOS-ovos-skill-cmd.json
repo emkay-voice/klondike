@@ -23,14 +23,15 @@
   "type_group": "Skill",
   "stars": 6,
   "forks": 5,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -53,6 +54,7 @@
     "fr-fr",
     "gl-es",
     "it-it",
+    "kab",
     "nl-nl",
     "oc-fr",
     "pl-pl",
@@ -61,12 +63,125 @@
     "ru-ru",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "examples": [
+        "executa l'ordre ___",
+        "executa l'script ___"
+      ]
+    },
+    "da-dk": {
+      "examples": [
+        "start kommando ___",
+        "k\u00f8r script ___"
+      ]
+    },
+    "de-de": {
+      "examples": [
+        "Starte Befehl ___",
+        "Skript ausf\u00fchren ___"
+      ]
+    },
+    "es-co": {
+      "examples": [
+        "comando de lanzamiento ___",
+        "ejecutar script ___"
+      ]
+    },
+    "es-es": {
+      "examples": [
+        "comando de lanzamiento ___",
+        "ejecutar script ___"
+      ]
+    },
+    "fa-ir": {
+      "name": "Cmd",
+      "description": "Run shell commands and scripts by voice. A command runs immediately, without a confirmation step.",
+      "examples": [
+        "launch command ___",
+        "run script ___"
+      ]
+    },
+    "fr-fr": {
+      "examples": [
+        "lance la commande ___",
+        "ex\u00e9cute le script ___"
+      ]
+    },
+    "gl-es": {
+      "examples": [
+        "iniciar comando ___",
+        "executar script ___"
+      ]
+    },
+    "it-it": {
+      "examples": [
+        "avvia comando ___",
+        "esegui script ___"
+      ]
+    },
+    "kab": {
+      "examples": [
+        "sekker askript ___",
+        "sekker askript ___"
+      ]
+    },
+    "nl-nl": {
+      "examples": [
+        "start commando ___",
+        "voer script ___ uit"
+      ]
+    },
+    "oc-fr": {
+      "examples": [
+        "executa l'\u00f2rdre ___",
+        "executa l'script ___"
+      ]
+    },
+    "pl-pl": {
+      "name": "Cmd",
+      "description": "Run shell commands and scripts by voice. A command runs immediately, without a confirmation step.",
+      "examples": [
+        "launch command ___",
+        "run script ___"
+      ]
+    },
+    "pt-br": {
+      "examples": [
+        "executar comando ___",
+        "rodar script ___"
+      ]
+    },
+    "pt-pt": {
+      "examples": [
+        "executar comando ___",
+        "execute o script ___"
+      ]
+    },
+    "ru-ru": {
+      "name": "Cmd",
+      "description": "Run shell commands and scripts by voice. A command runs immediately, without a confirmation step.",
+      "examples": [
+        "launch command ___",
+        "run script ___"
+      ]
+    },
+    "sv-se": {
+      "examples": [
+        "starta kommandot ___",
+        "k\u00f6r skriptet ___"
+      ]
+    }
+  },
   "in_ovos_localize": true,
   "repo_created_at": "2024-03-06T17:55:00Z",
   "last_updated": "2025-06-08T23:17:55.153335Z",
+  "pushed_at": "2026-12-22T18:10:18Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "0.9.1a1",
+  "pypi_released": "2025-06-08T23:17:55.153335Z",
+  "pypi_latest_released": "2026-12-22T18:10:20.270686Z",
   "compat": {
     "badge_id": "ovos-skill-cmd.openvoiceos",
     "channels": {
@@ -75,7 +190,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.2.11",
-        "tested_at": "2026-10-02T06:26:12+00:00",
+        "tested_at": "2026-10-04T11:06:21+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -83,20 +198,16 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.2.11",
-        "tested_at": "2026-10-02T06:40:02+00:00",
+        "tested_at": "2026-10-04T10:45:43+00:00",
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2713 14/14 golden",
+        "label": "\u2713 loads",
         "state": "pass",
-        "level": 3,
-        "version_tested": "0.9.0a1",
-        "tested_at": "2026-10-02T07:05:07+00:00",
-        "channel_pinned": true,
-        "golden": {
-          "hit": 14,
-          "counted": 14
-        }
+        "level": 2,
+        "version_tested": "0.9.1a1",
+        "tested_at": "2026-12-23T09:17:08+00:00",
+        "channel_pinned": true
       }
     }
   }

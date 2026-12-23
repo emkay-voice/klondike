@@ -25,7 +25,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from compat.feed import (CHANNEL_ORDER, FINAL_STATUSES, LEVEL3_RATIO, SAFE_ID, badge_ids,  # noqa: E402
+from compat.feed import (CHANNEL_ORDER, FINAL_STATUSES, LEVEL3_RATIO, SAFE_ID, level3_counts, badge_ids,  # noqa: E402
                          is_candidate, load_results, shields)
 
 STR_FIELDS = {"id": 200, "channel": 20, "key": 32, "kind": 20, "package": 200,
@@ -44,6 +44,9 @@ def clean(rec):
     for k in NUM_FIELDS:
         if isinstance(rec.get(k), (int, float)) and not isinstance(rec.get(k), bool):
             out[k] = rec[k]
+    prio = rec.get("fallback_priority")
+    if isinstance(prio, int) and not isinstance(prio, bool) and -1000 < prio < 1000:
+        out["fallback_priority"] = prio
     if isinstance(rec.get("channel_pinned"), bool):
         out["channel_pinned"] = rec["channel_pinned"]
     for k, cap in LIST_FIELDS.items():
@@ -79,8 +82,9 @@ def clean(rec):
 
 
 RUN_INTS = ("hit", "wrong_intent", "baseline", "unhandled", "neighbour", "hang", "manual",
-            "not_loaded", "total", "counted", "asked", "via_ocp")
-MISS_STRS = {"utterance": 200, "expected": 200, "taken_by": 200, "kind": 20, "stage": 80, "lang": 20}
+            "not_loaded", "total", "counted", "asked", "via_ocp", "taken")
+MISS_STRS = {"utterance": 200, "expected": 200, "taken_by": 200, "kind": 20, "stage": 80, "lang": 20,
+             "pipeline": 80}
 
 
 def _clean_miss(m):
@@ -109,6 +113,23 @@ def _clean_run(r):
     for k, cap in (("misses", 25), ("collisions", 10)):
         if isinstance(r.get(k), list):
             out[k] = [c for c in (_clean_miss(m) for m in r[k][:cap]) if c]
+    if isinstance(r.get("by_pipeline"), dict):
+        out["by_pipeline"] = {
+            str(pid)[:80]: {k: c[k] for k in ("hit", "miss") if isinstance(c.get(k), int) and 0 <= c[k] < 100_000}
+            for pid, c in list(r["by_pipeline"].items())[:30] if isinstance(c, dict)}
+    if isinstance(r.get("by_lang"), dict):
+        by_lang = {}
+        for lang, c in list(r["by_lang"].items())[:60]:
+            if not isinstance(c, dict):
+                continue
+            hit, cnt = c.get("hit"), c.get("counted")
+            if all(isinstance(x, int) and not isinstance(x, bool) for x in (hit, cnt)) and 0 <= hit <= cnt < 100_000:
+                by_lang[str(lang)[:20]] = {"hit": hit, "counted": cnt}
+                taken = c.get("taken")
+                if isinstance(taken, int) and not isinstance(taken, bool) and 0 <= taken <= cnt - hit:
+                    by_lang[str(lang)[:20]]["taken"] = taken
+        if by_lang:
+            out["by_lang"] = by_lang
     if out["status"] == "ok":
         counted, hit = out.get("counted", 0), out.get("hit")
         if not (counted > 0 and hit is not None) or hit > counted or counted > out.get("total", counted):
@@ -154,10 +175,11 @@ def clean_stop(stop):
 
 
 def routing_level3(routing):
-    g = (routing or {}).get("golden") or {}
-    if g.get("status") != "ok" or g.get("hit", 0) > g.get("counted", 0):
+    """Level 3 from the en-US golden rows (#67, feed.level3_counts)."""
+    c = level3_counts((routing or {}).get("golden"))
+    if not c or c[0] > c[1]:
         return False
-    return g["hit"] / g["counted"] >= LEVEL3_RATIO
+    return c[0] / c[1] >= LEVEL3_RATIO
 
 
 def _strs(v, n, cap):
@@ -213,7 +235,8 @@ def klondike_boots(out):
              "seconds": b.get("seconds") if isinstance(b.get("seconds"), (int, float)) else None,
              "pipeline_used": _strs(b.get("pipeline"), 30, 80),
              "pipeline_dropped": _strs(b.get("pipeline_dropped"), 30, 80),
-             "baseline_count": len(b["baseline_ids"]) if isinstance(b.get("baseline_ids"), list) else None}
+             "baseline_count": len(b["baseline_ids"]) if isinstance(b.get("baseline_ids"), list) else None,
+             "attribution": b.get("attribution") is True}
             for b in boots[:10]]
 
 
@@ -241,10 +264,14 @@ def publish_profile_files(docs, channel, spec):
     comp = docs / "compat"
     comp.mkdir(parents=True, exist_ok=True)
     head = [f"# Klondike profile, {channel} channel: a well-equipped OVOS install.",
-            "# Install into the OVOS virtualenv under the channel's constraints:",
-            f"#   pip install -c https://raw.githubusercontent.com/OpenVoiceOS/ovos-releases/main/"
+            f"# On a device: run `ovos-tui --set-channel {channel}` (ovos-tui-client 0.3.0a6+) first,",
+            "# then install into the OVOS virtualenv under the channel's constraints and the core lock it leaves:",
+            f'#   cd "$(ls -d ~/.cache/ovos-tui-client/set-channel/{channel}/* | tail -1)"',
+            f"#   ~/.venvs/ovos/bin/pip install -c constraints.txt -c lock.txt -r klondike-profile-{channel}.txt",
+            f"# run `ovos-tui --set-channel {channel}` once more, then set the pipeline from klondike-mycroft-"
+            + channel + ".json in mycroft.conf.",
+            "# Without ovos-tui: pip install -c https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/"
             f"constraints-{channel}.txt -r klondike-profile-{channel}.txt",
-            "# Then set the pipeline from klondike-mycroft-" + channel + ".json in mycroft.conf.",
             "#",
             "# To reproduce a Klondike result exactly, install the job's own stack instead",
             "# (the same versions, plus every skill the job routed in the same core):",
@@ -254,6 +281,27 @@ def publish_profile_files(docs, channel, spec):
     (comp / f"klondike-profile-{channel}.txt").write_text("\n".join(head + list(spec["requirements"])) + "\n")
     (comp / f"klondike-mycroft-{channel}.json").write_text(
         json.dumps({"intents": {"pipeline": list(spec["pipeline"])}}, indent=2) + "\n")
+
+
+def pipeline_takes(results):
+    """Per pipeline plugin, over every row the Klondike job routed (#52):
+    reaches = rows it took that were meant for the skill it gave them to,
+    takes = rows it took from the skill they belong to, with a few of them.
+    Only on a core that attributes matches (ovos-core 3, alpha today)."""
+    out = {}
+    for sid, r in results.items():
+        for run in ("golden",):
+            rr = ((r.get("routing") or {}).get(run) or {})
+            for pid, c in (rr.get("by_pipeline") or {}).items():
+                t = out.setdefault(pid, {"reaches": 0, "takes": 0, "examples": []})
+                t["reaches"] += c.get("hit", 0)
+                t["takes"] += c.get("miss", 0)
+            for m in rr.get("misses") or []:
+                pid = m.get("pipeline")
+                if pid in out and len(out[pid]["examples"]) < 5:
+                    out[pid]["examples"].append({"from": sid, "utterance": m.get("utterance"),
+                                                 "taken_by": m.get("taken_by"), "kind": m.get("kind")})
+    return out
 
 
 def klondike_job_result(kmeta, sdir, spec, docs, channel, now):
@@ -297,6 +345,9 @@ def klondike_job_result(kmeta, sdir, spec, docs, channel, now):
                     takes_from.setdefault(taker, {}).setdefault(run, []).append(
                         {"from": sid, "utterance": m.get("utterance"), "lang": m.get("lang")})
     kmeta["job"] = {"run_at": now, "results": results,
+                    "pipelines": pipeline_takes(results),
+                    "attribution": any(b.get("attribution") is True for b in out.get("boots") or []
+                                       if isinstance(b, dict)),
                     "takes_from": {t: {run: v[:10] for run, v in runs.items()} for t, runs in takes_from.items()},
                     "member_skill_ids": sorted(member_ids),
                     "not_in_store": _strs(out.get("not_in_store"), 80, 200),
@@ -378,7 +429,7 @@ def main():
                             constraints_sha256=plan["summary"][channel]["constraints_sha256"],
                             resolved_stack=plan["summary"][channel].get("resolved_stack"),
                             stack_moved=plan["summary"][channel].get("stack_moved"),
-                            constraints_url=f"https://raw.githubusercontent.com/OpenVoiceOS/ovos-releases/main/constraints-{channel}.txt",
+                            constraints_url=f"https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-{channel}.txt",
                             harness_sha=plan.get("harness_sha"),
                             runner_version=plan.get("runner_version"))
             except (OSError, ValueError, KeyError):
@@ -401,6 +452,16 @@ def main():
             for c in ((plan.get("klondike_profile") or {}).get("curated") or {}).get("pipeline", [])
             if c.get("stage") in added]
         publish_profile_files(docs, channel, spec)
+    # What the OVOS installer installs per channel (#54), as plan.py read it:
+    # {store id: {profile, kind, package}}. The site marks archived entries
+    # that are still installed, and the profile overview splits Default and
+    # Extra by it.
+    for channel, summ in (plan.get("summary") or {}).items():
+        inst = summ.get("installer")
+        if isinstance(inst, dict) and inst:
+            doc.setdefault("installer", {})[channel] = {
+                str(k)[:200]: {f: str(v.get(f))[:100] for f in ("profile", "kind", "package") if v.get(f)}
+                for k, v in inst.items() if SAFE_ID.match(str(k)) and isinstance(v, dict)}
     doc["generated_at"] = now
     print(f"accepted {accepted} records, rejected {rejected}")
 

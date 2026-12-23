@@ -1,42 +1,43 @@
-ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@172b19cf2b9640fdb4319cd8378a9d990235b56c
-anyio==4.15.1
-certifi==2026.7.22
-charset-normalizer==3.5.2
-click==8.5.0
-cloudpickle==3.1.2
-combo_lock==0.3.1
+ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@11de1ecbff34ec802f47111560dd1e33a7d21db3
+anyio==4.16.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+combo_lock==0.3.2
 dbus-next==0.2.3
 fann2==1.0.7
-filelock==3.32.7
+filelock==4.7.0
 fsspec==2026.9.0
 h11==0.16.0
-hf-xet==1.6.0
-httpcore==1.0.9
-httpx==0.28.1
-huggingface_hub==1.33.0
-idna==3.20
-importlib_metadata==9.0.1
-iniconfig==2.3.0
+hf-xet==1.8.2
+httpcore2==2.18.1
+httpx2==2.18.1
+huggingface_hub==2.8.0
+idna==3.22
+importlib_metadata==10.2.0
+iniconfig==2.3.1
 Jinja2==3.1.6
-joblib==1.6.0
 json-database==0.10.1
-keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matcher@2518c9895e1a47044ede2862da7f9a550ff05d7f
+keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matcher@3f2b75d1e8019edfc014945fcef92ae2ef1e269b
 kthread==0.2.3
-langcodes==3.5.1
-linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@39166a14a977bca252328c280d7817e5284750c3
-markdown-it-py==4.2.0
-MarkupSafe==3.0.3
+langcodes==3.5.2
+lazy-importer==0.1.0
+linguatag==7.6.0a1
+linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@fc6f9dbe47147d56266ae238a006b5a16d0e3642
+markdown-it-py==4.4.0
+MarkupSafe==3.0.4
 mdurl==0.1.2
 memory-tempfile==2.2.3
-model2vec==0.9.0
-nebulento @ git+https://github.com/OpenVoiceOS/nebulento@e0cc4536365559be3d33f144e8cdf102d037fd5a
+model2vec==0.13.0
+model2vec-rs==0.6.1
+nebulento @ git+https://github.com/OpenVoiceOS/nebulento@f487ecf9f697b90b413b68ba49ce3fc9665fcea6
 numpy==2.4.6
 ovos-audio==1.2.0
 ovos-config==2.1.1
 ovos-dinkum-listener==0.5.0
 ovos-gui-api-client==0.1.0
-ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@2d831ccaab26519b3ac473466ef56012077f6105
-ovos-media==2.4.5a1
+ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
+ovos-media==4.3.1a1
 ovos-number-parser==0.19.13
 ovos-plugin-manager==2.2.0
 ovos-skill-count==0.0.2
@@ -44,7 +45,7 @@ ovos-skill-fallback-unknown==0.1.9
 ovos-skill-hello-world==0.2.1
 ovos-skill-parrot==0.1.25
 ovos-solver-yes-no-plugin==0.2.8
-ovos-spec-tools==1.14.0a8
+ovos-spec-tools==1.20.1a1
 ovos-utterance-plugin-cancel==0.2.8
 ovos-workshop==7.0.6
 ovos_adapt_parser==1.0.9
@@ -61,40 +62,41 @@ ovos_solver_failure_plugin==0.0.3
 ovos_translate_server_plugin==0.0.5
 ovos_utils==0.8.4
 ovoscope==0.13.1
-packaging==26.3
-padacioso @ git+https://github.com/OpenVoiceOS/padacioso@dc217109e7ba9672fb0ff9d3b53a87e4986e498a
-palavreado @ git+https://github.com/OpenVoiceOS/palavreado@cb48a52254e25870d38c2d72b03920736c2a74fe
+packaging==26.4
+padacioso @ git+https://github.com/OpenVoiceOS/padacioso@a74a0492f01b3651d3afb09023b2ea2fd24165a8
+palavreado @ git+https://github.com/OpenVoiceOS/palavreado@6d568e71e197d8d2fd64c6d6a05ad72ef79001f0
 pexpect==4.9.0
-pluggy==1.6.0
+pluggy==1.7.0
 ptyprocess==0.7.0
 pyahocorasick==2.3.1
 pyee==12.1.1
-Pygments==2.21.0
-PyStemmer==3.1.0
-pytest==9.1.1
+Pygments==2.21.1
+PyStemmer==3.2.1
+pytest==9.2.0
 pytest-json-report==1.5.0
 pytest-metadata==3.1.1
 pytest-timeout==2.4.0
 python-dateutil==2.9.0.post0
-PyYAML==6.0.3
+PyYAML==6.0.5
 quebra-frases==0.3.7
-RapidFuzz==3.14.6
-regex==2026.9.29
+RapidFuzz==3.14.7
+regex==2026.12.19
 requests==2.34.2
 rich==13.9.4
 rich-click==1.9.9
 safetensors==0.8.0
 simplematch==1.4
 six==1.17.0
-snowballstemmer==3.1.1
-SpeechRecognition==3.17.0
-tokenizers==0.23.2
-tornado==6.5.10
-tqdm==4.70.1
+snowballstemmer==3.2.1
+SpeechRecognition==3.18.0
+tokenizers==0.23.3
+tornado==6.6.2
+tqdm==4.70.2
+truststore==0.10.5
 typing_extensions==4.16.0
-unicode-rbnf==2.4.0
-urllib3==2.8.0
+unicode-rbnf==2.5.2
+urllib3==2.8.1
 watchdog==2.3.1
 websocket-client==1.9.2
-xxhash==4.0.1
-zipp==4.1.0
+xxhash==4.1.0
+zipp==4.1.2

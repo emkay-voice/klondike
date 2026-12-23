@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Getting listed · OVOS Klondike Mercantile</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.svg">
+  <script src="theme.js"></script>
 </head>
 <body>
   <header class="detail-header">
@@ -13,7 +15,7 @@
 
   <main class="detail-root maintainer-guide">
     <div class="detail-card">
-      <h1>Getting your repo found and correctly listed</h1>
+      <h1 class="guide-title">Getting your repo found and correctly listed</h1>
       <p class="guide-intro">
         Everything below is what Klondike's own discovery script
         actually checks - not guesses about how a "skill store"
@@ -82,18 +84,8 @@
       </ol>
 
       <h2 class="detail-subhead">4. Reach "Looks Complete"</h2>
-      <p>Either of these gets you there:</p>
-      <ul class="guide-list">
-        <li>A confirmed manifest (from step 2) <strong>and</strong>
-          published on PyPI <strong>and</strong> a real GitHub
-          release.</li>
-        <li>Already listed in
-          <a href="https://openvoiceos.github.io/OVOS-skills-store/">OVOS's own upcoming Skill Store</a>
-          (not yet officially launched) - a maintainer reviewing and
-          merging a submission there counts as a stronger signal on
-          its own, since that store doesn't require PyPI or a
-          release either.</li>
-      </ul>
+      <p>A confirmed manifest (from step 2) <strong>and</strong> published on PyPI
+        <strong>and</strong> a real GitHub release.</p>
       <p class="guide-note">
         Missing PyPI or a release doesn't exclude you - it shows as
         an "Incomplete" badge with the specific gap named, not a
@@ -123,13 +115,20 @@
       <h2 class="detail-subhead" id="channel-tests">6. Tested on OVOS</h2>
       <p>
         Every <strong>Looks Complete</strong> skill and pipeline plugin (not
-        archived) is tested against OVOS's three release channels. The result
+        archived) is tested against OVOS's three release channels, and so is
+        everything the OVOS installer installs on a channel, whatever its
+        status here: an archived skill the installer still pulls in reaches
+        users all the same, so it is tested and marked "still installed by
+        OVOS" rather than hidden. The result
         shows as a small label per channel on the card, a section on the detail page, and a
         badge you can put in your README. A skill whose own golden utterances reach it
         also gets a quality label on the card: <strong>🎯 Routes</strong> (level 3), or
         <strong>⛏ Klondike Gold</strong> when they still do with the
         <a href="#klondike-profile">Klondike profile</a> loaded. It is taken from testing,
         or from alpha (and says so) when testing has no result yet.
+        The <a href="profiles.html">test overview</a> shows the same results
+        grouped the way a device gets them: the installer's defaults, its
+        extra skills, and the Klondike profile, per channel.
       </p>
       <ul class="guide-list">
         <li><strong>testing</strong>: what the OVOS installer installs by
@@ -143,7 +142,7 @@
         <li><strong>Level 1, installs:</strong> <code>pip install</code> of your
           package under the channel's own constraints file
           (<code>constraints-&lt;channel&gt;.txt</code> from
-          <a href="https://github.com/OpenVoiceOS/ovos-releases">OpenVoiceOS/ovos-releases</a>,
+          <a href="https://github.com/OpenVoiceOS/OpenVoiceOS">OpenVoiceOS/OpenVoiceOS</a>,
           the same file the OVOS installer uses, fetched live). This catches dependency conflicts with what a device on
           that channel actually runs. If the channel pins your package itself, the
           version it pins is the one tested.</li>
@@ -169,7 +168,10 @@
               off), which today installs
               <code>ovos-core[skills-essential,skills-internet,skills-audio]</code>.
               The channel's constraints decide their versions. The pipeline order
-              is the installer's too. The detail page lists what was loaded.</li>
+              is the installer's too. The detail page lists what was loaded.
+              A stage of that pipeline that does not load on a channel (its
+              plugin is missing something) is left out of the routing, as it is
+              on a device there, and the test overview says so for that channel.</li>
             <li><strong>Golden files:</strong>
               <code>test/end2end/golden_utterances*.jsonl</code> at the git tag of
               the version tested (<code>v1.2.3</code> or <code>1.2.3</code>), one
@@ -186,8 +188,9 @@
               still checks against your intent files. Rows from your default branch are
               not used: they may name intents the released version does not have.</li>
             <li><strong>Score:</strong> level 3 is reached when at least 80% of
-              the counted rows reach your skill; the label always shows the
-              numbers, e.g. <code>✓ 14/14 golden</code>. A miss says who took the
+              the counted <code>en-US</code> rows reach your skill; the label always shows the
+              numbers, e.g. <code>✓ 14/14 golden</code>. A skill without en-US golden
+              utterances does not reach level 3. A miss says who took the
               sentence (a default skill, another of your intents, or nobody). A
               sentence taken by another <em>tested</em> skill that is not a
               default skill is shown as a collision and not counted: which
@@ -196,9 +199,38 @@
             <li><strong>Languages:</strong> each language is a boot of its own
               with every default skill trained, so a run routes en-US plus the
               languages most skills in it have rows for; the rest is listed as not
-              routed that run.</li>
+              routed that run. Which those are depends on the other skills in the
+              run, not on yours, so only en-US decides level 3 (and so the channels
+              compare the same thing). The other languages are shown on the detail
+              page per language, as language coverage.</li>
           </ul>
         </li>
+        <li id="routing-pipelines"><strong>Level 3, routes (pipeline plugins):</strong>
+          a pipeline plugin has no golden utterances of its own to reach; what
+          matters is what it does to everyone else's. In the
+          <a href="#klondike-profile">Klondike test</a> every sentence is
+          traced to the pipeline plugin that matched it, and for each plugin the
+          test counts the sentences it <em>reaches</em> (took and handed to the
+          skill they belong to) and the ones it <em>takes</em> (took from the
+          skill they belong to; the overview lists a few). A pipeline plugin of
+          the Klondike profile earns <strong>⛏ Gold</strong> when it reaches
+          some and takes none. This needs OVOS to say which plugin matched a
+          sentence, which ovos-core 3 does (alpha today); on the other channels
+          it shows as not measurable rather than as a guess. Level 1 and 2 are
+          as above: it installs, and its stage loads.</li>
+        <li id="last-resort"><strong>A fallback of last resort:</strong>
+          a skill whose fallback runs after everything else (priority above 90,
+          OVOS's low fallback band), like fallback-unknown's “I don't know”,
+          answers only what nothing else takes. On a real install its golden
+          utterances reach other skills and stages first, as they should, so
+          they can't measure it. When at least half of its en-US golden
+          utterances went to another skill or stage, it is graded by level 2
+          and labelled <code>✓ loads · last-resort fallback</code>, without
+          golden counts. Measured, not named: the same skill on an install with
+          nothing before it routes as usual. A broken fallback (its handler
+          fails, or it says nothing) isn't marked so, because there the misses
+          point at the skill itself. A device's profile report from
+          ovos-tui-client uses the same label.</li>
         <li id="stop-check"><strong>Stop check (skills that keep going):</strong>
           after its rows, one sentence your skill took is sent again (en-US). If
           your skill is still busy after its first speech or playback (reading a
@@ -219,7 +251,7 @@
         is also run against a second, larger baseline, the <strong>Klondike
         profile</strong>: the installer's default skills, plus the installer's
         <em>extra skills</em> (off by default), plus a short curated list kept in
-        <a href="https://github.com/andlo/ovos-klondike-mercantile/blob/main/compat/klondike-profile.toml"><code>compat/klondike-profile.toml</code></a>,
+        <a href="https://github.com/emkay-voice/klondike/blob/main/compat/klondike-profile.toml"><code>compat/klondike-profile.toml</code></a>,
         with pipeline plugins placed where their README says. It gives two results:
       </p>
       <ul class="guide-list">
@@ -244,6 +276,8 @@
         request against the TOML file.
       </p>
       <div data-klondike-profile><p class="setup-note">Loading the profile…</p></div>
+      <p class="setup-note">What passes in each profile, Default, + Extra and + Klondike, per channel:
+        <a href="profiles.html">📊 Test overview by install profile</a>.</p>
       <h3 class="legend-subhead" id="labels">The labels at a glance</h3>
       <div data-test-legend></div>
       <p>
@@ -274,7 +308,7 @@
         <strong>Badge:</strong> the detail page shows a ready-to-paste snippet
         once your package has been tested. It looks like this:
       </p>
-      <pre class="setup-content">[![OVOS alpha](https://img.shields.io/endpoint?url=https://andlo.github.io/ovos-klondike-mercantile/badges/&lt;your-skill-id&gt;/alpha.json)](https://andlo.github.io/ovos-klondike-mercantile/detail.html?id=&lt;entry-id&gt;)</pre>
+      <pre class="setup-content">[![OVOS alpha](https://img.shields.io/endpoint?url=https://emkay.ai/klondike/badges/&lt;your-skill-id&gt;/alpha.json)](https://emkay.ai/klondike/detail.html?id=&lt;entry-id&gt;)</pre>
       <p class="guide-note">
         Three grey results are not failures: <em>needs config</em> (your own
         load error says it needs an API key, account or identity first; the
@@ -288,7 +322,7 @@
         as a ✗: it is kept out of the results and retried. Tests run in a job
         without any secrets or write access, since they install and import
         packages from PyPI. A result is information, not a verdict: if it looks
-        wrong, <a href="https://github.com/andlo/ovos-klondike-mercantile/issues">open an issue</a>.
+        wrong, <a href="https://github.com/emkay-voice/klondike/issues">open an issue</a>.
       </p>
 
       <h2 class="detail-subhead" id="device-reports">7. Test your skill on a real device</h2>
@@ -307,10 +341,41 @@
           <code>Ctrl+P</code> → <strong>OVOS: Release channel</strong> shows which
           channel the device runs (worked out from its versions, whatever made
           the install) and how to change it on each kind of install. One device
-          per channel, or switch.</li>
-        <li><strong>The released version, configured.</strong>
-          <code>pip install your-skill==&lt;latest release&gt;</code>, then add
-          the keys or hardware it needs.</li>
+          per channel, or switch.
+          <br><br>
+          <strong>Make it the channel, not just close to it.</strong> An install
+          is not always exactly the channel it was made for: the installer
+          resolves in separate batches (on alpha with pre-releases allowed for
+          everything), so a device can end up below the channel's versions,
+          with third-party betas, or with plugins that conflict with the core.
+          A report from such a device says little about the channel. After the
+          installer, let ovos-tui-client (0.3.0a6 or newer) make it the channel,
+          on the device, in the OVOS venv as the user that owns it:
+          <pre class="setup-content">~/.venvs/ovos/bin/pip install "ovos-tui-client>=0.3.0a6"     # no --pre: that would take betas of everything
+ovos-tui --set-channel testing --dry-run    # what it would change (or alpha, stable)
+ovos-tui --set-channel testing</pre>
+          or in the TUI: the <strong>Set channel: &lt;channel&gt;…</strong> buttons in
+          <strong>OVOS: Release channel</strong>, or <code>Ctrl+P</code> →
+          <strong>OVOS: Set channel: &lt;channel&gt;…</strong> (the same as
+          <code>--set-channel</code>), which show the dry run first and ask. It builds the
+          device's stack the way our tests build theirs: the channel's packages by
+          name under its live constraints, without <code>--pre</code>; ovos-core,
+          ovos-workshop, ovos-bus-client, ovos-plugin-manager, ovos-config and
+          ovos-utils then locked; everything else the channel names upgraded next
+          to them; pre-releases nothing asks for moved to final releases. It never
+          downgrades the core: a package that would need that is reported and left
+          as it is. Restart OVOS afterwards. Running it again is safe, and the way
+          to keep a device on the channel as it moves. See ovos-tui-client's
+          <a href="https://andlo.github.io/ovos-tui-client/channels/">release channels</a>.</li>
+        <li><strong>The released version, configured.</strong> Install it under
+          the channel's constraints and the core lock the last
+          <code>--set-channel</code> left, so it can't move the device off the channel:
+          <pre class="setup-content">cd "$(ls -d ~/.cache/ovos-tui-client/set-channel/&lt;channel&gt;/* | tail -1)"
+~/.venvs/ovos/bin/pip install -c constraints.txt -c lock.txt your-skill==&lt;latest release&gt;</pre>
+          <code>lock.txt</code> holds the core versions, so pip refuses rather
+          than quietly changing ovos-core or ovos-workshop for your skill. If it
+          refuses, your skill doesn't fit the channel: that is the result, not
+          something to force. Then add the keys or hardware it needs.</li>
         <li><strong>Utterances.</strong> Your golden file
           (<code>test/end2end/golden_utterances_&lt;lang&gt;.jsonl</code>) if you
           have one. If not, <code>ovoscope generate</code> writes a first draft
@@ -341,7 +406,7 @@
           <strong>Klondike's report link.</strong> When ovos-tui asks
           <em>Where do you submit test reports?</em> (or later: <code>Ctrl+P</code> →
           <strong>Settings: Skill store report link</strong>, or <code>--submit-url</code>), paste:
-          <pre class="setup-content">https://andlo.github.io/ovos-klondike-mercantile/detail.html?skill={skill_id}#report={report_fragment}</pre>
+          <pre class="setup-content">https://emkay.ai/klondike/detail.html?skill={skill_id}#report={report_fragment}</pre>
           The page ovos-tui shares then has an <em>Open detailed page</em> button that opens your
           skill's page here with the report filled in and checked. ovos-tui submits nothing itself:
           you look at the result and submit it from this page. The report travels after the
@@ -358,9 +423,14 @@
           device that runs the <a href="#klondike-profile">Klondike profile</a> is
           the most real version of that test, and shows as such next to ours.
           Install the profile for your channel into the OVOS venv under the
-          channel's constraints (the <em>requirements</em> link in the profile's
-          box above), set the pipeline from its <em>mycroft.conf pipeline</em>
-          link, restart OVOS, then run
+          channel's constraints and the lock (the <em>requirements</em> link in
+          the profile's box above):
+          <pre class="setup-content">cd "$(ls -d ~/.cache/ovos-tui-client/set-channel/&lt;channel&gt;/* | tail -1)"
+curl -fsSLO https://emkay.ai/klondike/compat/klondike-profile-&lt;channel&gt;.txt
+~/.venvs/ovos/bin/pip install -c constraints.txt -c lock.txt -r klondike-profile-&lt;channel&gt;.txt</pre>
+          run <code>ovos-tui --set-channel &lt;channel&gt;</code> once more so
+          everything the profile added follows the channel too, set the pipeline from its
+          <em>mycroft.conf pipeline</em> link, restart OVOS, then run
           <pre class="setup-content">ovos-tui --run &lt;your skill_id&gt; --report -</pre>
           Klondike compares the report's installed skills and pipeline with the
           profile and, if something is missing, says what ("3 profile skills
@@ -395,6 +465,19 @@
         own tests or your report. If you submit one yourself for your own skill,
         you are pointed here instead, since yours belongs in your repo.
       </p>
+      <h2 class="detail-subhead" id="atlas">Your repo in OVOS Atlas</h2>
+      <p>
+        Everything listed here is also read by
+        <a href="https://emkay.ai/atlas/">OVOS Atlas</a>, every night, from the code: the bus
+        messages your repo sends and listens to, its settings, what it is built on, what OpenVoiceOS'
+        stable, testing and alpha channels install of it, and where <code>ovos-spec-lint</code> finds
+        your <code>locale/</code> breaking the specs. Its
+        <a href="https://emkay.ai/atlas/health.html">Health</a> page lists messages sent with nobody
+        listening, and the other way round. A <code>docs/bus.yaml</code> in your repo
+        <a href="https://emkay.ai/atlas/04-docs-bus-yaml.html">describes your messages</a> there.
+        The atlas opens no issues anywhere; it is yours to use.
+      </p>
+
       <h2 class="detail-subhead">Forks</h2>
       <p>
         Forks are excluded by default (to avoid random personal
@@ -433,7 +516,8 @@
   <footer>
     <p>
       <a href="index.html">Back to the store</a> ·
-      <a href="skills.json">Raw JSON feed</a>
+      <a href="skills.json">Raw JSON feed</a> ·
+      <a href="https://emkay.ai/atlas/">OVOS Atlas</a>
     </p>
   </footer>
   <script src="shared.js"></script>

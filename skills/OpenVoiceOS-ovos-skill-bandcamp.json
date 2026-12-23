@@ -14,8 +14,8 @@
   "icon_source": "repo",
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-bandcamp",
-  "package_name": "ovos-skill-bandcamp",
-  "pypi_version": null,
+  "package_name": "skill-bandcamp",
+  "pypi_version": "0.0.8",
   "license": "Apache-2.0",
   "archived": true,
   "author": "OpenVoiceOS",
@@ -25,13 +25,14 @@
   "stars": 5,
   "forks": 3,
   "open_issues": 5,
-  "on_pypi": false,
+  "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": true,
   "pipeline": null,
   "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [],
   "languages": [
     "en-us",
@@ -39,10 +40,23 @@
     "fr-fr",
     "gl-es"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "fr-fr": {
+      "name": "Comp\u00e9tence Bandcamp",
+      "examples": [
+        "joue compressorhead",
+        "joue astronaut problems",
+        "joue ___ sur bandcamp"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2018-04-09T05:39:31Z",
-  "last_updated": "2026-09-02T18:37:48Z",
+  "last_updated": "2024-12-02T17:48:34.333656Z",
+  "pushed_at": "2026-09-02T18:37:48Z",
   "is_new_repo": false,
-  "is_recently_updated": true
+  "is_recently_updated": false,
+  "pypi_latest": "0.0.9a8",
+  "pypi_released": "2024-12-02T17:48:34.333656Z",
+  "pypi_latest_released": "2026-09-02T18:38:04.431377Z"
 }

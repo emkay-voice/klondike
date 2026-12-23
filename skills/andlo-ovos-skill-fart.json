@@ -22,7 +22,7 @@
   "icon_color": null,
   "source": "https://github.com/andlo/ovos-skill-fart",
   "package_name": "ovos-skill-fart",
-  "pypi_version": "1.0.1",
+  "pypi_version": "1.1.0",
   "license": "GPL-3.0",
   "archived": false,
   "author": "andlo",
@@ -34,11 +34,12 @@
   "open_issues": 0,
   "on_pypi": true,
   "has_release": true,
-  "in_ovos_store": false,
   "pipeline": null,
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
+  "settings": null,
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -130,47 +131,43 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-03-28T20:54:48Z",
   "last_updated": "2026-10-01T10:10:38.055664Z",
+  "pushed_at": "2026-10-01T16:19:55Z",
   "is_new_repo": false,
   "is_recently_updated": false,
+  "pypi_latest": "1.1.0",
   "compat": {
     "badge_id": "ovos-skill-fart.andlo",
     "channels": {
       "stable": {
-        "label": "\u2713 45/45 golden",
-        "state": "pass",
-        "level": 3,
-        "version_tested": "1.0.1",
-        "tested_at": "2026-10-02T06:26:59+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 45,
-          "counted": 45
-        }
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-23T09:31:03+00:00",
+        "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 33/34 golden",
-        "state": "warn",
+        "label": "\u2713 14/14 golden",
+        "state": "pass",
         "level": 3,
-        "version_tested": "1.0.1",
-        "tested_at": "2026-10-02T06:36:27+00:00",
+        "version_tested": "1.1.0",
+        "tested_at": "2026-12-23T09:29:44+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 33,
-          "counted": 34
+          "hit": 14,
+          "counted": 14
         }
       },
       "alpha": {
-        "label": "\u2713 22/22 golden",
+        "label": "\u2713 loads",
         "state": "pass",
-        "level": 3,
-        "version_tested": "1.0.1",
-        "tested_at": "2026-10-02T06:57:53+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 22,
-          "counted": 22
-        }
+        "level": 2,
+        "version_tested": "1.1.0",
+        "tested_at": "2026-12-23T09:03:16+00:00",
+        "channel_pinned": false
       }
     }
-  }
+  },
+  "pypi_released": "2026-12-22T14:02:43.050585Z",
+  "pypi_latest_released": "2026-12-22T14:02:43.050585Z",
+  "requires_python": ">=3.10"
 }
