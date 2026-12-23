@@ -24,7 +24,7 @@
   "source": "https://github.com/emkay-voice/blocks",
   "package_name": null,
   "pypi_version": null,
-  "license": "NOASSERTION",
+  "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": null,
@@ -32,7 +32,7 @@
   "type_group": "Infrastructure",
   "stars": 0,
   "forks": 0,
-  "open_issues": 0,
+  "open_issues": 1,
   "on_pypi": false,
   "has_release": true,
   "pipeline": null,
@@ -61,8 +61,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-27T23:30:01Z",
-  "last_updated": "2026-12-22T16:14:45Z",
-  "pushed_at": "2026-12-22T16:14:45Z",
+  "last_updated": "2026-12-23T02:49:29Z",
+  "pushed_at": "2026-12-23T02:49:29Z",
   "is_new_repo": true,
   "is_recently_updated": false
 }

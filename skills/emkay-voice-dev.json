@@ -18,7 +18,7 @@
   "source": "https://github.com/emkay-voice/dev",
   "package_name": null,
   "pypi_version": null,
-  "license": "NOASSERTION",
+  "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": null,
@@ -40,8 +40,8 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-17T23:10:10Z",
-  "last_updated": "2026-12-13T21:56:51Z",
-  "pushed_at": "2026-12-13T21:56:51Z",
+  "last_updated": "2026-12-23T02:16:10Z",
+  "pushed_at": "2026-12-23T02:16:10Z",
   "is_new_repo": false,
-  "is_recently_updated": true
+  "is_recently_updated": false
 }

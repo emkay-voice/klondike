@@ -183,7 +183,7 @@
   "pypi_released": "2025-06-08T23:17:55.153335Z",
   "pypi_latest_released": "2026-12-22T18:10:20.270686Z",
   "compat": {
-    "badge_id": "ovos-skill-cmd.forslund",
+    "badge_id": "ovos-skill-cmd.openvoiceos",
     "channels": {
       "stable": {
         "label": "\u2713 loads",
@@ -202,10 +202,11 @@
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2717 doesn't install",
-        "state": "fail",
-        "level": 0,
-        "tested_at": "2026-12-13T16:41:31+00:00",
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.9.1a1",
+        "tested_at": "2026-12-23T09:17:08+00:00",
         "channel_pinned": true
       }
     }

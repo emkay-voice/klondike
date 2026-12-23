@@ -215,19 +215,19 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.4",
-        "tested_at": "2026-12-15T22:11:11+00:00",
+        "version_tested": "0.1.6",
+        "tested_at": "2026-12-23T09:31:57+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 1/5 golden",
+        "label": "\u2713 loads \u00b7 3/5 golden",
         "state": "warn",
         "level": 2,
-        "version_tested": "0.1.4",
-        "tested_at": "2026-12-15T22:11:18+00:00",
+        "version_tested": "0.1.6",
+        "tested_at": "2026-12-23T09:30:44+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 1,
+          "hit": 3,
           "counted": 5
         }
       },
@@ -235,8 +235,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.1.4",
-        "tested_at": "2026-12-22T09:31:01+00:00",
+        "version_tested": "0.1.6",
+        "tested_at": "2026-12-23T09:16:54+00:00",
         "channel_pinned": false
       }
     }

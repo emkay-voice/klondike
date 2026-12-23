@@ -238,10 +238,11 @@
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2717 doesn't install",
-        "state": "fail",
-        "level": 0,
-        "tested_at": "2026-12-13T16:38:15+00:00",
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "1.4.1a1",
+        "tested_at": "2026-12-23T09:05:40+00:00",
         "channel_pinned": true
       }
     }

@@ -19,7 +19,7 @@
   "source": "https://github.com/emkay-voice/ovos-skill-did-you-mean-example",
   "package_name": "ovos-skill-did-you-mean-example",
   "pypi_version": null,
-  "license": "NOASSERTION",
+  "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 2,
@@ -99,8 +99,8 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-28T21:56:43Z",
-  "last_updated": "2026-12-19T12:54:21Z",
-  "pushed_at": "2026-12-19T12:54:21Z",
+  "last_updated": "2026-12-23T02:49:01Z",
+  "pushed_at": "2026-12-23T02:49:01Z",
   "is_new_repo": true,
   "is_recently_updated": false
 }

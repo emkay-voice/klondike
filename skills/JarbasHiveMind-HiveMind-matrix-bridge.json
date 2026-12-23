@@ -42,7 +42,7 @@
     },
     {
       "heading": "Configuration",
-      "content": "`HiveMind-matrix run` options:\n\n| Option | Description | Default |\n| --- | --- | --- |\n| `--botname` | Mention prefix that triggers the bot. If omitted, the bridge answers every message in the room. | none |\n| `--matrixtoken` | Matrix access token for the bot account | none |\n| `--matrixhost` | Matrix homeserver URL | `https://matrix.org` |\n| `--room` | Room alias to join | `#hivemind-bots:matrix.org` |\n| `--key` | HiveMind access key | read from identity file |\n| `--password` | HiveMind password | read from identity file |\n| `--host` | HiveMind host (a `ws://` prefix is added if no scheme) | read from identity file |\n| `--port` | HiveMind port | `5678` |\n\nWhen `--key/--password/--host` are omitted, the bridge reads them from the stored `NodeIdentity`. If none of the three are available, t\u2026"
+      "content": "`HiveMind-matrix run` options:\n\n| Option | Description | Default |\n| --- | --- | --- |\n| `--botname` | Mention prefix that triggers the bot. If omitted, the bridge answers every message in the room. | none |\n| `--matrixtoken` | Matrix access token for the bot account | none |\n| `--matrixhost` | Matrix homeserver URL | `https://matrix.org` |\n| `--room` | Room alias to join | `#hivemind-bots:matrix.org` |\n| `--key` | HiveMind access key | read from identity file |\n| `--password` | HiveMind password | read from identity file |\n| `--host` | HiveMind host (a `ws://` prefix is added if no scheme) | read from identity file |\n| `--port` | HiveMind port | `5678` |\n| `--self-signed` | Accept a self-signed certificate of a `wss://` server | off |\n| `--lang` | Language of the messages | `en-us` |\n\nWhe\u2026"
     }
   ],
   "languages": [],
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-08-09T00:00:25Z",
   "last_updated": "2025-02-07T14:34:29.307816Z",
-  "pushed_at": "2026-12-22T22:35:35Z",
+  "pushed_at": "2026-12-23T02:55:26Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.3.2a1",

@@ -19,7 +19,7 @@
   "source": "https://github.com/emkay-voice/ovos-skill-own-radio-example",
   "package_name": "ovos-skill-own-radio-example",
   "pypi_version": null,
-  "license": "NOASSERTION",
+  "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 2,
@@ -99,8 +99,8 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-28T21:57:08Z",
-  "last_updated": "2026-12-17T20:42:44Z",
-  "pushed_at": "2026-12-17T20:42:44Z",
+  "last_updated": "2026-12-23T02:49:23Z",
+  "pushed_at": "2026-12-23T02:49:23Z",
   "is_new_repo": true,
-  "is_recently_updated": true
+  "is_recently_updated": false
 }
