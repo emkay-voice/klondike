@@ -1,9 +1,9 @@
-ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@7037e2b787e8c5c54d236b35d65bc274e4fd37dd
+ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@11de1ecbff34ec802f47111560dd1e33a7d21db3
 annotated-types==0.8.0
 anyio==4.16.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
-chronologia==0.65.1a1
+chronologia==0.67.0a1
 click==8.5.1
 cloudpickle==3.1.3
 combo_lock==0.3.2
@@ -22,12 +22,12 @@ iniconfig==2.3.1
 Jinja2==3.1.6
 joblib==1.6.0
 json-database==0.10.1
-keyword-template-matcher==0.1.11a1
+keyword-template-matcher==0.1.11a2
 kthread==0.2.3
-langcodes==3.5.1
+langcodes==3.5.2
 language_data==1.4.0
-linguatag==7.5.13a1
-linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@d30d867bdc298dad8284d1c5dbd91529e34f449e
+linguatag==7.6.0a1
+linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@fc6f9dbe47147d56266ae238a006b5a16d0e3642
 marisa-trie==1.4.2
 markdown-it-py==4.4.0
 MarkupSafe==3.0.4
@@ -39,49 +39,49 @@ model2vec-rs==0.6.1
 narwhals==2.31.0
 nebulento @ git+https://github.com/OpenVoiceOS/nebulento@f487ecf9f697b90b413b68ba49ce3fc9665fcea6
 numpy==2.4.6
-numtag==4.32.1a1
-ovos-audio==2.3.3a1
+numtag==4.33.1a1
+ovos-audio==2.3.5a1
 ovos-bidirectional-translation-plugin==0.1.6a1
-ovos-bus-client==2.12.1a1
-ovos-config==3.9.1a2
-ovos-core==3.7.27a1
-ovos-date-parser==22.0.1a11
-ovos-dinkum-listener==0.11.4a1
-ovos-gui==1.6.0a1
+ovos-bus-client==2.12.7a1
+ovos-config==3.9.2a2
+ovos-core==3.8.1a1
+ovos-date-parser==22.0.2a2
+ovos-dinkum-listener==0.11.4a2
+ovos-gui==1.6.2a2
 ovos-gui-api-client==0.1.0
 ovos-lang-parser==0.8.0a3
 ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
-ovos-media==4.2.14a1
-ovos-media-classifier==0.2.5a1
+ovos-media==4.3.1a1
+ovos-media-classifier==0.2.5a2
 ovos-number-parser==1.0.0a1
 ovos-option-matcher-fuzzy-plugin==0.0.5a1
-ovos-persona==0.9.4a1
-ovos-plugin-manager==3.2.5a1
-ovos-skill-count==0.7.3a2
-ovos-skill-fallback-unknown==0.3.2a1
+ovos-persona==0.10.0a1
+ovos-plugin-manager==3.3.5a1
+ovos-skill-count==0.7.3a3
+ovos-skill-fallback-unknown==0.3.2a2
 ovos-skill-hello-world==0.6.1a1
 ovos-skill-parrot==0.11.2a1
-ovos-spec-tools==1.20.0a1
+ovos-spec-tools==1.20.1a1
 ovos-translate-server-plugin==0.0.11a1
 ovos-typed-slots-transformer==0.0.1a7
-ovos-utils==0.15.17a1
+ovos-utils==0.15.19a1
 ovos-utterance-normalizer==0.2.8a1
 ovos-utterance-plugin-cancel==0.3.5a1
-ovos-workshop==9.10.21a1
-ovos-yes-no-plugin==0.4.5a1
-ovos_adapt_parser==1.6.8a2
+ovos-workshop==9.10.22a1
+ovos-yes-no-plugin==0.4.6a1
+ovos_adapt_parser==1.6.9a1
 ovos_color_parser==0.12.8a3
 ovos_common_query_pipeline_plugin==1.1.21a1
-ovos_m2v_pipeline==0.38.2a1
-ovos_ocp_pipeline_plugin==1.5.9a2
+ovos_m2v_pipeline==0.38.2a2
+ovos_ocp_pipeline_plugin==1.5.12a1
 ovos_openai_plugin==2.0.14a1
-ovos_padatious==2.3.3a2
+ovos_padatious==2.3.7a1
 ovos_solver_failure_plugin==1.0.1a2
 ovos_utterance_corrections_plugin==0.1.4a1
 ovoscope==1.16.4a2
 packaging==26.4
-padacioso==2.5.4a1
-palavreado @ git+https://github.com/OpenVoiceOS/palavreado@7655339ac360b63224b0738c913f31cde11a5285
+padacioso==2.5.5a1
+palavreado @ git+https://github.com/OpenVoiceOS/palavreado@6d568e71e197d8d2fd64c6d6a05ad72ef79001f0
 pexpect==4.9.0
 pluggy==1.7.0
 prettytable==3.19.0
@@ -90,17 +90,17 @@ pyahocorasick==2.3.1
 pydantic==2.14.4
 pydantic_core==2.50.5
 pyee==13.0.1
-Pygments==2.21.0
+Pygments==2.21.1
 PyStemmer==3.2.1
 pytest==9.2.0
 pytest-json-report==1.5.0
 pytest-metadata==3.1.1
 pytest-timeout==2.4.0
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
 pytz==2026.6
 PyYAML==6.0.5
 quebra-frases==0.3.7
-RapidFuzz==3.14.7
+RapidFuzz==4.0.1
 regex==2026.12.19
 requests==2.34.2
 rich==15.0.0
@@ -115,11 +115,11 @@ skops==0.16.0
 snowballstemmer==3.2.1
 threadpoolctl==3.8.0
 tokenizers==0.23.3
-tornado==6.6.2
 tqdm==4.70.2
 truststore==0.10.5
 typing-inspection==0.4.5
 typing_extensions==4.16.0
+tzdata==2026.6
 tzlocal==5.4.5
 unicode-rbnf==2.5.2
 urllib3==2.8.1

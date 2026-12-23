@@ -23,4 +23,4 @@ ovos-skill-sound-like==0.0.3
 ovos-skill-tuning-fork==0.0.4
 ovos-skill-rhythm-box==0.0.4
 skill-homeassistant==1.4.9
-ovos-common-reading-pipeline-plugin==0.3.2
+ovos-common-reading-pipeline-plugin==0.3.3

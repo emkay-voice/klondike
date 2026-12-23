@@ -1,4 +1,4 @@
-ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@7037e2b787e8c5c54d236b35d65bc274e4fd37dd
+ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@11de1ecbff34ec802f47111560dd1e33a7d21db3
 anyio==4.16.0
 attrs==26.1.0
 beautifulsoup4==4.15.0
@@ -40,12 +40,12 @@ iniconfig==2.3.1
 Jinja2==3.1.6
 joblib==1.6.0
 json-database==0.10.1
-keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matcher@03daef61d66c916ea5043c9d73f9225bf44eeea8
+keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matcher@3f2b75d1e8019edfc014945fcef92ae2ef1e269b
 kthread==0.2.3
-langcodes==3.5.1
+langcodes==3.5.2
 lazy-importer==0.1.0
-linguatag==7.5.13a1
-linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@d30d867bdc298dad8284d1c5dbd91529e34f449e
+linguatag==7.6.0a1
+linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@fc6f9dbe47147d56266ae238a006b5a16d0e3642
 lxml==6.2.1
 markdown-it-py==4.4.0
 MarkupSafe==3.0.4
@@ -58,6 +58,7 @@ nebulento @ git+https://github.com/OpenVoiceOS/nebulento@f487ecf9f697b90b413b68b
 nltk==3.10.4
 numpy==2.4.6
 ovos-audio==1.2.0
+ovos-audio-transformer-plugin-noise-level==0.1.0
 ovos-bus-names==0.1.0a1
 ovos-config==2.1.1
 ovos-date-parser==0.29.0
@@ -65,21 +66,27 @@ ovos-dinkum-listener==0.5.0
 ovos-gui-api-client==0.1.0
 ovos-lang-parser==0.0.2
 ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
-ovos-media==4.2.14a1
+ovos-media==4.3.1a1
 ovos-number-parser==0.19.13
+ovos-patient-listening==0.2.0
+ovos-PHAL-plugin-home==0.2.10
 ovos-plugin-manager==2.2.0
+ovos-skill-adventure==0.1.5
 ovos-skill-alerts==0.1.28
 ovos-skill-audio-recording==0.2.7
 ovos-skill-boot-finished==0.5.0
-ovos-skill-bricks==0.1.0a5
-ovos-skill-build-buddy==0.1.0a1
+ovos-skill-build-buddy==0.1.0a2
+ovos-skill-calendar==0.1.6
 ovos-skill-count==0.0.2
 ovos-skill-date-time==1.1.5
 ovos-skill-diagnostics==0.0.8
 ovos-skill-dictation==0.2.19
 ovos-skill-fallback-unknown==0.1.9
+ovos-skill-fart==1.1.0
 ovos-skill-hello-world==0.2.1
-ovos-skill-home-panel==0.1.0a4
+ovos-skill-home==0.1.7
+ovos-skill-home-panel==0.1.0a7
+ovos-skill-inside-voice==0.1.1
 ovos-skill-ip==0.2.8
 ovos-skill-naptime==0.3.15
 ovos-skill-parrot==0.1.25
@@ -94,7 +101,7 @@ ovos-skill-wikipedia==0.8.13
 ovos-skill-wolfie==0.5.8
 ovos-solver-bm25-plugin==0.1.0
 ovos-solver-yes-no-plugin==0.2.8
-ovos-spec-tools==1.20.0a1
+ovos-spec-tools==1.20.1a1
 ovos-utterance-normalizer==0.2.3
 ovos-utterance-plugin-cancel==0.2.8
 ovos-workshop==7.0.6
@@ -117,7 +124,7 @@ ovos_wolfram_alpha_solver==0.0.4
 ovoscope==0.13.1
 packaging==26.4
 padacioso==1.0.0
-palavreado @ git+https://github.com/OpenVoiceOS/palavreado@7655339ac360b63224b0738c913f31cde11a5285
+palavreado @ git+https://github.com/OpenVoiceOS/palavreado@6d568e71e197d8d2fd64c6d6a05ad72ef79001f0
 pexpect==4.9.0
 platformdirs==4.16.0
 pluggy==1.7.0
@@ -126,7 +133,7 @@ ptyprocess==0.7.0
 pyahocorasick==2.3.1
 pycparser==3.12
 pyee==12.1.1
-Pygments==2.21.0
+Pygments==2.21.1
 pypdf==7.4.2
 PyStemmer==3.2.1
 pytest==9.2.0
