@@ -18,11 +18,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Memory Plugin",
+  "component_type": "Pipeline Plugin",
   "type_group": "Plugin",
   "stars": 8,
   "forks": 7,
-  "open_issues": 37,
+  "open_issues": 34,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -68,10 +68,39 @@
   "in_ovos_localize": true,
   "repo_created_at": "2023-03-25T05:15:52Z",
   "last_updated": "2026-01-23T10:59:47.267314Z",
-  "pushed_at": "2026-12-23T05:08:09Z",
+  "pushed_at": "2026-12-23T19:03:17Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.10.0a1",
+  "pypi_latest": "0.10.3a1",
   "pypi_released": "2026-01-23T10:59:47.267314Z",
-  "pypi_latest_released": "2026-12-23T04:57:15.507950Z"
+  "pypi_latest_released": "2026-12-23T15:45:57.454728Z",
+  "compat": {
+    "badge_id": "ovos-persona-pipeline-plugin",
+    "channels": {
+      "stable": {
+        "label": "not supported",
+        "state": "unsupported",
+        "level": 1,
+        "version_tested": "0.6.24",
+        "tested_at": "2026-12-10T17:57:23+00:00",
+        "channel_pinned": true
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.7.1",
+        "tested_at": "2026-12-10T17:31:30+00:00",
+        "channel_pinned": true
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.10.0a1",
+        "tested_at": "2026-12-23T09:28:23+00:00",
+        "channel_pinned": true
+      }
+    }
+  }
 }

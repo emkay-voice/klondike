@@ -24,7 +24,7 @@
   "type_group": "Skill",
   "stars": 2,
   "forks": 2,
-  "open_issues": 13,
+  "open_issues": 12,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -44,11 +44,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-06-09T01:05:27Z",
   "last_updated": "2026-07-02T19:04:40.495071Z",
-  "pushed_at": "2026-12-23T03:58:36Z",
+  "pushed_at": "2026-12-23T20:40:30Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.16.4a2",
+  "pypi_latest": "1.17.0a2",
   "pypi_released": "2026-07-02T19:04:40.495071Z",
-  "pypi_latest_released": "2026-12-07T21:17:54.074246Z",
+  "pypi_latest_released": "2026-12-23T20:46:36.672882Z",
   "requires_python": ">=3.10"
 }

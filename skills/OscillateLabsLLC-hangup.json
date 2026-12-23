@@ -47,6 +47,9 @@
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "1.0.3",
+  "pypi_released": "2026-12-12T16:50:34.222918Z",
+  "pypi_latest_released": "2026-12-12T16:50:34.222918Z",
+  "requires_python": ">=3.11",
   "compat": {
     "badge_id": "ovos-skill-hangup.oscillatelabsllc",
     "channels": {
@@ -74,8 +77,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-12T16:50:34.222918Z",
-  "pypi_latest_released": "2026-12-12T16:50:34.222918Z",
-  "requires_python": ">=3.11"
+  }
 }

@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-somafm",
   "package_name": "ovos-media-provider-somafm",
-  "pypi_version": "0.0.1a7",
+  "pypi_version": "0.0.1a8",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -47,8 +47,8 @@
   "pushed_at": "2026-12-23T03:21:10Z",
   "is_new_repo": false,
   "is_recently_updated": true,
-  "pypi_latest": "0.0.1a7",
-  "pypi_released": "2026-12-07T12:14:06.910743Z",
-  "pypi_latest_released": "2026-12-07T12:14:06.910743Z",
+  "pypi_latest": "0.0.1a8",
+  "pypi_released": "2026-12-23T15:52:59.103782Z",
+  "pypi_latest_released": "2026-12-23T15:52:59.103782Z",
   "requires_python": ">=3.10"
 }

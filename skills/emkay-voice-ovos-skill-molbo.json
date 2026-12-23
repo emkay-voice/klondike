@@ -22,7 +22,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-molbo",
   "package_name": "ovos-skill-molbo",
-  "pypi_version": "0.1.0",
+  "pypi_version": "0.1.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -195,7 +195,7 @@
   "pushed_at": "2026-12-19T10:55:11Z",
   "is_new_repo": true,
   "is_recently_updated": true,
-  "pypi_latest": "0.1.1a1",
+  "pypi_latest": "0.1.1",
   "compat": {
     "badge_id": "ovos-skill-molbo.emkay-voice",
     "channels": {
@@ -229,7 +229,7 @@
       }
     }
   },
-  "pypi_released": "2026-12-14T08:40:26.571799Z",
-  "pypi_latest_released": "2026-12-16T15:31:26.632147Z",
+  "pypi_released": "2026-12-23T17:31:52.892713Z",
+  "pypi_latest_released": "2026-12-23T17:31:52.892713Z",
   "requires_python": ">=3.10"
 }

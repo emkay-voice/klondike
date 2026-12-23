@@ -56,9 +56,9 @@
   "pushed_at": "2026-12-23T04:16:34Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.6a9",
+  "pypi_latest": "0.1.7a1",
   "pypi_released": "2024-12-02T18:33:50.088739Z",
-  "pypi_latest_released": "2026-09-02T18:37:35.490246Z",
+  "pypi_latest_released": "2026-12-23T15:52:39.408193Z",
   "compat": {
     "badge_id": "skill-ovos-somafm.openvoiceos",
     "channels": {

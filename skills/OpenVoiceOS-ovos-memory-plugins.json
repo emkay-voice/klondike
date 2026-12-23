@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-memory-plugins",
   "package_name": "ovos-memory-plugins",
-  "pypi_version": "1.2.3a1",
+  "pypi_version": "1.2.4a1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -47,8 +47,8 @@
   "pushed_at": "2026-12-23T11:18:52Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.2.3a1",
-  "pypi_released": "2026-10-21T10:42:14.053784Z",
-  "pypi_latest_released": "2026-10-21T10:42:14.053784Z",
-  "requires_python": ">=3.10"
+  "pypi_latest": "1.2.4a1",
+  "pypi_released": "2026-12-23T15:42:41.012264Z",
+  "pypi_latest_released": "2026-12-23T15:42:41.012264Z",
+  "requires_python": ">=3.11"
 }

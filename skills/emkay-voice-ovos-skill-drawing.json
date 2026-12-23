@@ -26,7 +26,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-drawing",
   "package_name": "ovos-skill-drawing",
-  "pypi_version": "0.1.3",
+  "pypi_version": "0.1.5",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -213,7 +213,7 @@
   "pushed_at": "2026-12-19T10:50:49Z",
   "is_new_repo": true,
   "is_recently_updated": true,
-  "pypi_latest": "0.1.3",
+  "pypi_latest": "0.1.5",
   "compat": {
     "badge_id": "ovos-skill-drawing.emkay-voice",
     "channels": {
@@ -247,7 +247,7 @@
       }
     }
   },
-  "pypi_released": "2026-12-11T21:05:15.434728Z",
-  "pypi_latest_released": "2026-12-11T21:05:15.434728Z",
+  "pypi_released": "2026-12-23T18:46:43.553923Z",
+  "pypi_latest_released": "2026-12-23T18:46:43.553923Z",
   "requires_python": ">=3.10"
 }

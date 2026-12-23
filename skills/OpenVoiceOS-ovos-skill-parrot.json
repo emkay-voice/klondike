@@ -350,9 +350,9 @@
   "pushed_at": "2026-12-22T08:01:05Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.11.2a1",
+  "pypi_latest": "0.11.3a1",
   "pypi_released": "2025-06-10T02:18:07.477724Z",
-  "pypi_latest_released": "2026-12-22T08:01:36.478277Z",
+  "pypi_latest_released": "2026-12-23T16:43:01.867167Z",
   "compat": {
     "badge_id": "ovos-skill-parrot.openvoiceos",
     "channels": {
