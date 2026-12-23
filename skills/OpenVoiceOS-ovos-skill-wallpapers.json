@@ -897,6 +897,8 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.8.1a2",
+  "pypi_released": "2024-12-04T22:37:11.430893Z",
+  "pypi_latest_released": "2026-10-28T09:23:51.718642Z",
   "compat": {
     "badge_id": "skill-ovos-wallpapers.openvoiceos",
     "channels": {
@@ -925,7 +927,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_released": "2024-12-04T22:37:11.430893Z",
-  "pypi_latest_released": "2026-10-28T09:23:51.718642Z"
+  }
 }

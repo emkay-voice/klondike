@@ -34,7 +34,7 @@
   "type_group": "Skill",
   "stars": 2,
   "forks": 5,
-  "open_issues": 7,
+  "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -80,6 +80,8 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.4.0a1",
+  "pypi_released": "2026-10-16T02:53:15.511853Z",
+  "pypi_latest_released": "2026-12-05T03:13:11.024005Z",
   "compat": {
     "badge_id": "skill-easter-eggs.openvoiceos",
     "channels": {
@@ -108,7 +110,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-10-16T02:53:15.511853Z",
-  "pypi_latest_released": "2026-12-05T03:13:11.024005Z"
+  }
 }

@@ -17,7 +17,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-tts-transformer-sox-plugin",
   "package_name": "ovos-tts-transformer-sox-plugin",
-  "pypi_version": "0.0.0a4",
+  "pypi_version": "0.0.1a1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -49,7 +49,8 @@
   "pushed_at": "2026-12-22T21:46:00Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.0a4",
-  "pypi_released": "2026-09-26T14:28:13.996169Z",
-  "pypi_latest_released": "2026-09-26T14:28:13.996169Z"
+  "pypi_latest": "0.0.1a1",
+  "pypi_released": "2026-12-22T23:13:09.033524Z",
+  "pypi_latest_released": "2026-12-22T23:13:09.033524Z",
+  "requires_python": ">=3.11"
 }

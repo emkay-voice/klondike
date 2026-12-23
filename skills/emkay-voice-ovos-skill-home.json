@@ -25,7 +25,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-home",
   "package_name": "ovos-skill-home",
-  "pypi_version": "0.1.6",
+  "pypi_version": "0.1.7",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -242,7 +242,7 @@
   "pushed_at": "2026-12-20T23:15:59Z",
   "is_new_repo": true,
   "is_recently_updated": true,
-  "pypi_latest": "0.1.6",
+  "pypi_latest": "0.1.7",
   "compat": {
     "badge_id": "ovos-skill-home.emkay-voice",
     "channels": {
@@ -276,7 +276,7 @@
       }
     }
   },
-  "pypi_released": "2026-12-15T13:06:22.368153Z",
-  "pypi_latest_released": "2026-12-15T13:06:22.368153Z",
+  "pypi_released": "2026-12-23T00:24:15.211821Z",
+  "pypi_latest_released": "2026-12-23T00:24:15.211821Z",
   "requires_python": ">=3.10"
 }

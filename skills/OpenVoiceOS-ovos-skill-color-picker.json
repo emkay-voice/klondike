@@ -154,6 +154,8 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.7.4a1",
+  "pypi_released": "2025-02-28T01:39:28.501868Z",
+  "pypi_latest_released": "2026-10-29T18:30:47.993903Z",
   "compat": {
     "badge_id": "ovos-skill-color-picker.krisgesling",
     "channels": {
@@ -182,7 +184,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_released": "2025-02-28T01:39:28.501868Z",
-  "pypi_latest_released": "2026-10-29T18:30:47.993903Z"
+  }
 }

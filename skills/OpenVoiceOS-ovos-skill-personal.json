@@ -28,7 +28,7 @@
   "type_group": "Skill",
   "stars": 2,
   "forks": 3,
-  "open_issues": 8,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -181,6 +181,8 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.1.0a1",
+  "pypi_released": "2025-06-08T21:32:32.357408Z",
+  "pypi_latest_released": "2026-10-15T13:46:30.625950Z",
   "compat": {
     "badge_id": "ovos-skill-personal.openvoiceos",
     "channels": {
@@ -209,7 +211,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_released": "2025-06-08T21:32:32.357408Z",
-  "pypi_latest_released": "2026-10-15T13:46:30.625950Z"
+  }
 }

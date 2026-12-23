@@ -1,0 +1,223 @@
+{
+  "id": "emkay-voice-ovos-skill-my-music",
+  "skill_id": "ovos-skill-my-music.emkay-voice",
+  "name": "My music",
+  "description": "\"Play some music\" plays music you like: your styles and artists, and else more of what you heard last.",
+  "examples": [
+    "play some music",
+    "play some jazz",
+    "I like jazz",
+    "add Queen to my music",
+    "I like this song",
+    "what is my music"
+  ],
+  "tags": [
+    "emkay",
+    "music"
+  ],
+  "category": "Music",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-my-music/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-my-music",
+  "package_name": "ovos-skill-my-music",
+  "pypi_version": null,
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": false,
+  "has_release": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "La meva m\u00fasica",
+      "description": "\u00abPosa m\u00fasica\u00bb posa la m\u00fasica que t'agrada: els teus estils i artistes i, si no, m\u00e9s de l'\u00faltim que vas escoltar.",
+      "examples": [
+        "posa m\u00fasica",
+        "posa una mica de jazz",
+        "m'agrada el jazz",
+        "afegeix Manel a la meva m\u00fasica",
+        "m'agrada aquesta can\u00e7\u00f3",
+        "quina \u00e9s la meva m\u00fasica"
+      ]
+    },
+    "da-dk": {
+      "name": "Min musik",
+      "description": "\u00bbSpil noget musik\u00ab spiller musik, du kan lide: dine stilarter og kunstnere, og ellers mere af det, du h\u00f8rte sidst.",
+      "examples": [
+        "spil noget musik",
+        "spil noget jazz",
+        "jeg kan godt lide jazz",
+        "tilf\u00f8j Kim Larsen til min musik",
+        "jeg kan godt lide den her sang",
+        "hvad er min musik"
+      ]
+    },
+    "de-de": {
+      "name": "Meine Musik",
+      "description": "\u201eSpiel etwas Musik\u201c spielt Musik, die du magst: deine Stile und K\u00fcnstler, und sonst mehr von dem, was du zuletzt geh\u00f6rt hast.",
+      "examples": [
+        "spiel etwas Musik",
+        "spiel etwas Jazz",
+        "ich mag Jazz",
+        "f\u00fcge Nena zu meiner Musik hinzu",
+        "ich mag dieses Lied",
+        "was ist meine Musik"
+      ]
+    },
+    "es-es": {
+      "name": "Mi m\u00fasica",
+      "description": "\u00abPon m\u00fasica\u00bb pone la m\u00fasica que te gusta: tus estilos y artistas y, si no, m\u00e1s de lo \u00faltimo que escuchaste.",
+      "examples": [
+        "pon m\u00fasica",
+        "pon algo de jazz",
+        "me gusta el jazz",
+        "a\u00f1ade Mecano a mi m\u00fasica",
+        "me gusta esta canci\u00f3n",
+        "cu\u00e1l es mi m\u00fasica"
+      ]
+    },
+    "eu-es": {
+      "name": "Nire musika",
+      "description": "\u00abJarri musika\u00bb esanda, gustatzen zaizun musika entzungo da: zure estiloak eta artistak, eta bestela azkena entzundakoaren antzekoa.",
+      "examples": [
+        "jarri musika",
+        "jarri jazz pixka bat",
+        "jazza gustatzen zait",
+        "gehitu Ken Zazpi nire musikara",
+        "abesti hau gustatzen zait",
+        "zein da nire musika"
+      ]
+    },
+    "fr-fr": {
+      "name": "Ma musique",
+      "description": "\u00ab Mets de la musique \u00bb joue la musique que tu aimes : tes styles et tes artistes, et sinon la suite de ce que tu as \u00e9cout\u00e9 en dernier.",
+      "examples": [
+        "mets de la musique",
+        "mets du jazz",
+        "j'aime le jazz",
+        "ajoute Stromae \u00e0 ma musique",
+        "j'aime cette chanson",
+        "quelle est ma musique"
+      ]
+    },
+    "gl-es": {
+      "name": "A mi\u00f1a m\u00fasica",
+      "description": "\u00abPon m\u00fasica\u00bb pon a m\u00fasica que che gusta: os teus estilos e artistas e, se non, m\u00e1is do \u00faltimo que escoitaches.",
+      "examples": [
+        "pon m\u00fasica",
+        "pon algo de jazz",
+        "g\u00fastame o jazz",
+        "engade Baiuca \u00e1 mi\u00f1a m\u00fasica",
+        "g\u00fastame esta canci\u00f3n",
+        "cal \u00e9 a mi\u00f1a m\u00fasica"
+      ]
+    },
+    "it-it": {
+      "name": "La mia musica",
+      "description": "\u00abMetti un po' di musica\u00bb suona la musica che ti piace: i tuoi stili e artisti, e altrimenti altro di ci\u00f2 che hai ascoltato per ultimo.",
+      "examples": [
+        "metti un po' di musica",
+        "metti del jazz",
+        "mi piace il jazz",
+        "aggiungi Mina alla mia musica",
+        "mi piace questa canzone",
+        "qual \u00e8 la mia musica"
+      ]
+    },
+    "nb-no": {
+      "name": "Min musikk",
+      "description": "\u00abSpill litt musikk\u00bb spiller musikk du liker: stilene og artistene dine, og ellers mer av det du h\u00f8rte sist.",
+      "examples": [
+        "spill litt musikk",
+        "spill litt jazz",
+        "jeg liker jazz",
+        "legg Vamp til musikken min",
+        "jeg liker denne sangen",
+        "hva er musikken min"
+      ]
+    },
+    "nl-nl": {
+      "name": "Mijn muziek",
+      "description": "\"Speel wat muziek\" speelt muziek die je leuk vindt: je stijlen en artiesten, en anders meer van wat je het laatst hoorde.",
+      "examples": [
+        "speel wat muziek",
+        "speel wat jazz",
+        "ik hou van jazz",
+        "voeg Doe Maar toe aan mijn muziek",
+        "ik hou van deze muziek",
+        "wat is mijn muziek"
+      ]
+    },
+    "pt-br": {
+      "name": "Minha m\u00fasica",
+      "description": "\"Toque m\u00fasica\" toca a m\u00fasica de que voc\u00ea gosta: seus estilos e artistas e, se n\u00e3o, mais do que voc\u00ea ouviu por \u00faltimo.",
+      "examples": [
+        "toque m\u00fasica",
+        "toque um pouco de jazz",
+        "eu gosto de jazz",
+        "adicione Djavan \u00e0 minha m\u00fasica",
+        "eu gosto dessa m\u00fasica",
+        "qual \u00e9 a minha m\u00fasica"
+      ]
+    },
+    "pt-pt": {
+      "name": "A minha m\u00fasica",
+      "description": "\u00abP\u00f5e m\u00fasica\u00bb toca a m\u00fasica de que gostas: os teus estilos e artistas e, se n\u00e3o, mais do que ouviste por \u00faltimo.",
+      "examples": [
+        "p\u00f5e m\u00fasica",
+        "p\u00f5e um pouco de jazz",
+        "gosto de jazz",
+        "adiciona Mariza \u00e0 minha m\u00fasica",
+        "gosto desta m\u00fasica",
+        "qual \u00e9 a minha m\u00fasica"
+      ]
+    },
+    "sv-se": {
+      "name": "Min musik",
+      "description": "\"Spela lite musik\" spelar musik du gillar: dina stilar och artister, och annars mer av det du h\u00f6rde senast.",
+      "examples": [
+        "spela lite musik",
+        "spela lite jazz",
+        "jag gillar jazz",
+        "l\u00e4gg till Kent i min musik",
+        "jag gillar den h\u00e4r l\u00e5ten",
+        "vad \u00e4r min musik"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-23T00:44:43Z",
+  "last_updated": "2026-12-23T00:44:47Z",
+  "pushed_at": "2026-12-23T00:44:47Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

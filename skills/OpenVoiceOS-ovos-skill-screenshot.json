@@ -248,6 +248,8 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.7.1a3",
+  "pypi_released": "2025-03-16T13:12:04.694661Z",
+  "pypi_latest_released": "2026-11-19T19:40:38.289624Z",
   "compat": {
     "badge_id": "ovos-skill-screenshot.openvoiceos",
     "channels": {
@@ -276,7 +278,5 @@
         "channel_pinned": true
       }
     }
-  },
-  "pypi_released": "2025-03-16T13:12:04.694661Z",
-  "pypi_latest_released": "2026-11-19T19:40:38.289624Z"
+  }
 }

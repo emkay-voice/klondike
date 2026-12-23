@@ -23,14 +23,14 @@
   "package_name": "ovos-skill-news",
   "pypi_version": "0.4.6",
   "license": "Apache-2.0",
-  "archived": true,
+  "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
   "component_type": "Skill",
   "type_group": "Skill",
   "stars": 3,
   "forks": 9,
-  "open_issues": 13,
+  "open_issues": 15,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -159,10 +159,39 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-03-14T15:16:53Z",
   "last_updated": "2026-03-04T19:29:58.104307Z",
-  "pushed_at": "2026-09-02T18:40:46Z",
+  "pushed_at": "2026-12-23T03:21:01Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.4.10a4",
   "pypi_released": "2026-03-04T19:29:58.104307Z",
-  "pypi_latest_released": "2026-09-02T18:40:59.380056Z"
+  "pypi_latest_released": "2026-09-02T18:40:59.380056Z",
+  "compat": {
+    "badge_id": "ovos-skill-news.openvoiceos",
+    "channels": {
+      "stable": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.4.5",
+        "tested_at": "2026-10-04T11:16:22+00:00",
+        "channel_pinned": true
+      },
+      "testing": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.4.6",
+        "tested_at": "2026-10-04T10:56:33+00:00",
+        "channel_pinned": true
+      },
+      "alpha": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "0.4.10a4",
+        "tested_at": "2026-12-13T16:44:06+00:00",
+        "channel_pinned": true
+      }
+    }
+  }
 }
