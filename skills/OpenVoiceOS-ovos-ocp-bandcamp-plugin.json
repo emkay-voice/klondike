@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-ocp-bandcamp-plugin",
   "skill_id": null,
   "name": "ovos-ocp-bandcamp-plugin",
-  "description": "This plugin lets OVOS Common Play (OCP) play Bandcamp URLs. It extracts the real stream URL at playback time.",
+  "description": "covers: what the plugin does, install, configuration and a Python example",
   "examples": [],
   "tags": [
     "media",
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-ocp-bandcamp-plugin"
+      "content": "uv pip install --prerelease=allow ovos-ocp-bandcamp-plugin\n\nThe `--prerelease=allow` option is necessary.\nThe newest stable release on PyPI requires `ovos-plugin-manager` below 1.0.0.\nThe releases that accept later versions are prereleases.\n\nInstall the plugin in the Python environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nThe plugin needs an internet connection."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin has no settings, and it needs no `mycroft.conf` entry.\n`ovos-plugin-manager` finds the plugin through its `opm.ocp.extractor` entry point."
     }
   ],
   "languages": [],
@@ -45,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-12-28T09:04:26Z",
   "last_updated": "2024-09-11T03:30:34.013629Z",
-  "pushed_at": "2026-10-27T23:57:13Z",
+  "pushed_at": "2026-12-24T18:28:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.6a1",
+  "pypi_latest": "0.0.6a2",
   "pypi_released": "2024-09-11T03:30:34.013629Z",
-  "pypi_latest_released": "2026-12-23T01:14:23.008950Z"
+  "pypi_latest_released": "2026-12-24T18:27:33.536013Z"
 }

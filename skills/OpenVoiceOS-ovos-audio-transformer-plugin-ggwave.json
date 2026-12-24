@@ -37,19 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-audio-transformer-plugin-ggwave\n\n> ggwave [fails to install on Python 3.11](https://github.com/ggerganov/ggwave/issues/89). Use the wheel from [whl.smartgic.io](https://whl.smartgic.io/) instead, then the plugin install works."
+      "content": "uv pip install --prerelease=allow ovos-audio-transformer-plugin-ggwave\n\nRun the command in the Python environment of the OVOS listener.\n\nThe `--prerelease=allow` option is necessary.\nThe stable release 0.0.5 opens its own microphone stream and needs an `ovos-plugin-manager` older than 2.0.\nThese pages describe the 1.x releases, which are prereleases.\n\nPyPI has only a source distribution of the `ggwave` dependency.\nThe installation compiles it, so you need a C++ compiler and the Python headers."
     },
     {
-      "heading": "WiFi setup",
-      "content": "Emit a message that sets the WiFi SSID:\n\n`SSID:123456`\n\nAfter the SSID is set, emit a message that sets the WiFi password:\n\n`PSWD:123456`\n\nIf the password is empty, the plugin treats the network as open:\n\n`PSWD:`\n\nOnce the password is received, the plugin sends a bus message for [ovos-PHAL-plugin-network-manager](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-network-manager) to handle."
-    },
-    {
-      "heading": "Install a GitHub skill",
-      "content": "Install a skill from a GitHub URL:\n\n`GHS:https://github.com/OpenVoiceOS/skill-ovos-icanhazdadjokes`"
-    },
-    {
-      "heading": "Install a Python package",
-      "content": "Install any package from PyPI:\n\n`PIP:skill-wikipedia-for-humans`"
+      "heading": "Configuration",
+      "content": "Name the plugin in the `audio_transformers` section of `mycroft.conf`.\nThe listener does not load the plugin without this entry.\nThen restart the listener.\n\n{\n  \"audio_transformers\": {\n    \"ovos-audio-transformer-plugin-ggwave\": {\n      \"start_enabled\": false,\n      \"listen_timeout\": 300\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `start_enabled` | `false` | With `true`, the listener is on when the plugin loads. |\n| `listen_timeout` | `300` | Seconds until the listener turns off after `ovos.ggwave.enable`. With `0` or less, there is no timer. |\n| `sample_rate` | `listener.sample_rate`, else `16000` | Sample rate in Hz of the audio that the plugin receives. |\n\n`ovos-dinkum-listener` 0.8.2a2 and later read this section.\nReleases 0.5.0 to 0.8.2a1, the stable release 0.5.0\u2026"
     }
   ],
   "languages": [],
@@ -57,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-09-13T20:56:58Z",
   "last_updated": "2025-06-16T22:49:35.954419Z",
-  "pushed_at": "2026-12-07T02:56:22Z",
+  "pushed_at": "2026-12-24T18:33:52Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.1.2a1",

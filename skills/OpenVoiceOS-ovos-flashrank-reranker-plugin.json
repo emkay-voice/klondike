@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-flashrank-reranker-plugin",
   "skill_id": null,
   "name": "ovos-flashrank-reranker-plugin",
-  "description": "This plugin adds FlashRank-based reranking to the Open Voice OS (OVOS) platform. It picks the best answer to a question from a list of candidate answers. It can also extract the most relevant sentence from a text passage. It uses the FlashRank library to score and rank candidates by relevance to the query.",
+  "description": "covers: what the plugin does, install, Common Query configuration, one Python example",
   "examples": [],
   "tags": [
     "plugin",
@@ -23,7 +23,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 3,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -35,11 +35,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-flashrank-reranker-plugin"
+      "content": "uv pip install --prerelease=allow ovos-flashrank-reranker-plugin\n\nUse `--prerelease=allow`. The `min_conf` filter and a reading-comprehension entry point that loads are in prereleases only.\n\nRun the command in the environment that runs OpenVoiceOS. Then restart OpenVoiceOS. FlashRank stores the models in `/tmp`. When the model is not there, FlashRank downloads it, so that load needs a network connection. This includes the first load after the system clears `/tmp`.\n\nFor Common Query, you also need the `ovos-common-query-pipeline-plugin` package and at least one Common Query skill."
     },
     {
       "heading": "Configuration",
-      "content": "The `common_query` framework in OVOS uses a `MultipleChoiceSolver` to pick the best answer from several skill responses. Set this plugin as the reranker:\n\n\"common_query\": {\n  \"reranker\": \"ovos-flashrank-reranker-plugin\",\n  \"ignore_skill_scores\": true,\n  \"ovos-flashrank-reranker-plugin\": {\"model\": \"ms-marco-TinyBERT-L-2-v2\"}\n}\n\n> NOTE: On a Raspberry Pi, this adds up to 1 second of extra latency to the common query pipeline.\n\n### Available models\n\nThe default model is `ms-marco-MultiBERT-L-12`, because it supports many languages.\n\n| Model name | Description |\n|--------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\u2026"
+      "content": "The Common Query pipeline selects this plugin by default. This `mycroft.conf` block sets the same value and gives the plugin its own settings:\n\n{\n  \"intents\": {\n    \"ovos-common-query-pipeline-plugin\": {\n      \"reranker\": \"ovos-flashrank-reranker-plugin\",\n      \"ovos-flashrank-reranker-plugin\": {\n        \"min_conf\": null\n      }\n    }\n  }\n}\n\nThe default `intents.pipeline` list does not contain Common Query. Add `ovos-common-query-pipeline-plugin` to that list, before the fallback stages. Keep the other entries of the list.\n\nThe plugin reads these keys from the object with its own name:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | `ms-marco-MultiBERT-L-12` | The name of the FlashRank model. FlashRank says not to use the default model for English. |\n| `min_conf` | `null` |\u2026"
     }
   ],
   "languages": [],
@@ -47,7 +47,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-07-21T20:12:20Z",
   "last_updated": "2024-10-25T22:16:20.826810Z",
-  "pushed_at": "2026-12-22T12:35:12Z",
+  "pushed_at": "2026-12-24T18:38:21Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.3a2",

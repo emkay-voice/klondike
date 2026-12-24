@@ -68,6 +68,9 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.3",
+  "pypi_released": "2026-10-01T10:11:10.807588Z",
+  "pypi_latest_released": "2026-10-01T10:11:10.807588Z",
+  "requires_python": ">=3.9",
   "compat": {
     "badge_id": "ovos-skill-white-noise.andlo",
     "channels": {
@@ -97,12 +100,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.0.3",
-        "tested_at": "2026-12-23T09:27:30+00:00",
+        "tested_at": "2026-12-24T09:53:36+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-10-01T10:11:10.807588Z",
-  "pypi_latest_released": "2026-10-01T10:11:10.807588Z",
-  "requires_python": ">=3.9"
+  }
 }

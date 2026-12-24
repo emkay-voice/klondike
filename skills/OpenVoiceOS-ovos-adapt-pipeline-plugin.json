@@ -47,9 +47,9 @@
   "pushed_at": "2026-12-23T22:57:40Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.6.11a1",
+  "pypi_latest": "1.6.11a2",
   "pypi_released": "2025-11-05T01:13:49.539426Z",
-  "pypi_latest_released": "2026-12-23T22:16:44.421431Z",
+  "pypi_latest_released": "2026-12-24T17:58:06.479098Z",
   "compat": {
     "badge_id": "ovos-adapt-domain-pipeline-plugin",
     "channels": {
@@ -73,8 +73,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.6.9a1",
-        "tested_at": "2026-12-23T09:15:47+00:00",
+        "version_tested": "1.6.11a1",
+        "tested_at": "2026-12-24T09:31:02+00:00",
         "channel_pinned": true
       }
     }

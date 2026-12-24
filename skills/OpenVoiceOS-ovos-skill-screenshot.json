@@ -41,7 +41,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-screenshot"
+      "content": "uv pip install --prerelease=allow ovos-skill-screenshot\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The command allows prereleases because the newest stable release does not have all of these commands and languages.\n\nBy default, the skill captures the screen with [mss](https://github.com/BoboTiG/python-mss), so the OpenVoiceOS process needs access to a display. mss lists Windows, macOS and Unix systems as its platforms. On a device with ovos-shell, the skill can [ask the shell for the image](docs/capture.md#capture-with-ovos-shell)."
     }
   ],
   "languages": [
@@ -244,12 +244,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-11-17T13:56:41Z",
   "last_updated": "2025-03-16T13:12:04.694661Z",
-  "pushed_at": "2026-11-19T19:40:29Z",
+  "pushed_at": "2026-12-24T18:33:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.7.1a3",
+  "pypi_latest": "1.7.1a4",
   "pypi_released": "2025-03-16T13:12:04.694661Z",
-  "pypi_latest_released": "2026-11-19T19:40:38.289624Z",
+  "pypi_latest_released": "2026-12-24T18:33:50.461495Z",
   "compat": {
     "badge_id": "ovos-skill-screenshot.openvoiceos",
     "channels": {
@@ -274,7 +274,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "1.7.1a3",
-        "tested_at": "2026-12-23T09:21:38+00:00",
+        "tested_at": "2026-12-24T09:39:30+00:00",
         "channel_pinned": true
       }
     }

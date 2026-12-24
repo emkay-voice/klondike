@@ -38,7 +38,7 @@
   "connectivity": "offline",
   "requires_api_key": false,
   "settings_fields": [],
-  "settings": null,
+  "settings": "page",
   "gui": null,
   "setup_notes": [
     {
@@ -47,16 +47,32 @@
     }
   ],
   "languages": [
+    "ca-es",
     "da-dk",
     "de-de",
     "en-us",
     "es-es",
+    "eu-es",
     "fr-fr",
+    "gl-es",
     "it-it",
+    "nb-no",
     "nl-nl",
-    "pt-pt"
+    "pt-br",
+    "pt-pt",
+    "sv-se"
   ],
   "locale_content": {
+    "ca-es": {
+      "name": "Pet",
+      "description": "Fa que el teu assistent de veu es tiri pets, quan l'hi demanes o a l'atzar, i que despr\u00e9s ho negui tot. Funciona sense connexi\u00f3.",
+      "examples": [
+        "tira't un pet",
+        "t'has tirat un pet",
+        "tira't pets a l'atzar",
+        "deixa de tirar-te pets"
+      ]
+    },
     "da-dk": {
       "name": "Prut",
       "description": "F\u00e5r din stemmeassistent til at prutte - p\u00e5 kommando eller helt tilf\u00e6ldigt - og ben\u00e6gte alt bagefter. K\u00f8rer helt offline.",
@@ -87,6 +103,16 @@
         "deja de tirarte pedos"
       ]
     },
+    "eu-es": {
+      "name": "Puzkerra",
+      "description": "Zure ahots laguntzaileak puzkerrak botako ditu, eskatzen diozunean edo ausaz, eta gero dena ukatuko du. Konexiorik gabe dabil.",
+      "examples": [
+        "bota puzker bat",
+        "puzkerra bota duzu",
+        "bota puzkerrak ausaz",
+        "utzi puzkerrak botatzeari"
+      ]
+    },
     "fr-fr": {
       "name": "Pet",
       "description": "Fait p\u00e9ter ton assistant vocal, sur demande ou au hasard, puis il nie tout. Fonctionne enti\u00e8rement hors ligne.",
@@ -95,6 +121,16 @@
         "c'est toi qui as p\u00e9t\u00e9",
         "p\u00e8te au hasard",
         "arr\u00eate de p\u00e9ter"
+      ]
+    },
+    "gl-es": {
+      "name": "Peido",
+      "description": "Fai que o teu asistente de voz bote peidos, cando llo pides ou ao chou, e que despois o negue todo. Funciona sen conexi\u00f3n.",
+      "examples": [
+        "bota un peido",
+        "botaches un peido",
+        "bota peidos ao chou",
+        "deixa de botar peidos"
       ]
     },
     "it-it": {
@@ -107,6 +143,16 @@
         "smetti di scoreggiare"
       ]
     },
+    "nb-no": {
+      "name": "Promp",
+      "description": "F\u00e5r stemmeassistenten din til \u00e5 prompe - p\u00e5 kommando eller helt tilfeldig - og nekte for alt etterp\u00e5. Fungerer helt uten nett.",
+      "examples": [
+        "promp",
+        "var det du som prompet",
+        "promp tilfeldig",
+        "slutt \u00e5 prompe"
+      ]
+    },
     "nl-nl": {
       "name": "Scheet",
       "description": "Laat je spraakassistent scheten laten - op commando of willekeurig - en daarna alles ontkennen. Werkt volledig offline.",
@@ -115,6 +161,16 @@
         "heb jij een scheet gelaten",
         "laat willekeurig scheten",
         "stop met scheten laten"
+      ]
+    },
+    "pt-br": {
+      "name": "Pum",
+      "description": "Faz o seu assistente de voz soltar puns, quando voc\u00ea pede ou ao acaso, e depois negar tudo. Funciona totalmente offline.",
+      "examples": [
+        "solta um pum",
+        "voc\u00ea soltou um pum",
+        "solta puns ao acaso",
+        "para de soltar puns"
       ]
     },
     "pt-pt": {
@@ -126,15 +182,28 @@
         "d\u00e1 puns ao acaso",
         "para de dar puns"
       ]
+    },
+    "sv-se": {
+      "name": "Fis",
+      "description": "F\u00e5r din r\u00f6stassistent att fisa - p\u00e5 beg\u00e4ran eller helt slumpm\u00e4ssigt - och neka till allt efter\u00e5t. Fungerar helt offline.",
+      "examples": [
+        "fis",
+        "var det du som fes",
+        "fis slumpm\u00e4ssigt",
+        "sluta fisa"
+      ]
     }
   },
   "in_ovos_localize": false,
   "repo_created_at": "2024-03-28T20:54:48Z",
-  "last_updated": "2026-10-01T10:10:38.055664Z",
-  "pushed_at": "2026-10-01T16:19:55Z",
+  "last_updated": "2026-12-22T14:02:43.050585Z",
+  "pushed_at": "2026-12-22T14:01:29Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "1.1.0",
+  "pypi_released": "2026-12-22T14:02:43.050585Z",
+  "pypi_latest_released": "2026-12-22T14:02:43.050585Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-fart.andlo",
     "channels": {
@@ -162,12 +231,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "1.1.0",
-        "tested_at": "2026-12-23T09:03:16+00:00",
+        "tested_at": "2026-12-24T09:18:18+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-22T14:02:43.050585Z",
-  "pypi_latest_released": "2026-12-22T14:02:43.050585Z",
-  "requires_python": ">=3.10"
+  }
 }

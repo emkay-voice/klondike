@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-media-plugin-ffplay",
   "skill_id": null,
   "name": "ovos-media-plugin-ffplay",
-  "description": "This plugin adds ffplay as an audio backend for ovos-audio and ovos-media. It plays media through the `ffplay` command from FFmpeg.",
+  "description": "covers: what the plugin does, install, configuration for ovos-media and ovos-audio, one Python example",
   "examples": [],
   "tags": [
     "plugin",
@@ -35,21 +35,21 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-media-plugin-ffplay`"
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-ffplay\n\nThe plugin needs a prerelease of `ovos-plugin-manager`, so the command needs `--prerelease=allow`.\n\n1. Run the command in the environment that runs ovos-media or ovos-audio.\n2. Install FFmpeg. The `ffplay` command must be on the `PATH`.\n3. Restart ovos-media or ovos-audio.\n\nThe plugin needs `ovos-plugin-manager` 3.2.4a1 or later, below 4.\nUse a release of ovos-media or ovos-audio that accepts that range."
     },
     {
       "heading": "Configuration",
-      "content": "Edit your `mycroft.conf` file to expose the ffplay backend.\n\n{\n  \"Audio\": {\n    \"backends\": {\n      \"ffplay\": {\n        \"type\": \"ovos_ffplay\",\n        \"active\": true\n      }\n    }\n  }\n}"
+      "content": "ovos-media loads the plugin with no configuration.\nTo make it the preferred audio player, add this to `mycroft.conf`:\n\n{\n  \"enable_old_audioservice\": false,\n  \"media\": {\n    \"preferred_audio_services\": [\"ffplay\"]\n  }\n}\n\nThe legacy audio service of ovos-audio needs a backend entry:\n\n{\n  \"Audio\": {\n    \"default-backend\": \"ffplay\",\n    \"backends\": {\n      \"ffplay\": {\"type\": \"ovos_ffplay\", \"active\": true}\n    }\n  }\n}\n\nThe plugin reads two keys from its entry:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `initial_volume` | `100` | The volume that comes back after the plugin lowers it. It does not set the volume of the first track. |\n| `low_volume` | `50` | The volume while OpenVoiceOS speaks. The legacy service also uses it while OpenVoiceOS listens. |"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-01-28T18:41:30Z",
-  "last_updated": "2026-12-23T04:06:01.042894Z",
-  "pushed_at": "2026-12-23T04:05:24Z",
+  "last_updated": "2026-12-23T15:43:55.556283Z",
+  "pushed_at": "2026-12-24T18:40:13Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "1.1.0a1",
   "pypi_released": "2026-12-23T15:43:55.556283Z",
   "pypi_latest_released": "2026-12-23T15:43:55.556283Z",

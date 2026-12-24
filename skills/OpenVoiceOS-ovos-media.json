@@ -13,7 +13,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media",
   "package_name": "ovos-media",
-  "pypi_version": "4.3.3a1",
+  "pypi_version": "4.3.5a1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -52,8 +52,8 @@
   "pushed_at": "2026-12-24T00:30:36Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "4.3.3a1",
-  "pypi_released": "2026-12-24T00:08:45.965739Z",
-  "pypi_latest_released": "2026-12-24T00:08:45.965739Z",
+  "pypi_latest": "4.3.5a1",
+  "pypi_released": "2026-12-24T18:21:19.776650Z",
+  "pypi_latest_released": "2026-12-24T18:21:19.776650Z",
   "requires_python": ">=3.11"
 }

@@ -43,7 +43,7 @@
   "type_group": "Skill",
   "stars": 1,
   "forks": 2,
-  "open_issues": 3,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -55,7 +55,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-mark1-ctrl"
+      "content": "uv pip install --prerelease=allow ovos-skill-mark1-ctrl ovos-PHAL-plugin-mk1\n\nRun it in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The stable release of the skill is older than these pages, so `--prerelease=allow` is necessary.\n\nThe skill needs:\n\n- **A Mycroft Mark 1.** At load, the skill looks for one with [ovos-i2c-detection](https://github.com/OpenVoiceOS/ovos-i2c-detection). The detection uses the `i2cdetect` command (package `i2c-tools`) and reads the faceplate board on `/dev/ttyAMA0`. When it finds no Mark 1, the skill raises an error and does not load.\n- **[ovos-PHAL-plugin-mk1](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-mk1).** The skill only sends bus messages. The plugin moves the faceplate.\n\nThe skill needs no network."
     }
   ],
   "languages": [
@@ -453,12 +453,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2018-04-09T21:39:14Z",
   "last_updated": "2026-04-04T04:32:02.377027Z",
-  "pushed_at": "2026-11-16T06:29:30Z",
+  "pushed_at": "2026-12-24T18:29:00Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.10.4a1",
+  "pypi_latest": "0.10.4a2",
   "pypi_released": "2026-04-04T04:32:02.377027Z",
-  "pypi_latest_released": "2026-11-16T06:29:35.708013Z",
+  "pypi_latest_released": "2026-12-24T18:29:03.512998Z",
   "compat": {
     "badge_id": "ovos-skill-mark1-ctrl.openvoiceos",
     "channels": {
@@ -483,7 +483,7 @@
         "state": "fail",
         "level": 1,
         "version_tested": "0.0.1",
-        "tested_at": "2026-12-23T09:05:01+00:00",
+        "tested_at": "2026-12-24T09:19:24+00:00",
         "channel_pinned": false
       }
     }

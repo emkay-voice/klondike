@@ -228,9 +228,9 @@
   "pushed_at": "2026-12-23T10:37:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.6.4a1",
+  "pypi_latest": "0.6.4a2",
   "pypi_released": "2025-06-08T23:13:39.080812Z",
-  "pypi_latest_released": "2026-12-22T18:13:42.789408Z",
+  "pypi_latest_released": "2026-12-24T18:21:44.655395Z",
   "compat": {
     "badge_id": "ovos-skill-number-facts.openvoiceos",
     "channels": {
@@ -255,7 +255,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.6.4a1",
-        "tested_at": "2026-12-23T09:15:19+00:00",
+        "tested_at": "2026-12-24T09:30:36+00:00",
         "channel_pinned": true
       }
     }

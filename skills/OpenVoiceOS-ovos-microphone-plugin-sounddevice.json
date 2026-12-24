@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-microphone-plugin-sounddevice",
   "skill_id": null,
   "name": "ovos-microphone-plugin-sounddevice",
-  "description": "This plugin lets OpenVoiceOS (OVOS) capture microphone audio through python-sounddevice.",
+  "description": "covers: what the plugin does, its install, its configuration block, its main keys and one Python example",
   "examples": [],
   "tags": [
     "audio",
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-microphone-plugin-sounddevice"
+      "content": "uv pip install --prerelease=allow ovos-microphone-plugin-sounddevice\n\nThe `--prerelease=allow` flag is necessary because release 0.0.2 does not have most of the keys on these pages.\n\nRun the command in the environment that runs the OVOS listener. The plugin also needs the PortAudio library. On Debian and Ubuntu the package is `libportaudio2`."
     },
     {
       "heading": "Configuration",
-      "content": "The listener defaults to the `ovos-microphone-plugin-alsa` plugin. To use this plugin instead, update the `mycroft.conf` configuration file:\n\n{\n  \"listener\": {\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-sounddevice\",\n      \"ovos-microphone-plugin-sounddevice\": {}\n    }\n  }\n}\n\n### macOS recommended settings (clear capture)\n\n{\n  \"listener\": {\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-sounddevice\",\n      \"ovos-microphone-plugin-sounddevice\": {\n        \"device\": \"Built-in Microphone\",\n        \"latency\": \"low\",\n        \"multiplier\": 1.0,\n        \"blocksize\": 1024,\n        \"queue_maxsize\": 8,\n        \"use_coreaudio_settings\": true,\n        \"coreaudio_conversion_quality\": \"max\",\n        \"coreaudio_change_device_parameters\": false,\n        \"coreaudio_fail_if_conv\u2026"
+      "content": "Add this block to `mycroft.conf`, then restart the listener.\n\n{\n  \"listener\": {\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-sounddevice\",\n      \"ovos-microphone-plugin-sounddevice\": {}\n    }\n  }\n}\n\nThese are the keys that you are most likely to change. They go in the `ovos-microphone-plugin-sounddevice` block.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `device` | `\"default\"` | The input device, as a name, a pattern or an index. |\n| `multiplier` | `1.0` | Software gain on the audio. |\n| `latency` | `\"low\"` | The latency that the plugin asks PortAudio for. |\n| `blocksize` | `null` | Frames in each PortAudio callback. |\n| `timeout` | `5.0` | Seconds that one read waits for audio. |\n\n[Configuration](docs/configuration.md) lists all keys and shows how to select a devic\u2026"
     }
   ],
   "languages": [],
@@ -48,10 +48,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-05-26T16:59:54Z",
   "last_updated": "2025-11-04T17:32:46.591362Z",
-  "pushed_at": "2026-12-22T21:44:48Z",
+  "pushed_at": "2026-12-24T18:28:40Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.6a1",
+  "pypi_latest": "0.0.6a2",
   "pypi_released": "2025-11-04T17:32:46.591362Z",
-  "pypi_latest_released": "2026-12-22T23:11:02.054770Z"
+  "pypi_latest_released": "2026-12-24T18:24:29.258002Z"
 }

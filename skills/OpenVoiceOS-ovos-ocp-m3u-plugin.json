@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-ocp-m3u-plugin",
   "skill_id": null,
   "name": "ovos-ocp-m3u-plugin",
-  "description": "This plugin is a stream extractor for OVOS Common Play (OCP). It lets OCP play `.m3u` and `.pls` playlist URLs. OCP media players cannot read these playlist formats directly, so the plugin fetches the playlist and returns the first playable stream URL inside it.",
+  "description": "covers: what the plugin does, install, configuration, one example, the main limits",
   "examples": [],
   "tags": [
     "media",
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-ocp-m3u-plugin"
+      "content": "uv pip install --prerelease=allow ovos-ocp-m3u-plugin\n\nRelease 0.0.2, the newest stable release, requires `ovos-plugin-manager` below 1.0.0.\nThe flag lets uv select a prerelease, which requires `ovos-plugin-manager>=2.1.0,<4.0.0`.\n\nInstall the package in the Python environment that runs OpenVoiceOS.\nThen restart OpenVoiceOS."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin has no settings. Add nothing to `mycroft.conf`.\n\n`ovos-plugin-manager` loads each installed stream extractor.\nTo stop this one, uninstall the package."
     }
   ],
   "languages": [],
@@ -45,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-12-28T08:38:16Z",
   "last_updated": "2024-09-11T03:31:21.585321Z",
-  "pushed_at": "2026-12-02T19:18:59Z",
+  "pushed_at": "2026-12-24T18:30:51Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.5a1",
+  "pypi_latest": "0.0.5a2",
   "pypi_released": "2024-09-11T03:31:21.585321Z",
-  "pypi_latest_released": "2026-12-02T19:18:57.786833Z"
+  "pypi_latest_released": "2026-12-24T18:30:38.911021Z"
 }

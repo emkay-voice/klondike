@@ -19,7 +19,7 @@
   "icon_color": "#18BCF2",
   "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-esphome",
   "package_name": "ovos-PHAL-plugin-esphome",
-  "pypi_version": "0.1.0a6",
+  "pypi_version": "0.1.0a11",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -61,8 +61,8 @@
   "pushed_at": "2026-12-23T21:43:11Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a6",
-  "pypi_released": "2026-12-23T21:44:08.682872Z",
-  "pypi_latest_released": "2026-12-23T21:44:08.682872Z",
+  "pypi_latest": "0.1.0a11",
+  "pypi_released": "2026-12-24T14:14:25.384886Z",
+  "pypi_latest_released": "2026-12-24T14:14:25.384886Z",
   "requires_python": ">=3.10"
 }

@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-ocp-files-plugin"
+      "content": "uv pip install --prerelease=allow ovos-ocp-files-plugin\n\nThe flag is necessary because these pages describe the prereleases. The stable release 0.13.1 registers the plugin in the old entry point group `ovos.ocp.extractor` and does not declare `ovos-plugin-manager` as a dependency.\n\nInstall the package in the environment that runs your OVOS media service. Then restart that service. The plugin reads local files and makes no network request."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin has no settings. Add nothing to `mycroft.conf`. `ovos-plugin-manager` loads each stream extractor that is installed."
     }
   ],
   "languages": [],
@@ -45,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-12-29T01:08:00Z",
   "last_updated": "2024-09-11T03:31:25.312705Z",
-  "pushed_at": "2026-12-02T21:15:58Z",
+  "pushed_at": "2026-12-24T18:29:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.13.3a1",
+  "pypi_latest": "0.13.3a2",
   "pypi_released": "2024-09-11T03:31:25.312705Z",
-  "pypi_latest_released": "2026-12-02T21:16:06.118099Z"
+  "pypi_latest_released": "2026-12-24T18:28:05.812983Z"
 }

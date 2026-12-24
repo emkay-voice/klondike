@@ -236,9 +236,9 @@
   "pushed_at": "2026-12-23T21:01:19Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.9.0a2",
+  "pypi_latest": "0.9.0a3",
   "pypi_released": "2026-03-09T20:10:38.331235Z",
-  "pypi_latest_released": "2026-12-23T21:01:02.983289Z",
+  "pypi_latest_released": "2026-12-24T18:00:12.826616Z",
   "compat": {
     "badge_id": "ovos-skill-confucius-quotes.openvoiceos",
     "channels": {
@@ -262,8 +262,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.9.0a1",
-        "tested_at": "2026-12-23T09:04:25+00:00",
+        "version_tested": "0.9.0a2",
+        "tested_at": "2026-12-24T09:19:04+00:00",
         "channel_pinned": true
       }
     }

@@ -15,9 +15,9 @@
     "do-not-disturb"
   ],
   "category": "Other",
-  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/bed.svg",
-  "icon_source": "readme",
-  "icon_color": "#22a7f0",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-naptime",
   "package_name": "ovos-skill-naptime",
   "pypi_version": "0.3.15",
@@ -40,8 +40,8 @@
   "gui": "basic",
   "setup_notes": [
     {
-      "heading": "Configuration",
-      "content": "The skill uses the `~/.config/mycroft/skills/ovos-skill-naptime.openvoiceos/settings.json` file. Set `mute` to `true` to mute the audio when the assistant goes to sleep.\n\n{\n  \"mute\": false\n}"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-skill-naptime\n\nThe releases that match these pages are prereleases, so the command needs `--prerelease=allow`.\nRun it in the Python environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe skill needs a listener that handles the sleep message, such as\n[ovos-dinkum-listener](https://github.com/OpenVoiceOS/ovos-dinkum-listener).\nIt needs no internet connection and no API key."
     }
   ],
   "languages": [
@@ -292,12 +292,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-09-06T12:46:20Z",
   "last_updated": "2025-06-08T21:48:46.994625Z",
-  "pushed_at": "2026-12-24T00:35:02Z",
+  "pushed_at": "2026-12-24T18:34:02Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.12.3a2",
+  "pypi_latest": "0.12.4a2",
   "pypi_released": "2025-06-08T21:48:46.994625Z",
-  "pypi_latest_released": "2026-12-22T13:26:07.948935Z",
+  "pypi_latest_released": "2026-12-24T18:31:41.547060Z",
   "compat": {
     "badge_id": "ovos-skill-naptime.openvoiceos",
     "channels": {
@@ -322,7 +322,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.12.3a2",
-        "tested_at": "2026-12-23T09:05:03+00:00",
+        "tested_at": "2026-12-24T09:30:06+00:00",
         "channel_pinned": true
       }
     }

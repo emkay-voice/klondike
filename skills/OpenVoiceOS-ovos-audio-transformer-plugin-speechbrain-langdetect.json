@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 3,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-audio-transformer-plugin-speechbrain-langdetect"
+      "content": "uv pip install --prerelease=allow \"ovos-dinkum-listener>=0.11.4a1\" ovos-audio-transformer-plugin-speechbrain-langdetect\n\nRun this in the environment that runs the listener, then restart the listener. The install includes PyTorch, which SpeechBrain requires. The first start needs a network connection to get the model.\n\nThe command allows prereleases because only a prerelease of `ovos-dinkum-listener` gives the audio of the full command to the plugin."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Add the plugin to the `audio_transformers` section of `mycroft.conf`. Set `secondary_langs` to the other languages that you speak.\n\n{\n  \"secondary_langs\": [\"es-ES\"],\n  \"audio_transformers\": {\n    \"ovos-audio-transformer-plugin-speechbrain-langdetect\": {}\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | `speechbrain/lang-id-commonlanguage_ecapa` | The SpeechBrain classifier to load. Before you change it, read [Languages and models](docs/languages.md#models). |\n| `use_cuda` | `false` | `true` loads the classifier on a CUDA GPU. |\n\nWith a listener, the plugin needs `ovos-dinkum-listener` 0.11.4a1 or a later release, which loads it from the section above. Earlier releases, 0.5.0 included, give the plugin only one microphone chunk from after the command. The plugin then cann\u2026"
     }
   ],
   "languages": [],
@@ -45,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-05-04T15:42:18Z",
   "last_updated": "2026-01-09T06:21:49.743518Z",
-  "pushed_at": "2026-12-20T02:22:31Z",
+  "pushed_at": "2026-12-24T18:35:07Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.4a1",

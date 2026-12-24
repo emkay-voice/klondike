@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-ocp-rss-plugin",
   "skill_id": null,
   "name": "ovos-ocp-rss-plugin",
-  "description": "This plugin lets OCP play RSS feeds. It reads a feed URL, finds the first entry with an audio link, and returns that link as a playable stream.",
+  "description": "covers: what the plugin does, how to install it, the rss// URI and one Python example",
   "examples": [],
   "tags": [
     "media",
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-ocp-rss-plugin"
+      "content": "uv pip install ovos-ocp-rss-plugin\n\nRun this command in the environment that runs OpenVoiceOS. Then restart OpenVoiceOS. The plugin needs network access to the feed.\n\nThe stable release 0.1.2 requires `ovos-plugin-manager` below 3.0.0. If your system has `ovos-plugin-manager` 3, you need version 0.1.4a1 or later of this plugin. Use this command in place of the first one:\n\nuv pip install --prerelease=allow ovos-ocp-rss-plugin"
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin has no settings. You add nothing to `mycroft.conf`. `ovos-plugin-manager` loads each installed stream extractor."
     }
   ],
   "languages": [],
@@ -45,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-12-28T08:33:29Z",
   "last_updated": "2025-11-05T00:32:33.781782Z",
-  "pushed_at": "2026-12-02T19:18:42Z",
+  "pushed_at": "2026-12-24T18:33:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.4a1",
+  "pypi_latest": "0.1.4a2",
   "pypi_released": "2025-11-05T00:32:33.781782Z",
-  "pypi_latest_released": "2026-12-02T19:18:53.268178Z"
+  "pypi_latest_released": "2026-12-24T18:34:02.272581Z"
 }

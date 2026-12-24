@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-microphone-plugin-pyaudio",
   "skill_id": null,
   "name": "ovos-microphone-plugin-pyaudio",
-  "description": "`ovos-microphone-plugin-pyaudio` is a microphone plugin for OpenVoiceOS (OVOS). It captures audio through PyAudio (PortAudio) and does not depend on `speech_recognition`. The plugin maps `sample_width` to the matching PyAudio format and supports int8, int16, int24, int32, and float32 capture.",
+  "description": "covers: what the plugin does, install, mycroft.conf block, config keys and a capture example",
   "examples": [],
   "tags": [
     "audio",
@@ -15,7 +15,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-microphone-plugin-pyaudio",
   "package_name": "ovos-microphone-plugin-pyaudio",
-  "pypi_version": "0.0.1a1",
+  "pypi_version": "0.0.1a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -36,19 +36,23 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-microphone-plugin-pyaudio\n\nThe plugin needs the `libportaudio2` system library on Linux, macOS, and Windows."
+      "content": "PyPI has prebuilt PyAudio packages for Windows, but not for every Python version\nor processor. On Linux and macOS, and on Windows without a prebuilt package, the\ninstall compiles PyAudio. You then need a C compiler and the PortAudio\ndevelopment files.\n\nOn Debian and Ubuntu:\n\nsudo apt install python3-dev portaudio19-dev\n\nOn macOS with Homebrew:\n\nbrew install portaudio\n\nThen install the plugin in the environment that runs OpenVoiceOS:\n\nuv pip install --prerelease=allow ovos-microphone-plugin-pyaudio\n\nEvery release of this package on PyPI is a prerelease, so the command has\n`--prerelease=allow`."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Select the plugin in `mycroft.conf`, then restart the listener. The block with\nthe plugin name is optional.\n\n{\n  \"listener\": {\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-pyaudio\",\n      \"ovos-microphone-plugin-pyaudio\": {\n        \"device\": \"default\"\n      }\n    }\n  }\n}\n\nPut each key in the `ovos-microphone-plugin-pyaudio` block. The block also takes\n[`fallback_module`](docs/capture.md#fallback-plugin). Any other key that is not in\nthis table stops the plugin from loading.\n\n| Key | Default | Effect |\n|---|---|---|\n| `device` | `listener.device`, else `\"default\"` | Input device: a name, a part of a name, a regular expression or an index |\n| `period_size` | `1024` | Frames that the plugin reads from PortAudio in one call |\n| `timeout` | `5.0` | Seconds that `read_chunk()` wai\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2023-05-17T19:18:03Z",
-  "last_updated": "2026-12-22T05:01:55.751495Z",
-  "pushed_at": "2026-12-22T05:01:45Z",
+  "last_updated": "2026-12-24T18:21:44.093447Z",
+  "pushed_at": "2026-12-24T18:23:36Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a1",
-  "pypi_released": "2026-12-22T05:01:55.751495Z",
-  "pypi_latest_released": "2026-12-22T05:01:55.751495Z",
+  "pypi_latest": "0.0.1a2",
+  "pypi_released": "2026-12-24T18:21:44.093447Z",
+  "pypi_latest_released": "2026-12-24T18:21:44.093447Z",
   "requires_python": ">=3.10"
 }

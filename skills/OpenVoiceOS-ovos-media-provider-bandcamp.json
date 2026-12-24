@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-bandcamp",
   "package_name": "ovos-media-provider-bandcamp",
-  "pypi_version": "0.0.1a7",
+  "pypi_version": "0.0.1a8",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -56,8 +56,8 @@
   "pushed_at": "2026-12-23T22:16:48Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a7",
-  "pypi_released": "2026-12-23T22:16:50.100224Z",
-  "pypi_latest_released": "2026-12-23T22:16:50.100224Z",
+  "pypi_latest": "0.0.1a8",
+  "pypi_released": "2026-12-24T15:58:08.270389Z",
+  "pypi_latest_released": "2026-12-24T15:58:08.270389Z",
   "requires_python": ">=3.10"
 }

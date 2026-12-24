@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-lang-detector-classics-plugin",
   "skill_id": null,
   "name": "ovos-lang-detector-classics-plugin",
-  "description": "This package provides OVOS language-detection plugins for four classic algorithms:",
+  "description": "covers: what the plugins do, how to install them, their config keys and one example",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -23,7 +23,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 2,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,8 +34,12 @@
   "gui": null,
   "setup_notes": [
     {
+      "heading": "Install",
+      "content": "PyPI holds only alpha releases of this package, thus the command has `--prerelease=allow`.\n\nuv pip install --prerelease=allow ovos-lang-detector-classics-plugin pycld2 langdetect fastlang\n\nRun the command in the environment of the program that loads the plugin. Then restart that program.\n\nThe package alone installs no detection library. With its default weights, the voter needs `pycld2`, `langdetect` and `fastlang`. It raises `RuntimeError` when one of them is absent.\n\nThe `all` extra installs the four detection libraries. It includes `gcld3`, the library of the cld3 plugin:\n\nuv pip install --prerelease=allow \"ovos-lang-detector-classics-plugin[all]\"\n\n`gcld3` has no wheel for the Python versions that this package supports, thus the installer builds it from source. When that build fails, th\u2026"
+    },
+    {
       "heading": "Configuration",
-      "content": "Add this to `mycroft.conf`:\n\n  \"language\": {\n    \"detection_module\": \"ovos-lang-detector-plugin-voter\",\n    \n    \"ovos-lang-detector-plugin-voter\": {\n        \"weights\": {\n            \"ovos-lang-detector-plugin-cld3\": 0.8,\n            \"ovos-lang-detector-plugin-cld2\": 0.8,\n            \"ovos-lang-detector-plugin-lingua-podre\": 1.0,\n            \"ovos-lang-detector-plugin-langdetect\": 1.0,\n            \"ovos-lang-detector-plugin-fastlang\": 1.0,\n        }\n    }\n    \n  },"
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"language\": {\n    \"detection_module\": \"ovos-lang-detector-plugin-voter\",\n    \"ovos-lang-detector-plugin-voter\": {\n      \"weights\": {\n        \"ovos-lang-detector-plugin-cld2\": 0.8,\n        \"ovos-lang-detector-plugin-langdetect\": 1.0,\n        \"ovos-lang-detector-plugin-fastlang\": 1.0\n      }\n    }\n  }\n}\n\nThe `weights` in this block are the default values. To use one detector without the voter, put its entry point name in `detection_module`.\n\n| Plugin | Key | Default | Effect |\n|---|---|---|---|\n| `ovos-lang-detector-plugin-voter` | `weights` | the values in the block above | Gives a weight to each detector entry point name. Your map replaces the default map. An empty map raises `ValueError`. |\n| `ovos-lang-detector-plugin-voter` | `use_max` | not set | When t\u2026"
     }
   ],
   "languages": [],
@@ -43,9 +47,9 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-02-23T04:54:57Z",
   "last_updated": "2026-12-22T22:42:07.544957Z",
-  "pushed_at": "2026-12-22T22:42:06Z",
+  "pushed_at": "2026-12-24T18:38:57Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.0.4a1",
   "pypi_released": "2026-12-22T22:42:07.544957Z",
   "pypi_latest_released": "2026-12-22T22:42:07.544957Z",

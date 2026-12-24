@@ -14,7 +14,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-mplayer",
   "package_name": "ovos-media-plugin-mplayer",
-  "pypi_version": "0.2.6a1",
+  "pypi_version": "0.2.6a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -50,7 +50,7 @@
   "pushed_at": "2026-12-23T04:47:06Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.6a1",
-  "pypi_released": "2026-12-23T04:36:53.936067Z",
-  "pypi_latest_released": "2026-12-23T04:36:53.936067Z"
+  "pypi_latest": "0.2.6a2",
+  "pypi_released": "2026-12-24T17:43:21.754421Z",
+  "pypi_latest_released": "2026-12-24T17:43:21.754421Z"
 }

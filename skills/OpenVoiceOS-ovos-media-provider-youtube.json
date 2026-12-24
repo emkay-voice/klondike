@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-youtube",
   "package_name": "ovos-media-provider-youtube",
-  "pypi_version": "0.0.1a8",
+  "pypi_version": "0.0.1a9",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -60,8 +60,8 @@
   "pushed_at": "2026-12-24T00:25:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a8",
-  "pypi_released": "2026-12-24T00:24:20.792180Z",
-  "pypi_latest_released": "2026-12-24T00:24:20.792180Z",
+  "pypi_latest": "0.0.1a9",
+  "pypi_released": "2026-12-24T16:38:14.356931Z",
+  "pypi_latest_released": "2026-12-24T16:38:14.356931Z",
   "requires_python": ">=3.11"
 }

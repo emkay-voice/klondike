@@ -12,9 +12,9 @@
     "system"
   ],
   "category": "Other",
-  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/spinner.svg",
-  "icon_source": "readme",
-  "icon_color": "#22a7f0",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-application-launcher",
   "package_name": "ovos-skill-application-launcher",
   "pypi_version": "0.5.14",
@@ -26,7 +26,7 @@
   "type_group": "Skill",
   "stars": 3,
   "forks": 5,
-  "open_issues": 8,
+  "open_issues": 9,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,7 +38,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-application-launcher\n\nThis skill only understands \"open/launch/close &lt;application&gt;\" voice\ncommands and speaks the result; it does no OS-level work itself. Launching,\nclosing and checking whether an application is running all happen over the\nmessage bus, handled by the\n[ovos-PHAL-plugin-app-launcher](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-app-launcher)\nPHAL plugin. Without that plugin installed and running, the skill still\nmatches your utterances but can't actually do anything -- it tells you the\nlauncher service isn't available. See that plugin's README for the settings\nthat control which applications it finds and how it launches/closes them\n(desktop-file scanning, aliases, `wmctrl`, etc).\n\nBecause the skill only talks to the PHAL plugin over the bus,\u2026"
+      "content": "uv pip install --prerelease=allow ovos-skill-application-launcher ovos-PHAL-plugin-app-launcher\n\nThe command allows prereleases because the plugin and the skill releases that use it are prereleases.\n\n- Install the skill in the environment that runs OpenVoiceOS.\n- Install the plugin on the device that has the applications, in the environment of the PHAL service.\n- Connect that PHAL service to the same messagebus as the skill.\n- Restart OpenVoiceOS.\n\nThe plugin finds applications through Linux `.desktop` files, so you need a Linux desktop.\nThe plugin uses `wmctrl`, when it is installed, to close windows."
     }
   ],
   "languages": [
@@ -195,12 +195,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-12-13T22:13:24Z",
   "last_updated": "2025-06-08T21:48:08.498840Z",
-  "pushed_at": "2026-12-23T04:49:36Z",
+  "pushed_at": "2026-12-24T18:31:57Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.14.1a1",
+  "pypi_latest": "0.14.1a2",
   "pypi_released": "2025-06-08T21:48:08.498840Z",
-  "pypi_latest_released": "2026-12-23T04:49:00.388810Z",
+  "pypi_latest_released": "2026-12-24T18:31:33.037485Z",
   "compat": {
     "badge_id": "ovos-skill-application-launcher.openvoiceos",
     "channels": {
@@ -209,7 +209,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.5.13",
-        "tested_at": "2026-10-04T10:58:40+00:00",
+        "tested_at": "2026-12-24T09:50:18+00:00",
         "channel_pinned": true
       },
       "testing": {
@@ -217,7 +217,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.5.14",
-        "tested_at": "2026-10-04T10:32:19+00:00",
+        "tested_at": "2026-12-24T09:47:55+00:00",
         "channel_pinned": true
       },
       "alpha": {
@@ -225,7 +225,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.14.1a1",
-        "tested_at": "2026-12-23T09:03:42+00:00",
+        "tested_at": "2026-12-24T09:18:24+00:00",
         "channel_pinned": true
       }
     }

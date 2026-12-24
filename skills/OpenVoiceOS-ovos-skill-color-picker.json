@@ -153,9 +153,9 @@
   "pushed_at": "2026-12-23T20:22:37Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.7.4a2",
+  "pypi_latest": "0.7.4a3",
   "pypi_released": "2025-02-28T01:39:28.501868Z",
-  "pypi_latest_released": "2026-12-23T19:23:15.344643Z",
+  "pypi_latest_released": "2026-12-24T17:40:04.871124Z",
   "compat": {
     "badge_id": "ovos-skill-color-picker.krisgesling",
     "channels": {
@@ -179,8 +179,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.7.4a1",
-        "tested_at": "2026-12-23T09:04:06+00:00",
+        "version_tested": "0.7.4a2",
+        "tested_at": "2026-12-24T09:18:37+00:00",
         "channel_pinned": true
       }
     }

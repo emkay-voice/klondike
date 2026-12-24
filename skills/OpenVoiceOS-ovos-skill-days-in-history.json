@@ -30,7 +30,7 @@
   "type_group": "Skill",
   "stars": 1,
   "forks": 3,
-  "open_issues": 7,
+  "open_issues": 9,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -39,7 +39,12 @@
   "settings_fields": [],
   "settings": null,
   "gui": null,
-  "setup_notes": [],
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-skill-days-in-history\n\nRun this command in the Python environment that runs OpenVoiceOS. Then restart OpenVoiceOS. Use `--prerelease=allow`, because the stable release 0.3.11 on PyPI cannot answer a question about a year.\n\nThe entry point is `ovos-skill-days-in-history.openvoiceos`, in the group `ovos.plugin.skill`. This is also the skill ID."
+    }
+  ],
   "languages": [
     "ca-es",
     "da-dk",
@@ -121,12 +126,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-03-06T18:18:18Z",
   "last_updated": "2025-06-08T23:41:56.135664Z",
-  "pushed_at": "2026-12-23T22:14:52Z",
+  "pushed_at": "2026-12-24T18:41:00Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.10.7a1",
+  "pypi_latest": "0.10.8a2",
   "pypi_released": "2025-06-08T23:41:56.135664Z",
-  "pypi_latest_released": "2026-12-23T22:16:06.460026Z",
+  "pypi_latest_released": "2026-12-24T18:43:00.653310Z",
   "compat": {
     "badge_id": "ovos-skill-days-in-history.openvoiceos",
     "channels": {
@@ -150,8 +155,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.10.6a1",
-        "tested_at": "2026-12-23T09:24:03+00:00",
+        "version_tested": "0.10.7a1",
+        "tested_at": "2026-12-24T09:43:53+00:00",
         "channel_pinned": true
       }
     }

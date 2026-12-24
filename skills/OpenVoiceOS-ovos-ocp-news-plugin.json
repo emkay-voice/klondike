@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-ocp-news-plugin",
   "skill_id": null,
   "name": "ovos-ocp-news-plugin",
-  "description": "This plugin lets OCP play news feeds from several providers. It resolves a news request to the real stream URL and hands it to OCP for playback.",
+  "description": "covers: what the plugin does, how to install it, and the addresses it accepts",
   "examples": [],
   "tags": [
     "media",
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-ocp-news-plugin"
+      "content": "uv pip install --prerelease=allow ovos-ocp-news-plugin\n\nThe `--prerelease=allow` flag is necessary for two reasons.\nThe stable release has different code for TSF and Rai GR1.\nThe stable release also does not accept ovos-plugin-manager 3 or later.\n\nInstall the plugin in the environment that runs your media player, then restart the player.\nThe plugin needs an internet connection.\nThe `extras` extra of [ovos-media](https://github.com/OpenVoiceOS/ovos-media) includes this plugin."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin has no settings, and you do not add a key to `mycroft.conf`.\novos-plugin-manager loads it from the `opm.ocp.extractor` entry point with the name `ovos-ocp-news-plugin`."
     }
   ],
   "languages": [],
@@ -45,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-12-29T01:25:08Z",
   "last_updated": "2025-11-05T00:47:14.225647Z",
-  "pushed_at": "2026-12-02T19:14:01Z",
+  "pushed_at": "2026-12-24T18:29:11Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.5a1",
+  "pypi_latest": "0.1.5a2",
   "pypi_released": "2025-11-05T00:47:14.225647Z",
-  "pypi_latest_released": "2026-12-02T19:14:07.391721Z"
+  "pypi_latest_released": "2026-12-24T18:30:03.016285Z"
 }

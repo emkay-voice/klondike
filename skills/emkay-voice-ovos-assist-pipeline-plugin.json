@@ -19,7 +19,7 @@
   "icon_color": "#000000",
   "source": "https://github.com/emkay-voice/ovos-assist-pipeline-plugin",
   "package_name": "ovos-assist-pipeline-plugin",
-  "pypi_version": "0.1.1",
+  "pypi_version": "0.2.1",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -51,7 +51,7 @@
   "pushed_at": "2026-12-19T11:02:28Z",
   "is_new_repo": false,
   "is_recently_updated": true,
-  "pypi_latest": "0.1.1",
+  "pypi_latest": "0.2.1",
   "compat": {
     "badge_id": "ovos-assist-pipeline-plugin",
     "channels": {
@@ -75,12 +75,12 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.1",
-        "tested_at": "2026-12-23T09:16:08+00:00",
+        "tested_at": "2026-12-24T09:31:58+00:00",
         "channel_pinned": false
       }
     }
   },
-  "pypi_released": "2026-12-09T21:22:21.285070Z",
-  "pypi_latest_released": "2026-12-09T21:22:21.285070Z",
+  "pypi_released": "2026-12-24T13:31:05.181788Z",
+  "pypi_latest_released": "2026-12-24T13:31:05.181788Z",
   "requires_python": ">=3.10"
 }

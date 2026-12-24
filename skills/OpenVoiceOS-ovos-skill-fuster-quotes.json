@@ -242,9 +242,9 @@
   "pushed_at": "2026-12-23T21:00:08Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.3.1a2",
+  "pypi_latest": "0.3.1a3",
   "pypi_released": "2025-03-06T15:43:48.143289Z",
-  "pypi_latest_released": "2026-12-23T20:59:35.968611Z",
+  "pypi_latest_released": "2026-12-24T18:09:42.650842Z",
   "compat": {
     "badge_id": "ovos-skill-fuster-quotes.openvoiceos",
     "channels": {
@@ -268,8 +268,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.3.1a1",
-        "tested_at": "2026-12-23T09:04:57+00:00",
+        "version_tested": "0.3.1a2",
+        "tested_at": "2026-12-24T09:19:54+00:00",
         "channel_pinned": true
       }
     }

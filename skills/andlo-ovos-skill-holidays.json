@@ -103,6 +103,9 @@
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.3",
+  "pypi_released": "2026-09-30T22:02:48.363380Z",
+  "pypi_latest_released": "2026-09-30T22:02:48.363380Z",
+  "requires_python": ">=3.9",
   "compat": {
     "badge_id": "ovos-skill-holidays.andlo",
     "channels": {
@@ -127,12 +130,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.0.3",
-        "tested_at": "2026-12-23T09:03:56+00:00",
+        "tested_at": "2026-12-24T09:18:24+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-09-30T22:02:48.363380Z",
-  "pypi_latest_released": "2026-09-30T22:02:48.363380Z",
-  "requires_python": ">=3.9"
+  }
 }

@@ -9,9 +9,9 @@
     "skill"
   ],
   "category": "Other",
-  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-ddg/dev/gui/all/ddg.png",
-  "icon_source": "readme",
-  "icon_color": "#de5833",
+  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-ddg/dev/ovos_skill_ddg/gui/all/logo.png",
+  "icon_source": "repo",
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-ddg",
   "package_name": "ovos-skill-ddg",
   "pypi_version": "0.3.7",
@@ -23,7 +23,7 @@
   "type_group": "Skill",
   "stars": 3,
   "forks": 6,
-  "open_issues": 3,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -35,7 +35,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-ddg"
+      "content": "uv pip install --prerelease=allow ovos-skill-ddg\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The `--prerelease=allow` flag is necessary for two reasons. These pages describe a prerelease of the skill. ovos-ddg-plugin has only prereleases.\n\nThe skill needs an internet connection. It needs no API key."
     }
   ],
   "languages": [
@@ -97,12 +97,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2020-12-09T06:10:40Z",
   "last_updated": "2026-04-21T22:51:13.132567Z",
-  "pushed_at": "2026-12-22T18:14:59Z",
+  "pushed_at": "2026-12-24T18:26:35Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.7.2a1",
+  "pypi_latest": "0.7.2a2",
   "pypi_released": "2026-04-21T22:51:13.132567Z",
-  "pypi_latest_released": "2026-12-22T18:14:58.554870Z",
+  "pypi_latest_released": "2026-12-24T18:26:23.121509Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-ddg.openvoiceos",
@@ -128,7 +128,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.7.2a1",
-        "tested_at": "2026-12-23T09:18:56+00:00",
+        "tested_at": "2026-12-24T09:35:24+00:00",
         "channel_pinned": true
       }
     }

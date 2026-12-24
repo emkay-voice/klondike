@@ -185,11 +185,11 @@
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2717 doesn't load",
-        "state": "fail",
-        "level": 1,
-        "version_tested": "0.4.10a4",
-        "tested_at": "2026-12-23T09:15:12+00:00",
+        "label": "\u2713 loads \u00b7 9/11 langs",
+        "state": "warn",
+        "level": 2,
+        "version_tested": "0.4.12a1",
+        "tested_at": "2026-12-24T09:30:27+00:00",
         "channel_pinned": true
       }
     }
