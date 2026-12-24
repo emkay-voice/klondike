@@ -5,13 +5,21 @@
 #   ~/.venvs/ovos/bin/pip install -c constraints.txt -c lock.txt -r klondike-profile-alpha.txt
 # run `ovos-tui --set-channel alpha` once more, then set the pipeline from klondike-mycroft-alpha.json in mycroft.conf.
 # Without ovos-tui: pip install -c https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt -r klondike-profile-alpha.txt
+#
+# To reproduce a Klondike result exactly, install the job's own stack instead
+# (the same versions, plus every skill the job routed in the same core):
+#   pip install -r klondike-stack-alpha.txt
+# then restart OVOS and run the skill's golden utterances with ovos-tui-client:
+#   ovos-tui --run <skill_id> --report -
 
 ovos-core[skills-essential,skills-internet]
 ovos-core[skills-audio]
 ovos-core[skills-media]
 ovos-skill-icanhazdadjokes
+ovos-skill-number-facts
 ovos-skill-days-in-history
 ovos-skill-word-of-the-day
+ovos-skill-wordnet
 ovos-skill-iss-location
 ovos-skill-confucius-quotes
 ovos-skill-moviemaster
