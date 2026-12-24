@@ -119,12 +119,16 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2025-03-17T02:00:51Z",
-  "last_updated": "2026-11-26T19:00:54.617935Z",
+  "last_updated": "2026-12-12T16:48:06.157274Z",
+  "pushed_at": "2026-12-12T16:47:41Z",
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "1.4.9",
+  "pypi_released": "2026-12-12T16:48:06.157274Z",
+  "pypi_latest_released": "2026-12-12T16:48:06.157274Z",
+  "requires_python": "<4.0,>=3.10",
   "compat": {
     "badge_id": "skill-homeassistant.oscillatelabsllc",
     "channels": {
@@ -153,8 +157,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-12T16:48:06.157274Z",
-  "pypi_latest_released": "2026-12-12T16:48:06.157274Z",
-  "requires_python": "<4.0,>=3.10"
+  }
 }

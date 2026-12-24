@@ -1,5 +1,5 @@
 {
-  "cursor": 492,
+  "cursor": 552,
   "attempted": [
     "0xjc65eth-cypher-trading-noncustodial",
     "0xrushi-EWON-ovos-skills",
@@ -718,6 +718,7 @@
     "emkay-voice-news",
     "emkay-voice-nugget",
     "emkay-voice-ovos-PHAL-plugin-calendar",
+    "emkay-voice-ovos-PHAL-plugin-esphome",
     "emkay-voice-ovos-PHAL-plugin-home",
     "emkay-voice-ovos-PHAL-plugin-media-lender",
     "emkay-voice-ovos-PHAL-plugin-media-output",
@@ -980,7 +981,6 @@
     "kikowefu09-create-ovoshikazhdiyden",
     "kikowefu09-create-ovoshnayalavka",
     "kristinaperez-ovoschnoy_bot",
-    "krnl-x86-PisandoEmOvos",
     "ksnishat-ovoscan-pipeline",
     "lLucas-Barros-rota-dos-ovos",
     "lamoboos223-ovos-custom-skill",
@@ -1030,7 +1030,6 @@
     "nicolasnick2903-stack-RR-ovos-",
     "nicolocurioni96-ovosodo",
     "nijige-Ovos-Super-Perfeitos",
-    "nogiruiz-Ovosight",
     "nplaytv001-byte-vendas-ovos",
     "ntklink-electron-ovostation",
     "nto2026-lr-ovoschnoj-rjad",

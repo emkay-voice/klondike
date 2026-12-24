@@ -6,7 +6,7 @@
   "examples": [],
   "tags": [
     "ovos",
-    "status-poc"
+    "status-archived"
   ],
   "category": "Other",
   "icon": null,
@@ -38,6 +38,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-08-21T03:29:09Z",
   "last_updated": "2026-11-04T03:19:35Z",
+  "pushed_at": "2026-11-04T03:19:35Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

@@ -224,9 +224,9 @@
   "pushed_at": "2026-12-23T20:06:03Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.9.0a1",
+  "pypi_latest": "1.9.1a1",
   "pypi_released": "2026-05-12T18:23:26.079186Z",
-  "pypi_latest_released": "2026-11-26T16:56:27.283791Z",
+  "pypi_latest_released": "2026-12-23T21:17:41.102790Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-pokepedia.openvoiceos",

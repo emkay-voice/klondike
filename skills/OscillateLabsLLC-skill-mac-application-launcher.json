@@ -90,6 +90,9 @@
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "1.0.7",
+  "pypi_released": "2026-12-12T16:48:36.614972Z",
+  "pypi_latest_released": "2026-12-12T16:48:36.614972Z",
+  "requires_python": ">=3.11",
   "compat": {
     "badge_id": "skill-mac-application-launcher.oscillatelabsllc",
     "channels": {
@@ -116,8 +119,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-12T16:48:36.614972Z",
-  "pypi_latest_released": "2026-12-12T16:48:36.614972Z",
-  "requires_python": ">=3.11"
+  }
 }

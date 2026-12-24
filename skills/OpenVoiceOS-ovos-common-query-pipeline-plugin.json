@@ -65,9 +65,9 @@
   "pushed_at": "2026-12-23T18:50:34Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.1.21a1",
+  "pypi_latest": "1.1.21a2",
   "pypi_released": "2025-11-05T00:31:05.944564Z",
-  "pypi_latest_released": "2026-12-05T00:58:23.122768Z",
+  "pypi_latest_released": "2026-12-23T21:08:01.491894Z",
   "compat": {
     "badge_id": "ovos-common-query-pipeline-plugin",
     "channels": {

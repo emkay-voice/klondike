@@ -364,12 +364,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2022-03-14T00:48:07Z",
   "last_updated": "2025-07-31T23:27:32.507067Z",
-  "pushed_at": "2026-12-23T20:08:22Z",
+  "pushed_at": "2026-12-23T22:12:56Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.14.4a1",
+  "pypi_latest": "1.14.5a1",
   "pypi_released": "2025-07-31T23:27:32.507067Z",
-  "pypi_latest_released": "2026-12-23T15:39:42.593001Z",
+  "pypi_latest_released": "2026-12-23T22:11:53.089981Z",
   "compat": {
     "badge_id": "ovos-skill-date-time.openvoiceos",
     "channels": {

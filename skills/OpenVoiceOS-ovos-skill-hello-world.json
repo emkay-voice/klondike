@@ -279,9 +279,9 @@
   "pushed_at": "2026-12-23T19:38:41Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.6.1a1",
+  "pypi_latest": "0.6.1a3",
   "pypi_released": "2025-05-15T17:00:06.872548Z",
-  "pypi_latest_released": "2026-12-07T00:06:02.767527Z",
+  "pypi_latest_released": "2026-12-23T21:09:38.648278Z",
   "compat": {
     "badge_id": "ovos-skill-hello-world.openvoiceos",
     "channels": {
