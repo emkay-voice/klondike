@@ -35,7 +35,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 0,
-  "open_issues": 2,
+  "open_issues": 1,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -207,13 +207,16 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-06T18:18:57Z",
-  "last_updated": "2026-12-11T21:05:15.434728Z",
-  "pushed_at": "2026-12-19T10:50:49Z",
+  "last_updated": "2026-12-23T18:46:43.553923Z",
+  "pushed_at": "2026-12-23T18:43:23Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "0.1.5",
+  "pypi_released": "2026-12-23T18:46:43.553923Z",
+  "pypi_latest_released": "2026-12-23T18:46:43.553923Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-drawing.emkay-voice",
     "channels": {
@@ -246,8 +249,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-23T18:46:43.553923Z",
-  "pypi_latest_released": "2026-12-23T18:46:43.553923Z",
-  "requires_python": ">=3.10"
+  }
 }

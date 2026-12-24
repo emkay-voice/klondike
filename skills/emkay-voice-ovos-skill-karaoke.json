@@ -196,10 +196,13 @@
   "in_ovos_localize": true,
   "repo_created_at": "2026-11-20T19:49:19Z",
   "last_updated": "2026-12-16T14:02:16.279171Z",
-  "pushed_at": "2026-12-19T11:22:08Z",
-  "is_new_repo": true,
+  "pushed_at": "2026-12-23T17:22:42Z",
+  "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.2.10a1",
+  "pypi_released": "2026-12-16T14:02:16.279171Z",
+  "pypi_latest_released": "2026-12-16T15:40:03.382073Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-karaoke.emkay-voice",
     "channels": {
@@ -233,8 +236,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-16T14:02:16.279171Z",
-  "pypi_latest_released": "2026-12-16T15:40:03.382073Z",
-  "requires_python": ">=3.10"
+  }
 }

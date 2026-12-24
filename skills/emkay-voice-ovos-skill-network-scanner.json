@@ -21,7 +21,7 @@
   "source": "https://github.com/emkay-voice/ovos-skill-network-scanner",
   "package_name": "ovos-skill-network-scanner",
   "pypi_version": "0.1.4",
-  "license": "NOASSERTION",
+  "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
@@ -211,13 +211,16 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-08-16T18:56:47Z",
   "last_updated": "2026-12-14T21:49:38.972238Z",
-  "pushed_at": "2026-12-19T11:21:14Z",
+  "pushed_at": "2026-12-23T17:23:36Z",
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.1.4",
+  "pypi_released": "2026-12-14T21:49:38.972238Z",
+  "pypi_latest_released": "2026-12-14T21:49:38.972238Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-network-scanner.emkay-voice",
     "channels": {
@@ -251,8 +254,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-14T21:49:38.972238Z",
-  "pypi_latest_released": "2026-12-14T21:49:38.972238Z",
-  "requires_python": ">=3.10"
+  }
 }
