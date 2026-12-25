@@ -667,9 +667,9 @@
   "pushed_at": "2026-12-24T19:04:00Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.5.18a1",
+  "pypi_latest": "1.5.18a2",
   "pypi_released": "2025-07-30T16:46:48.043142Z",
-  "pypi_latest_released": "2026-12-23T20:25:21.629797Z",
+  "pypi_latest_released": "2026-12-25T12:18:16.782657Z",
   "compat": {
     "badge_id": "ovos-skill-weather.openvoiceos",
     "channels": {
@@ -694,7 +694,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "1.5.18a1",
-        "tested_at": "2026-12-24T09:45:59+00:00",
+        "tested_at": "2026-12-25T09:50:11+00:00",
         "channel_pinned": true
       }
     }

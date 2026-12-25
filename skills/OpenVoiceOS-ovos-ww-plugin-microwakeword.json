@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-ww-plugin-microwakeword",
   "package_name": "ovos-ww-plugin-microwakeword",
-  "pypi_version": "0.0.4a1",
+  "pypi_version": "0.0.4a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -47,8 +47,8 @@
   "pushed_at": "2026-12-22T05:02:39Z",
   "is_new_repo": false,
   "is_recently_updated": true,
-  "pypi_latest": "0.0.4a1",
-  "pypi_released": "2026-12-22T05:02:33.361423Z",
-  "pypi_latest_released": "2026-12-22T05:02:33.361423Z",
+  "pypi_latest": "0.0.4a2",
+  "pypi_released": "2026-12-25T13:30:12.116387Z",
+  "pypi_latest_released": "2026-12-25T13:30:12.116387Z",
   "requires_python": ">=3.9"
 }

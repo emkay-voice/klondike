@@ -244,13 +244,16 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-06T14:13:37Z",
   "last_updated": "2026-12-13T15:59:21.874725Z",
   "pushed_at": "2026-12-19T10:50:38Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.0",
+  "pypi_released": "2026-12-13T15:59:21.874725Z",
+  "pypi_latest_released": "2026-12-13T15:59:21.874725Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-checkers.emkay-voice",
     "channels": {
@@ -280,12 +283,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.0",
-        "tested_at": "2026-12-24T09:19:22+00:00",
+        "tested_at": "2026-12-25T09:30:03+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-13T15:59:21.874725Z",
-  "pypi_latest_released": "2026-12-13T15:59:21.874725Z",
-  "requires_python": ">=3.10"
+  }
 }

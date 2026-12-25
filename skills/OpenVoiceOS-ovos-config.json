@@ -35,8 +35,8 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "OVOS-config",
-      "content": "helper package to interact with the OVOS configuration\n\n## Configuration stack\n\nOVOS merges several configuration files into a single configuration. They are\nloaded in the following order, with later layers overriding earlier ones:\n\n| Layer | Path | Written by |\n|-------|------|------------|\n| `DefaultConfig` | bundled `mycroft.conf` | OVOS (read only) |\n| `DistributionConfig` | `/usr/share/mycroft/mycroft.conf` | distribution/image maintainers (read only) |\n| `SystemConfig` | `/etc/mycroft/mycroft.conf` | system administrators (read only) |\n| `AssistantConfig` | `~/.config/mycroft/runtime.conf` | OVOS itself, at runtime |\n| `UserConfig` | `~/.config/mycroft/mycroft.conf` | the user |\n\nSo the effective priority is `user > assistant > system > distribution > default`.\n\n`AssistantConfig` (`r\u2026"
+      "heading": "ovos-config",
+      "content": "<!-- agent-hint\ncovers: what ovos-config is, how to install it, and where each topic is documented\nsource: pyproject.toml, ovos_config/config.py, ovos_config/locations.py, ovos_config/__main__.py\ngenerated: no\nverify: python3 docs/check_examples.py\nsee: docs/index.md\n-->\n\n`ovos-config` is the configuration library of [OpenVoiceOS](https://github.com/OpenVoiceOS). It holds the default `mycroft.conf`, merges your configuration files over it, and gives the `ovos-config` command.\n\n## Install\n\nuv pip install --prerelease=allow ovos-config\n\nThese pages describe the 3.x releases, and PyPI has them only as prereleases. Install the package in the environment that runs OpenVoiceOS.\n\n## Quickstart\n\nPut only the settings that you change in `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"lang\": \"pt-PT\"\n}\n\nRead\u2026"
     }
   ],
   "languages": [],
@@ -44,10 +44,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-06-25T12:51:25Z",
   "last_updated": "2025-06-18T01:32:00.769778Z",
-  "pushed_at": "2026-12-24T18:30:00Z",
+  "pushed_at": "2026-12-25T13:55:11Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "3.9.3a1",
+  "pypi_latest": "3.9.3a2",
   "pypi_released": "2025-06-18T01:32:00.769778Z",
-  "pypi_latest_released": "2026-12-24T18:27:57.968341Z"
+  "pypi_latest_released": "2026-12-25T13:55:34.974045Z"
 }

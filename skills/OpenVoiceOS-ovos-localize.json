@@ -23,7 +23,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-localize",
   "package_name": "ovos-localize",
-  "pypi_version": "0.1.0a47",
+  "pypi_version": "0.1.0a48",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -44,19 +44,19 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-localize"
+      "content": "uv pip install --prerelease=allow ovos-localize\n\nPyPI holds only prereleases of this package and of its dependencies `linguatag` and `ovos-spec-tools`. The flag `--prerelease=allow` lets `uv` select them."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-03-18T01:39:28Z",
-  "last_updated": "2026-12-24T01:07:41.834101Z",
-  "pushed_at": "2026-12-25T08:54:21Z",
+  "last_updated": "2026-12-25T14:04:05.598051Z",
+  "pushed_at": "2026-12-25T14:41:28Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
-  "pypi_latest": "0.1.0a47",
-  "pypi_released": "2026-12-24T01:07:41.834101Z",
-  "pypi_latest_released": "2026-12-24T01:07:41.834101Z",
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a48",
+  "pypi_released": "2026-12-25T14:04:05.598051Z",
+  "pypi_latest_released": "2026-12-25T14:04:05.598051Z",
   "requires_python": ">=3.11"
 }

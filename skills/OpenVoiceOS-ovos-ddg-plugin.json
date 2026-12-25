@@ -15,7 +15,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-ddg-plugin",
   "package_name": "ovos-ddg-plugin",
-  "pypi_version": "1.1.8a1",
+  "pypi_version": "1.1.8a3",
   "license": "NOASSERTION",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -63,8 +63,8 @@
   "pushed_at": "2026-12-24T18:34:54Z",
   "is_new_repo": false,
   "is_recently_updated": true,
-  "pypi_latest": "1.1.8a1",
-  "pypi_released": "2026-12-23T04:03:05.757188Z",
-  "pypi_latest_released": "2026-12-23T04:03:05.757188Z",
+  "pypi_latest": "1.1.8a3",
+  "pypi_released": "2026-12-25T12:25:20.200670Z",
+  "pypi_latest_released": "2026-12-25T12:25:20.200670Z",
   "requires_python": ">=3.11"
 }

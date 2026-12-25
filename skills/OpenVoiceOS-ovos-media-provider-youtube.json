@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-youtube",
   "package_name": "ovos-media-provider-youtube",
-  "pypi_version": "0.0.1a9",
+  "pypi_version": "0.0.1a10",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -32,11 +32,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-provider-youtube"
+      "content": "Every release of this package is a prerelease, so the command allows prereleases.\n\nuv pip install --prerelease=allow ovos-media-provider-youtube \"ovos-ocp-pipeline-plugin>=1.3.0a1\"\n\nThe OCP pipeline plugin loads the provider.\nIts stable release 1.1.18 does not load providers, so the command asks for 1.3.0a1 or later.\nRun the command in the environment that runs `ovos-core`, then restart `ovos-core`.\nThe search needs internet access. The plugin has no API key setting."
     },
     {
       "heading": "Configuration",
-      "content": "| Key | Default | Description |\n|-----|---------|-------------|\n| `max_results` | `10` | Maximum number of results returned per search. |"
+      "content": "The settings are optional. Put them in `mycroft.conf`:\n\n{\n  \"intents\": {\n    \"ovos-ocp-pipeline-plugin\": {\n      \"media_providers\": {\n        \"youtube\": {\n          \"max_results\": 10\n        }\n      }\n    }\n  }\n}\n\n| Key | Default | Effect |\n|-----|---------|--------|\n| `max_results` | `10` | The number of search results that the plugin reads for each search text. |\n\n[Configuration](docs/configuration.md) tells how to turn the plugin off."
     }
   ],
   "languages": [
@@ -56,12 +56,12 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-22T22:52:52Z",
-  "last_updated": "2026-12-24T00:24:20.792180Z",
-  "pushed_at": "2026-12-24T00:25:15Z",
+  "last_updated": "2026-12-25T13:56:41.318362Z",
+  "pushed_at": "2026-12-25T13:56:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a9",
-  "pypi_released": "2026-12-24T16:38:14.356931Z",
-  "pypi_latest_released": "2026-12-24T16:38:14.356931Z",
+  "pypi_latest": "0.0.1a10",
+  "pypi_released": "2026-12-25T13:56:41.318362Z",
+  "pypi_latest_released": "2026-12-25T13:56:41.318362Z",
   "requires_python": ">=3.11"
 }

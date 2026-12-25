@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-voice-embeddings-plugin",
   "package_name": "ovos-voice-embeddings-plugin",
-  "pypi_version": "0.0.1a1",
+  "pypi_version": "0.0.1a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -47,8 +47,8 @@
   "pushed_at": "2026-09-12T00:49:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a1",
-  "pypi_released": "2026-09-12T00:49:38.420268Z",
-  "pypi_latest_released": "2026-09-12T00:49:38.420268Z",
+  "pypi_latest": "0.0.1a2",
+  "pypi_released": "2026-12-25T13:24:16.189087Z",
+  "pypi_latest_released": "2026-12-25T13:24:16.189087Z",
   "requires_python": ">=3.10"
 }

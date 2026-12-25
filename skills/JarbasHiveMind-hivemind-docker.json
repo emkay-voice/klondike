@@ -36,20 +36,16 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Getting Started",
-      "content": "### 1. Clone the Repository\nFirst, grab this repository from GitHub like a honeybee grabbing nectar:\n\ngit clone https://github.com/JarbasHiveMind/hivemind-docker.git\ncd hivemind-docker\n\n### 2. Configure Your Environment\nCopy the documented template and fill in real values (`compose/.env-example` explains every variable):\n\ncp compose/.env-example compose/.env\n\nFeel free to use \"password123\" if you enjoy living dangerously. (Don\u2019t do this. Seriously.)\n\nThere is one compose file per deployment under `compose/`:\n\n| File | Deployment |\n| ---- | ---------- |\n| `docker-compose.yml` | the hub \u2014 `hivemind-listener` + an admin `hivemind-cli` |\n| `docker-compose.satellite.yml` | a voice satellite pointed at a hub, with its own cli |\n| `docker-compose.chatroom.yml` | the Flask chatroom bridge |\n| `doc\u2026"
-    },
-    {
-      "heading": "Configuration",
-      "content": "Defaults are defined in `docker-bake.hcl` and `scripts/bake.sh`:\n\n- `REGISTRY` (default `docker.io/smartgic`)\n- `TAG` and `VERSION` (default `alpha`)\n- `LATEST_TAG` (default `latest`, only applied when `TAG=stable`)\n- `CHANNEL` (default `alpha`): which `constraints-<channel>.txt` pins the installs\n- `OVOS_RELEASES_REF` (default `main`): git ref of ovos-releases to take the constraints from\n- `PLATFORMS` (default `linux/amd64,linux/arm64`)\n- `UV_PRERELEASE` (default `allow`): uv prerelease policy (`disallow` outside alpha)\n- `MIRROR_REGISTRY` (default empty; CI uses `ghcr.io/jarbashivemind/hivemind-docker`)\n- `CACHE_REPO`/`CACHE_TO`: GHCR build cache (`hivemind-docker-cache`); leave `CACHE_TO` empty locally\n- `ENSURE_BINFMT` (default `auto`, set `true` to force or `false` to skip)\n- `BUILDE\u2026"
+      "heading": "Install",
+      "content": "You need Git, Docker and Docker Compose.\nClone the repository and copy the variable template:\n\ngit clone https://github.com/JarbasHiveMind/hivemind-docker.git\ncd hivemind-docker\ncp compose/.env-example compose/.env\n\nEdit `compose/.env`.\nKeep `VERSION=alpha`.\nThese pages describe the hivemind-core prereleases, because the `add-client --allow` command exists only in them."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2023-09-10T23:05:41Z",
-  "last_updated": "2026-12-25T05:02:15Z",
-  "pushed_at": "2026-12-25T05:02:15Z",
+  "last_updated": "2026-12-25T17:37:57Z",
+  "pushed_at": "2026-12-25T17:37:57Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

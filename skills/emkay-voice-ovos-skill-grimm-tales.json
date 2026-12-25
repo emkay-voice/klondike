@@ -120,6 +120,9 @@
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.2.2",
+  "pypi_released": "2026-12-09T21:22:31.041539Z",
+  "pypi_latest_released": "2026-12-09T21:22:31.041539Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-grimm-tales.emkay-voice",
     "channels": {
@@ -148,12 +151,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.2.2",
-        "tested_at": "2026-12-24T09:34:49+00:00",
+        "tested_at": "2026-12-25T09:45:11+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-09T21:22:31.041539Z",
-  "pypi_latest_released": "2026-12-09T21:22:31.041539Z",
-  "requires_python": ">=3.10"
+  }
 }

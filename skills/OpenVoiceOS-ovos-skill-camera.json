@@ -217,12 +217,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2018-03-27T15:44:21Z",
   "last_updated": "2025-01-24T16:57:37.905723Z",
-  "pushed_at": "2026-12-24T18:20:41Z",
+  "pushed_at": "2026-12-25T18:30:45Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.4.1a3",
+  "pypi_latest": "1.4.2a1",
   "pypi_released": "2025-01-24T16:57:37.905723Z",
-  "pypi_latest_released": "2026-12-24T18:21:00.199596Z",
+  "pypi_latest_released": "2026-12-25T18:30:51.392836Z",
   "compat": {
     "badge_id": "ovos-skill-camera.openvoiceos",
     "channels": {
@@ -246,8 +246,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.4.1a2",
-        "tested_at": "2026-12-24T09:19:11+00:00",
+        "version_tested": "1.4.1a3",
+        "tested_at": "2026-12-25T09:29:52+00:00",
         "channel_pinned": true
       }
     }

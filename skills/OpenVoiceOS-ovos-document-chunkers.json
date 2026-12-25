@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-document-chunkers",
   "skill_id": null,
   "name": "ovos-document-chunkers",
-  "description": "Document Chunkers is a Python library that splits raw documents into sentences or paragraphs. Use it to prepare text for natural language processing (NLP) tasks. The library reads plain text, Markdown, HTML, PDF, DOC, and DOCX input.",
+  "description": "covers: what the library does, how to install it, two examples and the list of splitter classes",
   "examples": [],
   "tags": [
     "tigregotico"
@@ -22,7 +22,7 @@
   "type_group": "Tool",
   "stars": 1,
   "forks": 0,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,7 +34,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-document-chunkers\n\nThe default install reads plain text, Markdown, HTML and DOCX, and includes the PySBD segmenter. The other formats and segmenters are optional extras:\n\n| Extra      | Adds                        | Also needs                                             |\n| ---------- | --------------------------- | ------------------------------------------------------ |\n| `pdf`      | the PDF splitters           | nothing                                                |\n| `doc`      | the Microsoft DOC splitters | the `antiword` program                                 |\n| `wtpsplit` | the SaT and WtP segmenters  | `torch`; the WtP BERT models use `onnxruntime` instead |\n\npip install 'ovos-document-chunkers[pdf,doc]'\n\nA splitter without its extra raises an `ImportError` t\u2026"
+      "content": "uv pip install --prerelease=allow ovos-document-chunkers\n\nThe flag is necessary because these pages describe a prerelease, and the stable release has no optional extras.\n\nThe default install reads plain text, Markdown, HTML and DOCX. It includes the PySBD segmenter.\nThe other formats and segmenters are optional extras:\n\n| Extra | Adds | Also needs |\n| :--- | :--- | :--- |\n| `pdf` | the PDF splitters | nothing more |\n| `doc` | the DOC splitters | the `antiword` program |\n| `wtpsplit` | the SaT and WtP splitters | `torch`, or `onnxruntime` for the WtP BERT models |\n\nuv pip install --prerelease=allow \"ovos-document-chunkers[pdf,doc]\"\n\nA splitter without its extra raises an `ImportError` that names the extra.\n\nThe `pdf` extra installs `pdfminer.six`, which has an MIT license.\nThe `doc` extra i\u2026"
     }
   ],
   "languages": [],
@@ -42,10 +42,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-07-24T15:16:57Z",
   "last_updated": "2025-07-13T17:55:37.337077Z",
-  "pushed_at": "2026-12-24T00:40:21Z",
+  "pushed_at": "2026-12-25T13:58:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "2.0.1a1",
+  "pypi_latest": "2.0.1a2",
   "pypi_released": "2025-07-13T17:55:37.337077Z",
-  "pypi_latest_released": "2026-12-24T16:06:57.788958Z"
+  "pypi_latest_released": "2026-12-25T13:58:30.321074Z"
 }

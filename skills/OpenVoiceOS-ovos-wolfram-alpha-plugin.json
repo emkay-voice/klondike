@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-wolfram-alpha-plugin",
   "skill_id": null,
   "name": "ovos-wolfram-alpha-plugin",
-  "description": "Wolfram Alpha integration for OpenVoiceOS. Provides a **retrieval engine** for RAG pipelines and an **agent toolbox** for tool-using agents, both as standard OPM plugins.",
+  "description": "covers: what the plugin does, the install, the persona configuration and one Python example",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -14,12 +14,12 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-wolfram-alpha-plugin",
   "package_name": "ovos-wolfram-alpha-plugin",
-  "pypi_version": "1.1.7a1",
+  "pypi_version": "1.1.7a2",
   "license": null,
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Retrieval Plugin",
+  "component_type": "Toolbox Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
@@ -34,20 +34,24 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-wolfram-alpha-plugin\n\n---"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-wolfram-alpha-plugin\n\n`--prerelease=allow` is necessary: PyPI has only prereleases of this package, and it needs a prerelease of `ovos-plugin-manager`.\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nFor voice commands without a persona, install [ovos-skill-wolfie](https://github.com/OpenVoiceOS/ovos-skill-wolfie):\n\nuv pip install --prerelease=allow ovos-skill-wolfie\n\n`--prerelease=allow` is necessary: the stable release of the skill does not use this plugin.\nThe prerelease uses the retrieval engine of this plugin. Put your `appid` in the settings of the skill.\n\nThe plugin registers two entry points:\n\n| Group | Name | Class |\n| :--- | :--- | :--- |\n| `opm.agents.retrieval` | `ovos-wolfram-alpha-plugin` | `WolframAl\u2026"
+    },
+    {
+      "heading": "Configuration",
+      "content": "A persona file configures the retrieval engine. Install [ovos-persona](https://github.com/OpenVoiceOS/ovos-persona) as well:\n\nuv pip install --prerelease=allow ovos-wolfram-alpha-plugin ovos-persona\n\nSave this file as `~/.config/ovos_persona/wolfram.json`:\n\n{\n  \"name\": \"Wolfram\",\n  \"handlers\": [\"ovos-wolfram-alpha-plugin\"],\n  \"ovos-wolfram-alpha-plugin\": {\n    \"appid\": \"YOUR-APPID\"\n  }\n}\n\nThe engine reads these keys:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `appid` | none | Your Wolfram Alpha appid. Without it, the engine gives no answer. |\n| `units` | none | `metric` or `imperial`, for `query`. Without it, `system_unit` in `mycroft.conf` applies. |\n| `enable_tx` | `true` | Translation of requests that are not in English. When `false`, such a request gets no answer. |\n| `transl\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-03-27T12:57:18Z",
-  "last_updated": "2026-12-22T22:42:07.896889Z",
-  "pushed_at": "2026-12-22T22:41:58Z",
+  "last_updated": "2026-12-25T13:54:21.462000Z",
+  "pushed_at": "2026-12-25T13:54:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.1.7a1",
-  "pypi_released": "2026-12-22T22:42:07.896889Z",
-  "pypi_latest_released": "2026-12-22T22:42:07.896889Z",
+  "pypi_latest": "1.1.7a2",
+  "pypi_released": "2026-12-25T13:54:21.462000Z",
+  "pypi_latest_released": "2026-12-25T13:54:21.462000Z",
   "requires_python": ">=3.11"
 }

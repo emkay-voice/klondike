@@ -47,9 +47,9 @@
   "pushed_at": "2026-12-24T18:57:46Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "2.3.9a1",
+  "pypi_latest": "2.3.9a2",
   "pypi_released": "2025-11-05T00:39:45.219521Z",
-  "pypi_latest_released": "2026-12-23T16:43:30.951291Z",
+  "pypi_latest_released": "2026-12-25T12:14:20.969628Z",
   "compat": {
     "badge_id": "ovos-padatious-pipeline-plugin",
     "channels": {
@@ -74,7 +74,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "2.3.9a1",
-        "tested_at": "2026-12-24T09:32:49+00:00",
+        "tested_at": "2026-12-25T09:41:14+00:00",
         "channel_pinned": true
       }
     }

@@ -249,8 +249,8 @@
         "label": "needs device",
         "state": "unsupported",
         "level": 1,
-        "version_tested": "0.9.4a1",
-        "tested_at": "2026-12-24T09:18:31+00:00",
+        "version_tested": "0.9.5a2",
+        "tested_at": "2026-12-25T09:29:06+00:00",
         "channel_pinned": true
       }
     }

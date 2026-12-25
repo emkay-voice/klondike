@@ -36,13 +36,18 @@
   "settings_fields": [],
   "settings": null,
   "gui": null,
-  "setup_notes": [],
+  "setup_notes": [
+    {
+      "heading": "Install OpenVoiceOS with the wizard",
+      "content": "You need a device with a supported 64-bit system and access to its terminal. Supported targets are Linux devices, Apple Silicon Macs with macOS 15 or later, and Windows with Ubuntu in WSL2.\n\n1. Choose your language and your device.\n2. Make the device ready as the wizard tells you, then answer its questions.\n3. Confirm that the required tools are installed. Then copy the install command.\n4. Paste the command in the terminal of the device and press Enter. The command is valid for one hour.\n5. Keep the wizard open. It shows the progress, then the results of the speaker and microphone checks.\n\nA setup that you make in the wizard uses the alpha channel. It does not flash an SD card and it does not install an operating system.\n\nThe command starts [ovos-start-launcher](https://github.com/OpenVoic\u2026"
+    }
+  ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-10-09T02:14:13Z",
-  "last_updated": "2026-10-13T00:38:55Z",
-  "pushed_at": "2026-10-13T00:38:55Z",
+  "last_updated": "2026-12-25T17:45:51Z",
+  "pushed_at": "2026-12-25T17:45:51Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

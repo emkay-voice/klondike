@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-agentic-loop",
   "skill_id": null,
   "name": "ovos-agentic-loop",
-  "description": "Agent-loop `ChatEngine` plugins for OVOS. This package implements seven agentic reasoning patterns: ReAct, Plan-and-Execute, Reflexion, Self-Ask, Chain-of-Thought, CRITIC, and Tree-of-Thoughts. It also ships five built-in toolboxes, SKILL.md integration, and AGENTS.md context management. All components ship as standard OPM plugins.",
+  "description": "covers: what the package does, how to install it, how to put a loop in a persona file, and the Python API",
   "examples": [],
   "tags": [],
   "category": "Other",
@@ -16,7 +16,7 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Chat Plugin",
+  "component_type": "Memory Plugin",
   "type_group": "Plugin",
   "stars": 1,
   "forks": 0,
@@ -31,12 +31,12 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-agentic-loop"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-agentic-loop\n\nThe flag is necessary because the stable release does not build the brain from the\nconfiguration and has no native tool-call loop.\n\nThe package has no language model. The examples use these packages:"
     },
     {
-      "heading": "Persona JSON (all-in-one config)",
-      "content": "{\n  \"name\": \"MyAgent\",\n  \"solvers\": [\"ovos-react-loop\"],\n  \"ovos-react-loop\": {\n    \"brain\": \"ovos-chat-openai-plugin\",\n    \"ovos-chat-openai-plugin\": {\n      \"api_url\": \"http://localhost:11434/v1\",\n      \"allow_system_prompts\": true\n    },\n    \"toolboxes\": [\"ovos-math-tools\", \"ovos-web-search-tools\", \"ovos-clock-tools\"],\n    \"max_iterations\": 10\n  }\n}\n\n---"
+      "heading": "Configuration",
+      "content": "A persona file selects a loop. Save this file as `~/.config/ovos_persona/mathhelper.json`:\n\n{\n  \"name\": \"MathHelper\",\n  \"handlers\": [\"ovos-react-loop\"],\n  \"ovos-react-loop\": {\n    \"brain\": \"ovos-chat-openai-plugin\",\n    \"ovos-chat-openai-plugin\": {\n      \"api_url\": \"http://localhost:11434/v1\",\n      \"model\": \"<model-name>\",\n      \"allow_system_prompts\": true\n    },\n    \"toolboxes\": [\"ovos-math-tools\", \"ovos-clock-tools\"]\n  }\n}\n\nReplace `<model-name>` with a model that your server serves.\n`api_url` is the `/v1` base of the server. The brain adds `/chat/completions`.\nSet `key` when your server needs an API key.\nSet `allow_system_prompts` to `true`. The ReAct loop sends its tool list in a system\nmessage, and the brain removes system messages unless this key is `true`.\n\nThe keys go in the sect\u2026"
     }
   ],
   "languages": [],
@@ -44,11 +44,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-03-18T17:09:43Z",
   "last_updated": "2026-03-18T17:50:53.763778Z",
-  "pushed_at": "2026-10-30T04:15:40Z",
+  "pushed_at": "2026-12-25T17:38:16Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.5a1",
+  "pypi_latest": "0.2.5a2",
   "pypi_released": "2026-03-18T17:50:53.763778Z",
-  "pypi_latest_released": "2026-10-22T19:08:53.101133Z",
+  "pypi_latest_released": "2026-12-25T17:38:27.839520Z",
   "requires_python": ">=3.10"
 }

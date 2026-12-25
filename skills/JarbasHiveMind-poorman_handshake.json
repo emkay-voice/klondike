@@ -43,8 +43,8 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install poorman_handshake\n\nRequires Python 3.10+, `pycryptodomex >= 3.19.1`, `noiseprotocol >= 0.3.1`, `argon2-cffi >= 21.3.0`, and `zxcvbn >= 4.4.28` (for password-strength checking)."
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow poorman_handshake\n\n`--prerelease=allow` is necessary because `NoiseHandShake` and the password strength check are in prereleases, not in the stable release.\n\nThe HiveMind packages declare this library as a dependency. To run HiveMind, you do not install it separately."
     }
   ],
   "languages": [],
@@ -52,10 +52,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-01-20T13:05:32Z",
   "last_updated": "2024-12-30T17:38:11.566671Z",
-  "pushed_at": "2026-12-23T17:24:38Z",
+  "pushed_at": "2026-12-25T16:06:21Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "2.0.6a1",
+  "pypi_latest": "2.0.6a2",
   "pypi_released": "2024-12-30T17:38:11.566671Z",
-  "pypi_latest_released": "2026-12-23T17:24:34.835007Z"
+  "pypi_latest_released": "2026-12-25T16:06:22.222783Z"
 }

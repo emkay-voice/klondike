@@ -42,11 +42,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-good-manners-pipeline-plugin"
+      "content": "uv pip install ovos-good-manners-pipeline-plugin\n\nRun this command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nRelease 0.0.2 requires `ovos-plugin-manager` below version 3.\nThe prerelease 0.0.3a1 accepts `ovos-plugin-manager` 3.\nIn an environment that has version 3, use `uv pip install --prerelease=allow ovos-good-manners-pipeline-plugin`."
     },
     {
       "heading": "Configuration",
-      "content": "Put the plugin **first** in the pipeline in `mycroft.conf`, followed by your normal pipeline:\n\n{\n  \"intents\": {\n    \"pipeline\": [\n      \"ovos-good-manners-pipeline-plugin\",\n      \"stop_high\",\n      \"converse\",\n      \"...\"\n    ],\n    \"ovos-good-manners-pipeline-plugin\": {\n      \"polite_threshold\": 4,\n      \"polite_timeout\": 10,\n      \"max_delay\": 20\n    }\n  }\n}\n\n| Setting | Default | Meaning |\n|---|---|---|\n| `polite_threshold` | `4` | polite requests in a row before you get a compliment |\n| `polite_timeout` | `10` | minutes without a polite request before the streak starts over |\n| `max_delay` | `20` | seconds after the utterance after which a comeback is dropped instead of said late |\n\nSince the pipeline is chosen per session, a HiveMind client can enable or disable the plugin through its\u2026"
+      "content": "Put the plugin first in `intents.pipeline` in `mycroft.conf`.\nA stage that comes before it and matches an utterance hides that utterance from the plugin.\n\n{\n  \"intents\": {\n    \"pipeline\": [\n      \"ovos-good-manners-pipeline-plugin\",\n      \"ovos-stop-pipeline-plugin-high\",\n      \"ovos-converse-pipeline-plugin\",\n      \"...\"\n    ],\n    \"ovos-good-manners-pipeline-plugin\": {\n      \"polite_threshold\": 4,\n      \"polite_timeout\": 10,\n      \"max_delay\": 20\n    }\n  }\n}\n\nReplace `\"...\"` with the other entries of your pipeline.\n\n| Setting | Default | Effect |\n|---|---|---|\n| `polite_threshold` | `4` | Number of polite utterances that earns a compliment. |\n| `polite_timeout` | `10` | Minutes. A longer gap between two polite utterances starts the count again. |\n| `max_delay` | `20` | Seconds. The plugi\u2026"
     }
   ],
   "languages": [
@@ -77,12 +77,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2019-01-10T03:26:14Z",
   "last_updated": "2026-10-03T12:01:36.600168Z",
-  "pushed_at": "2026-12-07T23:36:15Z",
+  "pushed_at": "2026-12-25T17:39:21Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.3a1",
+  "pypi_latest": "0.0.3a2",
   "pypi_released": "2026-10-03T12:01:36.600168Z",
-  "pypi_latest_released": "2026-12-07T23:36:07.684953Z",
+  "pypi_latest_released": "2026-12-25T17:39:47.787616Z",
   "requires_python": ">=3.9",
   "compat": {
     "badge_id": "ovos-good-manners-pipeline-plugin",
@@ -106,7 +106,7 @@
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-12-24T09:32:18+00:00",
+        "tested_at": "2026-12-25T09:40:03+00:00",
         "channel_pinned": false
       }
     }

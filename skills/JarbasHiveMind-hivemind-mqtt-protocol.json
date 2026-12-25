@@ -17,7 +17,7 @@
   "icon_color": null,
   "source": "https://github.com/JarbasHiveMind/hivemind-mqtt-protocol",
   "package_name": "hivemind-mqtt-protocol",
-  "pypi_version": "0.3.5a1",
+  "pypi_version": "0.3.5a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "JarbasHiveMind",
@@ -26,7 +26,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 1,
-  "open_issues": 7,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,24 +37,24 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Configuration keys",
-      "content": "| Key | Default | Description |\n|---|---|---|\n| `broker_host` | `localhost` | MQTT broker hostname or IP |\n| `broker_port` | `1883` | Broker port (8883 for TLS) |\n| `broker_username` | none | MQTT broker username for the master |\n| `broker_password` | none | MQTT broker password for the master |\n| `tls` | `false` | Enable TLS |\n| `tls_ca_certs` | none | Path to CA bundle |\n| `tls_certfile` | none | Path to client cert (mTLS) |\n| `tls_keyfile` | none | Path to client key (mTLS) |\n| `topic_prefix` | `hivemind` | Topic namespace prefix |\n| `topic_namespace` | \u2014 | Optional topic namespace, so a broker ACL can grant one listener its own topic tree |\n| `qos` | `1` | Default MQTT QoS for control frames |\n| `idle_timeout` | `300` | Seconds of silence before evicting a peer (0 = off) |\n| `client_id\u2026"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow hivemind-core hivemind-mqtt-protocol\n\nThe command needs `--prerelease=allow`: this package has only prereleases, and so has hivemind-core 5, which it requires. Install both in the same environment, then restart the server."
     },
     {
-      "heading": "Install",
-      "content": "pip install hivemind-mqtt-protocol"
+      "heading": "Configuration keys",
+      "content": "| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `broker_host` | `localhost` | Broker host. |\n| `broker_port` | `1883` | Broker port. |\n| `broker_username` | none | Broker login of the server. |\n| `broker_password` | none | Broker password of the server. |\n| `tls` | `false` | Use TLS. |\n| `tls_ca_certs` | none | CA bundle for the broker certificate. |\n| `topic_prefix` | `hivemind` | First topic levels. |\n| `topic_namespace` | none | One topic level under the prefix. |\n| `idle_timeout` | `300` | Seconds without a satellite message before the server drops it. `0` turns this off. |\n\n[Reference](docs/reference.md#configuration-keys) lists each key."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-04T18:25:55Z",
-  "last_updated": "2026-12-24T00:21:04.795531Z",
-  "pushed_at": "2026-12-24T05:43:11Z",
+  "last_updated": "2026-12-25T16:29:01.815413Z",
+  "pushed_at": "2026-12-25T16:28:55Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.3.5a1",
-  "pypi_released": "2026-12-24T17:37:30.403286Z",
-  "pypi_latest_released": "2026-12-24T17:37:30.403286Z",
+  "pypi_latest": "0.3.5a2",
+  "pypi_released": "2026-12-25T16:29:01.815413Z",
+  "pypi_latest_released": "2026-12-25T16:29:01.815413Z",
   "requires_python": ">=3.10"
 }

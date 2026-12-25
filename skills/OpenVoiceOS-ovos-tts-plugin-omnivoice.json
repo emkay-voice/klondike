@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-tts-plugin-omnivoice",
   "package_name": "ovos-tts-plugin-omnivoice",
-  "pypi_version": "0.0.2a1",
+  "pypi_version": "0.0.2a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -47,8 +47,8 @@
   "pushed_at": "2026-12-24T18:57:17Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.2a1",
-  "pypi_released": "2026-08-02T16:54:28.130491Z",
-  "pypi_latest_released": "2026-08-02T16:54:28.130491Z",
+  "pypi_latest": "0.0.2a2",
+  "pypi_released": "2026-12-25T12:24:44.555793Z",
+  "pypi_latest_released": "2026-12-25T12:24:44.555793Z",
   "requires_python": ">=3.10"
 }

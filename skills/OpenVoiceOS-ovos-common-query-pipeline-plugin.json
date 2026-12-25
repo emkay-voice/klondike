@@ -91,8 +91,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.1.21a2",
-        "tested_at": "2026-12-24T09:32:05+00:00",
+        "version_tested": "1.1.21a3",
+        "tested_at": "2026-12-25T09:39:46+00:00",
         "channel_pinned": true
       }
     }

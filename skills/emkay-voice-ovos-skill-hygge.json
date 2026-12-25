@@ -235,10 +235,13 @@
   "in_ovos_localize": true,
   "repo_created_at": "2026-12-05T18:39:58Z",
   "last_updated": "2026-12-15T20:18:40.737124Z",
-  "pushed_at": "2026-12-20T23:15:24Z",
+  "pushed_at": "2026-12-23T17:21:00Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.2.0",
+  "pypi_released": "2026-12-15T20:18:40.737124Z",
+  "pypi_latest_released": "2026-12-15T20:18:40.737124Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-hygge.emkay-voice",
     "channels": {
@@ -267,12 +270,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.2.0",
-        "tested_at": "2026-12-24T09:19:01+00:00",
+        "tested_at": "2026-12-25T09:30:02+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-15T20:18:40.737124Z",
-  "pypi_latest_released": "2026-12-15T20:18:40.737124Z",
-  "requires_python": ">=3.10"
+  }
 }

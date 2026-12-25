@@ -191,7 +191,7 @@
   "last_updated": "2026-12-23T19:36:59.014660Z",
   "pushed_at": "2026-12-23T19:35:53Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.4",
   "pypi_released": "2026-12-23T19:36:59.014660Z",
   "pypi_latest_released": "2026-12-23T19:36:59.014660Z",
@@ -224,7 +224,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.4",
-        "tested_at": "2026-12-24T09:35:24+00:00",
+        "tested_at": "2026-12-25T09:42:47+00:00",
         "channel_pinned": false
       }
     }

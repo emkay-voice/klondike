@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-pyradios",
   "package_name": "ovos-media-provider-pyradios",
-  "pypi_version": "0.0.1a12",
+  "pypi_version": "0.0.1a15",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -32,11 +32,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-provider-pyradios"
+      "content": "uv pip install --prerelease=allow ovos-media-provider-pyradios \"ovos-ocp-pipeline-plugin>=1.5.0a1\"\n\nRun the command in the Python environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\n- `--prerelease=allow` is necessary. This package has only prerelease versions, and it needs a\n  prerelease of `ovos-plugin-manager`.\n- The OCP pipeline loads MediaProvider plugins from version 1.3.0a1. It reads the media types\n  of a provider from version 1.5.0a1.\n- The search needs an internet connection. The plugin reads no API key."
     },
     {
       "heading": "Configuration",
-      "content": "| Key | Default | Description |\n|-----|---------|-------------|\n| `max_results` | `10` | Maximum number of stations returned per search. |"
+      "content": "The plugin works without configuration. To change a setting, add it to `mycroft.conf`:\n\n{\n  \"media_providers\": {\n    \"pyradios\": {\n      \"enabled\": true,\n      \"max_results\": 10\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `enabled` | `true` | `false` stops the load of this plugin. |\n| `max_results` | `10` | The largest number of stations that one search asks radio-browser for. |\n\nThe OCP pipeline has its own optional block,\n`intents.ovos-ocp-pipeline-plugin.media_providers`. When that block exists, the pipeline reads\nit in place of the top-level `media_providers` block.\n\nThe entry point is `pyradios` in the group `opm.media.provider`."
     }
   ],
   "languages": [
@@ -59,12 +59,12 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-22T23:10:58Z",
-  "last_updated": "2026-12-24T00:26:29.175844Z",
-  "pushed_at": "2026-12-24T00:28:55Z",
+  "last_updated": "2026-12-25T16:06:14.947325Z",
+  "pushed_at": "2026-12-25T16:05:57Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a12",
-  "pypi_released": "2026-12-24T00:26:29.175844Z",
-  "pypi_latest_released": "2026-12-24T00:26:29.175844Z",
+  "pypi_latest": "0.0.1a15",
+  "pypi_released": "2026-12-25T16:06:14.947325Z",
+  "pypi_latest_released": "2026-12-25T16:06:14.947325Z",
   "requires_python": ">=3.11"
 }

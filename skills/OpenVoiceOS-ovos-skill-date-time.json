@@ -367,9 +367,9 @@
   "pushed_at": "2026-12-24T19:04:02Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.14.6a1",
+  "pypi_latest": "1.14.6a2",
   "pypi_released": "2025-07-31T23:27:32.507067Z",
-  "pypi_latest_released": "2026-12-24T12:47:03.653606Z",
+  "pypi_latest_released": "2026-12-25T12:15:03.073842Z",
   "compat": {
     "badge_id": "ovos-skill-date-time.openvoiceos",
     "channels": {
@@ -393,8 +393,8 @@
         "label": "\u2713 loads \u00b7 24/25 langs",
         "state": "warn",
         "level": 2,
-        "version_tested": "1.14.5a1",
-        "tested_at": "2026-12-24T09:18:14+00:00",
+        "version_tested": "1.14.6a1",
+        "tested_at": "2026-12-25T09:28:57+00:00",
         "channel_pinned": true
       }
     }

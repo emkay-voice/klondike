@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-server",
   "skill_id": null,
   "name": "ovos-stt-server",
-  "description": "Turn any OVOS STT plugin into an HTTP microservice for speech-to-text and",
+  "description": "covers: what the server does, install, start, plugin configuration, use from OpenVoiceOS",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install --pre ovos-stt-http-server\n\nThe server only hosts plugins. Install at least one STT plugin alongside it:\n\npip install --pre ovos-stt-plugin-fasterwhisper\n\nOptional extras:\n\n| Extra | Installs | Enables |\n|-------|----------|---------|\n| `mcp` | `pip install --pre \"ovos-stt-http-server[mcp]\"` | embedded [MCP](docs/ai-agents.md) server at `/mcp` (requires `--mcp` flag) |\n| `audio` | `pip install --pre \"ovos-stt-http-server[audio]\"` | non-WAV audio decoding (`pydub`) for the vendor-compat routers |"
+      "content": "uv pip install --prerelease=allow ovos-stt-http-server\n\n`--prerelease=allow` is necessary: these pages describe the prereleases, and the stable release on PyPI is much older.\n\nThe package name is `ovos-stt-http-server`. The command is `ovos-stt-server`.\n\nThe server runs one STT plugin. Install the plugin next to the server, for example:\n\nuv pip install --prerelease=allow ovos-stt-plugin-fasterwhisper\n\n| Extra | Adds |\n|---|---|\n| `mcp` | The [MCP](docs/ai-agents.md) endpoint at `/mcp`. It also needs the `--mcp` flag. |\n| `audio` | `pydub`, to decode [compressed uploads](docs/audio-formats.md). The host also needs `ffmpeg`. |\n\nuv pip install --prerelease=allow \"ovos-stt-http-server[mcp,audio]\""
     },
     {
-      "heading": "Configuration",
-      "content": "The STT plugin is configured exactly as it would be inside an assistant, under\n`mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-deepgram\",\n    \"ovos-stt-plugin-deepgram\": {\"key\": \"xxxxx\"}\n  }\n}"
+      "heading": "Configure the plugin",
+      "content": "The server reads `mycroft.conf`. It gives the section `stt.<plugin name>` to the plugin that `--engine` names.\nIt does not read `stt.module`.\n\n{\n  \"stt\": {\n    \"ovos-stt-plugin-fasterwhisper\": {\n      \"use_cuda\": false,\n      \"compute_type\": \"int8\"\n    }\n  }\n}\n\n[Configuration](docs/configuration.md) lists the command flags, the configuration keys and the language rules."
     }
   ],
   "languages": [],
@@ -48,10 +48,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-04-12T13:22:41Z",
   "last_updated": "2025-03-15T01:36:28.728203Z",
-  "pushed_at": "2026-12-23T22:59:31Z",
+  "pushed_at": "2026-12-25T13:56:10Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.28.5a1",
+  "pypi_latest": "0.28.5a2",
   "pypi_released": "2025-03-15T01:36:28.728203Z",
-  "pypi_latest_released": "2026-12-23T20:45:42.349594Z"
+  "pypi_latest_released": "2026-12-25T13:56:27.768471Z"
 }

@@ -211,7 +211,7 @@
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-12-23T09:31:03+00:00",
+        "tested_at": "2026-12-25T09:52:27+00:00",
         "channel_pinned": false
       },
       "testing": {
@@ -219,7 +219,7 @@
         "state": "pass",
         "level": 3,
         "version_tested": "1.1.0",
-        "tested_at": "2026-12-23T09:29:44+00:00",
+        "tested_at": "2026-12-25T09:51:38+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 14,
@@ -231,7 +231,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "1.1.0",
-        "tested_at": "2026-12-24T09:18:18+00:00",
+        "tested_at": "2026-12-25T09:28:55+00:00",
         "channel_pinned": false
       }
     }

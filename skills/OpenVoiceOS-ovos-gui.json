@@ -23,7 +23,7 @@
   "type_group": "Tool",
   "stars": 3,
   "forks": 6,
-  "open_issues": 17,
+  "open_issues": 18,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,8 +34,8 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Configuration",
-      "content": "Configure the service under `mycroft.conf`.\n\n{\n  \"gui\": {\n    // Override: SYSTEM (set by specific enclosures)\n    // Uncomment or add \"idle_display_skill\" to set the initial homescreen\n    // \"idle_display_skill\": \"skill-ovos-homescreen.openvoiceos\",\n\n    // Extensions are plugins that add GUI platform support for specific devices.\n    // For example, set extension to \"ovos-gui-plugin-shell-companion\" if you use ovos-shell.\n    \"extension\": \"generic\",\n\n    // The default generic extension can provide homescreen functionality if enabled.\n    \"generic\": {\n        \"homescreen_supported\": false\n    },\n\n    // Optionally set a default QT version for connected clients that do not report one.\n    // NOTE: currently only QT5 clients exist\n    \"default_qt_version\": 5\n  },\n\n  // The GUI messagebus\u2026"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-gui\n\nOnly prereleases of `ovos-gui` load GUI adapter plugins. The newest stable release has its own websocket server, and these pages do not describe it.\n\nA screen needs an adapter plugin, and this package contains none. The Qt adapter, [ovos-legacy-mycroft-gui-plugin](https://github.com/OpenVoiceOS/ovos-legacy-mycroft-gui-plugin), has no release on PyPI. For this reason, do not install the `gui` extra, which names that package. Without an adapter the service runs and shows nothing."
     }
   ],
   "languages": [],
@@ -43,12 +43,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-12-01T14:45:06Z",
   "last_updated": "2025-11-05T00:55:11.010832Z",
-  "pushed_at": "2026-12-23T23:29:56Z",
+  "pushed_at": "2026-12-25T13:54:26Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.6.2a2",
+  "pypi_latest": "1.6.2a3",
   "pypi_released": "2025-11-05T00:55:11.010832Z",
-  "pypi_latest_released": "2026-12-23T02:43:51.846772Z",
+  "pypi_latest_released": "2026-12-25T13:54:36.437791Z",
   "pypi_yanked": [
     "0.0.3.post1"
   ]

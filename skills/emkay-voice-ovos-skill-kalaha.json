@@ -246,13 +246,16 @@
       ]
     }
   },
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-06T14:27:16Z",
   "last_updated": "2026-12-13T16:00:17.917110Z",
   "pushed_at": "2026-12-19T10:50:26Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.0",
+  "pypi_released": "2026-12-13T16:00:17.917110Z",
+  "pypi_latest_released": "2026-12-13T16:00:17.917110Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-kalaha.emkay-voice",
     "channels": {
@@ -282,12 +285,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.0",
-        "tested_at": "2026-12-24T09:20:25+00:00",
+        "tested_at": "2026-12-25T09:31:02+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-13T16:00:17.917110Z",
-  "pypi_latest_released": "2026-12-13T16:00:17.917110Z",
-  "requires_python": ">=3.10"
+  }
 }

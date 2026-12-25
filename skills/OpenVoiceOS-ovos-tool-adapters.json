@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-tool-adapters",
   "skill_id": null,
   "name": "ovos-tool-adapters",
-  "description": "Bridges **MCP** (Model Context Protocol) and **UTCP** (Universal Tool Calling Protocol) servers into the OVOS agentic loop as standard `ToolBox` plugins.",
+  "description": "covers: two ToolBox plugins that give an OVOS agent the tools of an MCP server or of UTCP manuals, how to install and configure them",
   "examples": [],
   "tags": [],
   "category": "Other",
@@ -32,7 +32,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install --pre ovos-tool-adapters[mcp]    # MCP support\npip install --pre ovos-tool-adapters[utcp]   # UTCP support\npip install --pre ovos-tool-adapters[mcp,utcp]"
+      "content": "Install the extra for the protocol that you use:\n\nuv pip install --prerelease=allow \"ovos-tool-adapters[mcp]\"\nuv pip install --prerelease=allow \"ovos-tool-adapters[utcp]\"\n\nThe features on these pages are in prereleases, and the package needs a prerelease of `ovos-plugin-manager`. So the command needs `--prerelease=allow`.\n\nRun the command in the environment that runs the agent, then restart the agent. You need an MCP server or a UTCP manual to connect to."
+    },
+    {
+      "heading": "Configuration",
+      "content": "A persona names the toolbox and holds its settings. This persona uses the agentic loop from [ovos-agentic-loop](https://github.com/OpenVoiceOS/ovos-agentic-loop) and a language model from [ovos-openai-plugin](https://github.com/OpenVoiceOS/ovos-openai-plugin):\n\n{\n  \"name\": \"translator\",\n  \"handlers\": [\"ovos-native-toolcall-loop\"],\n  \"ovos-native-toolcall-loop\": {\n    \"brain\": \"ovos-chat-openai-plugin\",\n    \"ovos-chat-openai-plugin\": {\n      \"api_url\": \"http://localhost:11434/v1\"\n    },\n    \"toolboxes\": [\"ovos-mcp-toolbox\"],\n    \"ovos-mcp-toolbox\": {\n      \"transport\": \"http\",\n      \"url\": \"http://localhost:9686/mcp\",\n      \"timeout\": 30\n    }\n  }\n}\n\nThe toolbox settings go inside the section of the loop, beside `toolboxes`. Add `model` and `key` to the section of the language model when yo\u2026"
     }
   ],
   "languages": [],
@@ -40,11 +44,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-03-18T18:34:01Z",
   "last_updated": "2026-07-24T00:01:46.222977Z",
-  "pushed_at": "2026-10-20T07:48:20Z",
+  "pushed_at": "2026-12-25T17:40:42Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.10a2",
+  "pypi_latest": "0.1.10a3",
   "pypi_released": "2026-07-24T00:01:46.222977Z",
-  "pypi_latest_released": "2026-10-20T07:48:52.199849Z",
+  "pypi_latest_released": "2026-12-25T17:40:53.740886Z",
   "requires_python": ">=3.10"
 }

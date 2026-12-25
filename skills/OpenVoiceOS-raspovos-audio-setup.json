@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-raspovos-audio-setup",
   "skill_id": null,
   "name": "raspovos-audio-setup",
-  "description": "Automatic audio configuration for Raspberry Pi devices running OpenVoiceOS.",
+  "description": "covers: what the repository does, how to install it, how to start the menu, where the pages are",
   "examples": [],
   "tags": [
     "audio",
@@ -37,16 +37,16 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "raspOVOS-audio-setup",
-      "content": "Automatic audio configuration for Raspberry Pi devices running OpenVoiceOS.\n\nThis repository has shell tools and systemd units that keep audio working when hardware changes. Plug in a USB soundcard, add a HAT, or move the SD card to different hardware, and the tools select the right output automatically. They also expose more complex setups, such as combined outputs and echo cancellation, through a simple menu.\n\n**Note:** The companion project [ovos-i2csound](https://github.com/OpenVoiceOS/ovos-i2csound) handles hardware detection and driver setup for I2C HATs (Mark 1, Respeaker, HiFiBerry, and others). This repository reads its detection hints from `/etc/OpenVoiceOS/i2c_platform`.\n\n---\n\n## The tools\n\n| Tool | Installed to | What it does |\n|------|--------------|--------------|\n| `ovos-aud\u2026"
+      "heading": "raspovos-audio-setup",
+      "content": "<!-- agent-hint\ncovers: what the repository does, how to install it, how to start the menu, where the pages are\nsource: install.sh, ovos-audio-setup, lib/audio-utils.sh\ngenerated: no\nverify: python3 docs/check_examples.py\nsee: docs/index.md\n-->\n\nShell scripts and systemd units that set up audio on a Raspberry Pi that runs [OpenVoiceOS](https://github.com/OpenVoiceOS). Use them to select the default soundcard and to set the volume of a USB soundcard. You can also play audio through all outputs at the same time, and turn on echo cancellation.\n\n[ovos-i2csound](https://github.com/OpenVoiceOS/ovos-i2csound) is a companion project. It detects I2C sound boards (HATs) at boot and writes the board name to `/etc/OpenVoiceOS/i2c_platform`. The `soundcard-autoconfigure` script reads that file.\n\nThe [r\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-01-17T06:00:40Z",
-  "last_updated": "2026-09-26T15:03:52Z",
-  "pushed_at": "2026-09-26T15:03:52Z",
+  "last_updated": "2026-12-25T16:54:36Z",
+  "pushed_at": "2026-12-25T16:54:36Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

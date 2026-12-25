@@ -238,11 +238,14 @@
   },
   "in_ovos_localize": true,
   "repo_created_at": "2026-11-30T21:33:19Z",
-  "last_updated": "2026-12-15T13:06:22.368153Z",
-  "pushed_at": "2026-12-20T23:15:59Z",
+  "last_updated": "2026-12-23T00:24:15.211821Z",
+  "pushed_at": "2026-12-23T17:20:45Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.7",
+  "pypi_released": "2026-12-23T00:24:15.211821Z",
+  "pypi_latest_released": "2026-12-23T00:24:15.211821Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-home.emkay-voice",
     "channels": {
@@ -271,12 +274,9 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.1.7",
-        "tested_at": "2026-12-24T09:18:33+00:00",
+        "tested_at": "2026-12-25T09:29:26+00:00",
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-23T00:24:15.211821Z",
-  "pypi_latest_released": "2026-12-23T00:24:15.211821Z",
-  "requires_python": ">=3.10"
+  }
 }

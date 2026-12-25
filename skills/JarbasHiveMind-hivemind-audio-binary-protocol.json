@@ -41,11 +41,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install hivemind-audio-binary-protocol\n\nYou also need OVOS STT, TTS, VAD, and WakeWord plugins. Install them as you would in a\nstandard OVOS setup:\n\npip install ovos-stt-plugin-server ovos-tts-plugin-piper ovos-vad-plugin-silero \\\n            ovos-ww-plugin-precise-lite"
+      "content": "Install the plugin in the environment that runs hivemind-core. The features on these pages are in prereleases, so keep\n`--prerelease=allow`.\n\nuv pip install --prerelease=allow hivemind-core hivemind-audio-binary-protocol \\\n    ovos-stt-plugin-server ovos-tts-plugin-server ovos-vad-plugin-silero ovos-ww-plugin-precise-onnx\n\nThe last four packages are the STT, TTS, VAD and wake word plugins that the default `mycroft.conf` names. You can use\nother OpenVoiceOS plugins in their place."
     },
     {
-      "heading": "Configuration reference",
-      "content": "The plugin's config block mirrors the OVOS plugin config convention. Each sub-plugin\n(`stt`, `tts`, `vad`) takes its standard OVOS config:\n\n| Key | Description |\n|---|---|\n| `stt` | STT plugin config. `module` selects the OVOS STT plugin. |\n| `tts` | TTS plugin config. `module` selects the OVOS TTS plugin. |\n| `vad` | VAD plugin config. `module` selects the OVOS VAD plugin. |\n| `wake_word` | WakeWord name (key into `hotwords`). |\n| `hotwords` | Dict of wakeword configurations, keyed by wakeword name. |\n| `utterance_transformers` | List of OVOS utterance transformer plugin names. |\n| `dialog_transformers` | List of OVOS dialog transformer plugin names. |\n| `metadata_transformers` | List of OVOS metadata transformer plugin names. |\n| `audio_transformers` | List of OVOS audio transformer plug\u2026"
+      "heading": "Configuration",
+      "content": "Put this block in `~/.config/hivemind-core/server.json`, then restart `hivemind-core listen`:\n\n{\n  \"binary_protocol\": {\n    \"module\": \"hivemind-audio-binary-protocol-plugin\",\n    \"hivemind-audio-binary-protocol-plugin\": {\n      \"stt\": {\"module\": \"ovos-stt-plugin-server\"},\n      \"tts\": {\"module\": \"ovos-tts-plugin-server\"},\n      \"vad\": {\"module\": \"ovos-vad-plugin-silero\"}\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `stt` | none | The STT plugin. `module` names it. |\n| `tts` | none | The TTS plugin. `module` names it. |\n| `vad` | none | The VAD plugin. `module` names it. |\n| `wake_word`, `wakeword` | `listener.wake_word` of `mycroft.conf` | The wake word of the microphone stream. |\n| `hotwords` | `hotwords` of `mycroft.conf` | The wake word definitions. |\n| `audio_transf\u2026"
     }
   ],
   "languages": [],
@@ -53,10 +53,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-10-24T10:23:15Z",
   "last_updated": "2026-03-04T19:09:21.305984Z",
-  "pushed_at": "2026-12-24T18:14:43Z",
+  "pushed_at": "2026-12-25T14:30:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "2.3.3a1",
+  "pypi_latest": "2.3.3a2",
   "pypi_released": "2026-03-04T19:09:21.305984Z",
-  "pypi_latest_released": "2026-12-24T18:14:45.678396Z"
+  "pypi_latest_released": "2026-12-25T14:30:39.892914Z"
 }

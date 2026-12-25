@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-soundcloud",
   "package_name": "ovos-media-provider-soundcloud",
-  "pypi_version": "0.0.1a8",
+  "pypi_version": "0.0.1a9",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -32,11 +32,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-provider-soundcloud"
+      "content": "uv pip install --prerelease=allow ovos-media-provider-soundcloud \"ovos-ocp-pipeline-plugin>=1.5.0a1\"\n\n`--prerelease=allow` is necessary because the plugin needs prerelease versions of its packages.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nThe plugin needs an internet connection. You give it no account and no API key.\n\n`ovos-ocp-pipeline-plugin` 1.5.0a1 or later loads the provider and reads the media type that it declares."
     },
     {
       "heading": "Configuration",
-      "content": "| Key | Default | Description |\n|-----|---------|-------------|\n| `max_results` | `10` | Maximum number of results returned per search. |"
+      "content": "Put the settings in `mycroft.conf`:\n\n{\n  \"media_providers\": {\n    \"soundcloud\": {\n      \"enabled\": true,\n      \"max_results\": 10\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `enabled` | `true` | `false` stops the load of this provider. |\n| `max_results` | `10` | The number of tracks that the direct track search asks for. |\n\nA search can return more results than `max_results`.\nThe SoundCloud client also returns tracks of accounts and of sets that match.\n\nIf `intents.ovos-ocp-pipeline-plugin` holds a `media_providers` block, the pipeline reads that block\ninstead of the top-level one."
     }
   ],
   "languages": [
@@ -56,12 +56,12 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-22T23:12:12Z",
-  "last_updated": "2026-12-24T00:20:23.578086Z",
-  "pushed_at": "2026-12-24T00:18:48Z",
+  "last_updated": "2026-12-25T13:34:25.127225Z",
+  "pushed_at": "2026-12-25T13:34:04Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a8",
-  "pypi_released": "2026-12-24T16:24:17.494083Z",
-  "pypi_latest_released": "2026-12-24T16:24:17.494083Z",
+  "pypi_latest": "0.0.1a9",
+  "pypi_released": "2026-12-25T13:34:25.127225Z",
+  "pypi_latest_released": "2026-12-25T13:34:25.127225Z",
   "requires_python": ">=3.10"
 }

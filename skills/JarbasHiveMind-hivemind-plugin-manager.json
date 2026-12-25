@@ -36,8 +36,8 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install hivemind-plugin-manager"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow hivemind-plugin-manager\n\nThe command must allow prereleases, because the stable release 0.5.0 on PyPI has no policy plugin type. hivemind-core installs this package as a dependency."
     }
   ],
   "languages": [],
@@ -45,10 +45,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-12-28T15:18:52Z",
   "last_updated": "2026-05-18T19:25:54.867366Z",
-  "pushed_at": "2026-12-15T02:00:41Z",
+  "pushed_at": "2026-12-25T16:06:07Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.13.1a1",
+  "pypi_latest": "0.13.1a2",
   "pypi_released": "2026-05-18T19:25:54.867366Z",
-  "pypi_latest_released": "2026-12-24T16:42:45.238811Z"
+  "pypi_latest_released": "2026-12-25T16:06:18.015107Z"
 }

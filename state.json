@@ -1,5 +1,5 @@
 {
-  "cursor": 792,
+  "cursor": 852,
   "attempted": [
     "0xjc65eth-cypher-trading-noncustodial",
     "0xrushi-EWON-ovos-skills",
@@ -498,7 +498,6 @@
     "OscillateLabsLLC-hangup",
     "OscillateLabsLLC-neon-phal-plugin-notifications",
     "OscillateLabsLLC-ocp-mac-visualizer",
-    "OscillateLabsLLC-ovos-cookiecutter-template-skill",
     "OscillateLabsLLC-ovos-gui-visage",
     "OscillateLabsLLC-ovos-mac",
     "OscillateLabsLLC-ovos-mac-control",
@@ -696,6 +695,7 @@
     "emilpan1-Ovoshki",
     "emkay-voice-atlas",
     "emkay-voice-blocks",
+    "emkay-voice-books",
     "emkay-voice-bricks-data",
     "emkay-voice-code",
     "emkay-voice-design",

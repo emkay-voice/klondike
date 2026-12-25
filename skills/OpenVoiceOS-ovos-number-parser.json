@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-number-parser",
   "skill_id": null,
   "name": "ovos-number-parser",
-  "description": "covers: what ovos-number-parser does, how to install it, a first example with its output, and where the docs are",
+  "description": "covers: what ovos-number-parser does, how to install it, one example with its output, and where the docs are",
   "examples": [],
   "tags": [
     "openvoiceos"
@@ -34,7 +34,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "uv pip install --prerelease=allow ovos-number-parser"
+      "content": "uv pip install --prerelease=allow ovos-number-parser\n\nThe command needs `--prerelease=allow` because this documentation describes a\nprerelease. The newest stable release does not use numtag and has no\n`extract_number_spans`."
     }
   ],
   "languages": [],
@@ -42,11 +42,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-11-06T21:07:15Z",
   "last_updated": "2026-08-13T16:19:32.364255Z",
-  "pushed_at": "2026-12-25T04:39:39Z",
+  "pushed_at": "2026-12-25T18:25:24Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "24.7.1a1",
+  "pypi_latest": "24.7.1a3",
   "pypi_released": "2026-08-13T16:19:32.364255Z",
-  "pypi_latest_released": "2026-12-22T22:43:21.297576Z",
+  "pypi_latest_released": "2026-12-25T18:25:23.209256Z",
   "requires_python": ">=3.10"
 }

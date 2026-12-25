@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-hardware-helpers",
   "skill_id": null,
   "name": "ovos-hardware-helpers",
-  "description": "`ovos-hardware-helpers` defines the abstract base classes that OVOS (OpenVoiceOS) PHAL plugins implement for LEDs, fans, and switches. It also provides a set of ready-to-use LED animation classes. It replaces the hardware interfaces previously in ovos-plugin-manager and uses ovos-color-parser to handle colors.",
+  "description": "covers: what the library gives a hardware driver, the install line, one LED example and the page list",
   "examples": [],
   "tags": [
     "openvoiceos"
@@ -22,7 +22,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 0,
-  "open_issues": 2,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,7 +34,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos_hardware_helpers"
+      "content": "uv pip install ovos_hardware_helpers\n\nInstall it in the environment of the plugin that imports it."
     }
   ],
   "languages": [],
@@ -42,7 +42,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-12-15T01:28:49Z",
   "last_updated": "2026-03-12T00:05:53.890106Z",
-  "pushed_at": "2026-09-14T11:10:56Z",
+  "pushed_at": "2026-12-25T13:51:25Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.0.2",

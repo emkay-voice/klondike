@@ -34,7 +34,7 @@
   "type_group": "Tool",
   "stars": 7,
   "forks": 7,
-  "open_issues": 5,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -46,7 +46,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install HiveMind-cli\n\nFrom source:\n\ngit clone https://github.com/JarbasHiveMind/HiveMind-cli\ncd HiveMind-cli\npip install -e .\n\nHiveMind CLI tracks the HiveMind bus-client 2.x stack (`ovos-bus-client>=2.0`).\n`pyproject.toml` is the single source of truth for dependencies. There is no\n`requirements.txt`."
+      "content": "uv pip install --prerelease=allow HiveMind-cli\n\nThe prerelease is necessary because the stable release on PyPI, 0.4.1, is an older program with no `hivemind-cli`\ncommand."
     }
   ],
   "languages": [],
@@ -54,10 +54,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-02-01T17:44:34Z",
   "last_updated": "2020-06-10T03:30:50.531861Z",
-  "pushed_at": "2026-12-23T21:57:59Z",
+  "pushed_at": "2026-12-25T16:30:52Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.0.5a1",
+  "pypi_latest": "1.0.5a2",
   "pypi_released": "2020-06-10T03:30:50.531861Z",
-  "pypi_latest_released": "2026-12-24T18:06:46.704946Z"
+  "pypi_latest_released": "2026-12-25T16:30:55.642706Z"
 }

@@ -65,9 +65,9 @@
   "pushed_at": "2026-12-23T19:24:19Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.3.2a3",
+  "pypi_latest": "0.3.2a4",
   "pypi_released": "2025-06-09T20:23:40.872154Z",
-  "pypi_latest_released": "2026-12-23T19:22:39.716250Z",
+  "pypi_latest_released": "2026-12-25T12:16:16.136918Z",
   "compat": {
     "badge_id": "ovos-skill-fallback-unknown.openvoiceos",
     "channels": {
@@ -92,7 +92,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.3.2a3",
-        "tested_at": "2026-12-24T09:35:38+00:00",
+        "tested_at": "2026-12-25T09:43:36+00:00",
         "channel_pinned": true
       }
     }
