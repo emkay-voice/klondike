@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-microphone-plugin-alsa",
   "skill_id": null,
   "name": "ovos-microphone-plugin-alsa",
-  "description": "This plugin captures audio from an ALSA device for OpenVoiceOS (OVOS). It",
+  "description": "covers: what the plugin does, install, mycroft.conf keys and one Python example",
   "examples": [],
   "tags": [
     "audio",
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-microphone-plugin-alsa"
+      "content": "uv pip install ovos-microphone-plugin-alsa\n\nRun the command in the environment that runs the listener. Then restart the listener. The `linux` extra of [ovos-dinkum-listener](https://github.com/OpenVoiceOS/ovos-dinkum-listener) also installs the plugin.\n\nThe install builds [pyalsaaudio](https://pypi.org/project/pyalsaaudio/) from source. The system needs a C compiler and the ALSA development headers. On Debian and Ubuntu, the headers are in `libasound2-dev`."
     },
     {
       "heading": "Configuration",
-      "content": "Add this block to your `mycroft.conf`, or merge it with your existing\n`listener` section.\n\n\"listener\": {\n    \"microphone\": {\n        \"module\": \"ovos-microphone-plugin-alsa\",\n        \"device\": \"pulse\",                  # name/alias of the device; default = \"default\"\n        \"period_size\": 1024,                # frames per period; default = 1024\n        \"timeout\": 5.0,                     # blocks x seconds and raises the Empty exception if no item was available within that time; default = 5.0\n        \"multiplier\": 1.0,                  # Increase/decrease loudness of audio; default = 1.0\n        \"audio_retries\": 0,                 # Number of times to retry listening; default = 0\n        \"audio_retry_delay\": 0.0            # Seconds to wait between retries; default = 0.0\n    }\n}"
+      "content": "Set the module name in `mycroft.conf`. Put the plugin settings in a block under `listener.microphone`, and give the block the module name. The plugin does not read a setting that is directly in `listener.microphone`.\n\n{\n  \"listener\": {\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-alsa\",\n      \"ovos-microphone-plugin-alsa\": {\n        \"device\": \"default\",\n        \"period_size\": 1024,\n        \"multiplier\": 1.0\n      }\n    }\n  }\n}\n\nRestart the listener after you change a value.\n\n| Plugin key | Default | Effect |\n| :--- | :--- | :--- |\n| `device` | `\"default\"` | ALSA PCM name of the capture device. |\n| `period_size` | `1024` | Frames in one ALSA period. |\n| `timeout` | `5.0` | Seconds that `read_chunk()` waits for a chunk before it returns `None`. |\n| `multiplier` | `1.0` | Facto\u2026"
     }
   ],
   "languages": [],
@@ -48,7 +48,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-05-17T19:04:47Z",
   "last_updated": "2025-11-04T15:15:40.957188Z",
-  "pushed_at": "2026-10-01T21:48:03Z",
+  "pushed_at": "2026-12-24T18:17:14Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.4a7",

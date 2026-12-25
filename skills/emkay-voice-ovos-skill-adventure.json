@@ -247,11 +247,14 @@
   },
   "in_ovos_localize": true,
   "repo_created_at": "2026-12-05T21:15:06Z",
-  "last_updated": "2026-12-11T21:03:27.894215Z",
-  "pushed_at": "2026-12-19T11:21:58Z",
+  "last_updated": "2026-12-23T00:25:59.018823Z",
+  "pushed_at": "2026-12-23T17:19:22Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.5",
+  "pypi_released": "2026-12-23T00:25:59.018823Z",
+  "pypi_latest_released": "2026-12-23T00:25:59.018823Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-adventure.emkay-voice",
     "channels": {
@@ -284,8 +287,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-23T00:25:59.018823Z",
-  "pypi_latest_released": "2026-12-23T00:25:59.018823Z",
-  "requires_python": ">=3.10"
+  }
 }

@@ -57,7 +57,7 @@
     "sv-se"
   ],
   "locale_content": {},
-  "in_ovos_localize": false,
+  "in_ovos_localize": true,
   "repo_created_at": "2026-12-07T20:19:35Z",
   "last_updated": "2026-12-11T20:56:57.290722Z",
   "pushed_at": "2026-12-19T11:29:20Z",

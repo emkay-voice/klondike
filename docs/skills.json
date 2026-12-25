@@ -77,10 +77,13 @@
     "in_ovos_localize": true,
     "repo_created_at": "2026-11-21T17:20:29Z",
     "last_updated": "2026-12-10T09:17:07.403656Z",
-    "pushed_at": "2026-12-19T10:56:29Z",
-    "is_new_repo": true,
+    "pushed_at": "2026-12-23T17:19:14Z",
+    "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.3",
+    "pypi_released": "2026-12-10T09:17:07.403656Z",
+    "pypi_latest_released": "2026-12-10T09:17:07.403656Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-1001-nights.emkay-voice",
       "channels": {
@@ -113,10 +116,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-10T09:17:07.403656Z",
-    "pypi_latest_released": "2026-12-10T09:17:07.403656Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-365tomorrows-stories",
@@ -237,6 +237,9 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.1",
+    "pypi_released": "2026-12-09T21:16:13.140470Z",
+    "pypi_latest_released": "2026-12-09T21:16:13.140470Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-365tomorrows-stories.emkay-voice",
       "channels": {
@@ -269,10 +272,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-09T21:16:13.140470Z",
-    "pypi_latest_released": "2026-12-09T21:16:13.140470Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-about-emkay",
@@ -308,7 +308,7 @@
     "type_group": "Skill",
     "stars": 0,
     "forks": 1,
-    "open_issues": 2,
+    "open_issues": 0,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -564,11 +564,14 @@
     },
     "in_ovos_localize": true,
     "repo_created_at": "2026-11-16T20:36:50Z",
-    "last_updated": "2026-12-09T21:14:00.025362Z",
-    "pushed_at": "2026-12-20T15:57:23Z",
+    "last_updated": "2026-12-23T17:08:40.844250Z",
+    "pushed_at": "2026-12-23T17:06:01Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.3",
+    "pypi_released": "2026-12-23T17:08:40.844250Z",
+    "pypi_latest_released": "2026-12-23T17:08:40.844250Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-about-emkay.emkay-voice",
       "channels": {
@@ -601,10 +604,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-23T17:08:40.844250Z",
-    "pypi_latest_released": "2026-12-23T17:08:40.844250Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-adventure",
@@ -855,11 +855,14 @@
     },
     "in_ovos_localize": true,
     "repo_created_at": "2026-12-05T21:15:06Z",
-    "last_updated": "2026-12-11T21:03:27.894215Z",
-    "pushed_at": "2026-12-19T11:21:58Z",
+    "last_updated": "2026-12-23T00:25:59.018823Z",
+    "pushed_at": "2026-12-23T17:19:22Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.5",
+    "pypi_released": "2026-12-23T00:25:59.018823Z",
+    "pypi_latest_released": "2026-12-23T00:25:59.018823Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-adventure.emkay-voice",
       "channels": {
@@ -892,10 +895,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-23T00:25:59.018823Z",
-    "pypi_latest_released": "2026-12-23T00:25:59.018823Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-ai-teacher",
@@ -1194,8 +1194,11 @@
     "last_updated": "2026-12-20T20:24:40.836014Z",
     "pushed_at": "2026-12-20T20:18:11Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a11",
+    "pypi_released": "2026-12-20T20:24:40.836014Z",
+    "pypi_latest_released": "2026-12-20T20:24:40.836014Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-ai-teacher.emkay-voice",
       "channels": {
@@ -1229,10 +1232,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-20T20:24:40.836014Z",
-    "pypi_latest_released": "2026-12-20T20:24:40.836014Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-alerts",
@@ -1873,6 +1873,9 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.2",
+    "pypi_released": "2026-12-09T21:11:30.939528Z",
+    "pypi_latest_released": "2026-12-09T21:11:30.939528Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-andersen-tales.emkay-voice",
       "channels": {
@@ -1905,10 +1908,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-09T21:11:30.939528Z",
-    "pypi_latest_released": "2026-12-09T21:11:30.939528Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "andlo-andlo.github.io",
@@ -1951,8 +1951,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-20T16:50:53Z",
-    "last_updated": "2026-12-24T21:50:21Z",
-    "pushed_at": "2026-12-24T21:50:21Z",
+    "last_updated": "2026-12-25T03:50:30Z",
+    "pushed_at": "2026-12-25T03:50:30Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -2019,6 +2019,9 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.2",
+    "pypi_released": "2026-12-10T09:17:23.067041Z",
+    "pypi_latest_released": "2026-12-10T09:17:23.067041Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-andrew-lang-tales.emkay-voice",
       "channels": {
@@ -2051,10 +2054,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-10T09:17:23.067041Z",
-    "pypi_latest_released": "2026-12-10T09:17:23.067041Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "smartgic-ansible-playbook-docker-ovos",
@@ -2510,6 +2510,9 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.1",
+    "pypi_released": "2026-12-09T21:16:22.773849Z",
+    "pypi_latest_released": "2026-12-09T21:16:22.773849Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-arxiv-papers.emkay-voice",
       "channels": {
@@ -2542,10 +2545,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-09T21:16:22.773849Z",
-    "pypi_latest_released": "2026-12-09T21:16:22.773849Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-personal",
@@ -3262,10 +3262,13 @@
     "in_ovos_localize": true,
     "repo_created_at": "2026-11-22T15:36:23Z",
     "last_updated": "2026-12-09T21:22:00.494318Z",
-    "pushed_at": "2026-12-19T10:56:08Z",
-    "is_new_repo": true,
+    "pushed_at": "2026-12-23T17:19:31Z",
+    "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.2",
+    "pypi_released": "2026-12-09T21:22:00.494318Z",
+    "pypi_latest_released": "2026-12-09T21:22:00.494318Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-autovolume.emkay-voice",
       "channels": {
@@ -3298,10 +3301,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-09T21:22:00.494318Z",
-    "pypi_latest_released": "2026-12-09T21:22:00.494318Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "RaptorBlingx-AVAROS",
@@ -3719,13 +3719,16 @@
         ]
       }
     },
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-12-06T15:41:17Z",
     "last_updated": "2026-12-13T15:58:43.555833Z",
     "pushed_at": "2026-12-19T10:50:42Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0",
+    "pypi_released": "2026-12-13T15:58:43.555833Z",
+    "pypi_latest_released": "2026-12-13T15:58:43.555833Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-backgammon.emkay-voice",
       "channels": {
@@ -3759,10 +3762,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-13T15:58:43.555833Z",
-    "pypi_latest_released": "2026-12-13T15:58:43.555833Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-skill-bandcamp",
@@ -3896,6 +3896,9 @@
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.2.2",
+    "pypi_released": "2026-12-10T09:17:19.921892Z",
+    "pypi_latest_released": "2026-12-10T09:17:19.921892Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-bechstein-tales.emkay-voice",
       "channels": {
@@ -3924,10 +3927,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-10T09:17:19.921892Z",
-    "pypi_latest_released": "2026-12-10T09:17:19.921892Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "emkay-voice-blocks",
@@ -4233,6 +4233,9 @@
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a7",
+    "pypi_released": "2026-12-09T21:58:51.553614Z",
+    "pypi_latest_released": "2026-12-09T21:58:51.553614Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-body-teacher.emkay-voice",
       "channels": {
@@ -4265,10 +4268,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-09T21:58:51.553614Z",
-    "pypi_latest_released": "2026-12-09T21:58:51.553614Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-brain-teacher",
@@ -4564,6 +4564,9 @@
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a7",
+    "pypi_released": "2026-12-11T07:37:07.259778Z",
+    "pypi_latest_released": "2026-12-11T07:37:07.259778Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-brain-teacher.emkay-voice",
       "channels": {
@@ -4596,10 +4599,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-11T07:37:07.259778Z",
-    "pypi_latest_released": "2026-12-11T07:37:07.259778Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "emkay-voice-ovos-skill-bricks",
@@ -5534,7 +5534,7 @@
     "type_group": "Skill",
     "stars": 1,
     "forks": 2,
-    "open_issues": 2,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -5543,7 +5543,12 @@
     "settings_fields": [],
     "settings": null,
     "gui": "basic",
-    "setup_notes": [],
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "uv pip install --prerelease=allow ovos-skill-camera ovos-PHAL-plugin-camera\n\nThe `--prerelease=allow` flag is necessary for two reasons.\nThe stable release of the skill does not read a countdown from the sentence and does not answer where the pictures are.\nThe stable release of the plugin requires a plugin manager that is older than the one this skill requires.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe skill does not use the camera itself. A PHAL plugin on the message bus does that:\n\n- [ovos-PHAL-plugin-camera](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-camera) takes the picture with OpenCV or libcamera.\n- [ovos-PHAL-plugin-termux](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-termux) answers the same requests on Termux. PyPI has no re\u2026"
+      }
+    ],
     "languages": [
       "ca-es",
       "da-dk",
@@ -5717,7 +5722,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2018-03-27T15:44:21Z",
     "last_updated": "2025-01-24T16:57:37.905723Z",
-    "pushed_at": "2026-12-23T21:07:37Z",
+    "pushed_at": "2026-12-24T18:20:41Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.4.1a3",
@@ -11380,7 +11385,7 @@
     "type_group": "Infrastructure",
     "stars": 8,
     "forks": 2,
-    "open_issues": 33,
+    "open_issues": 34,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -11409,10 +11414,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-14T19:56:56Z",
-    "last_updated": "2026-12-23T22:37:11Z",
-    "pushed_at": "2026-12-23T22:37:11Z",
+    "last_updated": "2026-12-25T09:55:51Z",
+    "pushed_at": "2026-12-25T09:55:51Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-adventure-plugin-emkay-in-space",
@@ -15824,7 +15829,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 1,
-    "open_issues": 6,
+    "open_issues": 9,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -15848,7 +15853,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-10-24T10:23:15Z",
     "last_updated": "2026-03-04T19:09:21.305984Z",
-    "pushed_at": "2026-12-23T19:43:28Z",
+    "pushed_at": "2026-12-24T18:14:43Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "2.3.3a1",
@@ -16071,8 +16076,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2023-09-10T23:05:41Z",
-    "last_updated": "2026-12-24T22:41:28Z",
-    "pushed_at": "2026-12-24T22:41:28Z",
+    "last_updated": "2026-12-25T05:02:15Z",
+    "pushed_at": "2026-12-25T05:02:15Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -16341,7 +16346,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 1,
-    "open_issues": 4,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -16353,11 +16358,7 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install hivemind-mic-satellite\n\nRequires Python 3.11 or later.\n\n---"
-      },
-      {
-        "heading": "Minimal configuration",
-        "content": "The satellite shares the standard OpenVoiceOS config file `~/.config/mycroft/mycroft.conf`. At minimum you need a microphone plugin and a VAD plugin:\n\n{\n  \"microphone\": {\n    \"module\": \"ovos-microphone-plugin-alsa\"\n  },\n  \"VAD\": {\n    \"module\": \"ovos-vad-plugin-silero\"\n  }\n}\n\n`lang` in the same file is the language of the satellite. The satellite sends no\nlanguage with the microphone audio, so the server transcribes it in the language\nof its own STT plugin. See [Language](docs/configuration.md#language).\n\nSee [docs/configuration.md](docs/configuration.md) for all options, plugin selection, and audio device tuning.\n\n---"
+        "content": "Python 3.11 or later is necessary. You need a prerelease, so keep `--prerelease=allow`.\n\nuv pip install --prerelease=allow hivemind-mic-satellite ovos-microphone-plugin-alsa ovos-vad-plugin-silero\n\nThe ALSA plugin builds `pyalsaaudio` from source. On Debian and Raspberry Pi OS, install `build-essential`,\n`python3-dev` and `libasound2-dev` first. To play sound, the device also needs a command line audio player, for example\n`aplay` and `mpg123`."
       }
     ],
     "languages": [],
@@ -16365,7 +16366,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-10-24T05:30:50Z",
     "last_updated": "2025-07-02T15:25:03.138216Z",
-    "pushed_at": "2026-12-23T19:47:33Z",
+    "pushed_at": "2026-12-24T18:55:03Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.10.11a1",
@@ -16843,7 +16844,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-04-22T18:06:50Z",
     "last_updated": "2025-12-18T08:59:26.331086Z",
-    "pushed_at": "2026-12-25T01:10:44Z",
+    "pushed_at": "2026-12-25T02:14:48Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.3.26a2",
@@ -21035,8 +21036,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-18T20:54:26Z",
-    "last_updated": "2026-12-24T18:53:07Z",
-    "pushed_at": "2026-12-24T18:53:07Z",
+    "last_updated": "2026-12-25T01:29:33Z",
+    "pushed_at": "2026-12-25T01:29:33Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -27669,10 +27670,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-23T00:49:12Z",
-    "last_updated": "2026-12-23T11:44:26Z",
-    "pushed_at": "2026-12-23T11:44:26Z",
+    "last_updated": "2026-12-25T09:47:40Z",
+    "pushed_at": "2026-12-25T09:47:40Z",
     "is_new_repo": true,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-skill-number-facts",
@@ -27714,7 +27715,7 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-skill-number-facts"
+        "content": "uv pip install --prerelease=allow ovos-skill-number-facts\n\nThe stable release 0.1.12 on PyPI requires `ovos-workshop` below 8.0.0. The code that these pages describe is in the prereleases.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The skill id is `ovos-skill-number-facts.openvoiceos`.\n\nThe skill needs an internet connection. It needs no API key."
       }
     ],
     "languages": [
@@ -27901,7 +27902,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2018-04-01T02:23:14Z",
     "last_updated": "2025-06-08T23:13:39.080812Z",
-    "pushed_at": "2026-12-23T10:37:32Z",
+    "pushed_at": "2026-12-24T18:21:14Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.6.4a2",
@@ -28220,8 +28221,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-24T23:28:23Z",
-    "last_updated": "2026-12-25T01:05:57Z",
-    "pushed_at": "2026-12-25T01:05:57Z",
+    "last_updated": "2026-12-25T10:11:31Z",
+    "pushed_at": "2026-12-25T10:11:31Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -28687,7 +28688,7 @@
     "id": "emkay-voice-ovos-assist-pipeline-plugin",
     "skill_id": null,
     "name": "ovos-assist-pipeline-plugin",
-    "description": "OpenVoiceOS pipeline plugin: what Home Assistant's Assist recognizes (lights, heating, rooms\u2026) goes to Home Assistant \u2013 made for Emkay, works on any OVOS",
+    "description": "OpenVoiceOS pipeline plugin: what Home Assistant's Assist recognizes goes to Home Assistant \u2013 or Home Assistant as the brain",
     "examples": [],
     "tags": [
       "assist",
@@ -28701,7 +28702,7 @@
     "category": "Other",
     "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-assist-pipeline-plugin/main/icon.png",
     "icon_source": "readme",
-    "icon_color": "#000000",
+    "icon_color": "#18BCF2",
     "source": "https://github.com/emkay-voice/ovos-assist-pipeline-plugin",
     "package_name": "ovos-assist-pipeline-plugin",
     "pypi_version": "0.2.1",
@@ -28732,11 +28733,14 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T21:01:03Z",
-    "last_updated": "2026-12-09T21:22:21.285070Z",
-    "pushed_at": "2026-12-19T11:02:28Z",
+    "last_updated": "2026-12-24T13:31:05.181788Z",
+    "pushed_at": "2026-12-24T13:30:12Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
+    "is_recently_updated": false,
     "pypi_latest": "0.2.1",
+    "pypi_released": "2026-12-24T13:31:05.181788Z",
+    "pypi_latest_released": "2026-12-24T13:31:05.181788Z",
+    "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-assist-pipeline-plugin",
       "channels": {
@@ -28764,10 +28768,7 @@
           "channel_pinned": false
         }
       }
-    },
-    "pypi_released": "2026-12-24T13:31:05.181788Z",
-    "pypi_latest_released": "2026-12-24T13:31:05.181788Z",
-    "requires_python": ">=3.10"
+    }
   },
   {
     "id": "OpenVoiceOS-ovos-audio",
@@ -29006,7 +29007,7 @@
     "repo_created_at": "2026-11-22T15:26:48Z",
     "last_updated": "2026-12-19T09:06:46.254315Z",
     "pushed_at": "2026-12-20T23:15:06Z",
-    "is_new_repo": true,
+    "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.3",
     "pypi_released": "2026-12-19T09:06:46.254315Z",
@@ -29125,8 +29126,8 @@
     "repo_created_at": "2026-12-22T17:32:22Z",
     "last_updated": "2026-12-22T17:50:10.059234Z",
     "pushed_at": "2026-12-22T17:47:32Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0",
     "pypi_released": "2026-12-22T17:50:10.059234Z",
     "pypi_latest_released": "2026-12-22T17:50:10.059234Z",
@@ -29196,7 +29197,7 @@
     "repo_created_at": "2026-11-22T15:12:15Z",
     "last_updated": "2026-12-09T21:15:59.962039Z",
     "pushed_at": "2026-12-20T23:15:39Z",
-    "is_new_repo": true,
+    "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.1",
     "pypi_released": "2026-12-09T21:15:59.962039Z",
@@ -29540,10 +29541,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2024-12-22T18:14:53Z",
-    "last_updated": "2026-12-20T21:11:39Z",
-    "pushed_at": "2026-12-20T21:11:39Z",
+    "last_updated": "2026-12-25T08:11:18Z",
+    "pushed_at": "2026-12-25T08:11:18Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-ovos-build-buddy-plugin-ikea",
@@ -29590,9 +29591,9 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-21T14:03:59Z",
     "last_updated": "2026-12-22T16:14:08.941670Z",
-    "pushed_at": "2026-12-22T16:09:51Z",
+    "pushed_at": "2026-12-22T17:30:06Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a2",
     "pypi_released": "2026-12-22T16:14:08.941670Z",
     "pypi_latest_released": "2026-12-22T16:14:08.941670Z",
@@ -29644,8 +29645,8 @@
     "repo_created_at": "2026-12-21T14:03:54Z",
     "last_updated": "2026-12-21T19:55:38.073409Z",
     "pushed_at": "2026-12-21T19:54:43Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a1",
     "pypi_released": "2026-12-21T19:55:38.073409Z",
     "pypi_latest_released": "2026-12-21T19:55:38.073409Z",
@@ -29812,8 +29813,8 @@
     "repo_created_at": "2026-12-20T22:42:41Z",
     "last_updated": "2026-12-20T23:10:51.614325Z",
     "pushed_at": "2026-12-21T00:14:02Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a1",
     "pypi_released": "2026-12-20T23:10:51.614325Z",
     "pypi_latest_released": "2026-12-20T23:10:51.614325Z",
@@ -29922,7 +29923,7 @@
     "last_updated": "2026-12-23T20:10:41.359939Z",
     "pushed_at": "2026-12-23T20:09:29Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0",
     "pypi_released": "2026-12-23T20:10:41.359939Z",
     "pypi_latest_released": "2026-12-23T20:10:41.359939Z",
@@ -29976,7 +29977,7 @@
     "last_updated": "2026-12-23T19:34:35.682833Z",
     "pushed_at": "2026-12-23T19:33:39Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0",
     "pypi_released": "2026-12-23T19:34:35.682833Z",
     "pypi_latest_released": "2026-12-23T19:34:35.682833Z",
@@ -30093,7 +30094,7 @@
     "id": "OpenVoiceOS-ovos-chromadb-embeddings-plugin",
     "skill_id": null,
     "name": "ovos-chromadb-embeddings-plugin",
-    "description": "ChromaDB-backed `EmbeddingsDB` vector store plugin for OpenVoiceOS.",
+    "description": "covers: what the plugin does, how to install it, its entry point, its config keys and one example",
     "examples": [],
     "tags": [
       "chromadb",
@@ -30129,11 +30130,11 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-chromadb-embeddings-plugin"
+        "content": "uv pip install --prerelease=allow ovos-chromadb-embeddings-plugin\n\nThe flag is necessary because the stable release 0.0.0 on PyPI does not have the `config` argument or the collections.\nInstall the package in the Python environment of the program that uses the store."
       },
       {
         "heading": "Configuration",
-        "content": "Pass a `config` dict to `ChromaEmbeddingsDB(config=...)` or set it in your OVOS\nconfiguration under the plugin key.\n\n| Key | Type | Default | Description |\n|---|---|---|---|\n| `path` | `str` | `\"./chromadb_storage\"` | Local persistence directory (PersistentClient mode). |\n| `host` | `str` | none | Remote ChromaDB server host. When set, uses HttpClient instead of PersistentClient. |\n| `port` | `int` | `8000` | Port for the remote ChromaDB server (HttpClient mode only). |\n| `default_collection_name` | `str` | `\"embeddings\"` | Name of the collection created/used on init. |\n| `hnsw:space` | `str` | `\"cosine\"` | Distance metric for HNSW index. Accepted: `\"cosine\"`, `\"l2\"`, `\"ip\"`. Set via collection metadata. |\n\n### Local (persistent) mode\n\ndb = ChromaEmbeddingsDB(config={\"path\": \"/var/lib/ovos\u2026"
+        "content": "The plugin registers this entry point.\n\n| Entry point group | Name | Class |\n| :--- | :--- | :--- |\n| `opm.embeddings` | `ovos-chromadb-embeddings-plugin` | `ovos_chromadb_embeddings:ChromaEmbeddingsDB` |\n\nThe plugin does not read `mycroft.conf`.\nThe program that loads the store gives it a `config` dict.\n\nOne such program is the persona memory plugin `ovos-memory-plugin-local-rag`.\nIn an [ovos-persona](https://github.com/OpenVoiceOS/ovos-persona) persona file, this block selects the store and sets its directory.\nThe persona file also needs its other keys, such as `handlers`.\n\n{\n  \"memory_module\": \"ovos-memory-plugin-local-rag\",\n  \"ovos-memory-plugin-local-rag\": {\n    \"embeddings_db_plugin\": \"ovos-chromadb-embeddings-plugin\",\n    \"embeddings_db_config\": {\n      \"path\": \"/home/ovos/.local/sh\u2026"
       }
     ],
     "languages": [],
@@ -30141,7 +30142,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-07-19T22:57:49Z",
     "last_updated": "2024-10-25T22:14:27.453164Z",
-    "pushed_at": "2026-10-22T20:14:53Z",
+    "pushed_at": "2026-12-24T18:17:02Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.3.1a2",
@@ -32320,12 +32321,12 @@
       "sv-se"
     ],
     "locale_content": {},
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-12-18T13:58:37Z",
     "last_updated": "2026-12-19T13:36:29.524981Z",
     "pushed_at": "2026-12-19T13:34:55Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.1",
     "pypi_released": "2026-12-19T13:36:29.524981Z",
     "pypi_latest_released": "2026-12-19T13:36:29.524981Z",
@@ -32444,8 +32445,8 @@
     "locale_content": {},
     "in_ovos_localize": true,
     "repo_created_at": "2026-12-15T16:32:52Z",
-    "last_updated": "2026-12-23T19:18:56Z",
-    "pushed_at": "2026-12-23T19:18:56Z",
+    "last_updated": "2026-12-24T15:29:37Z",
+    "pushed_at": "2026-12-24T15:29:37Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -32497,8 +32498,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-24T21:23:52Z",
-    "last_updated": "2026-12-25T01:18:11Z",
-    "pushed_at": "2026-12-25T01:18:11Z",
+    "last_updated": "2026-12-25T10:03:18Z",
+    "pushed_at": "2026-12-25T10:03:18Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -32996,7 +32997,7 @@
     "last_updated": "2026-12-21T09:41:11.575013Z",
     "pushed_at": "2026-12-21T09:39:45Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.6",
     "pypi_released": "2026-12-21T09:41:11.575013Z",
     "pypi_latest_released": "2026-12-21T09:41:11.575013Z",
@@ -33049,7 +33050,7 @@
     "last_updated": "2026-12-21T09:34:23.641558Z",
     "pushed_at": "2026-12-21T09:32:57Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a3",
     "pypi_released": "2026-12-21T09:34:23.641558Z",
     "pypi_latest_released": "2026-12-21T09:34:23.641558Z",
@@ -33102,7 +33103,7 @@
     "last_updated": "2026-12-21T09:33:38.492941Z",
     "pushed_at": "2026-12-21T09:32:48Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a3",
     "pypi_released": "2026-12-21T09:33:38.492941Z",
     "pypi_latest_released": "2026-12-21T09:33:38.492941Z",
@@ -33366,7 +33367,7 @@
     "last_updated": "2026-12-21T09:41:11.135580Z",
     "pushed_at": "2026-12-21T09:39:53Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a3",
     "pypi_released": "2026-12-21T09:41:11.135580Z",
     "pypi_latest_released": "2026-12-21T09:41:11.135580Z",
@@ -33495,7 +33496,7 @@
     "type_group": "Infrastructure",
     "stars": 335,
     "forks": 59,
-    "open_issues": 6,
+    "open_issues": 11,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -33514,8 +33515,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2023-11-07T20:31:20Z",
-    "last_updated": "2026-12-23T23:51:53Z",
-    "pushed_at": "2026-12-23T23:51:53Z",
+    "last_updated": "2026-12-24T18:48:06Z",
+    "pushed_at": "2026-12-24T18:48:06Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -33937,7 +33938,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-03-18T01:39:28Z",
     "last_updated": "2026-12-24T01:07:41.834101Z",
-    "pushed_at": "2026-12-25T00:42:57Z",
+    "pushed_at": "2026-12-25T08:54:21Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a47",
@@ -35245,7 +35246,7 @@
     "archived": false,
     "author": "emkay-voice",
     "tier": 1,
-    "component_type": "OCP Media Plugin",
+    "component_type": "Audio Plugin",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
@@ -35418,10 +35419,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-22T15:33:56Z",
-    "last_updated": "2026-12-22T15:51:51.913510Z",
-    "pushed_at": "2026-12-22T15:50:48Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "last_updated": "2026-12-22T20:55:29.348529Z",
+    "pushed_at": "2026-12-22T20:54:34Z",
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.1",
     "pypi_released": "2026-12-22T20:55:29.348529Z",
     "pypi_latest_released": "2026-12-22T20:55:29.348529Z",
@@ -35449,7 +35450,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -35486,7 +35487,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-06-25T22:45:39Z",
     "last_updated": "2026-12-24T18:34:45.511459Z",
-    "pushed_at": "2026-12-24T18:34:13Z",
+    "pushed_at": "2026-12-24T18:46:49Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.1a13",
@@ -35538,8 +35539,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T10:19:23Z",
-    "last_updated": "2026-12-09T21:13:28.268634Z",
-    "pushed_at": "2026-12-19T11:00:24Z",
+    "last_updated": "2026-12-23T01:04:49.198309Z",
+    "pushed_at": "2026-12-23T01:03:42Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.3.1",
@@ -35988,7 +35989,7 @@
     "id": "OpenVoiceOS-ovos-microphone-plugin-alsa",
     "skill_id": null,
     "name": "ovos-microphone-plugin-alsa",
-    "description": "This plugin captures audio from an ALSA device for OpenVoiceOS (OVOS). It",
+    "description": "covers: what the plugin does, install, mycroft.conf keys and one Python example",
     "examples": [],
     "tags": [
       "audio",
@@ -36022,11 +36023,11 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-microphone-plugin-alsa"
+        "content": "uv pip install ovos-microphone-plugin-alsa\n\nRun the command in the environment that runs the listener. Then restart the listener. The `linux` extra of [ovos-dinkum-listener](https://github.com/OpenVoiceOS/ovos-dinkum-listener) also installs the plugin.\n\nThe install builds [pyalsaaudio](https://pypi.org/project/pyalsaaudio/) from source. The system needs a C compiler and the ALSA development headers. On Debian and Ubuntu, the headers are in `libasound2-dev`."
       },
       {
         "heading": "Configuration",
-        "content": "Add this block to your `mycroft.conf`, or merge it with your existing\n`listener` section.\n\n\"listener\": {\n    \"microphone\": {\n        \"module\": \"ovos-microphone-plugin-alsa\",\n        \"device\": \"pulse\",                  # name/alias of the device; default = \"default\"\n        \"period_size\": 1024,                # frames per period; default = 1024\n        \"timeout\": 5.0,                     # blocks x seconds and raises the Empty exception if no item was available within that time; default = 5.0\n        \"multiplier\": 1.0,                  # Increase/decrease loudness of audio; default = 1.0\n        \"audio_retries\": 0,                 # Number of times to retry listening; default = 0\n        \"audio_retry_delay\": 0.0            # Seconds to wait between retries; default = 0.0\n    }\n}"
+        "content": "Set the module name in `mycroft.conf`. Put the plugin settings in a block under `listener.microphone`, and give the block the module name. The plugin does not read a setting that is directly in `listener.microphone`.\n\n{\n  \"listener\": {\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-alsa\",\n      \"ovos-microphone-plugin-alsa\": {\n        \"device\": \"default\",\n        \"period_size\": 1024,\n        \"multiplier\": 1.0\n      }\n    }\n  }\n}\n\nRestart the listener after you change a value.\n\n| Plugin key | Default | Effect |\n| :--- | :--- | :--- |\n| `device` | `\"default\"` | ALSA PCM name of the capture device. |\n| `period_size` | `1024` | Frames in one ALSA period. |\n| `timeout` | `5.0` | Seconds that `read_chunk()` waits for a chunk before it returns `None`. |\n| `multiplier` | `1.0` | Facto\u2026"
       }
     ],
     "languages": [],
@@ -36034,7 +36035,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-05-17T19:04:47Z",
     "last_updated": "2025-11-04T15:15:40.957188Z",
-    "pushed_at": "2026-10-01T21:48:03Z",
+    "pushed_at": "2026-12-24T18:17:14Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.4a7",
@@ -36395,7 +36396,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-11-06T21:07:15Z",
     "last_updated": "2026-08-13T16:19:32.364255Z",
-    "pushed_at": "2026-12-24T04:52:39Z",
+    "pushed_at": "2026-12-25T04:39:39Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "24.7.1a1",
@@ -36921,7 +36922,7 @@
     "repo_created_at": "2026-11-21T10:29:50Z",
     "last_updated": "2026-12-09T21:20:53.554676Z",
     "pushed_at": "2026-12-20T23:16:23Z",
-    "is_new_repo": true,
+    "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.1",
     "pypi_released": "2026-12-09T21:20:53.554676Z",
@@ -37004,11 +37005,11 @@
     "archived": false,
     "author": "OpenVoiceOS",
     "tier": 1,
-    "component_type": "Memory Plugin",
+    "component_type": "Summarizer Plugin",
     "type_group": "Plugin",
     "stars": 9,
     "forks": 8,
-    "open_issues": 10,
+    "open_issues": 11,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -37028,7 +37029,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-02-04T23:18:15Z",
     "last_updated": "2025-11-05T01:05:20.363229Z",
-    "pushed_at": "2026-12-24T00:31:06Z",
+    "pushed_at": "2026-12-24T18:56:13Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "2.0.15a1",
@@ -37320,7 +37321,7 @@
       "sv-se"
     ],
     "locale_content": {},
-    "in_ovos_localize": false,
+    "in_ovos_localize": true,
     "repo_created_at": "2026-12-07T20:19:35Z",
     "last_updated": "2026-12-11T20:56:57.290722Z",
     "pushed_at": "2026-12-19T11:29:20Z",
@@ -38021,7 +38022,7 @@
     "last_updated": "2026-12-21T15:08:42.240436Z",
     "pushed_at": "2026-12-21T15:07:40Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.5",
     "pypi_released": "2026-12-21T15:08:42.240436Z",
     "pypi_latest_released": "2026-12-21T15:08:42.240436Z",
@@ -39058,7 +39059,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 5,
-    "open_issues": 5,
+    "open_issues": 6,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -39082,7 +39083,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-08-02T12:16:59Z",
     "last_updated": "2024-09-10T00:19:29.435964Z",
-    "pushed_at": "2026-12-22T14:24:01Z",
+    "pushed_at": "2026-12-24T18:56:23Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.2.0a1",
@@ -39403,7 +39404,7 @@
     "repo_created_at": "2026-11-20T22:27:01Z",
     "last_updated": "2026-12-16T22:12:04.701666Z",
     "pushed_at": "2026-12-20T23:15:10Z",
-    "is_new_repo": true,
+    "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.3.4",
     "pypi_released": "2026-12-16T22:12:04.701666Z",
@@ -39437,7 +39438,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 4,
-    "open_issues": 12,
+    "open_issues": 19,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -39461,7 +39462,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-11-06T18:03:37Z",
     "last_updated": "2024-10-23T11:45:14.294513Z",
-    "pushed_at": "2026-12-22T22:40:48Z",
+    "pushed_at": "2026-12-24T18:56:23Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.4.1a1",
@@ -40051,7 +40052,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 3,
-    "open_issues": 2,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -40071,7 +40072,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-02-24T20:08:16Z",
     "last_updated": "2026-06-20T22:34:09.778833Z",
-    "pushed_at": "2026-07-31T23:52:27Z",
+    "pushed_at": "2026-12-24T18:56:33Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.5",
@@ -40100,7 +40101,7 @@
     "source": "https://github.com/emkay-voice/ovos-phal-plugin-quiet-hours-example",
     "package_name": "ovos-phal-plugin-quiet-hours-example",
     "pypi_version": null,
-    "license": "NOASSERTION",
+    "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
     "tier": 2,
@@ -40122,10 +40123,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T08:40:43Z",
-    "last_updated": "2026-12-19T11:57:36Z",
-    "pushed_at": "2026-12-19T11:57:36Z",
-    "is_new_repo": true,
-    "is_recently_updated": false
+    "last_updated": "2026-12-23T02:15:42Z",
+    "pushed_at": "2026-12-23T02:15:42Z",
+    "is_new_repo": false,
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-PHAL-plugin-sync",
@@ -40876,7 +40877,7 @@
     "last_updated": "2026-12-20T20:42:16.134341Z",
     "pushed_at": "2026-12-20T20:40:24Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a1",
     "pypi_released": "2026-12-20T20:42:16.134341Z",
     "pypi_latest_released": "2026-12-20T20:42:16.134341Z",
@@ -41137,7 +41138,7 @@
     "last_updated": "2026-12-22T22:57:34.634668Z",
     "pushed_at": "2026-12-22T22:52:54Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.0.8",
     "pypi_released": "2026-12-22T22:57:34.634668Z",
     "pypi_latest_released": "2026-12-22T22:57:34.634668Z",
@@ -41266,7 +41267,7 @@
     "icon_color": "#A8551C",
     "source": "https://github.com/emkay-voice/ovos-sentence",
     "package_name": "ovos-sentence",
-    "pypi_version": "0.1.0a1",
+    "pypi_version": "0.1.0a2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -41289,13 +41290,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-25T00:56:20Z",
-    "last_updated": "2026-12-25T00:58:41.886738Z",
-    "pushed_at": "2026-12-25T00:57:28Z",
+    "last_updated": "2026-12-25T09:54:01.225235Z",
+    "pushed_at": "2026-12-25T09:52:56Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0a1",
-    "pypi_released": "2026-12-25T00:58:41.886738Z",
-    "pypi_latest_released": "2026-12-25T00:58:41.886738Z",
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-25T09:54:01.225235Z",
+    "pypi_latest_released": "2026-12-25T09:54:01.225235Z",
     "requires_python": ">=3.10"
   },
   {
@@ -41588,7 +41589,7 @@
     "last_updated": "2026-12-23T02:48:47Z",
     "pushed_at": "2026-12-23T02:48:47Z",
     "is_new_repo": true,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "emkay-voice-ovos-skill-air-quality-example",
@@ -41611,7 +41612,7 @@
     "source": "https://github.com/emkay-voice/ovos-skill-air-quality-example",
     "package_name": "ovos-skill-air-quality-example",
     "pypi_version": null,
-    "license": "NOASSERTION",
+    "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
     "tier": 2,
@@ -41735,8 +41736,8 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-18T22:21:27Z",
-    "last_updated": "2026-12-04T18:18:56Z",
-    "pushed_at": "2026-12-04T18:18:56Z",
+    "last_updated": "2026-12-23T02:15:47Z",
+    "pushed_at": "2026-12-23T02:15:47Z",
     "is_new_repo": false,
     "is_recently_updated": true
   },
@@ -41761,7 +41762,7 @@
     "source": "https://github.com/emkay-voice/ovos-skill-answers-example",
     "package_name": "ovos-skill-answers-example",
     "pypi_version": null,
-    "license": "NOASSERTION",
+    "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
     "tier": 2,
@@ -41885,9 +41886,9 @@
     },
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-19T00:12:17Z",
-    "last_updated": "2026-12-04T18:18:39Z",
-    "pushed_at": "2026-12-04T18:18:39Z",
-    "is_new_repo": true,
+    "last_updated": "2026-12-23T02:15:51Z",
+    "pushed_at": "2026-12-23T02:15:51Z",
+    "is_new_repo": false,
     "is_recently_updated": true
   },
   {
@@ -42027,7 +42028,7 @@
     "last_updated": "2026-12-23T02:48:49Z",
     "pushed_at": "2026-12-23T02:48:49Z",
     "is_new_repo": true,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "timonvanhasselt-ovos-skill-blackstories",
@@ -42670,7 +42671,7 @@
     "type_group": "Skill",
     "stars": 6,
     "forks": 5,
-    "open_issues": 2,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -42682,11 +42683,7 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-skill-cmd"
-      },
-      {
-        "heading": "Configuration",
-        "content": "Configure the skill in `settings.json`. Map a spoken phrase to a script or command under `alias`. For example:\n\n{\n  \"alias\": {\n    \"generate report\": \"/home/forslund/scripts/generate_report.sh\"\n  }\n}\n\nWith this setting, the phrase \"run script generate report\" makes the skill execute `/home/forslund/scripts/generate_report.sh`.\n\n### user\n\nSet `user` to run commands under a specific user's privileges:\n\n{\n  \"user\": \"ovos\"\n}\n\n### shell\n\nSet `shell` to control whether commands run through a shell. It defaults to `true`:\n\n{\n  \"shell\": false\n}\n\n### Full example\n\n{\n  \"user\": \"ovos\",\n  \"alias\": {\n    \"generate report\": \"/home/forslund/scripts/generate_report.sh\",\n    \"update system\": \"sudo apt update && sudo apt upgrade -y\",\n    \"reboot device\": \"sudo reboot\"\n  },\n  \"shell\": true\n}"
+        "content": "uv pip install --prerelease=allow ovos-skill-cmd\n\nThe `--prerelease=allow` flag is necessary because the stable release on PyPI does not contain all that these pages describe. Run the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe skill uses the Unix module `pwd`, so it does not load on Windows. It needs no API key."
       }
     ],
     "languages": [
@@ -42823,7 +42820,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2024-03-06T17:55:00Z",
     "last_updated": "2025-06-08T23:17:55.153335Z",
-    "pushed_at": "2026-12-22T18:10:18Z",
+    "pushed_at": "2026-12-24T18:16:55Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.9.1a2",
@@ -45104,9 +45101,9 @@
       "skill"
     ],
     "category": "Other",
-    "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/smile.svg",
-    "icon_source": "readme",
-    "icon_color": "#22a7f0",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-skill-hello-world",
     "package_name": "ovos-skill-hello-world",
     "pypi_version": "0.2.1",
@@ -45130,7 +45127,7 @@
     "setup_notes": [
       {
         "heading": "Install",
-        "content": "pip install ovos-skill-hello-world"
+        "content": "uv pip install --prerelease=allow ovos-skill-hello-world\n\nThe `--prerelease=allow` option is necessary because the stable release on PyPI has a different set of intents. These pages describe the prerelease.\n\nRun the command in the Python environment that runs OpenVoiceOS. Then restart OpenVoiceOS. The skill does not need the internet, a network or a screen."
       }
     ],
     "languages": [
@@ -45371,7 +45368,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2021-11-03T17:20:24Z",
     "last_updated": "2025-05-15T17:00:06.872548Z",
-    "pushed_at": "2026-12-23T21:07:59Z",
+    "pushed_at": "2026-12-24T18:12:27Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.6.1a4",
@@ -50733,8 +50730,8 @@
     "gui": "own",
     "setup_notes": [
       {
-        "heading": "Installation",
-        "content": "pip install ovos-skill-wolfie\n\nAn [API key](https://products.wolframalpha.com/api/) is required. Configure it in the skill settings:\n\n{\n  \"appid\": \"YOUR-WOLFRAM-API-KEY\"\n}\n\n---"
+        "heading": "Install",
+        "content": "uv pip install --prerelease=allow ovos-skill-wolfie\n\nRun it in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The `--prerelease=allow` flag is necessary because the stable release on PyPI does not have the behavior that these pages describe.\n\nThe skill needs:\n\n- an internet connection\n- a Wolfram Alpha AppID from <https://developer.wolframalpha.com/>\n- a [translation plugin](docs/settings.md#languages-other-than-english), for a language other than English\n\nPut the AppID in `~/.config/mycroft/skills/ovos-skill-wolfie.openvoiceos/settings.json`, then restart OpenVoiceOS:\n\n{\n  \"appid\": \"YOUR-APPID\"\n}"
       }
     ],
     "languages": [
@@ -50950,7 +50947,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2020-12-08T10:42:07Z",
     "last_updated": "2025-06-08T22:33:04.764467Z",
-    "pushed_at": "2026-12-23T02:06:58Z",
+    "pushed_at": "2026-12-24T18:16:18Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.13.1a2",
@@ -51608,7 +51605,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 2,
-    "open_issues": 3,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -51632,7 +51629,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-07-19T19:10:47Z",
     "last_updated": "2025-11-22T17:37:52.228982Z",
-    "pushed_at": "2026-10-30T08:09:10Z",
+    "pushed_at": "2026-12-24T18:56:34Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.4a1",
@@ -51665,7 +51662,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 3,
-    "open_issues": 3,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -51691,7 +51688,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2023-02-04T23:16:53Z",
     "last_updated": "2025-11-05T01:12:54.626869Z",
-    "pushed_at": "2026-10-28T14:28:59Z",
+    "pushed_at": "2026-12-24T18:56:34Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.0.1a2",
@@ -51977,7 +51974,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
-    "open_issues": 5,
+    "open_issues": 10,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -51992,7 +51989,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-02-04T22:01:52Z",
     "last_updated": "2025-06-08T18:28:28.109089Z",
-    "pushed_at": "2026-12-23T01:13:25Z",
+    "pushed_at": "2026-12-24T18:56:42Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.2a1",
@@ -52513,7 +52510,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 2,
-    "open_issues": 5,
+    "open_issues": 6,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -52537,7 +52534,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-08-19T13:49:14Z",
     "last_updated": "2026-01-08T03:58:47.518646Z",
-    "pushed_at": "2026-12-23T05:04:37Z",
+    "pushed_at": "2026-12-24T18:56:44Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.2a1",
@@ -52687,7 +52684,7 @@
     "type_group": "Plugin",
     "stars": 5,
     "forks": 5,
-    "open_issues": 7,
+    "open_issues": 8,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -52711,7 +52708,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-04-29T16:47:08Z",
     "last_updated": "2026-01-08T04:12:14.564303Z",
-    "pushed_at": "2026-10-01T16:55:11Z",
+    "pushed_at": "2026-12-24T18:51:37Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.4.1a6",
@@ -52959,7 +52956,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 1,
-    "open_issues": 7,
+    "open_issues": 8,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -52983,7 +52980,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-09-12T12:40:03Z",
     "last_updated": "2025-06-08T18:39:37.923764Z",
-    "pushed_at": "2026-12-23T05:24:50Z",
+    "pushed_at": "2026-12-24T18:51:37Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.2.7a1",
@@ -53069,7 +53066,7 @@
     "type_group": "Plugin",
     "stars": 5,
     "forks": 2,
-    "open_issues": 10,
+    "open_issues": 14,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -53093,7 +53090,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-01-31T18:16:25Z",
     "last_updated": "2026-01-31T18:18:34.239003Z",
-    "pushed_at": "2026-12-23T01:08:00Z",
+    "pushed_at": "2026-12-24T18:56:45Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.0.4a1",
@@ -53130,7 +53127,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 1,
-    "open_issues": 2,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -53154,7 +53151,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2020-12-03T03:12:57Z",
     "last_updated": "2021-09-01T03:36:54.674785Z",
-    "pushed_at": "2026-12-22T05:41:33Z",
+    "pushed_at": "2026-12-24T18:51:37Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.1",
@@ -53309,7 +53306,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 2,
-    "open_issues": 4,
+    "open_issues": 6,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -53333,7 +53330,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-01-31T21:24:09Z",
     "last_updated": "2026-01-31T21:27:01.008902Z",
-    "pushed_at": "2026-12-22T19:51:02Z",
+    "pushed_at": "2026-12-24T18:56:52Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.4a1",
@@ -53486,7 +53483,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 0,
-    "open_issues": 8,
+    "open_issues": 10,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -53510,7 +53507,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-09-29T04:45:05Z",
     "last_updated": "2025-07-30T15:07:49.984221Z",
-    "pushed_at": "2026-12-23T02:41:49Z",
+    "pushed_at": "2026-12-24T18:56:54Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.5a3",
@@ -53624,7 +53621,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -53648,7 +53645,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2025-04-08T11:00:54Z",
     "last_updated": "2025-06-08T18:32:55.688926Z",
-    "pushed_at": "2026-08-01T13:24:16Z",
+    "pushed_at": "2026-12-24T18:51:48Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.6a11",
@@ -53683,7 +53680,7 @@
     "type_group": "Plugin",
     "stars": 6,
     "forks": 2,
-    "open_issues": 4,
+    "open_issues": 7,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -53707,7 +53704,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-10-24T22:07:07Z",
     "last_updated": "2026-02-01T01:58:59.224020Z",
-    "pushed_at": "2026-09-26T14:18:17Z",
+    "pushed_at": "2026-12-24T18:56:56Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.2a3",
@@ -53853,7 +53850,7 @@
     "type_group": "Plugin",
     "stars": 2,
     "forks": 7,
-    "open_issues": 7,
+    "open_issues": 9,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -53877,7 +53874,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-04-12T13:39:20Z",
     "last_updated": "2025-11-04T18:10:00.841219Z",
-    "pushed_at": "2026-12-22T16:47:34Z",
+    "pushed_at": "2026-12-24T18:57:03Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.6a1",
@@ -54696,7 +54693,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 1,
-    "open_issues": 3,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -54734,7 +54731,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2025-04-14T14:22:06Z",
     "last_updated": "2025-07-21T17:24:01.263013Z",
-    "pushed_at": "2026-12-23T21:07:43Z",
+    "pushed_at": "2026-12-24T18:51:48Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.6a2",
@@ -55035,7 +55032,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 0,
-    "open_issues": 9,
+    "open_issues": 11,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -55059,7 +55056,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-12-15T13:02:19Z",
     "last_updated": "2025-06-08T18:38:05.015639Z",
-    "pushed_at": "2026-12-22T21:49:11Z",
+    "pushed_at": "2026-12-24T18:57:06Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.2.1a1",
@@ -55509,7 +55506,7 @@
     "type_group": "Plugin",
     "stars": 2,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 2,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -55533,7 +55530,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-02-11T14:27:29Z",
     "last_updated": "2025-06-17T23:23:21.485808Z",
-    "pushed_at": "2026-12-22T17:26:13Z",
+    "pushed_at": "2026-12-24T18:51:59Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.3.6a1",
@@ -55625,7 +55622,7 @@
     "type_group": "Plugin",
     "stars": 2,
     "forks": 2,
-    "open_issues": 9,
+    "open_issues": 11,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -55649,7 +55646,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-06-22T01:10:44Z",
     "last_updated": "2021-09-02T02:32:02.788927Z",
-    "pushed_at": "2026-12-23T02:52:07Z",
+    "pushed_at": "2026-12-24T18:57:07Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.3a2",
@@ -55901,7 +55898,7 @@
     "type_group": "Plugin",
     "stars": 3,
     "forks": 2,
-    "open_issues": 6,
+    "open_issues": 7,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -55925,7 +55922,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-05-23T08:34:19Z",
     "last_updated": "2026-01-23T21:56:40.238965Z",
-    "pushed_at": "2026-12-22T21:49:30Z",
+    "pushed_at": "2026-12-24T18:51:59Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.2.2a1",
@@ -56017,11 +56014,11 @@
     "archived": false,
     "author": "OpenVoiceOS",
     "tier": 1,
-    "component_type": "TTS Plugin",
+    "component_type": "G2P Plugin",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 4,
-    "open_issues": 7,
+    "open_issues": 8,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -56047,7 +56044,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2021-06-07T19:04:43Z",
     "last_updated": "2024-09-11T02:43:20.197791Z",
-    "pushed_at": "2026-12-22T17:27:04Z",
+    "pushed_at": "2026-12-24T18:57:13Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.4.2a1",
@@ -56314,7 +56311,7 @@
     "type_group": "Plugin",
     "stars": 1,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": false,
     "pipeline": null,
@@ -56338,7 +56335,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-07-15T00:44:41Z",
     "last_updated": "2026-08-02T16:54:28.130491Z",
-    "pushed_at": "2026-12-22T14:35:49Z",
+    "pushed_at": "2026-12-24T18:57:17Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.2a1",
@@ -56373,7 +56370,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 1,
-    "open_issues": 8,
+    "open_issues": 10,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -56397,7 +56394,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-06-22T01:12:19Z",
     "last_updated": "2022-02-17T16:41:47.955656Z",
-    "pushed_at": "2026-12-22T21:48:29Z",
+    "pushed_at": "2026-12-24T18:57:18Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.2a1",
@@ -56625,7 +56622,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 3,
-    "open_issues": 4,
+    "open_issues": 5,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -56645,7 +56642,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-05-22T18:48:38Z",
     "last_updated": "2024-09-10T22:27:43.932524Z",
-    "pushed_at": "2026-12-23T22:39:00Z",
+    "pushed_at": "2026-12-24T18:51:59Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.6.2a1",
@@ -56900,7 +56897,7 @@
     "type_group": "Plugin",
     "stars": 2,
     "forks": 6,
-    "open_issues": 11,
+    "open_issues": 13,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -56924,7 +56921,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-02-17T22:48:57Z",
     "last_updated": "2026-03-04T18:17:12.826175Z",
-    "pushed_at": "2026-12-08T03:47:50Z",
+    "pushed_at": "2026-12-24T18:57:24Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.7a1",
@@ -57135,7 +57132,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-10-24T11:11:55Z",
     "last_updated": "2026-03-11T04:28:57.691708Z",
-    "pushed_at": "2026-12-24T18:33:11Z",
+    "pushed_at": "2026-12-25T07:14:56Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.15.20a1",
@@ -57175,7 +57172,7 @@
     "type_group": "Plugin",
     "stars": 2,
     "forks": 1,
-    "open_issues": 4,
+    "open_issues": 5,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -57199,7 +57196,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-06-22T00:12:25Z",
     "last_updated": "2025-11-05T01:00:44.594413Z",
-    "pushed_at": "2026-10-22T19:05:00Z",
+    "pushed_at": "2026-12-24T18:57:27Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.4a1",
@@ -57286,7 +57283,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 8,
-    "open_issues": 7,
+    "open_issues": 8,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -57323,7 +57320,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2024-01-18T00:46:39Z",
     "last_updated": "2026-04-17T16:14:20.154307Z",
-    "pushed_at": "2026-12-23T22:57:42Z",
+    "pushed_at": "2026-12-24T18:52:11Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.3.5a1",
@@ -57401,7 +57398,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 1,
-    "open_issues": 5,
+    "open_issues": 6,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -57421,7 +57418,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2024-01-27T14:55:30Z",
     "last_updated": "2025-06-08T20:17:39.645925Z",
-    "pushed_at": "2026-12-22T23:14:07Z",
+    "pushed_at": "2026-12-25T09:09:10Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.3a8",
@@ -59175,7 +59172,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2025-06-09T01:05:27Z",
     "last_updated": "2026-07-02T19:04:40.495071Z",
-    "pushed_at": "2026-12-23T22:01:32Z",
+    "pushed_at": "2026-12-24T18:47:02Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.17.0a2",
@@ -63935,7 +63932,7 @@
     "type_group": "Skill",
     "stars": 2,
     "forks": 5,
-    "open_issues": 8,
+    "open_issues": 11,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -63977,7 +63974,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2017-09-22T05:02:43Z",
     "last_updated": "2026-10-16T02:53:15.511853Z",
-    "pushed_at": "2026-12-05T03:12:55Z",
+    "pushed_at": "2026-12-24T18:47:14Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.4.0a1",
@@ -66935,7 +66932,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2024-05-28T09:02:41Z",
     "last_updated": "2025-06-08T22:03:28.960882Z",
-    "pushed_at": "2026-12-24T18:41:57Z",
+    "pushed_at": "2026-12-24T18:51:53Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.10.1a2",
@@ -67586,8 +67583,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2023-05-29T22:30:36Z",
-    "last_updated": "2026-12-24T05:43:35Z",
-    "pushed_at": "2026-12-24T05:43:35Z",
+    "last_updated": "2026-12-25T05:32:45Z",
+    "pushed_at": "2026-12-25T05:32:45Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -68625,7 +68622,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/terminal",
     "package_name": "emkay-terminal",
-    "pypi_version": "0.1.0a44",
+    "pypi_version": "0.1.0a45",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -68634,7 +68631,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -68653,13 +68650,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-12T09:45:39Z",
-    "last_updated": "2026-12-22T11:41:26.977577Z",
-    "pushed_at": "2026-12-23T12:20:51Z",
+    "last_updated": "2026-12-25T09:55:26.450693Z",
+    "pushed_at": "2026-12-25T09:54:37Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.0a44",
-    "pypi_released": "2026-12-22T11:41:26.977577Z",
-    "pypi_latest_released": "2026-12-22T11:41:26.977577Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a45",
+    "pypi_released": "2026-12-25T09:55:26.450693Z",
+    "pypi_latest_released": "2026-12-25T09:55:26.450693Z",
     "requires_python": ">=3.10"
   },
   {
@@ -68808,7 +68805,7 @@
     "icon_color": null,
     "source": "https://github.com/thalovant/thalovant-skillkit",
     "package_name": "thalovant-skillkit",
-    "pypi_version": "0.44.0",
+    "pypi_version": "0.46.0",
     "license": "Apache-2.0",
     "archived": false,
     "author": "thalovant",
@@ -68839,13 +68836,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-09-08T01:58:37Z",
-    "last_updated": "2026-12-08T11:21:05.901104Z",
-    "pushed_at": "2026-12-24T19:02:34Z",
+    "last_updated": "2026-12-25T06:05:38.952634Z",
+    "pushed_at": "2026-12-25T06:03:41Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
-    "pypi_latest": "0.44.0",
-    "pypi_released": "2026-12-08T11:21:05.901104Z",
-    "pypi_latest_released": "2026-12-08T11:21:05.901104Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.46.0",
+    "pypi_released": "2026-12-25T06:05:38.952634Z",
+    "pypi_latest_released": "2026-12-25T06:05:38.952634Z",
     "requires_python": ">=3.11"
   },
   {

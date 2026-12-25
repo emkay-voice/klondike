@@ -9,9 +9,9 @@
     "skill"
   ],
   "category": "Other",
-  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/smile.svg",
-  "icon_source": "readme",
-  "icon_color": "#22a7f0",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-hello-world",
   "package_name": "ovos-skill-hello-world",
   "pypi_version": "0.2.1",
@@ -35,7 +35,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-hello-world"
+      "content": "uv pip install --prerelease=allow ovos-skill-hello-world\n\nThe `--prerelease=allow` option is necessary because the stable release on PyPI has a different set of intents. These pages describe the prerelease.\n\nRun the command in the Python environment that runs OpenVoiceOS. Then restart OpenVoiceOS. The skill does not need the internet, a network or a screen."
     }
   ],
   "languages": [
@@ -276,7 +276,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-11-03T17:20:24Z",
   "last_updated": "2025-05-15T17:00:06.872548Z",
-  "pushed_at": "2026-12-23T21:07:59Z",
+  "pushed_at": "2026-12-24T18:12:27Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.6.1a4",

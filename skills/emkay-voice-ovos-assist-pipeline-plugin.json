@@ -2,7 +2,7 @@
   "id": "emkay-voice-ovos-assist-pipeline-plugin",
   "skill_id": null,
   "name": "ovos-assist-pipeline-plugin",
-  "description": "OpenVoiceOS pipeline plugin: what Home Assistant's Assist recognizes (lights, heating, rooms\u2026) goes to Home Assistant \u2013 made for Emkay, works on any OVOS",
+  "description": "OpenVoiceOS pipeline plugin: what Home Assistant's Assist recognizes goes to Home Assistant \u2013 or Home Assistant as the brain",
   "examples": [],
   "tags": [
     "assist",
@@ -16,7 +16,7 @@
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-assist-pipeline-plugin/main/icon.png",
   "icon_source": "readme",
-  "icon_color": "#000000",
+  "icon_color": "#18BCF2",
   "source": "https://github.com/emkay-voice/ovos-assist-pipeline-plugin",
   "package_name": "ovos-assist-pipeline-plugin",
   "pypi_version": "0.2.1",
@@ -47,11 +47,14 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-17T21:01:03Z",
-  "last_updated": "2026-12-09T21:22:21.285070Z",
-  "pushed_at": "2026-12-19T11:02:28Z",
+  "last_updated": "2026-12-24T13:31:05.181788Z",
+  "pushed_at": "2026-12-24T13:30:12Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "0.2.1",
+  "pypi_released": "2026-12-24T13:31:05.181788Z",
+  "pypi_latest_released": "2026-12-24T13:31:05.181788Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-assist-pipeline-plugin",
     "channels": {
@@ -79,8 +82,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-24T13:31:05.181788Z",
-  "pypi_latest_released": "2026-12-24T13:31:05.181788Z",
-  "requires_python": ">=3.10"
+  }
 }

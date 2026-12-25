@@ -45,8 +45,8 @@
   "gui": "own",
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-skill-wolfie\n\nAn [API key](https://products.wolframalpha.com/api/) is required. Configure it in the skill settings:\n\n{\n  \"appid\": \"YOUR-WOLFRAM-API-KEY\"\n}\n\n---"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-skill-wolfie\n\nRun it in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The `--prerelease=allow` flag is necessary because the stable release on PyPI does not have the behavior that these pages describe.\n\nThe skill needs:\n\n- an internet connection\n- a Wolfram Alpha AppID from <https://developer.wolframalpha.com/>\n- a [translation plugin](docs/settings.md#languages-other-than-english), for a language other than English\n\nPut the AppID in `~/.config/mycroft/skills/ovos-skill-wolfie.openvoiceos/settings.json`, then restart OpenVoiceOS:\n\n{\n  \"appid\": \"YOUR-APPID\"\n}"
     }
   ],
   "languages": [
@@ -262,7 +262,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2020-12-08T10:42:07Z",
   "last_updated": "2025-06-08T22:33:04.764467Z",
-  "pushed_at": "2026-12-23T02:06:58Z",
+  "pushed_at": "2026-12-24T18:16:18Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.13.1a2",
