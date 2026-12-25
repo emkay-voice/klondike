@@ -22,7 +22,7 @@ keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matche
 kthread==0.2.3
 langcodes==3.5.2
 lazy-importer==0.1.0
-linguatag==7.7.0a1
+linguatag==7.8.0a1
 linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@fc6f9dbe47147d56266ae238a006b5a16d0e3642
 markdown-it-py==4.4.0
 MarkupSafe==3.0.4
@@ -37,7 +37,7 @@ ovos-config==2.1.1
 ovos-dinkum-listener==0.5.0
 ovos-gui-api-client==0.1.0
 ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
-ovos-media==4.3.3a1
+ovos-media==4.3.5a2
 ovos-number-parser==0.19.13
 ovos-plugin-manager==2.2.0
 ovos-skill-count==0.0.2
@@ -88,7 +88,7 @@ safetensors==0.8.0
 simplematch==1.4
 six==1.17.0
 snowballstemmer==3.2.1
-SpeechRecognition==3.18.0
+SpeechRecognition==3.18.1
 tokenizers==0.23.3
 tornado==6.6.2
 tqdm==4.70.2
