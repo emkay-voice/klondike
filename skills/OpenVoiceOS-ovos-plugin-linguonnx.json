@@ -11,16 +11,16 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-plugin-linguonnx",
   "package_name": "ovos-plugin-linguonnx",
-  "pypi_version": "0.4.1a1",
+  "pypi_version": "0.4.1a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Detect Plugin",
+  "component_type": "Translate Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -32,19 +32,23 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-plugin-linguonnx\n\nModels download from HuggingFace on first use and are cached under\n`~/.cache/linguonnx/models/<model_id>/`. Constructing either plugin does not\ntrigger a download; the first real call does. On a server, prefetch instead \u2014\nsee [Prefetching](docs/translation.md#prefetching)."
+      "content": "uv pip install --prerelease=allow ovos-plugin-linguonnx\n\nEvery release of the package is a prerelease, so the command needs `--prerelease=allow`.\nRun it in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe models come from Hugging Face.\nA plugin downloads a model at the first call that needs it, so that call needs the internet.\n\nSome models need an extra of `linguonnx`.\nThe translator does not route through a model whose extra is missing.\n\nuv pip install --prerelease=allow \"linguonnx[distance,opennmt,indic,rules]\"\n\n| Extra | What it adds |\n|---|---|\n| `distance` | Pivot languages ranked by phonological distance |\n| `opennmt` | The Proxecto N\u00f3s models |\n| `indic` | The IndicTrans2 models |\n| `rules` | The `pt-PT` and `pt-BR` word converters, and the Mirandese and Barranq\u2026"
+    },
+    {
+      "heading": "Configuration",
+      "content": "Put this in `mycroft.conf`:\n\n{\n  \"language\": {\n    \"detection_module\": \"ovos-lang-detect-plugin-linguonnx\",\n    \"translation_module\": \"ovos-translate-plugin-linguonnx\",\n    \"ovos-lang-detect-plugin-linguonnx\": {\n      \"collapse_varieties\": true\n    },\n    \"ovos-translate-plugin-linguonnx\": {\n      \"max_concurrent_translations\": 1\n    }\n  }\n}\n\nEvery key is optional.\nThese are the keys that most users change:\n\n| Key | Plugin | Default | Effect |\n|---|---|---|---|\n| `collapse_varieties` | detection | `true` | Reports `ar` for an Arabic variety, and `zh` with its script, such as `zh-Hani`, for a Chinese variety |\n| `min_confidence` | detection | `0.0` | Below this score, `detect()` returns `lang` |\n| `max_concurrent_translations` | translation | unset | How many translations run at the same ti\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-02T10:55:28Z",
-  "last_updated": "2026-12-22T23:15:20.143359Z",
-  "pushed_at": "2026-12-24T18:32:45Z",
+  "last_updated": "2026-12-24T20:06:09.127652Z",
+  "pushed_at": "2026-12-24T20:02:05Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
-  "pypi_latest": "0.4.1a1",
-  "pypi_released": "2026-12-22T23:15:20.143359Z",
-  "pypi_latest_released": "2026-12-22T23:15:20.143359Z",
+  "is_recently_updated": false,
+  "pypi_latest": "0.4.1a2",
+  "pypi_released": "2026-12-24T20:06:09.127652Z",
+  "pypi_latest_released": "2026-12-24T20:06:09.127652Z",
   "requires_python": ">=3.11"
 }

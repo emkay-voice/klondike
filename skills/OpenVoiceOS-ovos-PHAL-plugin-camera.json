@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-PHAL-plugin-camera",
   "skill_id": null,
   "name": "ovos-PHAL-plugin-camera",
-  "description": "This plugin gives OVOS access to a camera. It uses OpenCV on most systems and libcamera on Raspberry Pi. The plugin can take snapshots, serve a video stream over HTTP, and respond to camera commands sent over the message bus.",
+  "description": "covers: what the camera PHAL plugin does, how to install it, its configuration keys and one bus example",
   "examples": [],
   "tags": [
     "hardware",
@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 2,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,12 +36,12 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "1. Install the plugin:\n\n   pip install ovos-phal-plugin-camera\n\n2. Add the plugin to your OVOS PHAL configuration:\n\n   {\n       \"PHAL\": {\n           \"ovos-phal-plugin-camera\": {\n               \"video_source\": 0,\n               \"start_open\": false,\n               \"serve_mjpeg\": false,\n               \"mjpeg_host\": \"0.0.0.0\",\n               \"mjpeg_port\": 5000\n           }\n       }\n   }\n\n### Additional Steps for Raspberry Pi Users\n\nOn Raspberry Pi, the Picamera2 library needs the `libcamera` package. Raspberry Pi OS installs `libcamera` system-wide, so a Python virtual environment (venv) needs extra setup to reach it.\n\nThese examples use the default venv location from ovos-installer, `~/.venvs/ovos`. Adjust the path if your setup differs.\n\n#### Steps to Enable `libcamera` in Your Virtual Envir\u2026"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-PHAL-plugin-camera\n\nUse `--prerelease=allow`, because the stable release 0.2.1 requires `ovos-plugin-manager` older than 2.0.0.\n\nThe plugin runs inside [ovos-PHAL](https://github.com/OpenVoiceOS/ovos-PHAL), and this package does not install `ovos-PHAL`. Install the plugin in the environment that runs the PHAL service, then restart that service.\n\nThe plugin opens the camera when it loads. If the camera does not open, the plugin does not load.\n\nOn a Raspberry Pi, also do the [libcamera setup](docs/raspberry-pi.md)."
     },
     {
-      "heading": "Configuration Options",
-      "content": "| Option         | Type   | Default   | Description                                           |\n| -------------- | ------ | --------- | ----------------------------------------------------- |\n| `video_source` | `int`  | `0`       | Index of the video source to use for the camera.      |\n| `start_open`   | `bool` | `false`   | Whether to open the camera at plugin startup.         |\n| `serve_mjpeg`  | `bool` | `false`   | Whether to start an MJPEG server for video streaming. |\n| `mjpeg_port`   | `int`  | `5000`    | Port for the MJPEG server.                            |\n\n---"
+      "heading": "Configuration",
+      "content": "The plugin has a default for each key, so the section is optional. To change a value, put this section in `mycroft.conf`:\n\n{\n  \"PHAL\": {\n    \"ovos-PHAL-plugin-camera\": {\n      \"video_source\": 0,\n      \"start_open\": false,\n      \"serve_mjpeg\": false,\n      \"mjpeg_port\": 5000\n    }\n  }\n}\n\nThe section name is case sensitive.\n\n| Key | Default | Effect |\n|---|---|---|\n| `enabled` | `true` | Set it to `false` to stop PHAL from loading the plugin. |\n| `video_source` | `0` | Index of the camera for OpenCV. The libcamera backend does not use it. |\n| `start_open` | `false` | Set it to `true` to keep the camera open after the plugin loads. |\n| `serve_mjpeg` | `false` | Set it to `true` to start the MJPEG server. Read the [limits of the stream](docs/configuration.md#mjpeg-stream) first. |\n| `mjpeg_por\u2026"
     }
   ],
   "languages": [],
@@ -49,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-01-06T18:53:45Z",
   "last_updated": "2025-06-13T03:38:14.338800Z",
-  "pushed_at": "2026-12-24T18:32:12Z",
+  "pushed_at": "2026-12-24T19:54:56Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.4a1",
+  "pypi_latest": "0.2.4a2",
   "pypi_released": "2025-06-13T03:38:14.338800Z",
-  "pypi_latest_released": "2026-12-22T18:10:09.199778Z"
+  "pypi_latest_released": "2026-12-24T19:52:51.358475Z"
 }

@@ -38,7 +38,7 @@
   "type_group": "Tool",
   "stars": 23,
   "forks": 13,
-  "open_issues": 8,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -50,11 +50,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install --pre HiveMind-voice-sat"
-    },
-    {
-      "heading": "Minimal configuration",
-      "content": "The satellite reads `~/.config/mycroft/mycroft.conf` (standard OVOS config).\nOverride STT, TTS, VAD, and wakeword plugins there:\n\n{\n  \"listener\": {\n    \"VAD\": {\n      \"module\": \"ovos-vad-plugin-silero\"\n    },\n    \"wake_word\": \"hey_mycroft\",\n    \"hey_mycroft\": {\n      \"module\": \"ovos-ww-plugin-vosk\"\n    }\n  },\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-server\",\n    \"ovos-stt-plugin-server\": { \"url\": \"https://stt.openvoiceos.org/stt\" }\n  },\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-server\",\n    \"ovos-tts-plugin-server\": { \"host\": \"https://tts.openvoiceos.org\" }\n  }\n}\n\nAll plugin slots are swappable via [ovos-plugin-manager](https://github.com/OpenVoiceOS/ovos-plugin-manager). See [docs/configuration.md](docs/configuration.md) for the full reference."
+      "content": "Python 3.11 or later is necessary. The extra selects the microphone plugin: `linux` (ALSA) or `mac` (SoundDevice).\n\nuv venv && source .venv/bin/activate\nuv pip install --prerelease=allow \"HiveMind-voice-sat[linux]\""
     }
   ],
   "languages": [],
@@ -62,7 +58,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-02-01T17:38:05Z",
   "last_updated": "2024-11-29T11:45:43.329934Z",
-  "pushed_at": "2026-12-24T09:00:37Z",
+  "pushed_at": "2026-12-24T19:43:39Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.3.4a1",

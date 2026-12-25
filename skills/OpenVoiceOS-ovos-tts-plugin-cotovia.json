@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 3,
   "forks": 1,
-  "open_issues": 10,
+  "open_issues": 13,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,7 +38,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Install the plugin.\n\npip install ovos-tts-plugin-cotovia\n\nThen download and install [Cotovia](https://sourceforge.net/projects/cotovia/files/Debian%20packages/).\n\n### Debian\n\nTo run Cotovia, install these packages:\n\n    cotovia_0.5_amd64.deb          --- Cotovia executable\n    cotovia-lang-gl_0.5_all.deb    --- Galician linguistic data\n    cotovia-lang-es_0.5_all.deb    --- Spanish linguistic data\n\nAlso install at least one voice:\n\n    cotovia-voice-iago_0.5_all.deb\n    cotovia-voice-sabela-large_0.5_all.deb\n    cotovia-voice-sabela_0.5_all.deb\n\n### Arch\n\nArch Linux users can find packages converted with `debtap` on the\n[releases page](https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/releases/tag/0.4.1).\n\nsudo pacman -U /home/miro/Transfer\u00eancias/cotovia-0.5-1-x86_64.pkg.tar.zst\nsudo\u2026"
+      "content": "Install the plugin.\n\npip install ovos-tts-plugin-cotovia\n\nThen download and install [Cotovia](https://sourceforge.net/projects/cotovia/files/Debian%20packages/).\n\n### Debian\n\nTo run Cotovia, install these packages:\n\n    cotovia_0.5_amd64.deb          --- Cotovia executable\n    cotovia-lang-gl_0.5_all.deb    --- Galician linguistic data\n    cotovia-lang-es_0.5_all.deb    --- Spanish linguistic data\n\nAlso install at least one voice:\n\n    cotovia-voice-iago_0.5_all.deb\n    cotovia-voice-sabela-large_0.5_all.deb\n    cotovia-voice-sabela_0.5_all.deb\n\n### Arch\n\nArch Linux users can find packages converted with `debtap` on the\n[releases page](https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/releases/tag/0.4.1).\n\nsudo pacman -U ./cotovia-0.5-1-x86_64.pkg.tar.zst \\\n  ./cotovia-lang-es-0.5-1-a\u2026"
     },
     {
       "heading": "Configuration",
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-12-01T23:17:15Z",
   "last_updated": "2025-06-08T18:36:54.429503Z",
-  "pushed_at": "2026-12-22T21:49:15Z",
+  "pushed_at": "2026-12-24T18:58:08Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.5.2a1",

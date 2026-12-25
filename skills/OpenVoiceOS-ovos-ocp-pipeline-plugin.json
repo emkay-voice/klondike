@@ -60,12 +60,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-10-14T03:10:31Z",
   "last_updated": "2025-11-05T00:41:36.237265Z",
-  "pushed_at": "2026-12-24T18:34:59Z",
+  "pushed_at": "2026-12-24T19:38:45Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.6.13a1",
+  "pypi_latest": "1.6.14a1",
   "pypi_released": "2025-11-05T00:41:36.237265Z",
-  "pypi_latest_released": "2026-12-24T18:51:13.734750Z",
+  "pypi_latest_released": "2026-12-24T19:34:31.242213Z",
   "compat": {
     "badge_id": "ovos-ocp-pipeline-plugin",
     "channels": {

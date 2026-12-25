@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-PHAL-plugin-alsa",
   "skill_id": null,
   "name": "ovos-PHAL-plugin-alsa",
-  "description": "controls system volume with alsa",
+  "description": "covers: install, configuration, one bus example and HiveMind setup of the ALSA volume PHAL plugin",
   "examples": [],
   "tags": [
     "hardware",
@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 4,
-  "open_issues": 5,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-PHAL-plugin-alsa\n\nor from source:\n\npip install git+https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa\n\nself.bus.on(\"mycroft.volume.get\", self.handle_volume_request)\nself.bus.on(\"mycroft.volume.set\", self.handle_volume_change)\nself.bus.on(\"mycroft.volume.mute\", self.handle_mute_request)\nself.bus.on(\"mycroft.volume.unmute\", self.handle_unmute_request)\n\n---"
+      "content": "The dependency `pyalsaaudio` builds from source.\nIt needs a C compiler and the ALSA development headers.\nOn Debian and Ubuntu, install the headers first:\n\nsudo apt install libasound2-dev\n\nInstall the plugin in the environment that runs `ovos-PHAL`, then restart PHAL:\n\nuv pip install ovos-PHAL-plugin-alsa\n\nRelease 0.1.6 needs `ovos-bus-client` below 2.0.0 and `ovos-plugin-manager` below 3.0.0.\nIf your environment has `ovos-bus-client` 2 or `ovos-plugin-manager` 3, allow prereleases:\n\nuv pip install --prerelease=allow ovos-PHAL-plugin-alsa\n\nThe `linux` extra of `ovos-PHAL` also installs this plugin.\n\nPHAL loads the plugin without a configuration entry.\nThe plugin does not load when both of these are true:\n\n- The system has PulseAudio.\n- [ovos-PHAL-plugin-pulseaudio](https://github.com/OpenVo\u2026"
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin reads its section of `mycroft.conf`:\n\n{\n  \"PHAL\": {\n    \"ovos-PHAL-plugin-alsa\": {\n      \"default_volume\": 75\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `default_volume` | `75` | Volume in percent, from 0 to 100, that the plugin sets on its first start |\n| `enabled` | not set | When `false`, PHAL does not load the plugin |\n\nThe plugin has no key that selects a sound card or a mixer.\nIt controls the [first mixer control that ALSA lists](docs/loading.md#which-mixer-it-controls)."
     }
   ],
   "languages": [],
@@ -45,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-03-16T14:49:28Z",
   "last_updated": "2026-01-23T23:52:24.052066Z",
-  "pushed_at": "2026-12-24T18:32:12Z",
+  "pushed_at": "2026-12-24T20:02:07Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.11a1",
+  "pypi_latest": "0.1.11a2",
   "pypi_released": "2026-01-23T23:52:24.052066Z",
-  "pypi_latest_released": "2026-12-22T22:03:53.756391Z"
+  "pypi_latest_released": "2026-12-24T19:57:35.104746Z"
 }

@@ -12,9 +12,9 @@
   ],
   "tags": [],
   "category": "Other",
-  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/book-reader.svg",
-  "icon_source": "readme",
-  "icon_color": "#22a7f0",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-spelling",
   "package_name": "ovos-skill-spelling",
   "pypi_version": "0.2.6",
@@ -26,7 +26,7 @@
   "type_group": "Skill",
   "stars": 1,
   "forks": 4,
-  "open_issues": 1,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,7 +38,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Install this skill through the OVOS skill store, or add it to an [OVOS](https://github.com/OpenVoiceOS/ovos-core) installation with pip:\n\npip install ovos-skill-spelling"
+      "content": "uv pip install --prerelease=allow ovos-skill-spelling\n\nThe stable release on PyPI does not ask for a missing word and does not use the `spell.intent` sentences, so the command permits a prerelease.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nThe skill needs no API key, and its code calls no network service.\nThe skill ID is `skill-ovos-spelling.openvoiceos`."
     }
   ],
   "languages": [
@@ -215,12 +215,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2023-12-09T16:35:32Z",
   "last_updated": "2025-02-27T20:14:15.350702Z",
-  "pushed_at": "2026-12-22T17:00:40Z",
+  "pushed_at": "2026-12-24T19:39:02Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.13.2a3",
+  "pypi_latest": "0.13.2a4",
   "pypi_released": "2025-02-27T20:14:15.350702Z",
-  "pypi_latest_released": "2026-12-22T12:55:06.404267Z",
+  "pypi_latest_released": "2026-12-24T19:42:38.216902Z",
   "compat": {
     "badge_id": "skill-ovos-spelling.openvoiceos",
     "channels": {

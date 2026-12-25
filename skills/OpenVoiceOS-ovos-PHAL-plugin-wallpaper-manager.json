@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 3,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-PHAL-plugin-wallpaper-manager`"
+      "content": "uv pip install ovos-PHAL-plugin-wallpaper-manager\n\nRun this command in the environment that runs `ovos-PHAL`, then restart `ovos-PHAL`.\nThe PHAL service loads the plugin.\n\nThe stable release does not accept `ovos-plugin-manager` 3 or `ovos-bus-client` 2.\nFor an environment with one of these versions, use\n`uv pip install --prerelease=allow ovos-PHAL-plugin-wallpaper-manager`."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin needs no configuration.\nTo change a setting, add it to `mycroft.conf`:\n\n{\n  \"PHAL\": {\n    \"ovos-PHAL-plugin-wallpaper-manager\": {\n      \"wallpaper_rotation\": true,\n      \"wallpaper_rotation_time\": 600\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `enabled` | `true` | With `false`, the PHAL service does not load the plugin. |\n| `selected_provider` | `\"ovos-PHAL-plugin-wallpaper-manager\"` | The provider that supplies the next wallpaper. |\n| `selected_wallpaper` | `\"<storage folder>/default.jpg\"` | The current wallpaper. |\n| `wallpaper_rotation` | `false` | With `true`, the manager starts the timer when it receives `mycroft.ready`. |\n| `wallpaper_rotation_time` | `30` | The seconds between two wallpapers. |\n\nThe manager writes the last four keys to the user `mycroft.conf`\u2026"
     }
   ],
   "languages": [],
@@ -45,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-05-17T07:36:17Z",
   "last_updated": "2025-11-05T01:07:32.581257Z",
-  "pushed_at": "2026-12-24T18:32:44Z",
+  "pushed_at": "2026-12-24T19:56:57Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.9a1",
+  "pypi_latest": "0.2.9a2",
   "pypi_released": "2025-11-05T01:07:32.581257Z",
-  "pypi_latest_released": "2026-12-22T22:40:08.166909Z"
+  "pypi_latest_released": "2026-12-24T19:58:25.144960Z"
 }

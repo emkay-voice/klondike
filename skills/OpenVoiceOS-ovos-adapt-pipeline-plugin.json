@@ -36,7 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-adapt-parser"
+      "content": "uv pip install --prerelease=allow ovos-adapt-parser\n\nThe `--prerelease=allow` flag is necessary for the behaviour in these pages: the\nstable release on PyPI has only the flat pipeline and does not read the\nOVOS-INTENT-4 topics.\n\nRun the command in the environment that runs OpenVoiceOS, then restart\nOpenVoiceOS. The `plugins` extra of `ovos-core` depends on this package."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin adds three ids for the `intents.pipeline` list of `mycroft.conf`:\n`ovos-adapt-pipeline-plugin-high`, `ovos-adapt-pipeline-plugin-medium` and\n`ovos-adapt-pipeline-plugin-low`. The default OpenVoiceOS pipeline runs the\n`-high` and `-medium` ids.\n\nEach id accepts a match only at or above its threshold:\n\n{\n  \"intents\": {\n    \"ovos-adapt-pipeline-plugin\": {\n      \"conf_high\": 0.65,\n      \"conf_med\": 0.45,\n      \"conf_low\": 0.25\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `conf_high` | `0.65` | the lowest confidence that the `-high` id accepts |\n| `conf_med` | `0.45` | the lowest confidence that the `-medium` id accepts |\n| `conf_low` | `0.25` | the lowest confidence that the `-low` id accepts |\n\nThe package holds two more pipeline plugins that keep a separate engine for\ne\u2026"
     }
   ],
   "languages": [],
@@ -44,7 +48,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-07-09T16:11:17Z",
   "last_updated": "2025-11-05T01:13:49.539426Z",
-  "pushed_at": "2026-12-23T22:57:40Z",
+  "pushed_at": "2026-12-24T19:17:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.6.11a2",

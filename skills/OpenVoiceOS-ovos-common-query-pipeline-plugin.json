@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-common-query-pipeline-plugin",
   "skill_id": null,
   "name": "ovos-common-query-pipeline-plugin",
-  "description": "The OVOS Common Query Framework answers questions. It gathers answers from several skills and picks the best one.",
+  "description": "covers: install, pipeline position and configuration of the common query pipeline plugin",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 5,
-  "open_issues": 7,
+  "open_issues": 11,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "This plugin ships with [ovos-core](https://github.com/OpenVoiceOS/ovos-core) by default. You do not need to install it explicitly.\n\npip install ovos-common-query-pipeline-plugin"
+      "content": "uv pip install --prerelease=allow ovos-common-query-pipeline-plugin\n\nUse the prerelease. These pages describe behaviour that the stable release 1.1.9 does not have, and release 1.1.9 requires `ovos-workshop` below version 8.\n\nRun the command in the environment that runs [ovos-core](https://github.com/OpenVoiceOS/ovos-core). Then restart ovos-core. The `plugins` extra of ovos-core also installs this package.\n\nYou also need one or more common query skills. Without one, the plugin matches nothing.\n\nA reranker is optional. This command also installs [ovos-flashrank-reranker-plugin](https://github.com/OpenVoiceOS/ovos-flashrank-reranker-plugin):\n\nuv pip install --prerelease=allow \"ovos-common-query-pipeline-plugin[reranker]\""
     },
     {
       "heading": "Configuration",
-      "content": "### Reranker (optional)\n\nRerankers, also called MultipleChoiceSolvers, are optional. Install one explicitly to rank and select the most relevant response from multiple common query skills (for example, Wolfram Alpha or Wikipedia).\n\nThis example configures a reranker:\n\n\"intents\": {\n    \"common_query\": {\n        \"min_self_confidence\": 0.5,\n        \"min_reranker_score\": 0.5,\n        \"reranker\": \"ovos-flashrank-reranker-plugin\",\n        \"ovos-flashrank-reranker-plugin\": {\n          \"model\": \"ms-marco-TinyBERT-L-2-v2\"\n        }\n    }\n}\n\nNotes:\n- A reranker plugin is optional. Install it explicitly for the framework to use it.\n- The example uses [ovos-flashrank-reranker-plugin](https://github.com/OpenVoiceOS/ovos-flashrank-reranker-plugin) with the `ms-marco-TinyBERT-L-2-v2` model. Other plugins\u2026"
+      "content": "{\n  \"intents\": {\n    \"ovos-common-query-pipeline-plugin\": {\n      \"max_response_wait\": 6,\n      \"min_self_confidence\": 0.5,\n      \"min_reranker_score\": 0.2,\n      \"reranker\": \"ovos-flashrank-reranker-plugin\"\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `max_response_wait` | `4` | Longest time in seconds that the plugin waits for answers. `0` selects the default. |\n| `min_self_confidence` | `0.5` | The plugin drops an answer with a lower confidence. |\n| `reranker` | `ovos-flashrank-reranker-plugin` | Name of the reranker plugin to load. |\n| `min_reranker_score` | `0.2` | With a reranker, the plugin drops an answer with a lower score. `null` keeps all answers. |\n| `ignore_skill_scores` | `true` | With a reranker, it ranks all the answers that are left. `false` ranks only the answe\u2026"
     }
   ],
   "languages": [
@@ -62,12 +62,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-10-14T21:01:48Z",
   "last_updated": "2025-11-05T00:31:05.944564Z",
-  "pushed_at": "2026-12-23T21:07:48Z",
+  "pushed_at": "2026-12-24T20:05:37Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.1.21a2",
+  "pypi_latest": "1.1.21a3",
   "pypi_released": "2025-11-05T00:31:05.944564Z",
-  "pypi_latest_released": "2026-12-23T21:08:01.491894Z",
+  "pypi_latest_released": "2026-12-24T19:51:36.890930Z",
   "compat": {
     "badge_id": "ovos-common-query-pipeline-plugin",
     "channels": {

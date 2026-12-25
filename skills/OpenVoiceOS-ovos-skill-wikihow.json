@@ -12,8 +12,8 @@
     "information"
   ],
   "category": "Daily",
-  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-wikihow/dev/icon.png",
-  "icon_source": "readme",
+  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-wikihow/dev/logo.png",
+  "icon_source": "repo",
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-wikihow",
   "package_name": "ovos-skill-wikihow",
@@ -22,11 +22,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Persona",
-  "type_group": "Plugin",
+  "component_type": "Skill",
+  "type_group": "Skill",
   "stars": 4,
   "forks": 8,
-  "open_issues": 5,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,11 +34,11 @@
   "requires_api_key": false,
   "settings_fields": [],
   "settings": null,
-  "gui": null,
+  "gui": "basic",
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-wikihow"
+      "content": "uv pip install --prerelease=allow ovos-skill-wikihow\n\nThe newest stable release requires `ovos-workshop` below 8.0.0. These pages describe the prereleases.\n\nRun the command in the environment that runs OpenVoiceOS, and then restart OpenVoiceOS. The skill needs an internet connection to read wikiHow.\n\nA question that does not name wikiHow reaches the skill through the common query pipeline. The default `intents.pipeline` list does not hold that pipeline. Install the plugin with `uv pip install --prerelease=allow ovos-common-query-pipeline-plugin`, because its newest stable release also requires `ovos-workshop` below 8.0.0. Then add it to the list in `mycroft.conf`. See [Voice commands](docs/voice-commands.md)."
     }
   ],
   "languages": [
@@ -202,10 +202,39 @@
   "in_ovos_localize": true,
   "repo_created_at": "2018-01-23T09:41:23Z",
   "last_updated": "2025-06-08T22:04:04.795081Z",
-  "pushed_at": "2026-12-23T02:05:58Z",
+  "pushed_at": "2026-12-24T19:55:43Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.7.7a1",
+  "pypi_latest": "0.7.7a2",
   "pypi_released": "2025-06-08T22:04:04.795081Z",
-  "pypi_latest_released": "2026-12-23T16:42:55.491562Z"
+  "pypi_latest_released": "2026-12-24T19:50:30.587232Z",
+  "compat": {
+    "badge_id": "ovos-skill-wikihow.openvoiceos",
+    "channels": {
+      "stable": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.3.3",
+        "tested_at": "2026-10-04T11:17:21+00:00",
+        "channel_pinned": true
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.3.3",
+        "tested_at": "2026-10-04T10:57:35+00:00",
+        "channel_pinned": true
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.7.7a1",
+        "tested_at": "2026-12-24T09:46:32+00:00",
+        "channel_pinned": true
+      }
+    }
+  }
 }

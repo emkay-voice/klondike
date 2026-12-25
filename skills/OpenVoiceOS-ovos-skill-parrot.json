@@ -22,9 +22,9 @@
     "entertainment"
   ],
   "category": "Entertainment",
-  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-parrot/dev/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#40DBB0",
+  "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-parrot/dev/logo.png",
+  "icon_source": "repo",
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-parrot",
   "package_name": "ovos-skill-parrot",
   "pypi_version": "0.1.25",
@@ -36,7 +36,7 @@
   "type_group": "Skill",
   "stars": 6,
   "forks": 10,
-  "open_issues": 4,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -48,7 +48,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-skill-parrot"
+      "content": "uv pip install --prerelease=allow ovos-skill-parrot\n\nThe `--prerelease=allow` flag is necessary because these pages describe the prerelease. The stable release has fewer languages, and it shows the parrot page only on the local device.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The skill needs no internet connection and no display. The skill ID is `ovos-skill-parrot.openvoiceos`."
     }
   ],
   "languages": [
@@ -347,12 +347,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2017-03-04T22:33:40Z",
   "last_updated": "2025-06-10T02:18:07.477724Z",
-  "pushed_at": "2026-12-22T08:01:05Z",
+  "pushed_at": "2026-12-24T19:37:39Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.11.3a1",
+  "pypi_latest": "0.11.3a2",
   "pypi_released": "2025-06-10T02:18:07.477724Z",
-  "pypi_latest_released": "2026-12-23T16:43:01.867167Z",
+  "pypi_latest_released": "2026-12-24T19:35:10.436914Z",
   "compat": {
     "badge_id": "ovos-skill-parrot.openvoiceos",
     "channels": {
