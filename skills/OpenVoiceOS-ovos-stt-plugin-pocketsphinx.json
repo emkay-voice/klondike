@@ -28,7 +28,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 1,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -40,11 +40,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-stt-plugin-pocketsphinx`"
+      "content": "The release on PyPI is 0.1.1. These pages describe code that 0.1.1 does not contain, so install from a clone.\n\ngit clone https://github.com/OpenVoiceOS/ovos-stt-plugin-pocketsphinx\nuv pip install ./ovos-stt-plugin-pocketsphinx\n\nUse the environment that runs OpenVoiceOS, then restart OpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "\"stt\": {\n    \"module\": \"ovos-stt-plugin-pocketsphinx\"\n  }\n \n\n### Advanced configuration\n\nIf you do not want to use the default english model (included) you configure this plugin to use a different one\n\n[Iberian Languages](https://github.com/JarbasIberianLanguageResources/iberian-sphinx) models can be found here, [SourceForge](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) also has models for other languages\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-pocketsphinx\",\n    \"ovos-stt-plugin-pocketsphinx\": {\n      \"acoustic-model\": \"path/to/hmm/folder\",\n      \"language-model\": \"path/to/lm/file.lm\",\n      \"pronounciation-dictionary\": \"path/to/phonemes/file.dict\"\n    }\n  }"
+      "content": "Set the plugin in `mycroft.conf`.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-pocketsphinx\"\n  }\n}\n\nWith an English language tag, this is enough. The plugin uses the US English model of the `pocketsphinx` package.\n\nFor another model, give the three paths.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-pocketsphinx\",\n    \"ovos-stt-plugin-pocketsphinx\": {\n      \"acoustic-model\": \"/path/to/hmm_folder\",\n      \"language-model\": \"/path/to/model.lm.bin\",\n      \"pronounciation-dictionary\": \"/path/to/words.dict\"\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `lang` | `stt.lang`, then the global `lang` | The language of the plugin. |\n| `acoustic-model` | English: the built-in model. Other languages: none. | Folder of the acoustic model. |\n| `language-model` | English: the built-in mo\u2026"
     }
   ],
   "languages": [],
@@ -52,7 +52,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-12-03T03:12:57Z",
   "last_updated": "2021-09-01T03:36:54.674785Z",
-  "pushed_at": "2026-12-24T18:51:37Z",
+  "pushed_at": "2026-12-25T12:21:00Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.1",

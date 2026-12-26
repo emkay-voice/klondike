@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-media-provider-spotify",
   "skill_id": null,
   "name": "ovos-media-provider-spotify",
-  "description": "This is an OVOS **MediaProvider** plugin for Spotify. It replaces the search half of the deprecated OCP search skill `ovos-skill-spotify`.",
+  "description": "covers: what the plugin does, install, the config block, a Python example",
   "examples": [],
   "tags": [],
   "category": "Other",
@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-spotify",
   "package_name": "ovos-media-provider-spotify",
-  "pypi_version": "0.0.1a10",
+  "pypi_version": "0.0.1a11",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -20,7 +20,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 3,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -32,11 +32,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-provider-spotify\n\nThe plugin registers itself through the `opm.media.provider` entry point, so OCP picks it up automatically after install.\n\n[project.entry-points.\"opm.media.provider\"]\nspotify = \"ovos_media_provider_spotify:SpotifyMediaProvider\""
+      "content": "Install the plugin in the environment that runs OpenVoiceOS:\n\nuv pip install --prerelease=allow ovos-media-provider-spotify \"ovos-ocp-pipeline-plugin>=1.6.2a1\"\n\nEach release of this plugin is a prerelease, so the command needs `--prerelease=allow`.\nThe stable releases of the OCP pipeline up to 1.1.18 do not load MediaProvider plugins.\n\nThe plugin needs internet access and a Spotify token. It reads the token that the setup command of\nthe playback plugin stores:\n\nuv pip install --prerelease=allow ovos-media ovos-media-plugin-spotify\novos-spotify-oauth\novos-spotify-autoconfigure\n\nThe last command writes the playback config. It needs a Spotify Connect device that is online on\nthe same account. [Setup](docs/setup.md) tells you how to start `ovos-media`. Then restart\nOpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "| Key | Default | Description |\n|-----|---------|-------------|\n| `max_tracks` | `25` | Maximum tracks returned per matched album/artist. |"
+      "content": "The pipeline loads the plugin with no configuration. To change a value, add the `spotify` block to\n`mycroft.conf`:\n\n{\n  \"intents\": {\n    \"ovos-ocp-pipeline-plugin\": {\n      \"media_providers\": {\n        \"spotify\": {\n          \"max_tracks\": 25\n        }\n      }\n    }\n  }\n}\n\n| Key | Default | Effect |\n|-----|---------|--------|\n| `max_tracks` | `25` | The artist search and the album search stop at this number of tracks. It is [not a hard limit](docs/search.md#the-three-searches). |\n| `enabled` | `true` | With `false`, the pipeline does not load the plugin. |"
     }
   ],
   "languages": [
@@ -56,12 +56,12 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-25T22:45:16Z",
-  "last_updated": "2026-12-23T22:16:00.464862Z",
-  "pushed_at": "2026-12-23T22:14:45Z",
+  "last_updated": "2026-12-26T05:01:14.671187Z",
+  "pushed_at": "2026-12-26T05:01:08Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a10",
-  "pypi_released": "2026-12-23T22:16:00.464862Z",
-  "pypi_latest_released": "2026-12-23T22:16:00.464862Z",
+  "pypi_latest": "0.0.1a11",
+  "pypi_released": "2026-12-26T05:01:14.671187Z",
+  "pypi_latest_released": "2026-12-26T05:01:14.671187Z",
   "requires_python": ">=3.11"
 }

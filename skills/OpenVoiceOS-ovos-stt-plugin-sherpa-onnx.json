@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-sherpa-onnx",
   "skill_id": null,
   "name": "ovos-stt-plugin-sherpa-onnx",
-  "description": "An OpenVoiceOS Speech-to-Text plugin that uses Sherpa-ONNX, the Kaldi-based speech recognition toolkit from k2-fsa. The plugin runs fully offline and supports Transducer, Whisper, Moonshine, Paraformer, and several CTC model architectures.",
+  "description": "covers: what the plugin does, how to install it, its mycroft.conf keys and one Python example",
   "examples": [],
   "tags": [
     "onnx",
@@ -26,11 +26,11 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 2,
-  "open_issues": 6,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
-  "connectivity": "offline",
+  "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
   "settings": null,
@@ -38,11 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-stt-plugin-sherpa-onnx"
+      "content": "uv pip install --prerelease=allow ovos-stt-plugin-sherpa-onnx\n\nThe flag is necessary because the stable release does not have Qwen3-ASR or the Moonshine file names of these pages."
     },
     {
       "heading": "Configuration",
-      "content": "Add the following to your `mycroft.conf`. The configuration keys depend on the `model_type` you choose.\n\n### Basic usage (Transducer)\n\nThis is the standard configuration for Zipformer and Conformer transducer models.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-sherpa-onnx\",\n    \"ovos-stt-plugin-sherpa-onnx\": {\n      \"model\": \"sherpa-onnx-zipformer-en-libriheavy-20230830-large-punct-case\",\n      \"model_type\": \"transducer\",\n      \"encoder\": \"encoder-epoch-16-avg-2.int8.onnx\",\n      \"decoder\": \"decoder-epoch-16-avg-2.int8.onnx\",\n      \"joiner\": \"joiner-epoch-16-avg-2.int8.onnx\",\n      \"tokens\": \"tokens.txt\"\n    }\n  }\n}\n\n### Supported model types and examples\n\nThe plugin supports many architectures. Below are configuration examples for the most common ones.\n\n#### Whisper\n\n{\n  \"model\": \"sherpa\u2026"
+      "content": "Set the plugin in `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-sherpa-onnx\",\n    \"ovos-stt-plugin-sherpa-onnx\": {\n      \"model\": \"sherpa-onnx-zipformer-en-libriheavy-20230830-large-punct-case\",\n      \"model_type\": \"transducer\",\n      \"encoder\": \"encoder-epoch-16-avg-2.int8.onnx\",\n      \"decoder\": \"decoder-epoch-16-avg-2.int8.onnx\",\n      \"joiner\": \"joiner-epoch-16-avg-2.int8.onnx\",\n      \"tokens\": \"tokens.txt\"\n    }\n  }\n}\n\nThe plugin has no default model. Set `model`, or give the paths of your model files.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | none | Name of a model to download. See [models](docs/models.md). |\n| `model_type` | `transducer` | Selects the sherpa-onnx loader. See [model types](docs/model-types.md). |\n| `provider` | `cpu` | ONNX Runtime\u2026"
     }
   ],
   "languages": [],
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-01-31T21:24:09Z",
   "last_updated": "2026-01-31T21:27:01.008902Z",
-  "pushed_at": "2026-12-24T18:56:52Z",
+  "pushed_at": "2026-12-25T12:21:23Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.4a2",

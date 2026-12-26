@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-media-plugin-vlc",
   "skill_id": null,
   "name": "ovos-media-plugin-vlc",
-  "description": "covers: what the plugin does, install, the smallest working config, links into docs/",
+  "description": "covers: what the plugin does, install, the config for ovos-media, the two config keys, links into docs/",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -14,12 +14,12 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-vlc",
   "package_name": "ovos-media-plugin-vlc",
-  "pypi_version": "1.0.3a1",
+  "pypi_version": "1.0.3a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Audio Plugin",
+  "component_type": "Video Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
@@ -35,22 +35,22 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "uv pip install --prerelease=allow ovos-media-plugin-vlc\n\nReal playback needs libVLC on the system. See [System requirements](docs/requirements.md)."
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-vlc\n\nEvery release of this package on PyPI is a prerelease, so the command needs `--prerelease=allow`.\n\nThe plugin requires `ovos-plugin-manager` 3.1.0a1 or later. The stable releases `ovos-core` 2.1.1 and `ovos-audio` 1.2.0 require a version below 3.0. Use the plugin with prereleases of the OpenVoiceOS packages.\n\n1. Install the plugin in the environment of `ovos-media` or `ovos-audio`.\n2. Install libVLC on the system. See [System requirements](docs/requirements.md).\n3. Restart the service."
     },
     {
-      "heading": "Smallest config",
-      "content": "Put this block in `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"vlc\"],\n    \"audio_players\": {\n      \"vlc\": {\"module\": \"ovos-media-audio-plugin-vlc\"}\n    }\n  }\n}\n\nThe name `vlc` in `preferred_audio_services` works because the `audio_players` entry has the key `vlc`. Without that entry, use the entry-point name `ovos-media-audio-plugin-vlc`."
+      "heading": "Configuration",
+      "content": "This config for ovos-media selects VLC for audio and video. Put it in `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"vlc\"],\n    \"preferred_video_services\": [\"vlc\"],\n    \"audio_players\": {\n      \"vlc\": {\"module\": \"ovos-media-audio-plugin-vlc\"}\n    },\n    \"video_players\": {\n      \"vlc\": {\"module\": \"ovos-media-video-plugin-vlc\"}\n    }\n  }\n}\n\nThe plugin reads two keys from its entry:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `low_volume` | `30` | The VLC volume while the track is ducked |\n| `fullscreen` | `true` | Video backend only: switch the video output to full screen |\n\n[Configuration](docs/configuration.md) gives the names that select the backend. Turn off the legacy audio service when you run ovos-media, as [Getting started](https://github\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2024-04-10T02:13:20Z",
-  "last_updated": "2026-12-22T05:38:06.779253Z",
-  "pushed_at": "2026-12-22T05:37:45Z",
+  "last_updated": "2026-12-26T06:21:31.029689Z",
+  "pushed_at": "2026-12-26T06:21:18Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.0.3a1",
-  "pypi_released": "2026-12-22T05:38:06.779253Z",
-  "pypi_latest_released": "2026-12-22T05:38:06.779253Z"
+  "pypi_latest": "1.0.3a2",
+  "pypi_released": "2026-12-26T06:21:31.029689Z",
+  "pypi_latest_released": "2026-12-26T06:21:31.029689Z"
 }

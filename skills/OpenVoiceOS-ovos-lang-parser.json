@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-lang-parser",
   "skill_id": null,
   "name": "ovos-lang-parser",
-  "description": "Map spoken and written **language names** to standard **IETF/BCP-47 language codes**, and",
+  "description": "covers: what the library does, how to install it, one quickstart and the public names",
   "examples": [],
   "tags": [
     "openvoiceos"
@@ -22,7 +22,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 2,
-  "open_issues": 4,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,7 +34,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-lang-parser"
+      "content": "uv pip install --prerelease=allow ovos-lang-parser\n\nUse the flag, because `extract_language` and some of the wordlists are only in prereleases.\n\nThe fuzzy match uses [rapidfuzz](https://pypi.org/project/rapidfuzz/) when it is installed.\nThe install above does not add it. Without it, the fuzzy match uses `difflib` from the Python standard library\nand writes an error line to the log. To add it:\n\nuv pip install \"rapidfuzz>=3.6,<4.0\""
     }
   ],
   "languages": [],
@@ -42,10 +42,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-11-07T01:48:38Z",
   "last_updated": "2025-03-06T11:03:48.200847Z",
-  "pushed_at": "2026-11-05T21:30:26Z",
+  "pushed_at": "2026-12-26T04:30:27Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.8.0a3",
+  "pypi_latest": "0.8.0a4",
   "pypi_released": "2025-03-06T11:03:48.200847Z",
-  "pypi_latest_released": "2026-11-03T16:54:04.236127Z"
+  "pypi_latest_released": "2026-12-26T04:30:00.451220Z"
 }

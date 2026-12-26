@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-color-parser",
   "skill_id": null,
   "name": "ovos-color-parser",
-  "description": "Turn natural-language color descriptions into color objects, and color objects back into",
+  "description": "covers: what the library does, how to install it, one quickstart and the links into docs/",
   "examples": [],
   "tags": [
     "openvoiceos"
@@ -22,7 +22,7 @@
   "type_group": "Tool",
   "stars": 2,
   "forks": 3,
-  "open_issues": 3,
+  "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -33,8 +33,8 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-color-parser"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-color-parser\n\nUse the prerelease: the stable release on PyPI does not have `extract_color_spans`, which these pages describe."
     }
   ],
   "languages": [],
@@ -42,11 +42,11 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-11-07T01:47:23Z",
   "last_updated": "2026-09-03T18:13:29.644949Z",
-  "pushed_at": "2026-11-15T21:31:33Z",
+  "pushed_at": "2026-12-26T04:31:35Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.12.8a3",
+  "pypi_latest": "0.12.8a4",
   "pypi_released": "2026-09-03T18:13:29.644949Z",
-  "pypi_latest_released": "2026-11-15T21:31:44.423828Z",
+  "pypi_latest_released": "2026-12-26T04:31:19.754663Z",
   "requires_python": ">=3.10"
 }

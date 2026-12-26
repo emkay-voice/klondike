@@ -23,7 +23,7 @@
   "type_group": "Tool",
   "stars": 4,
   "forks": 9,
-  "open_issues": 25,
+  "open_issues": 28,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -35,11 +35,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-audio[extras]\n\nThe `extras` group installs this package with the default plugins. Without it, you must install and configure TTS modules yourself, as described below.\n\n_________"
+      "content": "uv pip install --prerelease=allow \"ovos-audio[extras]\"\n\n`--prerelease=allow` is necessary: the stable release on PyPI does not subscribe to `ovos.utterance.speak`, `ovos.audio.queue` and `ovos.audio.play_sound`, which these pages use.\n\nThe `extras` group adds TTS plugins, a dialog normalizer and media backends. [Configuration](docs/configuration.md#what-the-extras-group-installs) lists them. Without the group, install a TTS plugin yourself.\n\nPlayback needs an audio player program on the system, for example SoX (`play`), `pw-play`, `paplay`, `aplay` or `mpg123`."
     },
     {
       "heading": "Configuration",
-      "content": "`ovos-audio` reads its settings from `mycroft.conf`.\n\n{\n\n  // Text to Speech parameters\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-server\",\n    \"fallback_module\": \"ovos-tts-plugin-mimic\",\n    \"ovos-tts-plugin-mimic\": {\n        \"voice\": \"ap\"\n    }\n  },\n\n  // File locations of sounds to play for system events\n  \"sounds\": {\n    \"start_listening\": \"snd/start_listening.wav\",\n    \"end_listening\": \"snd/end_listening.wav\",\n    \"acknowledge\": \"snd/acknowledge.mp3\",\n    \"error\": \"snd/error.mp3\"\n  },\n\n  // Mechanism used to play WAV audio files\n  \"play_wav_cmdline\": \"paplay %1 --stream-name=mycroft-voice\",\n\n  // Mechanism used to play MP3 audio files\n  \"play_mp3_cmdline\": \"mpg123 %1\",\n\n  // Mechanism used to play OGG audio files\n  \"play_ogg_cmdline\": \"ogg123 -q %1\"\n}\n_________"
+      "content": "The service reads `mycroft.conf`. This example selects a TTS plugin and a second plugin that speaks when the first one fails:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-server\",\n    \"fallback_module\": \"ovos-tts-plugin-phoonnx\"\n  }\n}\n\nThe default configuration of `ovos-config` selects `ovos-tts-plugin-server`. That plugin sends the text to a TTS server over the network."
     }
   ],
   "languages": [],
@@ -47,11 +47,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-12-01T14:43:41Z",
   "last_updated": "2026-03-11T17:10:05.188945Z",
-  "pushed_at": "2026-12-24T00:07:29Z",
+  "pushed_at": "2026-12-26T04:46:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "2.3.6a1",
+  "pypi_latest": "2.3.6a2",
   "pypi_released": "2026-03-11T17:10:05.188945Z",
-  "pypi_latest_released": "2026-12-23T15:41:16.206144Z",
+  "pypi_latest_released": "2026-12-26T04:46:30.331471Z",
   "requires_python": ">=3.9"
 }

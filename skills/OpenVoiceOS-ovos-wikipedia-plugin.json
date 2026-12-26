@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-wikipedia-plugin",
   "skill_id": null,
   "name": "ovos-wikipedia-plugin",
-  "description": "This plugin connects OpenVoiceOS to Wikipedia. It provides a retrieval engine for RAG",
+  "description": "covers: what the plugin does, install, the config keys, one Python example and the entry points",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -14,16 +14,16 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-wikipedia-plugin",
   "package_name": "ovos-wikipedia-plugin",
-  "pypi_version": "1.1.2a5",
+  "pypi_version": "1.1.2a6",
   "license": null,
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Retrieval Plugin",
+  "component_type": "Toolbox Plugin",
   "type_group": "Plugin",
   "stars": 1,
   "forks": 2,
-  "open_issues": 3,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,20 +34,24 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-wikipedia-plugin\n\n---"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-wikipedia-plugin\n\nThe plugin needs a prerelease of `ovos-plugin-manager`, so the command needs `--prerelease=allow`.\nInstall the package in the environment of the program that loads it. Then restart that program.\n\nA persona needs `ovos-persona` 0.9.0a17 or later, which is a prerelease:\n\nuv pip install --prerelease=allow \"ovos-persona>=0.9.0a17\" ovos-wikipedia-plugin"
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin has no `mycroft.conf` section of its own. The program that loads the plugin gives it a\nconfig dictionary. For a persona, write this file as `~/.config/ovos_persona/wikibot.json`.\n`~/.config/ovos_persona` is the default persona directory.\n\n{\n  \"name\": \"WikiBot\",\n  \"handlers\": [\"ovos-wikipedia-plugin\"],\n  \"ovos-wikipedia-plugin\": {\n    \"keyword_extractor\": \"ovos-rake-keyword-extractor\"\n  }\n}\n\nThe keyword extractor in this file comes from a second package:\n\nuv pip install RAKEkeywords\n\nAll keys are optional.\n\n| Key | Default | Effect |\n| --- | --- | --- |\n| `extractive_qa` | not set | Name of an `opm.agents.extractive_qa` plugin. It takes one passage from each article introduction. |\n| `reranker` | not set | Name of an `opm.agents.reranker` plugin. It replaces the scores, but the o\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-03-26T20:58:41Z",
-  "last_updated": "2026-11-17T15:20:56.406268Z",
-  "pushed_at": "2026-12-22T16:48:01Z",
+  "last_updated": "2026-12-26T04:34:09.754901Z",
+  "pushed_at": "2026-12-26T04:34:16Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.1.2a5",
-  "pypi_released": "2026-11-17T15:20:56.406268Z",
-  "pypi_latest_released": "2026-11-17T15:20:56.406268Z",
+  "pypi_latest": "1.1.2a6",
+  "pypi_released": "2026-12-26T04:34:09.754901Z",
+  "pypi_latest_released": "2026-12-26T04:34:09.754901Z",
   "requires_python": ">=3.10"
 }

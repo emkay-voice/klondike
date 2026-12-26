@@ -28,7 +28,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 0,
-  "open_issues": 2,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -40,7 +40,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "uv pip install -e ."
+      "content": "PyAudio needs the PortAudio library and its headers.\nOn Ubuntu, install the packages that the CI workflows use:\n\nsudo apt install portaudio19-dev swig\n\nThen install the listener and the plugins for the default configuration:\n\nuv pip install --prerelease=allow mycroft-classic-listener ovos-stt-plugin-server ovos-ww-plugin-precise-onnx ovos-ww-plugin-vosk\n\n`--prerelease=allow` is necessary because the stable release `0.1.0` needs `ovos-plugin-manager` below `1.0.0`.\nThe code that these pages describe is in the `1.x` prereleases.\n\n| Plugin | Configuration entry that it serves |\n| :--- | :--- |\n| `ovos-stt-plugin-server` | `stt.module` |\n| `ovos-ww-plugin-precise-onnx` | the wake word `hey_mycroft` |\n| `ovos-ww-plugin-vosk` | the fallback of the stand-up word `wake_up` |\n\nThe listener also nee\u2026"
+    },
+    {
+      "heading": "Configuration",
+      "content": "The listener reads `mycroft.conf` through `ovos-config`.\nThese are the default values of the main keys:\n\n{\n  \"listener\": {\n    \"wake_word\": \"hey_mycroft\",\n    \"stand_up_word\": \"wake_up\"\n  },\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-server\"\n  }\n}\n\nThe default STT plugin sends the recorded phrase to a public server.\n[Configuration](docs/configuration.md) lists each key that the listener reads.\n[Limits](docs/listening.md#limits) tells you what fails, and how to prevent it."
     }
   ],
   "languages": [],
@@ -48,10 +52,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-04-08T18:50:37Z",
   "last_updated": "2025-02-05T20:46:44.596239Z",
-  "pushed_at": "2026-12-22T05:42:47Z",
+  "pushed_at": "2026-12-26T04:43:57Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.0.3a3",
+  "pypi_latest": "1.0.3a4",
   "pypi_released": "2025-02-05T20:46:44.596239Z",
-  "pypi_latest_released": "2026-12-22T05:42:50.704168Z"
+  "pypi_latest_released": "2026-12-26T04:44:10.386981Z"
 }

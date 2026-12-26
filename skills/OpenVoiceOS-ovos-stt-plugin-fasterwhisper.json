@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 5,
   "forks": 5,
-  "open_issues": 8,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,11 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-stt-plugin-fasterwhisper"
+      "content": "uv pip install ovos-stt-plugin-fasterwhisper\n\nInstall it in the Python environment that runs your listener or STT server, then restart that service. For a model name or a repo ID, the first load downloads the model from Hugging Face. That load needs internet access."
     },
     {
       "heading": "Configuration",
-      "content": "This example configures the `large-v3` model to run on GPU:\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-fasterwhisper\",\n    \"ovos-stt-plugin-fasterwhisper\": {\n        \"model\": \"large-v3\",\n        \"use_cuda\": true,\n        \"compute_type\": \"float16\",\n        \"beam_size\": 5,\n        \"cpu_threads\": 4\n    }\n  }\n\nThis example uses Faster Whisper for language detection. It works only with `ovos-dinkum-listener`.\n\n  \"listener\": {\n    \"audio_transformers\": {\n        \"ovos-audio-transformer-plugin-fasterwhisper\": {\n            \"model\": \"small\"\n        }\n    }\n  }"
+      "content": "Set the plugin in `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-fasterwhisper\",\n    \"ovos-stt-plugin-fasterwhisper\": {}\n  }\n}\n\nPut the keys in the `ovos-stt-plugin-fasterwhisper` block:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | `\"large-v3-turbo\"` | Model name, Hugging Face repo ID or local folder. See [Models](docs/models.md). |\n| `use_cuda` | `false` | `true` runs the model on an NVIDIA GPU. |\n| `compute_type` | `\"int8\"` | Number format that the engine uses for the model. |\n| `cpu_threads` | `4` | Number of CPU threads for the model. |\n| `beam_size` | `5` | Beam size of the decoder. |\n| `vad_filter` | `false` | `true` removes the parts without speech before the transcription. |\n\nThe `lang` key gives the language of the audio when the caller gives none.\u2026"
     }
   ],
   "languages": [],
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-04-29T16:47:08Z",
   "last_updated": "2026-01-08T04:12:14.564303Z",
-  "pushed_at": "2026-12-24T18:51:37Z",
+  "pushed_at": "2026-12-25T12:19:36Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.4.1a7",

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-ocp-pipeline-plugin",
   "skill_id": null,
   "name": "ovos-ocp-pipeline-plugin",
-  "description": "The OCP (Open Common Play) pipeline plugin turns media utterances into playback actions in OVOS. Utterances such as \"play metallica\", \"put on some movie\", \"pause\", or \"next\" pass through this plugin as an intent pipeline stage. On a match, the plugin searches registered media skills over the message bus and drives playback through the OCP API.",
+  "description": "covers: what the plugin does, install, mycroft.conf block, match examples, page table",
   "examples": [],
   "tags": [
     "media",
@@ -38,7 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-ocp-pipeline-plugin"
+      "content": "uv pip install --prerelease=allow ovos-ocp-pipeline-plugin\n\nAllow prereleases, because the media providers and the media classifier are not in the stable release.\nInstall into the environment that runs ovos-core, and then restart ovos-core.\nThe `plugins` extra of ovos-core includes this package.\n\n[MediaProvider plugins](docs/media-providers.md) are the catalogs of the search.\nThe `providers` extra installs a set of providers:\n\nuv pip install --prerelease=allow \"ovos-ocp-pipeline-plugin[providers]\""
+    },
+    {
+      "heading": "Configuration",
+      "content": "The default pipeline of ovos-config holds the stages `ovos-ocp-pipeline-plugin-high` and `ovos-ocp-pipeline-plugin-medium`.\nThe plugin also gives `ovos-ocp-pipeline-plugin-low` and `ovos-ocp-pipeline-plugin-legacy`.\nSettings go under the plugin ID:\n\n{\n  \"intents\": {\n    \"ovos-ocp-pipeline-plugin\": {\n      \"min_score\": 40,\n      \"media_providers\": {\n        \"local\": {\"paths\": [\"/home/ovos/Music\"]},\n        \"spotify\": {\"enabled\": false}\n      }\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `min_score` | `50` | Lowest confidence of a result. The default block of ovos-config sets `40` |\n| `filter_SEI` | `true` | Removes results that need a missing stream extractor or backend |\n| `legacy` | unset | `true` uses the classic audio service |\n| `media_providers` | unset | Settings of each\u2026"
     }
   ],
   "languages": [
@@ -60,12 +64,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-10-14T03:10:31Z",
   "last_updated": "2025-11-05T00:41:36.237265Z",
-  "pushed_at": "2026-12-24T19:38:45Z",
+  "pushed_at": "2026-12-26T05:23:19Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.6.14a1",
+  "pypi_latest": "1.6.14a2",
   "pypi_released": "2025-11-05T00:41:36.237265Z",
-  "pypi_latest_released": "2026-12-24T19:34:31.242213Z",
+  "pypi_latest_released": "2026-12-26T05:23:33.807382Z",
   "compat": {
     "badge_id": "ovos-ocp-pipeline-plugin",
     "channels": {

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-onnx-asr",
   "skill_id": null,
   "name": "ovos-stt-plugin-onnx-asr",
-  "description": "An OpenVoiceOS Speech-to-Text plugin backed by the lightweight onnx-asr library. This plugin runs offline and supports high-performance models like Nvidia Canary, Parakeet, and OpenAI Whisper via ONNX Runtime.",
+  "description": "covers: what the plugin does, how to install it, its configuration keys and one Python example",
   "examples": [],
   "tags": [
     "onnx",
@@ -26,11 +26,11 @@
   "type_group": "Plugin",
   "stars": 5,
   "forks": 2,
-  "open_issues": 14,
+  "open_issues": 13,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
-  "connectivity": "offline",
+  "connectivity": null,
   "requires_api_key": false,
   "settings_fields": [],
   "settings": null,
@@ -38,11 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "To install the plugin, use `pip`. Name a runtime extra, because `onnx-asr`\nships no inference runtime by default:\n\npip install ovos-stt-plugin-onnx-asr[cpu]\n\n`[cpu]` brings `onnxruntime`. For a GPU box use `[gpu]`, which brings\n`onnxruntime-gpu` instead. Install exactly one of the two: see\n[GPU acceleration](#gpu-acceleration). The model downloader\n(`huggingface-hub`) comes with the plugin itself. With no runtime extra the\nentry point cannot load: `ovos-plugin-manager` logs\n`Failed to load plugin entry point ...: No module named 'onnxruntime'` and\nanswers `None`, so the STT module looks absent.\n\nThe plugin supports `onnx-asr` 0.11 and 0.12 (`>=0.11.0,<0.13`). Version 0.13\nchanged the resolver API that the extra model types use, so the dependency cap\nkeeps a fresh install on 0.12. If 0.13 i\u2026"
+      "content": "uv pip install --prerelease=allow \"ovos-stt-plugin-onnx-asr[cpu]\"\n\nUse `--prerelease=allow` because only the prereleases on PyPI have the features that these pages describe.\n\nSelect exactly one runtime extra.\n`[cpu]` installs `onnxruntime`.\n`[gpu]` installs `onnxruntime-gpu`, see [GPU](docs/configuration.md#gpu).\nWithout a runtime the plugin does not load, and the error names the two extras.\n\nInstall the plugin in the environment that runs OpenVoiceOS, and restart OpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "Configure the plugin in your `mycroft.conf` or user config.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-onnx-asr\",\n    \"ovos-stt-plugin-onnx-asr\": {\n      \"model\": \"nemo-canary-1b-v2\",\n      \"quantization\": \"int8\"\n    }\n  }\n}\n\n\n### Per-language model resolution\n\nThe plugin ships a built-in best-model-per-language registry (`defaults.LANG_DEFAULTS`, the languages that it lists \u2014 dedicated fine-tunes from the [OpenVoiceOS/stt-asr-onnx](https://huggingface.co/collections/OpenVoiceOS/stt-asr-onnx) collection, with parakeet-tdt-0.6b-v3 and whisper-base as multilingual coverage). Whisper ONNX exports are supported like any other model. The model for a request's language resolves in this order, trying the full BCP-47 tag before the nearest usable tag at each level:\n\n1. `lang2model` in the plugin\u2026"
+      "content": "Set the plugin in `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-onnx-asr\",\n    \"ovos-stt-plugin-onnx-asr\": {}\n  }\n}\n\nAll the keys go in the `ovos-stt-plugin-onnx-asr` section, and all are optional.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | none | One model for every language: a short name or a Hugging Face repository id. |\n| `lang2model` | `{}` | A model for each language tag that it names. |\n| `quantization` | none | The quantization of the files to load, for example `int8`. |\n| `model_dir` | `~/.local/share/ovos_stt_plugin_onnxasr` | The root of the model directories. `XDG_DATA_HOME` changes the default. |\n| `max_loaded_models` | none | The largest number of models that stay in memory. Unset, there is no limit. |\n| `pad_to_seconds` | none | Appends sil\u2026"
     }
   ],
   "languages": [],
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-01-31T18:16:25Z",
   "last_updated": "2026-01-31T18:18:34.239003Z",
-  "pushed_at": "2026-12-24T18:56:45Z",
+  "pushed_at": "2026-12-25T12:19:48Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.0.4a2",

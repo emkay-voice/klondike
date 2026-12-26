@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 7,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,7 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-vad-plugin-noise"
+      "content": "uv pip install --prerelease=allow ovos-vad-plugin-noise\n\nRun this command in the Python environment of your listener. Then restart the listener.\n\nThe release 0.1.2 requires `ovos-plugin-manager` below 2.0.0. The `--prerelease=allow` flag selects a release that requires `ovos-plugin-manager` 2.1.0 or later."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Set the plugin as the VAD module in `mycroft.conf`.\n\n{\n  \"listener\": {\n    \"VAD\": {\n      \"module\": \"ovos-vad-plugin-noise\",\n      \"ovos-vad-plugin-noise\": {\n        \"method\": \"all\",\n        \"max_current_ratio_threshold\": 2.0\n      }\n    }\n  }\n}\n\nThe plugin reads these keys from its own block. The default is the value that the plugin code uses when the key is absent.\n\n| Key | Default | Effect |\n|---|---|---|\n| `method` | `\"all\"` | The test that finds silence: `\"ratio\"`, `\"threshold\"` or `\"all\"`. The value `\"all\"` runs the ratio test only. |\n| `max_current_ratio_threshold` | `2.0` | Ratio test: a chunk is silence when the reference energy divided by the chunk energy is larger than this value. |\n| `energy_threshold` | none | Threshold test: a chunk is silence when its energy is less than thi\u2026"
     }
   ],
   "languages": [],
@@ -44,10 +48,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-01-27T14:55:30Z",
   "last_updated": "2025-06-08T20:17:39.645925Z",
-  "pushed_at": "2026-12-25T12:40:36Z",
+  "pushed_at": "2026-12-26T04:33:11Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.3a8",
+  "pypi_latest": "0.1.3a10",
   "pypi_released": "2025-06-08T20:17:39.645925Z",
-  "pypi_latest_released": "2026-09-16T17:34:27.687860Z"
+  "pypi_latest_released": "2026-12-26T04:33:20.757216Z"
 }

@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 6,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-vad-plugin-webrtcvad"
+      "content": "uv pip install --prerelease=allow ovos-vad-plugin-webrtcvad\n\nRun the command in the environment that runs OpenVoiceOS. Then restart the listener.\n\nThe `--prerelease=allow` option is necessary. The stable release 0.0.1 registers only the `ovos.plugin.VAD` entry point group. The stable ovos-plugin-manager 2.2.0 does not read that group."
     },
     {
       "heading": "Configuration",
-      "content": "Set the plugin as the VAD engine in the OpenVoiceOS configuration:\n\n{\n  \"listener\": {\n    \"VAD\": {\n      \"module\": \"ovos-vad-plugin-webrtcvad\",\n      \"ovos-vad-plugin-webrtcvad\": {\n        \"vad_mode\": 3\n      }\n    }\n  }\n}\n\n`vad_mode` ranges from 0 (least aggressive) to 3 (most aggressive, default)."
+      "content": "Put this block in your `mycroft.conf`. The values of the plugin keys are the defaults.\n\n{\n  \"listener\": {\n    \"VAD\": {\n      \"module\": \"ovos-vad-plugin-webrtcvad\",\n      \"ovos-vad-plugin-webrtcvad\": {\n        \"vad_mode\": 3,\n        \"padding_duration_ms\": 300,\n        \"frame_duration_ms\": 30,\n        \"thresh\": 0.8\n      }\n    }\n  }\n}\n\nThese keys go in `listener.VAD.ovos-vad-plugin-webrtcvad`:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `vad_mode` | `3` | An integer from 0 to 3. A higher value makes the classifier reject more audio as non-speech. |\n| `padding_duration_ms` | `300` | The length of the sliding window, in milliseconds. It must not be less than `frame_duration_ms`. |\n| `frame_duration_ms` | `30` | The length of one frame, in milliseconds. Use 10, 20 or 30. |\n| `thresh` |\u2026"
     }
   ],
   "languages": [],
@@ -48,10 +48,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-03-05T11:34:52Z",
   "last_updated": "2023-04-09T18:34:31.514384Z",
-  "pushed_at": "2026-12-25T13:14:14Z",
+  "pushed_at": "2026-12-26T04:32:43Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.3a5",
+  "pypi_latest": "0.0.3a7",
   "pypi_released": "2022-09-08T09:25:57.996991Z",
-  "pypi_latest_released": "2026-09-26T14:25:44.756248Z"
+  "pypi_latest_released": "2026-12-26T04:32:39.369080Z"
 }

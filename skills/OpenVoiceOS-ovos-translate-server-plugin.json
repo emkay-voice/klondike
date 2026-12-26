@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-translate-server-plugin",
   "skill_id": null,
   "name": "ovos-translate-server-plugin",
-  "description": "An OVOS plugin for language detection and translation. It sends requests to ovos-translate-server and returns the result. The server does the work. This plugin is the client.",
+  "description": "covers: what the two plugins do, how to install them, the config block, a Python example",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -23,7 +23,7 @@
   "type_group": "Plugin",
   "stars": 2,
   "forks": 2,
-  "open_issues": 6,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -35,7 +35,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-translate-server-plugin"
+      "content": "uv pip install --prerelease=allow ovos-translate-server-plugin\n\nThe flag is necessary because release 0.0.5, the stable release on PyPI, sets no request timeout and has no `timeout` key.\n\nRun the command in the environment that runs OpenVoiceOS. Then restart OpenVoiceOS. The plugin needs a network connection to a server."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Put this block in `mycroft.conf`, for example `~/.config/mycroft/mycroft.conf`. The `host` value is the address of your own server. Port 9686 is the default port of ovos-translate-server.\n\n{\n  \"language\": {\n    \"translation_module\": \"ovos-translate-plugin-server\",\n    \"detection_module\": \"ovos-lang-detector-plugin-server\",\n    \"ovos-translate-plugin-server\": {\n      \"host\": \"http://localhost:9686\",\n      \"timeout\": 5,\n      \"skip_detection\": false\n    },\n    \"ovos-lang-detector-plugin-server\": {\n      \"host\": \"http://localhost:9686\",\n      \"timeout\": 5\n    }\n  }\n}\n\n| Key | Plugin | Default | Effect |\n| :--- | :--- | :--- | :--- |\n| `host` | both | none | A URL or a list of URLs. With no value, the plugin uses its public server list. |\n| `timeout` | both | `5` | The number of seconds that o\u2026"
     }
   ],
   "languages": [],
@@ -43,7 +47,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-08-21T23:45:54Z",
   "last_updated": "2025-11-05T01:10:08.794851Z",
-  "pushed_at": "2026-12-24T18:57:58Z",
+  "pushed_at": "2026-12-25T12:18:46Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.11a2",

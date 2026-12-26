@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 13,
   "forks": 5,
-  "open_issues": 4,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-ww-plugin-vosk`"
+      "content": "uv pip install --prerelease=allow ovos-ww-plugin-vosk\n\nUse `--prerelease=allow`, because release 0.1.10 and earlier do not have the rolling audio window that these pages describe.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The plugin downloads a Vosk model when it loads for the first time, so that start needs internet access."
     },
     {
       "heading": "Configuration",
-      "content": "### Quick start\n\nAdd the following to the `hotwords` section in `mycroft.conf`.\n\n  \"listener\": {\n    \"wake_word\": \"hey_computer\"\n  },\n  \"hotwords\": {\n    \"hey_computer\": {\n        \"module\": \"ovos-ww-plugin-vosk\",\n        \"listen\": true\n    }\n  }\n\nReplace `hey_computer` with your wake word. A model downloads automatically for the\nconfigured language.\n\n### Single keyword\n\nSome wake words are hard to trigger, usually because the language model does not\ninclude them. For example, `hey mycroft` is often transcribed as `hey microsoft`. By\ndefault, this plugin checks for the wake word name, but you can configure the keyword\nin a number of ways.\n\n- `model_folder` - full path to a Vosk model. Optional; the plugin downloads one automatically.\n- `lang` - language code for the model. Optional; uses th\u2026"
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"listener\": {\n    \"wake_word\": \"hey_computer\"\n  },\n  \"hotwords\": {\n    \"hey_computer\": {\n      \"module\": \"ovos-ww-plugin-vosk\",\n      \"listen\": true\n    }\n  }\n}\n\nThe entry name gives the phrase: `hey_computer` listens for \"hey computer\". Write the name with underscores, not spaces. The listener replaces each space with an underscore before it looks for the entry. An entry that is not the wake word, the stand-up word or the stop word also needs `\"active\": true`.\n\nThe plugin reads these keys from the entry:\n\n| Key | Default | Effect |\n|---|---|---|\n| `samples` | the entry name | The phrases that the transcript is compared with. Write them in lower case. |\n| `rule` | `\"equals\"` | How the transcript is compared with the samples. See [Rules](docs/detection.md#ru\u2026"
     }
   ],
   "languages": [],
@@ -48,12 +48,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-12-03T12:55:05Z",
   "last_updated": "2026-01-09T07:10:47.264377Z",
-  "pushed_at": "2026-12-23T03:58:29Z",
+  "pushed_at": "2026-12-26T04:43:07Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.16a1",
+  "pypi_latest": "0.1.16a2",
   "pypi_released": "2026-01-09T07:10:47.264377Z",
-  "pypi_latest_released": "2026-12-22T23:54:35.162153Z",
+  "pypi_latest_released": "2026-12-26T04:43:08.785407Z",
   "pypi_yanked": [
     "0.1.0"
   ]

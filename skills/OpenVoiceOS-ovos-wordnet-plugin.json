@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-wordnet-plugin",
   "skill_id": null,
   "name": "ovos-wordnet-plugin",
-  "description": "This OVOS plugin exposes WordNet as a",
+  "description": "covers: what the plugin does, how to install it, its persona configuration and one Python example",
   "examples": [],
   "tags": [],
   "category": "Other",
@@ -16,11 +16,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Retrieval Plugin",
+  "component_type": "Toolbox Plugin",
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 2,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -31,8 +31,12 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-wordnet-plugin\n\nThe first query downloads the required WordNet lexicon (about 30-60 MB for English).\nSubsequent calls are served from the local cache with no network access.\n\n---"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-wordnet-plugin\n\nUse the prerelease.\nThe package of the stable release 0.1.0 has no locale files, and that release registers the toolbox as `ovos-wordnet-tool`.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe first lookup in a language downloads a lexicon, so it needs an internet connection.\nLater lookups read the lexicon from the local database of the [`wn`](https://pypi.org/project/wn/) package."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The retrieval engine is a handler for [ovos-persona](https://github.com/OpenVoiceOS/ovos-persona).\nThe stable release 0.7.1 of `ovos-persona` does not load retrieval engines, so install its prerelease:\n\nuv pip install --prerelease=allow ovos-persona ovos-wordnet-plugin\n\nPut the plugin in a persona file, for example `~/.config/ovos_persona/dictionary.json`:\n\n{\n  \"name\": \"Dictionary\",\n  \"handlers\": [\"ovos-wordnet-plugin\"],\n  \"ovos-wordnet-plugin\": {\n    \"translate_plugin\": \"ovos-translate-plugin-server\"\n  }\n}\n\nThe block with the plugin name holds these keys:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `lang` | The language of the session | Language of a `query()` call that gives no `lang` |\n| `translate_plugin` | `language.translation_module` in `mycroft.conf`, else `ovos-translate-\u2026"
     }
   ],
   "languages": [
@@ -52,11 +56,11 @@
   "in_ovos_localize": true,
   "repo_created_at": "2026-04-20T17:16:55Z",
   "last_updated": "2026-04-20T17:20:09.894376Z",
-  "pushed_at": "2026-10-22T19:07:34Z",
+  "pushed_at": "2026-12-26T04:36:24Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.7a1",
+  "pypi_latest": "0.1.7a2",
   "pypi_released": "2026-04-20T17:20:09.894376Z",
-  "pypi_latest_released": "2026-10-22T19:08:24.228862Z",
+  "pypi_latest_released": "2026-12-26T04:36:34.479906Z",
   "requires_python": ">=3.10"
 }

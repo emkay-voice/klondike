@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-cli",
   "package_name": "ovos-media-plugin-cli",
-  "pypi_version": "1.0.4a1",
+  "pypi_version": "1.0.4a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -32,22 +32,22 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "uv pip install --prerelease=allow ovos-media-plugin-cli\n\nReal playback needs a command-line player on the system. See [System requirements](docs/requirements.md)."
+      "content": "uv pip install --prerelease=allow ovos-media-plugin-cli\n\nThe option `--prerelease=allow` is necessary, because the package and the `ovos-plugin-manager` versions that it needs are prereleases. Install it in the environment of `ovos-media` or `ovos-audio`, then restart that service.\n\nThe package does not supply a player. Install one on the system. See [System requirements](docs/requirements.md)."
     },
     {
-      "heading": "Smallest config",
-      "content": "Put this block in `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"media\": {\n    \"preferred_audio_services\": [\"cli\"],\n    \"audio_players\": {\n      \"cli\": {\"module\": \"ovos-media-audio-plugin-cli\", \"command\": \"mpv --no-terminal\"}\n    }\n  }\n}\n\nThe name `cli` in `preferred_audio_services` works because the `audio_players` entry has the key `cli`. Without that entry, use the entry-point name `ovos-media-audio-plugin-cli`. Remove `command` to let the plugin find a player."
+      "heading": "Configuration",
+      "content": "This config is for `ovos-media`. Put it in `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"enable_old_audioservice\": false,\n  \"media\": {\n    \"preferred_audio_services\": [\"cli\"],\n    \"audio_players\": {\n      \"cli\": {\"module\": \"ovos-media-audio-plugin-cli\", \"command\": \"mpv --no-terminal\"}\n    }\n  }\n}\n\n`enable_old_audioservice: false` stops the legacy audio service of `ovos-audio`, so that only `ovos-media` plays media.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `command` | none | The player command. The plugin adds the track URI as the last argument. |\n| `play_cmd` | none | Another name for `command`. |\n\nWith neither key, the plugin finds a player by itself. The `audio_players` entry is optional: `ovos-media` also loads the plugin with no entry, and the name `cli` in `preferred_audio_servi\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-25T17:01:29Z",
-  "last_updated": "2026-12-23T04:27:56.089209Z",
-  "pushed_at": "2026-12-23T04:30:06Z",
+  "last_updated": "2026-12-26T06:24:03.638399Z",
+  "pushed_at": "2026-12-26T06:23:54Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.0.4a1",
-  "pypi_released": "2026-12-23T04:27:56.089209Z",
-  "pypi_latest_released": "2026-12-23T04:27:56.089209Z"
+  "pypi_latest": "1.0.4a2",
+  "pypi_released": "2026-12-26T06:24:03.638399Z",
+  "pypi_latest_released": "2026-12-26T06:24:03.638399Z"
 }

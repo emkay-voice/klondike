@@ -11,7 +11,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-media-provider-bandcamp",
   "package_name": "ovos-media-provider-bandcamp",
-  "pypi_version": "0.0.1a8",
+  "pypi_version": "0.0.1a9",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -20,7 +20,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 2,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -32,7 +32,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-media-provider-bandcamp\n\nThe plugin registers under the `opm.media.provider` entry-point group as `bandcamp`. The OCP pipeline loads it in-process. There is nothing to configure.\n\n### Configuration\n\n| Key | Default | Description |\n| --- | --- | --- |\n| `max_pages` | `1` | Number of Bandcamp search-result pages to walk per query. |"
+      "content": "uv pip install --prerelease=allow ovos-media-provider-bandcamp ovos-ocp-bandcamp-plugin \"ovos-ocp-pipeline-plugin>=1.5.0a1\"\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\n- `--prerelease=allow` is necessary because every release of this plugin is a prerelease, and it needs prereleases of other packages.\n- The newest stable release of `ovos-ocp-pipeline-plugin` does not load media providers. Releases from 1.5.0a1 also read the media type that this plugin declares.\n- `ovos-ocp-bandcamp-plugin` gets the audio from a Bandcamp page when a result plays."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin needs no configuration. To change a value, put it in `mycroft.conf`:\n\n{\n  \"intents\": {\n    \"ovos-ocp-pipeline-plugin\": {\n      \"media_providers\": {\n        \"bandcamp\": {\n          \"enabled\": true,\n          \"max_pages\": 1\n        }\n      }\n    }\n  }\n}\n\n| Key | Default | Effect |\n| --- | --- | --- |\n| `enabled` | `true` | `false` stops the pipeline from loading the plugin. |\n| `max_pages` | `1` | The most pages of Bandcamp search results that the plugin reads for each text that it searches. |\n\nThe pipeline also reads a top-level `media_providers` block, but only when its own block has no `media_providers` key.\nMore pages need more requests to Bandcamp.\nThe pipeline drops a provider that does not answer within its `max_timeout`."
     }
   ],
   "languages": [
@@ -52,12 +56,12 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-22T22:52:36Z",
-  "last_updated": "2026-12-23T22:16:50.100224Z",
-  "pushed_at": "2026-12-23T22:16:48Z",
+  "last_updated": "2026-12-26T04:33:06.443090Z",
+  "pushed_at": "2026-12-26T04:32:53Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a8",
-  "pypi_released": "2026-12-24T15:58:08.270389Z",
-  "pypi_latest_released": "2026-12-24T15:58:08.270389Z",
+  "pypi_latest": "0.0.1a9",
+  "pypi_released": "2026-12-26T04:33:06.443090Z",
+  "pypi_latest_released": "2026-12-26T04:33:06.443090Z",
   "requires_python": ">=3.10"
 }

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-nemo",
   "skill_id": null,
   "name": "ovos-stt-plugin-nemo",
-  "description": "This is an OpenVoiceOS speech-to-text (STT) plugin for Nemo. A GPU is **strongly recommended**.",
+  "description": "covers: what the plugin does, install, configuration keys, one Python example",
   "examples": [],
   "tags": [
     "ilenia",
@@ -27,7 +27,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 1,
-  "open_issues": 8,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -39,11 +39,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-stt-plugin-nemo`"
+      "content": "uv pip install --prerelease=allow ovos-stt-plugin-nemo\n\nRun this command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The flag is necessary because 0.2.7a1, a prerelease, is the first release with the dependencies and the default models on these pages.\n\nThe plugin downloads a model at the first load, so that load needs internet access. A local `.nemo` file needs no download.\n\nWith prereleases allowed, no model loads on Python 3.13. See [issue #46](https://github.com/OpenVoiceOS/ovos-stt-plugin-nemo/issues/46)."
     },
     {
       "heading": "Configuration",
-      "content": "\"stt\": {\n    \"module\": \"ovos-stt-plugin-nemo\",\n    \"ovos-stt-plugin-nemo\": {\n        \"model\": \"stt_eu_conformer_ctc_large\",\n        \"use_cuda\": false\n    }\n  }\n\nThe `\"model\"` value can be a full path or URL to a `.nemo` file, or a pretrained model ID (see the list below).\n\nIf you do not set `\"model\"`, the plugin selects a model automatically based on the configured language.\n\n### Models\n\nSupported languages: `'en', 'es', 'ca', 'fr', 'de', 'pl', 'it', 'ru', 'zh', 'nl', 'uk', 'pt', 'eu', 'eo', 'be', 'hr', 'rw', 'fa', 'ua'`\n\nPre-trained models come from:\n- [Nvidia](https://ngc.nvidia.com/catalog/models/nvidia:nemospeechmodels)\n- [HiTZ](https://huggingface.co/HiTZ/stt_eu_conformer_ctc_large) (Basque)\n- [AINA](https://huggingface.co/projecte-aina/stt-ca-citrinet-512) (Catalan)\n- [NeonGeckoCom](\u2026"
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-nemo\",\n    \"ovos-stt-plugin-nemo\": {\n      \"use_cuda\": false\n    }\n  }\n}\n\nAll keys go in the `ovos-stt-plugin-nemo` section. All keys are optional.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | the default model of `lang` | A model name, the path of a `.nemo` file, or the address of a `.nemo` file. |\n| `lang` | the `lang` of `stt`, else the global `lang` | Selects the default model. The plugin uses the part before the first `-`. |\n| `use_cuda` | `false` | Moves the model to the GPU. Without CUDA, the plugin logs a warning and continues. |\n| `batch_size` | `8` | The batch size that the plugin gives to NeMo. Each call transcribes one file. |\n\n[Models](docs/models.md) gives the default model of each lang\u2026"
     }
   ],
   "languages": [],
@@ -51,7 +51,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-09-12T12:40:03Z",
   "last_updated": "2025-06-08T18:39:37.923764Z",
-  "pushed_at": "2026-12-24T18:51:37Z",
+  "pushed_at": "2026-12-25T12:19:42Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.2.7a2",

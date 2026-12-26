@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-whisper-lm",
   "skill_id": null,
   "name": "ovos-stt-plugin-whisper-lm",
-  "description": "This is an OpenVoiceOS STT plugin. It combines Whisper-LM-transformers, KenLM, and large language models with Whisper ASR models from the Hugging Face library.",
+  "description": "covers: what the plugin does, installation, the mycroft.conf block, the config keys, a Python example and credits",
   "examples": [],
   "tags": [
     "ilenia",
@@ -28,7 +28,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 0,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -40,11 +40,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-stt-plugin-whisper-lm`\n\n> \u26a0\ufe0f Only **python <=3.11** is supported by some of the dependencies."
+      "content": "uv pip install --prerelease=allow ovos-stt-plugin-whisper-lm\n\nThe `--prerelease=allow` flag is necessary because release 0.0.5 requires an `ovos-plugin-manager` version below 2.0.0.\nThe flag selects a release that works with `ovos-plugin-manager` 2.\n\nInstall the plugin in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe `kenlm` package on PyPI contains source code only, so the install compiles it and needs a C++ compiler.\nThe `kenlm` 0.3.0 source does not compile on Python 3.13 or later.\nFor n-gram models, the [`whisper-lm-transformers` project page](https://pypi.org/project/whisper-lm-transformers/) asks for a recent KenLM from the KenLM source repository.\n\nThe plugin also needs the `ffmpeg` program on the `PATH`.\nThe pipeline uses it to decode the audio."
     },
     {
       "heading": "Configuration",
-      "content": "The example below uses the [HiTZ Basque KenLM model](https://huggingface.co/HiTZ/whisper-lm-ngrams). Adjust `lm_alpha`, `lm_beta`, and the other parameters to get the best results with your own models.\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-whisper-lm\",\n    \"ovos-stt-plugin-whisper-lm\": {\n        \"model\": \"zuazo/whisper-medium-eu\",\n        \"lm_repo\": \"HiTZ/whisper-lm-ngrams\",\n        \"lm_model\": \"5gram-eu.bin\",\n        \"lm_alpha\": 0.33582369,\n        \"lm_beta\": 0.68825565,\n        \"use_cuda\": true\n    }\n  }\n> \ud83d\udca1 Set `lm_repo` only if you want to specify a specific filename in `lm_model`.\n\nTo use a large language model instead of an n-gram model:\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-whisper-lm\",\n    \"ovos-stt-plugin-whisper-lm\": {\n        \"model\": \"zuazo/whisper-medium-eu\",\u2026"
+      "content": "Put this block in `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-whisper-lm\",\n    \"ovos-stt-plugin-whisper-lm\": {\n      \"use_cuda\": false\n    }\n  }\n}\n\nWith this block, the language comes from the global `lang` key.\nIt must be a `ca`, `es`, `eu` or `gl` tag, for example `eu-ES`.\nFor another language, set `lm_model`, or the plugin raises `ValueError` when it loads.\n\n| Key | Default | Effect |\n|-----|---------|--------|\n| `model` | `zuazo/whisper-medium-<lang>`, or `openai/whisper-large-v3-turbo` when you set `lm_model` | The Whisper model. |\n| `lm_model` | `5gram-<lang>.bin` | The KenLM model. A file path, or a file name in `lm_repo`. |\n| `lm_repo` | not set | The Hugging Face repository that holds `lm_model`. Without `lm_model`, the plugin uses `HiTZ/whisper-lm-ngrams`. |\n| `l\u2026"
     }
   ],
   "languages": [],
@@ -52,7 +52,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-04-08T11:00:54Z",
   "last_updated": "2025-06-08T18:32:55.688926Z",
-  "pushed_at": "2026-12-24T18:51:48Z",
+  "pushed_at": "2026-12-25T12:21:27Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.6a12",

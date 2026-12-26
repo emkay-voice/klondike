@@ -37,7 +37,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-plugin-manager\n\nMedia provider plugins need an extra dependency. Install it with:\n\npip install ovos-plugin-manager[media]"
+      "content": "The agent engine types, agent toolboxes, transformer runners and typed slots transformers are in prereleases only. Media providers, voice cloning, control panel pages and GUI adapters are in prereleases only too, so install a prerelease.\n\nuv pip install --prerelease=allow ovos-plugin-manager\n\nMedia provider plugins also need the `media` extra.\n\nuv pip install --prerelease=allow \"ovos-plugin-manager[media]\""
     }
   ],
   "languages": [],
@@ -45,10 +45,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-01-14T01:33:04Z",
   "last_updated": "2026-01-28T22:36:22.628403Z",
-  "pushed_at": "2026-12-23T22:59:27Z",
+  "pushed_at": "2026-12-26T05:30:10Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "3.3.5a1",
+  "pypi_latest": "3.3.5a2",
   "pypi_released": "2026-01-28T22:36:22.628403Z",
-  "pypi_latest_released": "2026-12-23T05:06:38.531079Z"
+  "pypi_latest_released": "2026-12-26T05:30:21.150731Z"
 }

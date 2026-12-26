@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-citrinet",
   "skill_id": null,
   "name": "ovos-stt-plugin-citrinet",
-  "description": "> **\u26a0\ufe0f This plugin is archived.** Use",
+  "description": "covers: install, plugin configuration and one Python example of the Citrinet STT plugin",
   "examples": [],
   "tags": [
     "citrinet",
@@ -27,7 +27,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 2,
-  "open_issues": 6,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -39,11 +39,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "By default this plugin installs the full pytorch package. To avoid the extra dependencies, install the CPU-only version of pytorch **before** you install the plugin.\n\n`pip install torch==2.6.0+cpu --index-url https://download.pytorch.org/whl/cpu`\n\nIf you skip this step, pip installs the full pytorch package together with the plugin.\n\n`pip install ovos-stt-plugin-citrinet`"
+      "content": "The plugin needs PyTorch. On Linux, the PyTorch package from PyPI can bring large NVIDIA CUDA libraries.\nFor a CPU build, install PyTorch from the PyTorch CPU index first:\n\nuv pip install \"torch>=1.13.1,<2.16\" --index-url https://download.pytorch.org/whl/cpu\n\nThen install the plugin:\n\nuv pip install --prerelease=allow ovos-stt-plugin-citrinet\n\nUse `--prerelease=allow`.\nThe stable release 0.1.0 does not limit the PyTorch version, and PyTorch 2.16 has no `torch.jit.load`.\nThe plugin needs that function to load a model.\n\nRun the commands in the environment that runs OpenVoiceOS, and restart OpenVoiceOS.\nThe first load of a default model downloads it from Hugging Face, so it needs a network connection."
     },
     {
       "heading": "Configuration",
-      "content": "\"stt\": {\n    \"module\": \"ovos-stt-plugin-citrinet\",\n    \"ovos-stt-plugin-citrinet\": {\n      \"lang\": \"ca\"\n    }\n  }\n\n### Models\n\nThe table shows the self-reported WER score from each model page. A lower score means better accuracy.\n\n| Model                                         | CV10  | CV11  | CV12   | LibriSpeech (clean) |  \n|-----------------------------------------------|-------|-------|--------|---------------------| \n| `projecte-aina/stt-ca-citrinet-512`           |       | 6.684 |        |                     |  \n| `neongeckocom/stt_ca_citrinet_512_gamma_0_25` |       |       | 8.065  |                     |  \n| `neongeckocom/stt_es_citrinet_512_gamma_0_25` |       |       | 9.549  |                     |   \n| `neongeckocom/stt_pt_citrinet_512_gamma_0_25` |       |       | 6.033  |\u2026"
+      "content": "{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-citrinet\"\n  }\n}\n\nThe plugin reads these keys from `stt.ovos-stt-plugin-citrinet`:\n\n| Key | Default | Effect |\n|-----|---------|--------|\n| `lang` | `lang` of the `stt` section, else the `lang` of OpenVoiceOS, else `en` | Selects the default model. The plugin uses the part before the first `-`. |\n| `model` | none | A local model folder or a Hugging Face repository that replaces the default model. |\n\nNine languages have a default model: `ca`, `de`, `en`, `es`, `fr`, `it`, `nl`, `pt` and `uk`.\nIf you use `model`, set `lang` to a code without a region, for example `ca`.\n[Models](docs/models.md#use-your-own-model) gives the reason.\n\nThe plugin does not resample audio. Give it audio at 16 kHz."
     }
   ],
   "languages": [],
@@ -51,7 +51,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-08-19T13:49:14Z",
   "last_updated": "2026-01-08T03:58:47.518646Z",
-  "pushed_at": "2026-12-24T18:56:44Z",
+  "pushed_at": "2026-12-25T12:19:40Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.2a2",

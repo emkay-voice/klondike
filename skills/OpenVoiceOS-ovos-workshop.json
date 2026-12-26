@@ -22,7 +22,7 @@
   "type_group": "Tool",
   "stars": 7,
   "forks": 19,
-  "open_issues": 47,
+  "open_issues": 52,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,11 +34,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-workshop\n\nRuntime dependencies include `ovos-yes-no-plugin` and `ovos-option-matcher-fuzzy-plugin`, which back the `ask_yesno` and `ask_selection` skill methods."
+      "content": "uv pip install --prerelease=allow ovos-workshop\n\nThe `--prerelease=allow` flag is necessary. These pages describe features that\nthe prereleases have and the stable release does not have."
     },
     {
       "heading": "Configuration",
-      "content": "Key settings a skill can accept in its `settings.json`:\n\n| Key | Default | Description |\n|-----|---------|-------------|\n| `ask_yesno_plugin` | `ovos-yes-no-plugin` | YesNoEngine plugin used by `ask_yesno()` |\n| `ask_selection_plugin` | `ovos-option-matcher-fuzzy-plugin` | OptionMatcherEngine plugin used by `ask_selection()` |\n\nBoth keys can also be set system-wide under the `skills` block in `mycroft.conf`."
+      "content": "These keys select the plugins that read an answer of the user. Set a key in the\nskill `settings.json`, or under `skills` in `mycroft.conf`. The skill setting\nhas priority.\n\n<!-- check: defaults ovos_workshop/skills/ovos.py -->\n| Key | Default | Used by |\n|---|---|---|\n| `ask_yesno_plugin` | `'ovos-yes-no-plugin'` | `ask_yesno` |\n| `ask_selection_plugin` | `'ovos-option-matcher-fuzzy-plugin'` | `ask_selection` |"
     }
   ],
   "languages": [
@@ -94,12 +94,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-04-02T15:15:29Z",
   "last_updated": "2025-11-09T17:11:25.044222Z",
-  "pushed_at": "2026-12-23T23:56:03Z",
+  "pushed_at": "2026-12-26T05:12:41Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "9.10.23a1",
+  "pypi_latest": "9.10.23a2",
   "pypi_released": "2025-11-09T17:11:25.044222Z",
-  "pypi_latest_released": "2026-12-23T15:10:18.853414Z",
+  "pypi_latest_released": "2026-12-26T05:12:45.407412Z",
   "pypi_yanked": [
     "0.0.14"
   ]

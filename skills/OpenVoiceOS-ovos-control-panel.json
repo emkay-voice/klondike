@@ -18,7 +18,7 @@
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-control-panel",
   "package_name": "ovos-control-panel",
-  "pypi_version": "0.0.1a120",
+  "pypi_version": "0.0.1a121",
   "license": "Apache-2.0",
   "archived": false,
   "author": "OpenVoiceOS",
@@ -27,7 +27,7 @@
   "type_group": "Tool",
   "stars": 1,
   "forks": 1,
-  "open_issues": 6,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -39,7 +39,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "The panel follows the OVOS **alpha** channel. It is built on the ovos-config 3.x\nconfiguration layers, which only alpha has for now. Install it on an alpha device:\n\npip install --pre ovos-control-panel\n\nOn a stable or testing device, pip either picks an old pre-release or wants to\nupgrade core OVOS packages to alphas. Wait until alpha becomes testing."
+      "content": "PyPI has only prereleases of this package, and the package needs a prerelease of\n`ovos-config`:\n\nuv pip install --prerelease=allow ovos-control-panel\n\nInstall it in the Python environment that runs OpenVoiceOS."
     }
   ],
   "languages": [
@@ -52,12 +52,12 @@
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-08-10T17:37:33Z",
-  "last_updated": "2026-12-21T17:57:43.057425Z",
-  "pushed_at": "2026-12-22T16:04:08Z",
+  "last_updated": "2026-12-26T04:47:51.701375Z",
+  "pushed_at": "2026-12-26T04:47:41Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.0.1a120",
-  "pypi_released": "2026-12-21T17:57:43.057425Z",
-  "pypi_latest_released": "2026-12-21T17:57:43.057425Z",
+  "pypi_latest": "0.0.1a121",
+  "pypi_released": "2026-12-26T04:47:51.701375Z",
+  "pypi_latest_released": "2026-12-26T04:47:51.701375Z",
   "requires_python": ">=3.10"
 }

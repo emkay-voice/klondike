@@ -24,7 +24,7 @@
   "type_group": "Tool",
   "stars": 11,
   "forks": 9,
-  "open_issues": 29,
+  "open_issues": 30,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-dinkum-listener[extras]` to install this package and the default plugins.\n\nWithout `extras` you will also need to manually install, and possibly configure STT, WW, and VAD modules as described below."
+      "content": "uv pip install --prerelease=allow \"ovos-dinkum-listener[extras,linux]\"\n\nThese pages describe prerelease versions, so the command allows prereleases.\n\n| Extra | Packages |\n| :--- | :--- |\n| `extras` | `ovos-stt-plugin-server`, `ovos-vad-plugin-silero`, `ovos-microphone-plugin-sounddevice`, `ovos-ww-plugin-vosk`, `ovos_ww_plugin_precise_onnx`, `ovos-ww-plugin-wakeforge` |\n| `linux` | `ovos-microphone-plugin-alsa` |\n\nThe `linux` extra needs `pyalsaaudio`, which PyPI ships as source code only.\nInstall a C compiler and the ALSA development files first.\nOn other systems, use only `extras`.\nThe default configuration then falls back to the `sounddevice` microphone plugin.\n\nWithout extras, install one STT plugin, one VAD plugin, one microphone plugin and one wake word plugin yourself."
     },
     {
       "heading": "Configuration",
-      "content": "you can set the Wakeword, VAD, STT and Microphone plugins\n\neg, to run under MacOS you should use https://github.com/OpenVoiceOS/ovos-microphone-plugin-sounddevice\n\nnon exhaustive list of config options\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-server\",\n    \"fallback_module\": \"\",\n    \"ovos-stt-plugin-server\": {\"url\": \"https://stt.openvoiceos.com/stt\"}\n  },\n  \"listener\": {\n    // NOTE, multiple hotwords are supported, these fields define the main wake_word,\n    // this is equivalent to setting \"active\": true in the \"hotwords\" section\n    // see \"hotwords\" section at https://github.com/OpenVoiceOS/ovos-config/blob/dev/ovos_config/mycroft.conf\n    \"wake_word\": \"hey_mycroft\",\n    \"stand_up_word\": \"wake_up\",\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-alsa\"\n    },\n    // If ena\u2026"
+      "content": "The listener reads `mycroft.conf` through [ovos-config](https://github.com/OpenVoiceOS/ovos-config).\nThe default configuration of ovos-config names a plugin for each part. This example shows the main sections:\n\n{\n  \"listener\": {\n    \"wake_word\": \"hey_mycroft\",\n    \"microphone\": {\"module\": \"ovos-microphone-plugin-alsa\"},\n    \"VAD\": {\"module\": \"ovos-vad-plugin-silero\"}\n  },\n  \"stt\": {\"module\": \"ovos-stt-plugin-server\"}\n}\n\nThe default STT plugin sends the audio of each command to a public server when you set no server address.\nTo use your own server, see [STT, VAD and microphone plugins](docs/plugins.md)."
     }
   ],
   "languages": [],
@@ -48,10 +48,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-04-09T00:00:23Z",
   "last_updated": "2025-11-05T18:10:28.073510Z",
-  "pushed_at": "2026-12-24T05:11:25Z",
+  "pushed_at": "2026-12-26T04:56:59Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.11.4a2",
+  "pypi_latest": "0.11.4a3",
   "pypi_released": "2025-11-05T18:10:28.073510Z",
-  "pypi_latest_released": "2026-12-23T02:39:23.408872Z"
+  "pypi_latest_released": "2026-12-26T04:57:09.038520Z"
 }

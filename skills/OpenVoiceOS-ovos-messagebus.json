@@ -36,7 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-messagebus"
+      "content": "uv pip install --prerelease=allow ovos-messagebus\n\n`--prerelease=allow` is necessary: stable release 0.0.10 does not serve `wss://`, does not include the `webrockets` backend and does not have the [frame guard](docs/events.md)."
+    },
+    {
+      "heading": "Configuration",
+      "content": "{\n  \"websocket\": {\n    \"host\": \"127.0.0.1\",\n    \"port\": 8181,\n    \"route\": \"/core\",\n    \"ssl\": false,\n    \"max_msg_size\": 25\n  }\n}\n\nThese values are in the `mycroft.conf` that `ovos-config` ships. With them, the address is `ws://127.0.0.1:8181/core`. [Configuration](docs/configuration.md) lists all the keys.\n\n**The bus has no authentication.** A client that connects can read and send every message. Keep `host` on `127.0.0.1`, and do not forward port 8181 to another network. For remote devices, use [HiveMind](https://github.com/JarbasHiveMind/HiveMind-core)."
     }
   ],
   "languages": [],
@@ -44,10 +48,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-12-01T14:45:41Z",
   "last_updated": "2025-03-19T13:41:58.251600Z",
-  "pushed_at": "2026-12-22T16:15:10Z",
+  "pushed_at": "2026-12-26T05:07:23Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.2.7a1",
+  "pypi_latest": "0.2.7a2",
   "pypi_released": "2025-03-19T13:41:58.251600Z",
-  "pypi_latest_released": "2026-12-07T22:17:18.598955Z"
+  "pypi_latest_released": "2026-12-26T05:07:01.606185Z"
 }

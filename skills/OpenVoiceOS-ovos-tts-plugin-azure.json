@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,20 +36,20 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-tts-plugin-azure"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-tts-plugin-azure\n\nEvery release of this package on PyPI is a prerelease. The option `--prerelease=allow` lets uv install prereleases of the package and of its dependencies. Run the command in the environment that runs OpenVoiceOS. Then restart OpenVoiceOS.\n\nThe package requires `ovos-plugin-manager>=2.1.0,<3.0.0`. It cannot share an environment with version 3 of `ovos-plugin-manager`."
     },
     {
       "heading": "Configuration",
-      "content": "The `api_key` field is mandatory. Other fields default as shown below.\n\n\"tts\": {\n    \"module\": \"ovos-tts-plugin-azure\",\n    \"ovos-tts-plugin-azure\": {\n        \"api_key\": \"insert_your_key_here\",\n        \"voice\": \"en-US-JennyNeural\",\n        \"region\": \"westus\"\n    }\n}"
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-azure\",\n    \"ovos-tts-plugin-azure\": {\n      \"api_key\": \"<your Azure Speech key>\",\n      \"region\": \"westus\"\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `api_key` | none | The key of your Speech resource. It is necessary. |\n| `region` | `westus` | The region of your Speech resource. It is part of the Azure address. |\n| `voice` | `en-US-JennyNeural` | The name of the Azure voice. The plugin does not select a voice from the `lang` setting. |\n\nThe key is a secret. Do not put it in a file that you share."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2023-06-07T13:24:07Z",
-  "last_updated": "2026-08-01T13:48:59.836622Z",
-  "pushed_at": "2026-12-24T18:58:05Z",
+  "last_updated": "2026-12-25T12:20:05.990535Z",
+  "pushed_at": "2026-12-25T12:19:56Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.2a3",

@@ -18,11 +18,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Pipeline Plugin",
+  "component_type": "Memory Plugin",
   "type_group": "Plugin",
   "stars": 8,
   "forks": 7,
-  "open_issues": 38,
+  "open_issues": 37,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -33,12 +33,12 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install --pre ovos-persona\n\n---"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-persona\n\nThe stable release on PyPI is older than these pages, so `--prerelease=allow` is necessary.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nA persona does not need skills.\n\nThe ChatGPT fallback skill (`skill-ovos-fallback-chatgpt`) pins an `ovos-workshop` version that `ovos-persona` does not accept.\nIf you have that skill, remove it first. `ovos-persona` takes its place.\n\nThe install includes two plugins: `ovos-openai-plugin` for OpenAI-compatible chat servers, and\n`ovos-solver-failure-plugin`, which answers with a fixed no-answer line."
     },
     {
-      "heading": "Pipeline Configuration",
-      "content": "Where you place `\"ovos-persona-pipeline-plugin-high\"` in the pipeline decides whether the active persona gets full control of an utterance, or only handles it after high-confidence skills fail to match. `\"ovos-persona-pipeline-plugin-low\"` handles utterances as a fallback even when no persona is explicitly active, replacing [OpenVoiceOS/ovos-skill-fallback-chatgpt](https://github.com/OpenVoiceOS/ovos-skill-fallback-chatgpt).\n\nSee the [OVOS technical manual: Persona Pipeline](https://openvoiceos.github.io/beta-technical-manual/persona-pipeline/) for the pipeline configuration strategies and example `mycroft.conf` snippets.\n\n---"
+      "heading": "Configuration",
+      "content": "Add the stage IDs `ovos-persona-pipeline-plugin-high` and `ovos-persona-pipeline-plugin-low`\nto `intents.pipeline` in `mycroft.conf`.\nThe entry point name of the plugin is `ovos-persona-pipeline-plugin`.\n\nThis example is the default pipeline of the `ovos-config` prerelease with the two stages added.\nA `pipeline` list in your file replaces the default list.\nIf you changed your pipeline, add only the two persona stages to your list.\n\n{\n  \"intents\": {\n    \"ovos-persona-pipeline-plugin\": {\n      \"handle_fallback\": true,\n      \"default_persona\": \"Remote Llama\"\n    },\n    \"pipeline\": [\n      \"ovos-stop-pipeline-plugin-high\",\n      \"ovos-converse-pipeline-plugin\",\n      \"ovos-ocp-pipeline-plugin-high\",\n      \"ovos-padatious-pipeline-plugin-high\",\n      \"ovos-adapt-pipeline-plugin-high\",\n      \"ov\u2026"
     }
   ],
   "languages": [
@@ -68,39 +68,10 @@
   "in_ovos_localize": true,
   "repo_created_at": "2023-03-25T05:15:52Z",
   "last_updated": "2026-01-23T10:59:47.267314Z",
-  "pushed_at": "2026-12-24T19:02:58Z",
+  "pushed_at": "2026-12-26T06:12:21Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.10.3a1",
+  "pypi_latest": "0.10.3a2",
   "pypi_released": "2026-01-23T10:59:47.267314Z",
-  "pypi_latest_released": "2026-12-23T15:45:57.454728Z",
-  "compat": {
-    "badge_id": "ovos-persona-pipeline-plugin",
-    "channels": {
-      "stable": {
-        "label": "not supported",
-        "state": "unsupported",
-        "level": 1,
-        "version_tested": "0.6.24",
-        "tested_at": "2026-12-10T17:57:23+00:00",
-        "channel_pinned": true
-      },
-      "testing": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.7.1",
-        "tested_at": "2026-12-10T17:31:30+00:00",
-        "channel_pinned": true
-      },
-      "alpha": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.10.3a1",
-        "tested_at": "2026-12-25T09:41:21+00:00",
-        "channel_pinned": true
-      }
-    }
-  }
+  "pypi_latest_released": "2026-12-26T06:12:47.781511Z"
 }
