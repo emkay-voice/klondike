@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-PHAL-plugin-pulseaudio",
   "skill_id": null,
   "name": "ovos-PHAL-plugin-pulseaudio",
-  "description": "This is a PHAL (Platform/Hardware Abstraction Layer) plugin for OpenVoiceOS. It controls system volume through PulseAudio. The plugin loads only when it finds `pulseaudio` on the system, so it does not interfere with devices that use a different audio server.",
+  "description": "covers: what the plugin does, install, configuration and one example",
   "examples": [],
   "tags": [
     "audio",
@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 3,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,7 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-PHAL-plugin-pulseaudio"
+      "content": "uv pip install ovos-PHAL-plugin-pulseaudio\n\nRun this command in the environment that runs [ovos-PHAL](https://github.com/OpenVoiceOS/ovos-PHAL). Then restart ovos-PHAL. The log shows `PHAL plugin loaded: ovos-PHAL-plugin-pulseaudio` when the load is successful.\n\nThe device needs:\n\n- a `pulseaudio` executable or a `pulseaudio` process. Without one, the plugin does not load.\n- the `pacmd` command. The plugin runs it to read and change the volume.\n- a PulseAudio daemon that answers `pacmd`.\n\nAt the first start, the plugin sets the volume to 50 percent."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin loads without configuration. It has one key, `enabled`, in this `mycroft.conf` block:\n\n{\n  \"PHAL\": {\n    \"ovos-PHAL-plugin-pulseaudio\": {\n      \"enabled\": true\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `enabled` | not set | `false` stops the load of the plugin. |\n\n[ovos-PHAL-plugin-alsa](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-alsa) does not load when the device has PulseAudio and this package is installed. It does not read the `enabled` key of this plugin. To use the ALSA plugin on such a device, uninstall this package."
     }
   ],
   "languages": [],
@@ -46,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-02-24T20:08:16Z",
   "last_updated": "2026-06-20T22:34:09.778833Z",
-  "pushed_at": "2026-12-24T18:56:33Z",
+  "pushed_at": "2026-12-25T12:16:04Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.5",

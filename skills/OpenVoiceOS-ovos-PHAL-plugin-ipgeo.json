@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-PHAL-plugin-ipgeo",
   "skill_id": null,
   "name": "ovos-PHAL-plugin-ipgeo",
-  "description": "This plugin sets the default location for OpenVoiceOS based on the IP address of the device. It queries ip-api.com and stores the result in the local configuration.",
+  "description": "covers: what the plugin does, install, configuration, one bus example",
   "examples": [],
   "tags": [
     "hardware",
@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 2,
-  "open_issues": 5,
+  "open_issues": 4,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-phal-plugin-ipgeo"
+      "content": "uv pip install --prerelease=allow ovos-phal-plugin-ipgeo\n\nThe option `--prerelease=allow` is necessary. Stable releases up to 0.1.7 write the location to the web cache file, not to the assistant configuration layer that these pages describe.\n\nRun the command in the environment that runs `ovos_PHAL`. Then restart `ovos_PHAL`."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin needs no configuration. PHAL loads it when the package is installed.\n\nTo turn the plugin off, add this to `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"PHAL\": {\n    \"ovos-phal-plugin-ipgeo\": {\n      \"enabled\": false\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `PHAL.ovos-phal-plugin-ipgeo.enabled` | `true` | With `false`, PHAL does not load the plugin |\n| `network_tests.ip_url` | `https://api.ipify.org` | The service that returns the public IP address |\n| `lang` | `en-US` | The language of the place names, when a bus message gives none |"
     }
   ],
   "languages": [],
@@ -45,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-03-18T13:33:57Z",
   "last_updated": "2025-11-05T01:00:17.275302Z",
-  "pushed_at": "2026-12-24T18:32:23Z",
+  "pushed_at": "2026-12-25T12:14:55Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.10a3",

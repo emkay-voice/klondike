@@ -101,34 +101,30 @@
   "pypi_latest_released": "2026-12-25T11:06:43.946419Z",
   "requires_python": ">=3.10",
   "compat": {
-    "badge_id": "ovos-skill-wiki-offline.emkay-voice",
+    "badge_id": "ovos-wiki-offline-pipeline",
     "channels": {
       "stable": {
-        "label": "\u2717 doesn't load",
-        "state": "fail",
+        "label": "not supported",
+        "state": "unsupported",
         "level": 1,
-        "version_tested": "0.2.4",
-        "tested_at": "2026-12-10T17:56:14+00:00",
+        "version_tested": "0.3.0",
+        "tested_at": "2026-12-26T10:01:41+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 loads \u00b7 0/3 golden",
-        "state": "warn",
+        "label": "\u2713 loads",
+        "state": "pass",
         "level": 2,
-        "version_tested": "0.2.4",
-        "tested_at": "2026-12-10T17:30:18+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 0,
-          "counted": 3
-        }
+        "version_tested": "0.3.0",
+        "tested_at": "2026-12-26T10:01:47+00:00",
+        "channel_pinned": false
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.2.4",
-        "tested_at": "2026-12-25T09:58:19+00:00",
+        "version_tested": "0.3.0",
+        "tested_at": "2026-12-26T10:03:08+00:00",
         "channel_pinned": false
       }
     }

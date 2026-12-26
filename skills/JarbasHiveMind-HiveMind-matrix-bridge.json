@@ -26,7 +26,7 @@
   "type_group": "Tool",
   "stars": 1,
   "forks": 1,
-  "open_issues": 9,
+  "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,11 +38,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install git+https://github.com/JarbasHiveMind/HiveMind-matrix-bridge\n\nOr from a checkout:\n\ngit clone https://github.com/JarbasHiveMind/HiveMind-matrix-bridge\ncd HiveMind-matrix-bridge\npip install .\n\nThis installs the `HiveMind-matrix` console command."
-    },
-    {
-      "heading": "Configuration",
-      "content": "`HiveMind-matrix run` options:\n\n| Option | Description | Default |\n| --- | --- | --- |\n| `--botname` | Mention prefix that triggers the bot. If omitted, the bridge answers every message in the room. | none |\n| `--matrixtoken` | Matrix access token for the bot account | none |\n| `--matrixhost` | Matrix homeserver URL | `https://matrix.org` |\n| `--room` | Room alias to join | `#hivemind-bots:matrix.org` |\n| `--key` | HiveMind access key | read from identity file |\n| `--password` | HiveMind password | read from identity file |\n| `--host` | HiveMind host (a `ws://` prefix is added if no scheme) | read from identity file |\n| `--port` | HiveMind port | `5678` |\n| `--self-signed` | Accept a self-signed certificate of a `wss://` server | off |\n| `--lang` | Language of the messages | `en-us` |\n\nWhe\u2026"
+      "content": "uv venv\n. .venv/bin/activate\nuv pip install --prerelease=allow HiveMind-matrix-bridge\n\nInstall the prerelease. The stable release 0.1.1 does not have the connection options that these pages describe."
     }
   ],
   "languages": [],
@@ -50,7 +46,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-08-09T00:00:25Z",
   "last_updated": "2025-02-07T14:34:29.307816Z",
-  "pushed_at": "2026-12-24T05:22:04Z",
+  "pushed_at": "2026-12-24T13:57:18Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.3.2a2",

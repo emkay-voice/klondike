@@ -2,16 +2,16 @@
   "id": "OpenVoiceOS-ovos-openai-plugin",
   "skill_id": null,
   "name": "ovos-openai-plugin",
-  "description": "This package uses the OpenAI Chat Completions API to",
+  "description": "covers: what the package does, install, configuration and one Python example",
   "examples": [],
   "tags": [
     "openvoiceos",
     "plugin"
   ],
   "category": "Other",
-  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/robot.svg",
-  "icon_source": "readme",
-  "icon_color": "#40DBB0",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-openai-plugin",
   "package_name": "ovos_openai_plugin",
   "pypi_version": "2.0.6",
@@ -19,11 +19,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Summarizer Plugin",
+  "component_type": "Persona",
   "type_group": "Plugin",
   "stars": 9,
   "forks": 8,
-  "open_issues": 11,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -35,7 +35,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install --pre ovos-openai-plugin"
+      "content": "uv pip install --prerelease=allow ovos-openai-plugin\n\nThe option `--prerelease=allow` is necessary, because these pages describe the prerelease.\nThe stable release on PyPI does not have the chat engine, the RAG memory, the translator or the language detector.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nThe plugins need a server with the OpenAI `/chat/completions` endpoint.\nThe RAG memory plugin is the exception: it needs the vector store search endpoint.\nSet an API key when the server asks for one.\nTo use a persona, also install [ovos-persona](https://github.com/OpenVoiceOS/ovos-persona):\n\nuv pip install --prerelease=allow ovos-openai-plugin ovos-persona"
+    },
+    {
+      "heading": "Configuration",
+      "content": "### Persona\n\nSave this file as `~/.config/ovos_persona/my-llm.json`:\n\n{\n  \"name\": \"My LLM\",\n  \"handlers\": [\"ovos-chat-openai-plugin\"],\n  \"ovos-chat-openai-plugin\": {\n    \"api_url\": \"https://api.openai.com/v1\",\n    \"key\": \"sk-xxxx\",\n    \"system_prompt\": \"You are a helpful assistant. Give short answers.\"\n  }\n}\n\nWith the persona pipeline of ovos-persona in your intent pipeline, say \"chat with My LLM\".\n\n### mycroft.conf\n\nAdd only the sections that you use.\n\n{\n  \"dialog_transformers\": {\n    \"ovos-dialog-transformer-openai-plugin\": {\n      \"api_url\": \"https://api.openai.com/v1\",\n      \"key\": \"sk-xxxx\",\n      \"rewrite_prompt\": \"rewrite the text as if you were explaining it to a 5-year-old\"\n    }\n  },\n  \"language\": {\n    \"translation_module\": \"ovos-translate-openai-plugin\",\n    \"detection_module\":\u2026"
     }
   ],
   "languages": [],
@@ -43,7 +47,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-02-04T23:18:15Z",
   "last_updated": "2025-11-05T01:05:20.363229Z",
-  "pushed_at": "2026-12-24T18:56:13Z",
+  "pushed_at": "2026-12-25T12:13:47Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.0.15a2",

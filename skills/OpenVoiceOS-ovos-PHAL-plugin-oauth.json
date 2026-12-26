@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-PHAL-plugin-oauth",
   "skill_id": null,
   "name": "ovos-PHAL-plugin-oauth",
-  "description": "This is a PHAL (hardware abstraction layer) plugin for OpenVoiceOS. It manages OAuth 2.0 authentication for skills. A skill registers an OAuth app with the plugin, and the plugin runs the OAuth flow and returns an access token.",
+  "description": "covers: what the plugin does, install, configuration and one client example",
   "examples": [],
   "tags": [
     "hardware",
@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 4,
-  "open_issues": 7,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,7 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-PHAL-plugin-oauth"
+      "content": "uv pip install ovos-PHAL-plugin-oauth\n\nRun this command in the environment that runs `ovos-PHAL`, then restart `ovos-PHAL`. PHAL loads the plugin without more configuration.\n\nThe stable release on PyPI requires `ovos-bus-client` below 2.0. When your system has `ovos-bus-client` 2, add `--prerelease=allow`, because only a prerelease of this plugin accepts it.\n\nThe `extras` extra of `ovos-PHAL` also installs this plugin."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The settings are in `mycroft.conf`, in the `PHAL` section.\n\n{\n  \"PHAL\": {\n    \"ovos-PHAL-plugin-oauth\": {\n      \"port\": 36536\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `port` | `36536` | The port of the callback web server. |\n| `enabled` | `true` | With `false`, PHAL does not load the plugin. |\n\nThe callback web server listens on all network interfaces, over plain HTTP. For the QR code flow, a second device must reach this port, so open it in the firewall of the device. Do not make this port reachable from the internet."
     }
   ],
   "languages": [],
@@ -45,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-12-05T02:54:36Z",
   "last_updated": "2024-11-20T11:58:55.695249Z",
-  "pushed_at": "2026-12-24T18:32:33Z",
+  "pushed_at": "2026-12-25T12:16:24Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.8a2",

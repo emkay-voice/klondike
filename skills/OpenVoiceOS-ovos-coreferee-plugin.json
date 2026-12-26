@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-coreferee-plugin",
   "skill_id": null,
   "name": "ovos-coreferee-plugin",
-  "description": "OVOS plugin for coreference resolution and semantic triple extraction. It rewrites text so pronouns point to their referents. For example, it turns \"call Mom. tell her to buy eggs\" into \"call Mom. tell Mom to buy eggs\". This helps intent parsers and knowledge-graph builders that read the resolved text. The plugin also extracts subject-verb-object triples from text.",
+  "description": "covers: what the plugin does, how to install and enable it, and one parser example",
   "examples": [],
   "tags": [
     "plugin",
@@ -35,15 +35,19 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-coreferee-plugin\n\nThe plugin downloads the spaCy model `en_core_web_trf` on first use. This model needs `en_core_web_lg` as a companion. Both models download automatically."
+      "content": "The package is not on PyPI. Install it from a clone, in the environment that runs OpenVoiceOS. Then install the coreferee English model.\n\ngit clone https://github.com/OpenVoiceOS/ovos-coreferee-plugin\nuv pip install ./ovos-coreferee-plugin\nuv pip install https://github.com/richardpaulhudson/coreferee/raw/master/models/coreferee_model_en.zip\n\nThe plugin downloads the spaCy models `en_core_web_trf` and `en_core_web_lg` when they are missing. See [Models](docs/models.md)."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Add the transformer to `mycroft.conf`, then restart OpenVoiceOS.\n\n{\n  \"utterance_transformers\": {\n    \"ovos-utterance-coreferee-normalizer\": {}\n  }\n}\n\nThe plugin reads no configuration key. OpenVoiceOS skips the plugin when the block holds `\"active\": false`.\n\nThe package registers three classes.\n\n<!-- table: entry-points -->\n| Entry point group | Name | Class |\n| :--- | :--- | :--- |\n| `neon.plugin.text` | `ovos-utterance-coreferee-normalizer` | `ovos_coreferee.opm:CorefereeNormalizerPlugin` |\n| `intentbox.coreference` | `ovos-coreferee-plugin` | `ovos_coreferee.opm:CorefereeSolver` |\n| `opm.triples` | `ovos-spacy-triples-plugin` | `ovos_coreferee.triples:SpacyTriplesExtractor` |\n\n`ovos-plugin-manager` reads the first two group names as `opm.transformer.text` and `opm.coreference`. It logs\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2024-09-05T18:21:58Z",
-  "last_updated": "2026-09-25T05:27:48Z",
-  "pushed_at": "2026-09-25T05:27:48Z",
+  "last_updated": "2026-12-24T16:57:34Z",
+  "pushed_at": "2026-12-24T16:57:34Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": true
 }

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-dialog-normalizer-plugin",
   "skill_id": null,
   "name": "ovos-dialog-normalizer-plugin",
-  "description": "A dialog transformer plugin for OpenVoiceOS (OVOS).",
+  "description": "covers: what the plugin does, install, configuration, one example, links into docs/.",
   "examples": [],
   "tags": [
     "dialog",
@@ -37,11 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "The plugin needs Python 3.11 or later. text2spoken publishes alpha releases, so pip needs the `--pre` option:\n\npip install --pre ovos-dialog-normalizer-plugin\n\nTo install from a source checkout, run this command in the checkout:\n\npip install --pre ."
+      "content": "Run this command in the environment that runs `ovos-audio`:\n\nuv pip install --prerelease=allow ovos-dialog-normalizer-plugin\n\nThe release that uses text2spoken is a prerelease, and text2spoken publishes only prereleases, so the command needs `--prerelease=allow`. For an `ovos-audio` release before 2.2.9a1, read [the version bound](docs/ovos-audio.md#ovos-audio-releases) first."
     },
     {
       "heading": "Configuration",
-      "content": "Add an entry under `\"dialog_transformers\"` in your `mycroft.conf` to enable the plugin.\n\n\"dialog_transformers\": {\n    \"ovos-dialog-normalizer-plugin\": {}\n}"
+      "content": "An entry in `mycroft.conf` enables the plugin. Then restart `ovos-audio`.\n\n{\n  \"dialog_transformers\": {\n    \"ovos-dialog-normalizer-plugin\": {}\n  }\n}\n\nThe plugin reads no key of its own. The dialog transformer loader reads these keys:\n\n| Key | Where it goes | Default | Effect |\n| --- | --- | --- | --- |\n| `active` | in the plugin entry | `true` | `false` keeps the plugin unloaded. |\n| `blacklisted_skills` | in `dialog_transformers` | `[\"skill-ovos-icanhazdadjokes.openvoiceos\"]` | No dialog transformer changes the dialogs of these skills. Your list replaces the default list. |\n| `order` | in `dialog_transformers` | not set | The run order of the dialog transformers. See [run order](docs/ovos-audio.md#run-order). |"
     }
   ],
   "languages": [],
@@ -49,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-02-27T12:53:27Z",
   "last_updated": "2025-02-27T12:54:59.479992Z",
-  "pushed_at": "2026-11-27T15:51:34Z",
+  "pushed_at": "2026-12-24T17:59:51Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a2",

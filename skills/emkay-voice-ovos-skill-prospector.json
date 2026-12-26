@@ -242,12 +242,16 @@
         }
       },
       "alpha": {
-        "label": "\u2713 loads",
+        "label": "\u2713 27/27 golden",
         "state": "pass",
-        "level": 2,
+        "level": 3,
         "version_tested": "0.1.0a2",
-        "tested_at": "2026-12-25T09:43:42+00:00",
-        "channel_pinned": false
+        "tested_at": "2026-12-26T09:35:49+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 27,
+          "counted": 27
+        }
       }
     }
   }

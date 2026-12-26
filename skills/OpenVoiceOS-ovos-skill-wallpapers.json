@@ -17,7 +17,7 @@
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/OpenVoiceOS/ovos-skill-wallpapers/dev/icon.png",
-  "icon_source": "readme",
+  "icon_source": "repo",
   "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-skill-wallpapers",
   "package_name": "ovos-skill-wallpapers",
@@ -680,7 +680,12 @@
   ],
   "settings": "fields",
   "gui": "basic",
-  "setup_notes": [],
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "Run this command in the environment that runs OpenVoiceOS:\n\nuv pip install --prerelease=allow ovos-skill-wallpapers\n\nThe command allows prereleases because PyPI has the 2.x releases of this skill only as prereleases. These pages describe 2.x. The skill needs `ovos-workshop` 9.6.0a1 or later. The stable release 2.1.1 of `ovos-core` does not accept that version. The `ovos-core` releases from the prerelease 2.2.4a1 accept it. Restart OpenVoiceOS after the install. The skill id is `skill-ovos-wallpapers.openvoiceos`.\n\nThe skill needs:\n\n- Internet access to `wallhaven.cc`.\n- A screen, to show pictures.\n- For the desktop wallpaper, the [wallpaper manager plugin](https://github.com/OpenVoiceOS/ovos-PHAL-plugin-wallpaper-manager). The skill sends each new wallpaper on the messagebus. The plugin ap\u2026"
+    }
+  ],
   "languages": [
     "ca-es",
     "da-dk",
@@ -893,7 +898,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2020-07-07T03:54:03Z",
   "last_updated": "2024-12-04T22:37:11.430893Z",
-  "pushed_at": "2026-12-23T20:22:39Z",
+  "pushed_at": "2026-12-24T18:03:28Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.8.1a3",
@@ -919,12 +924,17 @@
         "channel_pinned": true
       },
       "alpha": {
-        "label": "\u2713 loads",
-        "state": "pass",
+        "label": "\u2713 loads \u00b7 11/23 golden",
+        "state": "warn",
         "level": 2,
+        "stop": "stops",
         "version_tested": "2.8.1a3",
-        "tested_at": "2026-12-25T09:52:43+00:00",
-        "channel_pinned": true
+        "tested_at": "2026-12-26T09:48:31+00:00",
+        "channel_pinned": true,
+        "golden": {
+          "hit": 11,
+          "counted": 23
+        }
       }
     }
   }

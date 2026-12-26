@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-microphone-plugin-files",
   "skill_id": null,
   "name": "ovos-microphone-plugin-files",
-  "description": "OVOS Microphone Files plugin.",
+  "description": "covers: what the plugin does, how to install it, its configuration keys and first use",
   "examples": [],
   "tags": [
     "audio",
@@ -36,7 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-microphone-plugin-files"
+      "content": "uv pip install --prerelease=allow ovos-microphone-plugin-files\n\nThe stable release does not declare `SpeechRecognition`, which the plugin imports. For this reason, install the prerelease.\n\nInstall it in the environment that runs the listener, [ovos-dinkum-listener](https://github.com/OpenVoiceOS/ovos-dinkum-listener).\nThe plugin requires `ovos-plugin-manager` below 3.0.0."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Set the plugin in `mycroft.conf`:\n\n{\n  \"listener\": {\n    \"microphone\": {\n      \"module\": \"ovos-microphone-plugin-files\",\n      \"ovos-microphone-plugin-files\": {\n        \"autodelete\": true\n      }\n    }\n  }\n}\n\nThe inner block is optional. It takes these keys:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `files_folder` | `~/file_microphone` | The folder that the plugin watches. Give a full path, because the plugin does not expand `~` in your value. |\n| `autodelete` | `true` | The plugin deletes a file after it reads the file. |\n| `timeout` | `5.0` | Seconds that the plugin waits for the next chunk while it reads a file. |\n| `sample_rate` | `16000` | The sample rate, in Hz, that the plugin reports to the listener. |\n| `sample_width` | `2` | The bytes in each sample that the plugin rep\u2026"
     }
   ],
   "languages": [],
@@ -44,7 +48,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-06-09T21:52:34Z",
   "last_updated": "2025-12-17T01:41:39.614510Z",
-  "pushed_at": "2026-12-22T05:06:02Z",
+  "pushed_at": "2026-12-24T18:05:48Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.3a3",

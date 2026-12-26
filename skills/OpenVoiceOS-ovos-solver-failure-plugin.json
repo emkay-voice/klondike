@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-solver-failure-plugin",
   "skill_id": null,
   "name": "ovos-solver-failure-plugin",
-  "description": "A chat engine plugin for OpenVoiceOS personas that never answers the question. It always returns a canned line, so it works as the last link of a persona chain when every other handler declines. Registered as `ovos-solver-failure-plugin` in the `opm.agents.chat` entry-point group.",
+  "description": "covers: what the plugin does, install, the persona file that selects it, one Python example",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -10,9 +10,9 @@
     "solver"
   ],
   "category": "Other",
-  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/robot.svg",
-  "icon_source": "readme",
-  "icon_color": "#40DBB0",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
   "source": "https://github.com/OpenVoiceOS/ovos-solver-failure-plugin",
   "package_name": "ovos_solver_failure_plugin",
   "pypi_version": "0.0.3",
@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 3,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,7 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-solver-failure-plugin"
+      "content": "uv pip install --prerelease=allow \"ovos-solver-failure-plugin>=1.0.0a1\" \"ovos-persona>=0.8.0a1\"\n\nThe command allows prereleases because the chat engine class of this plugin is in prereleases only. `ovos-persona` loads chat engines from version 0.8.0a1.\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The plugin has no config keys. A persona file selects it. This example is the file `~/.config/ovos_persona/oldschool.json`:\n\n{\n  \"name\": \"OldSchoolBot\",\n  \"handlers\": [\"ovos-chat-openai-plugin\", \"ovos-solver-failure-plugin\"],\n  \"ovos-chat-openai-plugin\": {\"key\": \"sk-...\"}\n}\n\n| Key in the persona file | Effect |\n|---|---|\n| `name` | The name of the persona |\n| `handlers` | The plugins that the persona tries, in order. Put `ovos-solver-failure-plugin` last |\n| `ovos-chat-openai-plugin` | The config of the first handler. `ovos-persona` installs that plugin |\n\n[Use in a persona](docs/persona.md) shows how the persona walks the list.\n\nThe persona file is not sufficient for voice use. The default OpenVoiceOS pipeline does not have the persona pipeline. Do the `mycroft.conf` steps of the [Quickst\u2026"
     }
   ],
   "languages": [
@@ -50,7 +54,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2023-02-04T23:16:53Z",
   "last_updated": "2025-11-05T01:12:54.626869Z",
-  "pushed_at": "2026-12-24T18:56:34Z",
+  "pushed_at": "2026-12-25T12:18:45Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.0.1a3",

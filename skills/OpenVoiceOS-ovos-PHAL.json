@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-PHAL",
   "skill_id": null,
   "name": "ovos-PHAL",
-  "description": "ovos-PHAL is the Plugin-based Hardware Abstraction Layer for OpenVoiceOS. It runs as a service that loads PHAL plugins based on the environment, either from known configuration or from device fingerprinting. Each plugin connects a specific piece of hardware or a specific system feature to the OVOS messagebus.",
+  "description": "covers: what ovos-PHAL does, how to install it, its two commands and one example",
   "examples": [],
   "tags": [
     "hardware",
@@ -24,7 +24,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 5,
-  "open_issues": 6,
+  "open_issues": 5,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,7 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos_PHAL\n\nExtra plugin sets install with the package:\n\npip install ovos_PHAL[linux]   # alsa, system, network-manager, wallpaper-manager\npip install ovos_PHAL[mac]     # ovos-phal-plugin-mac\npip install ovos_PHAL[mk1]     # ovos-PHAL-plugin-mk1\npip install ovos_PHAL[mk2]     # ovos-PHAL-plugin-hotkeys\npip install ovos_PHAL[mk2dev]  # ovos-PHAL-plugin-mk2-fan-control\npip install ovos_PHAL[extras]  # ipgeo, connectivity-events, oauth"
+      "content": "uv pip install --prerelease=allow ovos_PHAL\n\n`--prerelease=allow` is necessary for package installs over the messagebus. Only prereleases of `ovos_PHAL` have that function.\n\nThe package contains no plugins. Install a plugin set with an extra:\n\nuv pip install --prerelease=allow \"ovos_PHAL[linux]\"\n\nThe other extras are `extras`, `mac`, `mk1`, `mk2` and `mk2dev`. [Plugin sets](docs/plugins.md) lists the packages in each one."
+    },
+    {
+      "heading": "Configuration",
+      "content": "`ovos_PHAL` loads each installed plugin, unless the configuration or the plugin rejects it. `ovos_PHAL_admin` loads a plugin only when you set `\"enabled\": true` for it.\n\n{\n  \"PHAL\": {\n    \"ovos-phal-plugin-connectivity-events\": {\"enabled\": false},\n    \"admin\": {\n      \"ovos-PHAL-plugin-system\": {\"enabled\": true}\n    }\n  }\n}\n\nThis configuration disables one user plugin. It also moves the system plugin from `ovos_PHAL` to `ovos_PHAL_admin`.\n\n| Key | Default | Effect |\n|---|---|---|\n| `PHAL.<plugin>.enabled` | not set | `false` stops `ovos_PHAL` from loading the plugin |\n| `PHAL.<plugin>.<other key>` | not set | `ovos_PHAL` gives it to the plugin |\n| `PHAL.admin.<plugin>` | not set | `ovos_PHAL` skips the plugin |\n| `PHAL.admin.<plugin>.enabled` | not set | `true` lets `ovos_PHAL_admin` load\u2026"
     }
   ],
   "languages": [],
@@ -44,7 +48,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-11-06T17:28:10Z",
   "last_updated": "2026-03-01T15:37:35.568380Z",
-  "pushed_at": "2026-12-24T18:32:12Z",
+  "pushed_at": "2026-12-25T12:14:37Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.3.2a2",

@@ -37,7 +37,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Install the skill with pip:\npip install ovos-skill-confucius-quotes"
+      "content": "uv pip install --prerelease=allow ovos-skill-confucius-quotes\n\nRelease 0.2.0 has a different set of intents, so the command permits prereleases.\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe skill needs an intent pipeline that matches `.intent` templates, for example Padatious or the m2v pipeline.\nIt needs no API key, and its code sends no network request."
     }
   ],
   "languages": [
@@ -233,7 +233,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2020-06-09T18:48:28Z",
   "last_updated": "2026-03-09T20:10:38.331235Z",
-  "pushed_at": "2026-12-23T21:01:19Z",
+  "pushed_at": "2026-12-24T18:06:56Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.9.0a3",
@@ -263,7 +263,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.9.0a3",
-        "tested_at": "2026-12-25T09:29:22+00:00",
+        "tested_at": "2026-12-26T09:02:01+00:00",
         "channel_pinned": true
       }
     }

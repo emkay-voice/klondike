@@ -46,7 +46,7 @@
   "type_group": "Skill",
   "stars": 3,
   "forks": 10,
-  "open_issues": 47,
+  "open_issues": 46,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -64,7 +64,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "uv pip install --prerelease=allow ovos-skill-weather\n\nOVOS loads the skill through the `opm.skill` entry point `ovos-skill-weather.openvoiceos`."
+      "content": "uv pip install --prerelease=allow ovos-skill-weather\n\nRun the command in the Python environment that runs OVOS, then restart OVOS. These pages describe the pre-release. The stable release on PyPI is older and needs `ovos-workshop` below 8.\n\nOVOS loads the skill through the `opm.skill` entry point `ovos-skill-weather.openvoiceos`."
     }
   ],
   "languages": [
@@ -664,7 +664,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-06-08T08:00:33Z",
   "last_updated": "2025-07-30T16:46:48.043142Z",
-  "pushed_at": "2026-12-24T19:04:00Z",
+  "pushed_at": "2026-12-25T12:18:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.5.18a2",
@@ -693,8 +693,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "1.5.18a1",
-        "tested_at": "2026-12-25T09:50:11+00:00",
+        "version_tested": "1.5.18a2",
+        "tested_at": "2026-12-26T09:55:22+00:00",
         "channel_pinned": true
       }
     }

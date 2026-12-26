@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-wav2vec2",
   "skill_id": null,
   "name": "ovos-stt-plugin-wav2vec2",
-  "description": "This is an OVOS speech-to-text (STT) plugin for Wav2Vec2 models. It loads a Wav2Vec2 model from Hugging Face and transcribes audio with it. If you do not set a model, the plugin picks one for you based on the language.",
+  "description": "covers: install, mycroft.conf configuration and one Python example of the Wav2Vec2 STT plugin",
   "examples": [],
   "tags": [
     "ilenia",
@@ -27,7 +27,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 0,
-  "open_issues": 5,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -39,11 +39,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-stt-plugin-wav2vec"
+      "content": "The package name is `ovos-stt-plugin-wav2vec`, without the final `2` of the repository name.\n\nuv pip install ovos-stt-plugin-wav2vec torchcodec\n\nRun this command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe plugin reads audio with `torchaudio`.\n`torchaudio` 2.9 and later need TorchCodec for that, and the package does not list TorchCodec as a dependency.\nTorchCodec decodes audio with the FFmpeg libraries of the system, so install FFmpeg too.\nSee the [TorchCodec installation instructions](https://github.com/pytorch/torchcodec#installing-torchcodec)."
     },
     {
       "heading": "Configuration",
-      "content": "\"stt\": {\n    \"module\": \"ovos-stt-plugin-wav2vec\",\n    \"ovos-stt-plugin-wav2vec\": {\n        \"model\": \"proxectonos/Nos_ASR-wav2vec2-large-xlsr-53-gl-with-lm\"\n    }\n  }\n\n`model` can be any [compatible Wav2Vec2 model](https://huggingface.co/models?pipeline_tag=automatic-speech-recognition&sort=likes&search=%2Fwav2vec2) from Hugging Face. If you do not set it, the plugin picks a model based on `lang`.\n\n### Models\n\nIf your language is not in the list below, use `\"facebook/mms-1b-all\"` as the model. In that case, use the dedicated [ovos-stt-plugin-mms](https://github.com/OpenVoiceOS/ovos-stt-plugin-mms) plugin instead.\n\nSupported languages: `ab`, `ar`, `as`, `ba`, `bas`, `bg`, `bn`, `br`, `ca`, `cnh`, `cv`, `cy`,\n`cz`, `da`, `de`, `el`, `en`, `eo`, `es`, `fa`, `fi`, `fr`, `ga`, `gl`, `gn`, `ha`,\u2026"
+      "content": "Set the plugin in `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-wav2vec\",\n    \"ovos-stt-plugin-wav2vec\": {\n      \"use_cuda\": false\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | not set | A Hugging Face model id or a local directory. It replaces the default model of the language. |\n| `lang` | the `lang` of the `stt` section, then the global `lang` | Selects the default model. It is also the language of a request that names none. |\n| `use_cuda` | not set | `true` runs the model on a CUDA device. |\n\nWithout `model`, the plugin does not start for a language that has no default model.\nA request in a language that has no default model fails, also with `model` set ([pull request #29](https://github.com/OpenVoiceOS/ovos-stt-plugin-wav2vec2/pull/29)).\nSom\u2026"
     }
   ],
   "languages": [],
@@ -51,7 +51,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-09-12T16:40:44Z",
   "last_updated": "2024-09-29T16:29:26.085394Z",
-  "pushed_at": "2026-12-24T18:57:55Z",
+  "pushed_at": "2026-12-25T12:16:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.3.4a2",

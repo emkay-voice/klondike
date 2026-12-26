@@ -279,12 +279,17 @@
         }
       },
       "alpha": {
-        "label": "\u2713 loads",
+        "label": "\u2713 8/8 golden \u00b7 stops",
         "state": "pass",
-        "level": 2,
+        "level": 3,
+        "stop": "stops",
         "version_tested": "0.1.0",
-        "tested_at": "2026-12-25T09:50:47+00:00",
-        "channel_pinned": false
+        "tested_at": "2026-12-26T09:41:07+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 8,
+          "counted": 8
+        }
       }
     }
   }

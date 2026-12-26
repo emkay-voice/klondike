@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-azure",
   "skill_id": null,
   "name": "ovos-stt-plugin-azure",
-  "description": "OVOS STT plugin for Microsoft Azure AI Speech. It sends audio to the Azure speech-to-text REST API and returns the recognized text.",
+  "description": "covers: install, configuration and Python use of the Azure speech-to-text plugin",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,19 +37,19 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-stt-plugin-azure"
+      "content": "uv pip install --prerelease=allow ovos-stt-plugin-azure\n\nEvery release of the package on PyPI is a prerelease, so the command allows prereleases.\nInstall the package in the environment that runs OpenVoiceOS, then restart OpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "Add this plugin to the `stt` section of your OVOS configuration.\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-azure\",\n    \"ovos-stt-plugin-azure\": {\n      \"key\": \"xxx\",\n      \"region\": \"westeurope\",\n      \"profanity\": \"raw\"\n    }\n  }\n\n- `key`: key for the Azure AI Speech API.\n- `region`: location or region of your Azure speech service.\n- `profanity`: profanity filter setting. Valid values are `raw`, `masked`, or `removed`."
+      "content": "Add this section to `mycroft.conf`.\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-azure\",\n    \"ovos-stt-plugin-azure\": {\n      \"key\": \"<your Azure AI Speech key>\",\n      \"region\": \"westeurope\",\n      \"profanity\": \"raw\"\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `key` | none | The key of your Azure AI Speech resource. |\n| `region` | `westeurope` | The region of your Azure resource. The plugin puts it in the host name of the request. |\n| `profanity` | `raw` | The profanity filter of Azure. The values of Azure are `raw`, `masked` and `removed`. |\n| `lang` | the OpenVoiceOS language | The language of a call that gives no language. The OpenVoiceOS listener gives a language with each call. |\n\nThe plugin does not check these values when it loads."
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2023-08-04T14:59:25Z",
-  "last_updated": "2026-12-22T05:02:33.163130Z",
-  "pushed_at": "2026-12-24T18:32:56Z",
+  "last_updated": "2026-12-25T12:18:57.596630Z",
+  "pushed_at": "2026-12-25T12:18:43Z",
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.0.1a2",

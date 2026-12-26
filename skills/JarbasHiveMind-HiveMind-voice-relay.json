@@ -30,7 +30,7 @@
   "type_group": "Tool",
   "stars": 1,
   "forks": 1,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -42,11 +42,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install HiveMind-voice-relay\n\n---"
-    },
-    {
-      "heading": "Configuration",
-      "content": "Voice Relay reads `~/.config/mycroft/mycroft.conf` (standard OVOS config).\n\n| Plugin type | Config key | Default | Required |\n|---|---|---|---|\n| Microphone | `microphone.module` | `ovos-microphone-plugin-alsa` | Yes |\n| VAD | `listener.VAD.module` | `ovos-vad-plugin-silero` | Yes |\n| Wake word | `listener.wake_word` | `hey_mycroft` | Yes |\n| G2P | `tts.g2p_module` | n/a | No |\n| Media Playback | `Audio.backends` | n/a | No |\n| OCP Plugins | n/a | n/a | No |\n| Dialog Transformers | n/a | n/a | No (server-side only) |\n| Audio Transformers | `audio_transformers` | n/a | No |\n| Utterance Transformers | `utterance_transformers` | n/a | No |\n| TTS Transformers | `tts_transformers` | n/a | No |\n| STT transport | `stt_transport` | `b64` | No |\n| TTS transport | `tts_transport` | `b64` | No |\n| PH\u2026"
+      "content": "Python 3.11 or later is necessary. The package installs the plugin of the default `hey_mycroft` wake word. The ALSA\nmicrophone plugin builds `pyalsaaudio` from source. On Debian and Raspberry Pi OS, install `build-essential`,\n`python3-dev` and `libasound2-dev` first.\n\nuv venv && source .venv/bin/activate\nuv pip install --prerelease=allow HiveMind-voice-relay"
     }
   ],
   "languages": [],
@@ -54,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-10-23T15:32:00Z",
   "last_updated": "2024-12-23T03:16:08.409504Z",
-  "pushed_at": "2026-12-23T19:50:56Z",
+  "pushed_at": "2026-12-24T16:48:10Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.4.7a1",

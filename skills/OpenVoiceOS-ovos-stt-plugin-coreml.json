@@ -27,7 +27,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 0,
-  "open_issues": 9,
+  "open_issues": 8,
   "on_pypi": false,
   "has_release": true,
   "pipeline": null,
@@ -38,28 +38,20 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "### Prerequisites\n\n- Python 3.10+\n- macOS 13.0+ (CoreML MLProgram / iOS 17 target)\n- Xcode command-line tools (only needed for `.mlmodelc` compilation)\n\n### From PyPI\n\npip install ovos-stt-plugin-coreml\n\n### Optional: ANE/GPU dispatch via PyObjC\n\npip install pyobjc-core pyobjc-framework-CoreML\n\nWhen installed, models are compiled to `.mlmodelc` and loaded via the native CoreML ObjC framework for full\nANE/GPU dispatch. Without PyObjC, coremltools loads `.mlpackage` directly (CPU-biased).\n\n### Optional: HuggingFace auto-download\n\npip install huggingface-hub\n\nRequired for `repo_id` auto-download and zero-config mode.\n\n### From Source\n\ngit clone https://github.com/TigreGotico/ovos-stt-plugin-coreml\ncd ovos-stt-plugin-coreml\npip install -e ."
-    },
-    {
-      "heading": "Zero-config (auto-selects best int8 model for your language)",
-      "content": "{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-coreml\",\n    \"ovos-stt-plugin-coreml\": {}\n  }\n}\n\nThe plugin reads `lang` from your OVOS config and picks the best published int8 model automatically:\n\n| Language(s) | Default model |\n|---|---|\n| `en-*` | `parakeet-tdt-ctc-110m-coreml-int8` (smallest/fastest English) |\n| `da-*` | `parakeet-rnnt-110m-da-coreml-int8` |\n| `nl-*` | `parakeet-tdt-0.6b-dutch-coreml-int8` |\n| `et-*` | `parakeet-tdt-0.6b-estonian-coreml-int8` |\n| `pl-*` | `parakeet-tdt-0.6b-polish-coreml-int8` |\n| `pt-*` | `parakeet-tdt-0.6b-portuguese-coreml-int8` |\n| `sl-*` | `parakeet-tdt-0.6b-slovenian-coreml-int8` |\n| `ja-*` | `parakeet-tdt-ctc-0.6b-ja-coreml-int8` |\n| `vi-*` | `parakeet-ctc-0.6b-vi-coreml-int8` |\n| `de/fr/es/it/cs/bg/el/fi/hr/hu/lt/lv/mt/ro/ru/sk/sv/uk-*` | `parakee\u2026"
+      "heading": "Install",
+      "content": "The plugin is not on PyPI. Install it from the source:\n\ngit clone https://github.com/OpenVoiceOS/ovos-stt-plugin-coreml\ncd ovos-stt-plugin-coreml\nuv pip install . \"coremltools>=7.1\" numpy huggingface-hub\n\n- Run these commands in the environment that runs OpenVoiceOS.\n- The plugin needs macOS to run a model.\n- Name `coremltools` and `numpy` in the command. The package metadata does not declare them.\n- `huggingface-hub` is necessary when the plugin downloads a model.\n- Use a Python version for which [coremltools](https://pypi.org/project/coremltools/#files) has a wheel.\n\nThese pages describe the `dev` branch, which is the default branch.\nThe `master` branch does not have all of these features.\n\nFor native CoreML loading, also install [PyObjC](docs/configuration.md#native-coreml-loading-with-\u2026"
     },
     {
       "heading": "Configuration",
-      "content": "### Full config reference\n\n| Key                          | Default                     | Description                                             |\n|------------------------------|-----------------------------|---------------------------------------------------------|\n| `repo_id`                    | none                        | HF repo id. Auto-downloads when `metadata` is absent.  |\n| `metadata`                   | **required** (or `repo_id`) | Path to `metadata.json` produced by the export script   |\n| `model_type`                 | auto                        | `\"ctc\"` or `\"tdt\"`, overrides auto-detection            |\n| `compute_units`              | `\"all\"`                     | `\"all\"` \u00b7 `\"cpu_only\"` \u00b7 `\"cpu_and_gpu\"` \u00b7 `\"cpu_and_ne\"` |\n| `vocab`                      | `<metadata_di\u2026"
-    },
-    {
-      "heading": "Zero-config \u2014 auto-selects int8 model for the configured language",
-      "content": "stt = CoremlSTT(config={})"
+      "content": "Put the plugin name in `mycroft.conf`, then restart OpenVoiceOS:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-coreml\",\n    \"ovos-stt-plugin-coreml\": {\n      \"compute_units\": \"all\"\n    }\n  }\n}\n\nWith no `repo_id` and no `metadata` key, the plugin selects the [default model for the language](docs/models.md).\nThe plugin downloads that model from Hugging Face when it loads.\n\n| Key | Default | Effect |\n|---|---|---|\n| `lang` | the OpenVoiceOS language | Selects the default model. |\n| `repo_id` | none | The Hugging Face model repository to download. |\n| `metadata` | none | The path of a local `metadata.json`. The plugin then ignores `repo_id`. |\n| `model_type` | from the metadata | `ctc` or `tdt`. The plugin treats every other value as `ctc`. |\n| `compute_units` | `all` | `all`, `cpu_only`, `cpu_\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-02-27T00:49:20Z",
-  "last_updated": "2026-12-24T18:57:46Z",
-  "pushed_at": "2026-12-24T18:57:46Z",
+  "last_updated": "2026-12-25T12:14:48Z",
+  "pushed_at": "2026-12-25T12:14:48Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": true
 }

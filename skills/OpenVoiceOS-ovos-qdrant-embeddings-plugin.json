@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-qdrant-embeddings-plugin",
   "skill_id": null,
   "name": "ovos-qdrant-embeddings-plugin",
-  "description": "Qdrant-backed `EmbeddingsDB` vector store plugin for OpenVoiceOS.",
+  "description": "covers: what the plugin does, install, persona configuration, configuration keys, one Python example",
   "examples": [],
   "tags": [
     "embeddings",
@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,21 +38,21 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-qdrant-embeddings-plugin"
+      "content": "uv pip install --prerelease=allow ovos-qdrant-embeddings-plugin\n\nPyPI holds only prereleases of this package, so the command allows prereleases.\nInstall the plugin in the environment of the program that loads it."
     },
     {
       "heading": "Configuration",
-      "content": "| Key | Default | Description |\n|-----|---------|-------------|\n| `vector_size` | **required** | Dimension of the embedding vectors. Must match your embedding model. |\n| `distance_metric` | `\"cosine\"` | Similarity function: `\"cosine\"`, `\"euclidean\"`, or `\"dot\"`. |\n| `default_collection_name` | `\"embeddings\"` | Collection created on startup and used when no collection is specified. |\n| `host` | none | Remote Qdrant host (activates HTTP client mode). |\n| `port` | `6333` | HTTP port for remote client. |\n| `grpc_port` | `6334` | gRPC port for remote client. |\n| `api_key` | none | API key for Qdrant Cloud or authenticated remote instances. |\n| `path` | none | Filesystem path for local persistent storage (activates file-backed mode). |\n\n### Three client modes\n\n**In-memory** (development or CI):\u2026"
+      "content": "The plugin reads no section of `mycroft.conf`. The program that loads it gives a dictionary to the constructor.\n\nThe memory plugin `ovos-memory-plugin-local-rag` of [ovos-memory-plugins](https://github.com/OpenVoiceOS/ovos-memory-plugins) is one such program.\nIt uses a ChromaDB store unless you name another one.\nIts default text embeddings plugin comes with `ovos-gguf-plugin`.\n\nuv pip install --prerelease=allow ovos-qdrant-embeddings-plugin ovos-memory-plugins ovos-gguf-plugin\n\nAdd these keys to the persona JSON file:\n\n{\n  \"memory_module\": \"ovos-memory-plugin-local-rag\",\n  \"ovos-memory-plugin-local-rag\": {\n    \"embeddings_db_plugin\": \"ovos-qdrant-embeddings-plugin\",\n    \"embeddings_db_config\": {\n      \"path\": \"/var/lib/ovos/qdrant\",\n      \"vector_size\": 768\n    }\n  }\n}\n\nThe default embeddi\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2025-07-17T23:17:04Z",
-  "last_updated": "2026-11-03T16:26:31.605683Z",
-  "pushed_at": "2026-12-24T18:32:51Z",
+  "last_updated": "2026-12-25T12:17:45.560692Z",
+  "pushed_at": "2026-12-25T12:17:31Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.0.1a15",
   "pypi_released": "2026-12-25T12:17:45.560692Z",
   "pypi_latest_released": "2026-12-25T12:17:45.560692Z",

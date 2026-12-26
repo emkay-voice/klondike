@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 2,
   "forks": 3,
-  "open_issues": 7,
+  "open_issues": 6,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,11 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-PHAL-plugin-dotstar"
+      "content": "uv pip install --prerelease=allow ovos-PHAL-plugin-dotstar\n\nThe flag is necessary because the plugin needs a pre-release of `ovos-lingua-franca`. The stable release of the plugin is also older than these pages.\n\nInstall the package in the Python environment that runs [`ovos-PHAL`](https://github.com/OpenVoiceOS/ovos-PHAL). Then restart `ovos-PHAL`.\n\nThe plugin needs:\n\n- An ARM Linux board. The LED and GPIO libraries install only on `aarch64`, `armv7l` and `armv6l`.\n- `i2cdetect` from `i2c-tools`, for hardware detection.\n- One of the [supported HATs](docs/hardware.md)."
     },
     {
-      "heading": "Custom configuration",
-      "content": "You can configure colors and animations in `~/.config/mycroft/mycroft.conf`.\n\n{\n    \"PHAL\": {\n        \"ovos-PHAL-plugin-dotstar\": {\n            \"main_color\": \"Mycroft blue\",\n            \"background_color\": \"OVOS red\",\n            \"listen_animation\": \"breath\",\n            \"talking_animation\": \"blink\"\n        }\n    }\n}\n\n`main_color` -> str:\n    rgb value -> \"32, 195, 63\"\n    name -> \"blue\"\n    hex value -> \"#22A7F0\"\n\n`background_color` -> str:\n    rgb value -> \"32, 195, 63\"\n    name -> \"red\"\n    hex value -> \"#FF1A1A\"\n\n`listen_animation` -> str, one of:\n    'breathe'\n    'chase'\n    'fill'\n    'refill'\n    'bounce'\n    'blink'\n    'alternating'\n\n`talking_animation` -> str, one of:\n    'breathe'\n    'chase'\n    'fill'\n    'refill'\n    'bounce'\n    'blink'\n    'alternating'"
+      "heading": "Configuration",
+      "content": "The plugin loads on its own when it detects a ReSpeaker 4-mic or 6-mic HAT or a WM8960 sound chip. It does not load on its own on a Mycroft Mark 1. To load it without that check, add this to `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"PHAL\": {\n    \"ovos-PHAL-plugin-dotstar\": {\n      \"enabled\": true,\n      \"main_color\": \"#22A7F0\",\n      \"listen_animation\": \"breathe\",\n      \"talking_animation\": \"blink\"\n    }\n  }\n}\n\n| Key | Default | Effect |\n|---|---|---|\n| `enabled` | not set | `true` loads the plugin with no detection check. `false` keeps it off. |\n| `dotstar_hat` | not set | Names the HAT: `WM8960`, `RESPEAKER4`, `RESPEAKER6` or `ADAFRUIT2MIC`. |\n| `main_color` | `\"Mycroft blue\"` | [Color](docs/configuration.md#colors) of the animations. |\n| `background_color` | `\"OVOS red\"` | No effect. |\n|\u2026"
     }
   ],
   "languages": [],
@@ -49,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-05-15T12:15:54Z",
   "last_updated": "2024-09-03T00:30:47.100957Z",
-  "pushed_at": "2026-12-24T18:32:23Z",
+  "pushed_at": "2026-12-25T12:15:05Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.6a2",

@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 2,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,11 +38,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-hivemind-pipeline-plugin"
-    },
-    {
-      "heading": "Configuration",
-      "content": "All keys are under `\"ovos-hivemind-pipeline-plugin\"` in `mycroft.conf`.\n\n| Key               | Type    | Default      | Description |\n|-------------------|---------|--------------|-------------|\n| `name`            | string  | `\"Hive Mind\"` | Name spoken in the confirmation dialog. |\n| `confirmation`    | bool    | `true`       | Speak a confirmation before sending the utterance to HiveMind. |\n| `slave_mode`      | bool    | `false`      | Share the local OVOS bus with the hub for passive monitoring and bidirectional message injection. |\n| `allow_selfsigned`| bool    | `false`      | Accept self-signed TLS certificates on the HiveMind connection. |"
+      "content": "Install the plugin in the Python environment of `ovos-core`. It needs Python 3.10 or later.\n\nuv pip install --prerelease=allow \"ovos-hivemind-pipeline-plugin>=0.1.2a1\"\n\nUse the prerelease. The stable release 0.0.3 does not complete the connection to hivemind-core. The install also gives you the `hivemind-client` command."
     }
   ],
   "languages": [
@@ -62,7 +58,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2025-06-11T12:42:43Z",
   "last_updated": "2025-06-11T16:02:45.712076Z",
-  "pushed_at": "2026-12-23T12:10:13Z",
+  "pushed_at": "2026-12-24T13:50:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.2a1",
@@ -92,7 +88,7 @@
         "state": "unsupported",
         "level": 1,
         "version_tested": "0.0.3",
-        "tested_at": "2026-12-25T09:40:11+00:00",
+        "tested_at": "2026-12-26T09:29:31+00:00",
         "channel_pinned": false
       }
     }

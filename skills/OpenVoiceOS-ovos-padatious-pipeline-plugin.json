@@ -24,7 +24,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 5,
-  "open_issues": 18,
+  "open_issues": 17,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -35,8 +35,12 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installing",
-      "content": "Padatious is pure Python (numpy). It needs no native libraries or compilers.\n\nInstall from PyPI:\n\npip install ovos-padatious-pipeline-plugin"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-padatious\n\nThe package name on PyPI is `ovos-padatious`.\n`--prerelease=allow` is necessary, because the stable release does not hold the numpy engine that these pages describe.\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS."
+    },
+    {
+      "heading": "Configuration",
+      "content": "{\n  \"intents\": {\n    \"ovos-padatious-pipeline-plugin\": {\n      \"conf_high\": 0.95,\n      \"conf_med\": 0.8,\n      \"conf_low\": 0.5,\n      \"stem\": false,\n      \"cast_to_ascii\": false\n    }\n  }\n}\n\nThe plugin reads the section `intents.ovos-padatious-pipeline-plugin`.\nWhen that section is absent or empty, it reads `intents.padatious`.\nIt does not merge the two sections.\n\n| Key | Default | Effect |\n|---|---|---|\n| `conf_high` | `0.95` | Threshold of the `-high` id. A value of `0` is read as the default. |\n| `conf_med` | `0.8` | Threshold of the `-medium` id. A value of `0` is read as the default. |\n| `conf_low` | `0.5` | Threshold of the `-low` id. A value of `0` is read as the default. |\n| `stem` | `false` | Stem the training sentences and the utterances. A slot value is then a stem. See [the lan\u2026"
     }
   ],
   "languages": [],
@@ -44,7 +48,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-07-09T16:12:45Z",
   "last_updated": "2025-11-05T00:39:45.219521Z",
-  "pushed_at": "2026-12-24T18:57:46Z",
+  "pushed_at": "2026-12-25T12:14:13Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "2.3.9a2",
@@ -73,8 +77,8 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "2.3.9a1",
-        "tested_at": "2026-12-25T09:41:14+00:00",
+        "version_tested": "2.3.9a2",
+        "tested_at": "2026-12-26T09:30:40+00:00",
         "channel_pinned": true
       }
     }

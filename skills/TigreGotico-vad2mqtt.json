@@ -29,7 +29,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 0,
-  "open_issues": 8,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -41,7 +41,7 @@
   "setup_notes": [
     {
       "heading": "Configuration",
-      "content": "Every runtime setting is an environment variable. The defaults work without\nchanges. Tune only what you need.\n\n| Variable | Default | Description |\n|----------|---------|-------------|\n| **MQTT** | | |\n| `MQTT_HOST` | `localhost` | Broker host |\n| `MQTT_PORT` | `1883` | Broker port |\n| `MQTT_USER` | - | Auth user |\n| `MQTT_PASSWORD` | - | Auth password |\n| `MQTT_TOPIC_PREFIX` | `vad2mqtt` | Topic root |\n| `MQTT_CLIENT_ID` | `vad2mqtt-client` | MQTT client identifier |\n| `MQTT_QOS` | `0` | MQTT QoS (0, 1, or 2) |\n| `MQTT_RETAIN` | `true` | Retain flag for state messages |\n| `MQTT_KEEPALIVE` | `60` | MQTT keepalive interval (seconds) |\n| `MQTT_RETRY_COUNT` | `5` | Connection retry attempts on startup |\n| `MQTT_RETRY_MAX_BACKOFF` | `30` | Max seconds between retries |\n| `MQTT_CONNECT_TIMEOUT`\u2026"
+      "content": "Every runtime setting is an environment variable. The defaults work without\nchanges. Tune only what you need.\n\n| Variable | Default | Description |\n|----------|---------|-------------|\n| **MQTT** | | |\n| `MQTT_HOST` | `localhost` | Broker host |\n| `MQTT_PORT` | `1883` | Broker port |\n| `MQTT_USER` | - | Auth user |\n| `MQTT_PASSWORD` | - | Auth password |\n| `MQTT_TOPIC_PREFIX` | `vad2mqtt` | Topic root. Give each program on one broker its own |\n| `MQTT_CLIENT_ID` | `vad2mqtt-client` | MQTT client identifier |\n| `MQTT_QOS` | `0` | MQTT QoS (0, 1, or 2) |\n| `MQTT_RETAIN` | `true` | Retain flag for state messages |\n| `MQTT_KEEPALIVE` | `60` | MQTT keepalive interval (seconds) |\n| `MQTT_RETRY_COUNT` | `5` | Connection retry attempts on startup |\n| `MQTT_RETRY_MAX_BACKOFF` | `30` | Max seconds b\u2026"
     },
     {
       "heading": "Community plugins - install the package and point VAD_PLUGIN_MODULE at it",
@@ -53,7 +53,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-03T14:43:16Z",
   "last_updated": "2026-06-03T15:44:46.474757Z",
-  "pushed_at": "2026-12-23T22:44:05Z",
+  "pushed_at": "2026-12-24T13:38:26Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a1",

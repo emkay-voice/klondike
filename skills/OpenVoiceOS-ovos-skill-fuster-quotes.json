@@ -28,7 +28,7 @@
   "type_group": "Skill",
   "stars": 0,
   "forks": 3,
-  "open_issues": 2,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -40,7 +40,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Install this skill with pip:\n\npip install ovos-skill-fuster-quotes"
+      "content": "uv pip install --prerelease=allow ovos-skill-fuster-quotes\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nThe `--prerelease=allow` flag is necessary because the skill release that answers these requests and the `ovos-workshop` release that it needs are prereleases.\nThe skill needs no API key and makes no network request."
     }
   ],
   "languages": [
@@ -239,7 +239,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-12-19T01:20:43Z",
   "last_updated": "2025-03-06T15:43:48.143289Z",
-  "pushed_at": "2026-12-23T21:00:08Z",
+  "pushed_at": "2026-12-24T18:09:47Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.3.1a3",
@@ -269,7 +269,7 @@
         "state": "pass",
         "level": 2,
         "version_tested": "0.3.1a3",
-        "tested_at": "2026-12-25T09:30:29+00:00",
+        "tested_at": "2026-12-26T09:02:21+00:00",
         "channel_pinned": true
       }
     }
