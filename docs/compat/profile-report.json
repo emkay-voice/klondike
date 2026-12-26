@@ -1,6 +1,6 @@
 {
  "schema": "ovos-profile-report/1",
- "generated_at": "2026-12-25T13:34:18+00:00",
+ "generated_at": "2026-12-26T13:09:11+00:00",
  "channels": {
   "stable": {
    "run_at": "2026-12-22T13:38:31+00:00",
@@ -1031,8 +1031,8 @@
    ]
   },
   "testing": {
-   "run_at": "2026-12-25T13:34:18+00:00",
-   "klondike_run_at": "2026-12-25T13:34:18+00:00",
+   "run_at": "2026-12-26T13:09:11+00:00",
+   "klondike_run_at": "2026-12-26T13:09:11+00:00",
    "pipeline_not_loaded": [
     "ovos-m2v-pipeline-high"
    ],
@@ -1706,7 +1706,7 @@
         }
        },
        "klondike": {
-        "hit": 5,
+        "hit": 4,
         "counted": 5
        },
        "gold": true,
@@ -2074,8 +2074,8 @@
    ]
   },
   "alpha": {
-   "run_at": "2026-12-06T13:25:05+00:00",
-   "klondike_run_at": "2026-12-25T13:34:18+00:00",
+   "run_at": "2026-12-26T13:09:11+00:00",
+   "klondike_run_at": "2026-12-26T13:09:11+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
    "profiles": [
@@ -2093,10 +2093,15 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.6.11a2",
-       "tested_at": "2026-12-25T09:39:55+00:00",
+       "tested_at": "2026-12-26T09:29:40+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false
+       "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 0,
+        "takes": 0
+       }
       },
       {
        "runtime_id": "ovos-common-query-pipeline-plugin",
@@ -2106,10 +2111,15 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.1.21a3",
-       "tested_at": "2026-12-25T09:39:46+00:00",
+       "tested_at": "2026-12-26T09:29:16+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false
+       "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 0,
+        "takes": 0
+       }
       },
       {
        "runtime_id": "ovos-converse-pipeline-plugin",
@@ -2118,11 +2128,48 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "3.8.1a1",
-       "tested_at": "2026-12-25T09:39:55+00:00",
+       "version": "3.8.1a2",
+       "tested_at": "2026-12-26T09:29:21+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false
+       "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 0,
+        "takes": 7,
+        "examples": [
+         {
+          "from": "OpenVoiceOS-ovos-skill-date-time",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-ddg.openvoiceos",
+          "utterance": "count the days between monday and friday"
+         },
+         {
+          "from": "OpenVoiceOS-ovos-skill-word-of-the-day",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-ddg.openvoiceos",
+          "utterance": "spell that"
+         },
+         {
+          "from": "OpenVoiceOS-ovos-skill-word-of-the-day",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-ddg.openvoiceos",
+          "utterance": "spell it out for me"
+         },
+         {
+          "from": "OpenVoiceOS-ovos-skill-word-of-the-day",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-ddg.openvoiceos",
+          "utterance": "spell it"
+         },
+         {
+          "from": "OpenVoiceOS-ovos-skill-application-launcher",
+          "kind": "wrong_intent",
+          "taken_by": "ovos-skill-application-launcher.openvoiceos",
+          "utterance": "please open spotify"
+         }
+        ]
+       }
       },
       {
        "runtime_id": "ovos-m2v-pipeline",
@@ -2132,10 +2179,41 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.38.2a3",
-       "tested_at": "2026-12-25T09:40:20+00:00",
+       "tested_at": "2026-12-26T09:29:37+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false
+       "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 9,
+        "takes": 4,
+        "examples": [
+         {
+          "from": "emkay-voice-ovos-skill-about-emkay",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-personal.openvoiceos",
+          "utterance": "what (kind|type|sort) of being are you"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-geography",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-date-time.openvoiceos",
+          "utterance": "what do you know about France"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-geometry",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-hello-world.openvoiceos",
+          "utterance": "what is a angle"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-geometry",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-hello-world.openvoiceos",
+          "utterance": "what is hypotenuse"
+         }
+        ]
+       }
       },
       {
        "runtime_id": "ovos-ocp-pipeline-plugin",
@@ -2144,11 +2222,48 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "1.6.14a1",
-       "tested_at": "2026-12-25T09:41:07+00:00",
+       "version": "1.6.14a2",
+       "tested_at": "2026-12-26T09:30:33+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false
+       "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 29,
+        "takes": 21,
+        "examples": [
+         {
+          "from": "andlo-ovos-skill-rhythm-box",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "play a rock beat at 120 bpm"
+         },
+         {
+          "from": "andlo-ovos-skill-rhythm-box",
+          "kind": "hang",
+          "taken_by": null,
+          "utterance": "play the four on the floor beat at 90 bpm"
+         },
+         {
+          "from": "andlo-ovos-skill-rhythm-box",
+          "kind": "hang",
+          "taken_by": null,
+          "utterance": "start a rock beat at 100 bpm"
+         },
+         {
+          "from": "andlo-ovos-skill-rhythm-box",
+          "kind": "hang",
+          "taken_by": null,
+          "utterance": "start a drum loop"
+         },
+         {
+          "from": "andlo-ovos-skill-rhythm-box",
+          "kind": "hang",
+          "taken_by": null,
+          "utterance": "start the beat"
+         }
+        ]
+       }
       },
       {
        "runtime_id": "ovos-padatious-pipeline-plugin",
@@ -2157,11 +2272,48 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "2.3.9a1",
-       "tested_at": "2026-12-25T09:41:14+00:00",
+       "version": "2.3.9a2",
+       "tested_at": "2026-12-26T09:30:40+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false
+       "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 732,
+        "takes": 41,
+        "examples": [
+         {
+          "from": "emkay-voice-ovos-skill-about-emkay",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-personal.openvoiceos",
+          "utterance": "tell me about yourself"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-about-emkay",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-personal.openvoiceos",
+          "utterance": "what exactly are you"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-about-emkay",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-personal.openvoiceos",
+          "utterance": "what are you"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-about-emkay",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-personal.openvoiceos",
+          "utterance": "how old are you"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-about-emkay",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-personal.openvoiceos",
+          "utterance": "what is your date of birth"
+         }
+        ]
+       }
       },
       {
        "runtime_id": "ovos-persona-pipeline-plugin",
@@ -2170,24 +2322,77 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.10.3a1",
-       "tested_at": "2026-12-25T09:41:21+00:00",
+       "version": "0.10.3a2",
+       "tested_at": "2026-12-26T09:30:46+00:00",
        "golden": null,
        "klondike": null,
-       "gold": false
+       "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 0,
+        "takes": 20,
+        "examples": [
+         {
+          "from": "OpenVoiceOS-ovos-skill-alerts",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "move the timer to later"
+         },
+         {
+          "from": "OpenVoiceOS-ovos-skill-alerts",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "wake me up to the radio at 7"
+         },
+         {
+          "from": "andlo-ovos-skill-metronome",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "set the metronome to 90 bpm"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-ai-teacher",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "teach me to check sources"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-code-teacher",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "teach me to code"
+         }
+        ]
+       }
       },
       {
        "runtime_id": "ovos-skill-alerts.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-alerts",
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
-       "version": "0.14.4a1",
-       "tested_at": "2026-12-25T09:29:40+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false
+       "state": "warn",
+       "label": "✓ 52/55 golden",
+       "level": 3,
+       "version": "0.14.4a2",
+       "tested_at": "2026-12-26T09:02:09+00:00",
+       "golden": {
+        "hit": 52,
+        "counted": 55,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 55,
+          "hit": 52,
+          "taken": 2
+         }
+        }
+       },
+       "klondike": {
+        "hit": 43,
+        "counted": 45
+       },
+       "gold": true
       },
       {
        "runtime_id": "ovos-skill-audio-recording.openvoiceos",
@@ -2197,7 +2402,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.2a9",
-       "tested_at": "2026-12-25T09:29:38+00:00",
+       "tested_at": "2026-12-26T09:01:36+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2210,7 +2415,7 @@
        "label": "needs device",
        "level": 1,
        "version": "0.9.5a2",
-       "tested_at": "2026-12-25T09:29:06+00:00",
+       "tested_at": "2026-12-26T09:01:50+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2223,7 +2428,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.3a5",
-       "tested_at": "2026-12-25T09:41:54+00:00",
+       "tested_at": "2026-12-26T09:31:20+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2233,13 +2438,34 @@
        "store_id": "OpenVoiceOS-ovos-skill-date-time",
        "kind": "skill",
        "state": "warn",
-       "label": "✓ loads · 24/25 langs",
-       "level": 2,
-       "version": "1.14.6a1",
-       "tested_at": "2026-12-25T09:28:57+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false
+       "label": "✓ 4/5 golden",
+       "level": 3,
+       "version": "1.14.9a1",
+       "tested_at": "2026-12-26T09:00:56+00:00",
+       "golden": {
+        "hit": 4,
+        "counted": 5,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "da-DK": {
+          "counted": 4,
+          "hit": 4,
+          "taken": 0
+         },
+         "en-US": {
+          "counted": 5,
+          "hit": 4,
+          "taken": 1
+         }
+        }
+       },
+       "klondike": {
+        "hit": 4,
+        "counted": 5
+       },
+       "gold": true
       },
       {
        "runtime_id": "ovos-skill-ddg.openvoiceos",
@@ -2249,7 +2475,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.2a2",
-       "tested_at": "2026-12-25T09:43:25+00:00",
+       "tested_at": "2026-12-26T09:32:56+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2259,13 +2485,29 @@
        "store_id": "OpenVoiceOS-ovos-skill-diagnostics",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 2/2 golden",
+       "level": 3,
        "version": "0.5.1a4",
-       "tested_at": "2026-12-25T09:50:08+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false
+       "tested_at": "2026-12-26T09:40:28+00:00",
+       "golden": {
+        "hit": 2,
+        "counted": 2,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 2,
+          "hit": 2,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 2,
+        "counted": 2
+       },
+       "gold": true
       },
       {
        "runtime_id": "ovos-skill-dictation.openvoiceos",
@@ -2274,8 +2516,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.7.2a1",
-       "tested_at": "2026-12-25T09:31:57+00:00",
+       "version": "0.7.2a2",
+       "tested_at": "2026-12-26T09:02:38+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2287,8 +2529,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.3.2a3",
-       "tested_at": "2026-12-25T09:43:36+00:00",
+       "version": "0.3.2a4",
+       "tested_at": "2026-12-26T09:33:09+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2298,13 +2540,29 @@
        "store_id": "OpenVoiceOS-ovos-skill-hello-world",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 4/4 golden",
+       "level": 3,
        "version": "0.6.1a4",
-       "tested_at": "2026-12-25T09:42:29+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false
+       "tested_at": "2026-12-26T09:31:54+00:00",
+       "golden": {
+        "hit": 4,
+        "counted": 4,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 4,
+          "hit": 4,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 4,
+        "counted": 4
+       },
+       "gold": true
       },
       {
        "runtime_id": "ovos-skill-ip.openvoiceos",
@@ -2314,7 +2572,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.9.1a2",
-       "tested_at": "2026-12-25T09:31:41+00:00",
+       "tested_at": "2026-12-26T09:02:27+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2327,7 +2585,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.12.4a2",
-       "tested_at": "2026-12-25T09:30:01+00:00",
+       "tested_at": "2026-12-26T09:02:42+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2340,7 +2598,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.11.3a2",
-       "tested_at": "2026-12-25T09:43:15+00:00",
+       "tested_at": "2026-12-26T09:35:21+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2353,7 +2611,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.1.0a1",
-       "tested_at": "2026-12-25T09:29:24+00:00",
+       "tested_at": "2026-12-26T09:01:25+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2366,7 +2624,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "2.0.2a8",
-       "tested_at": "2026-12-25T09:43:12+00:00",
+       "tested_at": "2026-12-26T09:33:07+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2379,7 +2637,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.10.1a2",
-       "tested_at": "2026-12-25T09:49:30+00:00",
+       "tested_at": "2026-12-26T09:39:52+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2389,13 +2647,34 @@
        "store_id": "OpenVoiceOS-ovos-skill-spelling",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 10/10 golden",
+       "level": 3,
        "version": "0.13.2a4",
-       "tested_at": "2026-12-25T09:49:41+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false
+       "tested_at": "2026-12-26T09:40:02+00:00",
+       "golden": {
+        "hit": 10,
+        "counted": 10,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "ca-ES": {
+          "counted": 3,
+          "hit": 3,
+          "taken": 0
+         },
+         "en-US": {
+          "counted": 10,
+          "hit": 10,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 9,
+        "counted": 9
+       },
+       "gold": true
       },
       {
        "runtime_id": "ovos-skill-volume.openvoiceos",
@@ -2404,8 +2683,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.13.3a1",
-       "tested_at": "2026-12-25T09:52:21+00:00",
+       "version": "0.13.4a1",
+       "tested_at": "2026-12-26T09:48:14+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2417,8 +2696,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "1.5.18a1",
-       "tested_at": "2026-12-25T09:50:11+00:00",
+       "version": "1.5.18a2",
+       "tested_at": "2026-12-26T09:55:22+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2431,22 +2710,49 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.7a2",
-       "tested_at": "2026-12-25T09:58:34+00:00",
+       "tested_at": "2026-12-26T10:03:18+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
       },
       {
-       "runtime_id": "ovos-skill-wikipedia",
+       "runtime_id": "ovos-skill-wikipedia.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-wikipedia",
        "kind": "skill",
-       "state": "fail",
-       "label": "✗ doesn't install",
-       "level": 0,
-       "tested_at": "2026-12-25T09:42:38+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false
+       "state": "pass",
+       "label": "✓ 11/11 golden",
+       "level": 3,
+       "version": "0.19.3a1",
+       "tested_at": "2026-12-26T09:34:36+00:00",
+       "golden": {
+        "hit": 11,
+        "counted": 11,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "ca-ES": {
+          "counted": 5,
+          "hit": 4,
+          "taken": 1
+         },
+         "da-DK": {
+          "counted": 5,
+          "hit": 4,
+          "taken": 1
+         },
+         "en-US": {
+          "counted": 11,
+          "hit": 11,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 10,
+        "counted": 11
+       },
+       "gold": true
       },
       {
        "runtime_id": "ovos-skill-wolfie.openvoiceos",
@@ -2456,7 +2762,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.13.1a2",
-       "tested_at": "2026-12-25T09:42:42+00:00",
+       "tested_at": "2026-12-26T09:34:51+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2465,24 +2771,24 @@
      "summary": {
       "total": 29,
       "in_store": 29,
-      "loads": 27,
-      "fails": 1,
+      "loads": 28,
+      "fails": 0,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 0,
-      "gold": 0
+      "routes": 6,
+      "gold": 6
      },
      "cumulative": {
       "total": 29,
       "in_store": 29,
-      "loads": 27,
-      "fails": 1,
+      "loads": 28,
+      "fails": 0,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 0,
-      "gold": 0
+      "routes": 6,
+      "gold": 6
      }
     },
     {
@@ -2499,7 +2805,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.27.0a2",
-       "tested_at": "2026-12-25T09:30:46+00:00",
+       "tested_at": "2026-12-26T09:02:34+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2513,7 +2819,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.2.16a1",
-       "tested_at": "2026-12-25T09:51:44+00:00",
+       "tested_at": "2026-12-26T09:57:33+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2526,7 +2832,7 @@
        "label": "✓ loads · 9/11 langs",
        "level": 2,
        "version": "0.4.12a1",
-       "tested_at": "2026-12-25T09:39:15+00:00",
+       "tested_at": "2026-12-26T09:28:59+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2539,7 +2845,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.1.7a1",
-       "tested_at": "2026-12-25T09:43:56+00:00",
+       "tested_at": "2026-12-26T09:36:03+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2552,7 +2858,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.1.7a1",
-       "tested_at": "2026-12-25T09:46:13+00:00",
+       "tested_at": "2026-12-26T09:37:16+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2565,7 +2871,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.1.11a1",
-       "tested_at": "2026-12-25T09:59:12+00:00",
+       "tested_at": "2026-12-26T10:03:49+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2585,13 +2891,13 @@
      "cumulative": {
       "total": 35,
       "in_store": 35,
-      "loads": 33,
-      "fails": 1,
+      "loads": 34,
+      "fails": 0,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 0,
-      "gold": 0
+      "routes": 6,
+      "gold": 6
      }
     },
     {
@@ -2608,10 +2914,47 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.3.3",
-       "tested_at": "2026-12-25T09:29:16+00:00",
+       "tested_at": "2026-12-26T09:01:53+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
+       "pipeline_route": {
+        "measured": true,
+        "reaches": 22,
+        "takes": 7,
+        "examples": [
+         {
+          "from": "emkay-voice-ovos-skill-arxiv-papers",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read me a paper from arxiv"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-arxiv-papers",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read me a research paper from the arxiv"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-documents",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read me the document holiday plans"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-documents",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read my documents"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-documents",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read me a document"
+         }
+        ]
+       },
        "in_profile": true
       },
       {
@@ -2683,14 +3026,35 @@
        "runtime_id": "ovos-skill-metronome.andlo",
        "store_id": "andlo-ovos-skill-metronome",
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "state": "warn",
+       "label": "✓ 4/5 golden · stops",
+       "level": 3,
        "version": "0.0.5",
-       "tested_at": "2026-12-25T09:28:45+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false,
+       "tested_at": "2026-12-26T09:01:26+00:00",
+       "golden": {
+        "hit": 4,
+        "counted": 5,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "da-DK": {
+          "counted": 5,
+          "hit": 4,
+          "taken": 1
+         },
+         "en-US": {
+          "counted": 5,
+          "hit": 4,
+          "taken": 1
+         }
+        }
+       },
+       "klondike": {
+        "hit": 4,
+        "counted": 5
+       },
+       "gold": true,
        "note": "music tool",
        "in_profile": true
       },
@@ -2725,13 +3089,29 @@
        "store_id": "andlo-ovos-skill-ovosblog",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 2/2 golden",
+       "level": 3,
        "version": "0.1.8",
-       "tested_at": "2026-12-25T09:39:47+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false,
+       "tested_at": "2026-12-26T09:29:32+00:00",
+       "golden": {
+        "hit": 2,
+        "counted": 2,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 2,
+          "hit": 2,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 2,
+        "counted": 2
+       },
+       "gold": true,
        "note": "reads the OVOS blog",
        "in_profile": true
       },
@@ -2739,13 +3119,29 @@
        "runtime_id": "ovos-skill-rhythm-box.andlo",
        "store_id": "andlo-ovos-skill-rhythm-box",
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ loads",
+       "state": "warn",
+       "label": "✓ loads · 0/6 golden",
        "level": 2,
        "version": "0.0.4",
-       "tested_at": "2026-12-25T09:44:03+00:00",
-       "golden": null,
-       "klondike": null,
+       "tested_at": "2026-12-26T09:35:24+00:00",
+       "golden": {
+        "hit": 0,
+        "counted": 6,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 6,
+          "hit": 0,
+          "taken": 6
+         }
+        }
+       },
+       "klondike": {
+        "hit": 0,
+        "counted": 6
+       },
        "gold": false,
        "note": "drum machine",
        "in_profile": true
@@ -2755,13 +3151,34 @@
        "store_id": "andlo-ovos-skill-sound-like",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 3/3 golden",
+       "level": 3,
        "version": "0.0.3",
-       "tested_at": "2026-12-25T09:46:23+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false,
+       "tested_at": "2026-12-26T09:37:26+00:00",
+       "golden": {
+        "hit": 3,
+        "counted": 3,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "da-DK": {
+          "counted": 3,
+          "hit": 3,
+          "taken": 0
+         },
+         "en-US": {
+          "counted": 3,
+          "hit": 3,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 3,
+        "counted": 3
+       },
+       "gold": true,
        "note": "animal sounds",
        "in_profile": true
       },
@@ -2769,13 +3186,29 @@
        "runtime_id": "ovos-skill-tuning-fork.andlo",
        "store_id": "andlo-ovos-skill-tuning-fork",
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ loads",
+       "state": "warn",
+       "label": "✓ loads · 3/6 golden",
        "level": 2,
        "version": "0.0.4",
-       "tested_at": "2026-12-25T09:51:51+00:00",
-       "golden": null,
-       "klondike": null,
+       "tested_at": "2026-12-26T09:47:48+00:00",
+       "golden": {
+        "hit": 3,
+        "counted": 6,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 6,
+          "hit": 3,
+          "taken": 3
+         }
+        }
+       },
+       "klondike": {
+        "hit": 3,
+        "counted": 6
+       },
        "gold": false,
        "note": "reference tones",
        "in_profile": true
@@ -2788,7 +3221,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.4a3",
-       "tested_at": "2026-12-25T09:29:06+00:00",
+       "tested_at": "2026-12-26T09:01:34+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2803,7 +3236,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.9.0a3",
-       "tested_at": "2026-12-25T09:29:22+00:00",
+       "tested_at": "2026-12-26T09:02:01+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2818,7 +3251,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.10.10a1",
-       "tested_at": "2026-12-25T09:50:30+00:00",
+       "tested_at": "2026-12-26T09:46:41+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2833,7 +3266,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.2.5",
-       "tested_at": "2026-12-25T09:45:08+00:00",
+       "tested_at": "2026-12-26T09:36:18+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2845,13 +3278,29 @@
        "store_id": "OpenVoiceOS-ovos-skill-iss-location",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 1/1 golden",
+       "level": 3,
        "version": "0.9.0a2",
-       "tested_at": "2026-12-25T09:29:50+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false,
+       "tested_at": "2026-12-26T09:01:51+00:00",
+       "golden": {
+        "hit": 1,
+        "counted": 1,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 1,
+          "hit": 1,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 1,
+        "counted": 1
+       },
+       "gold": true,
        "note": "ISS position",
        "in_profile": true
       },
@@ -2862,7 +3311,7 @@
        "state": "fail",
        "label": "✗ doesn't install",
        "level": 0,
-       "tested_at": "2026-12-25T09:42:46+00:00",
+       "tested_at": "2026-12-26T09:32:19+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2874,13 +3323,34 @@
        "store_id": "OpenVoiceOS-ovos-skill-moviemaster",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 96/96 golden",
+       "level": 3,
        "version": "0.7.5a2",
-       "tested_at": "2026-12-25T09:29:17+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false,
+       "tested_at": "2026-12-26T09:01:58+00:00",
+       "golden": {
+        "hit": 96,
+        "counted": 96,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "da-DK": {
+          "counted": 29,
+          "hit": 29,
+          "taken": 0
+         },
+         "en-US": {
+          "counted": 96,
+          "hit": 96,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 96,
+        "counted": 96
+       },
+       "gold": true,
        "note": "movies",
        "in_profile": true
       },
@@ -2891,8 +3361,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.6.4a2",
-       "tested_at": "2026-12-25T09:39:27+00:00",
+       "version": "0.6.5a1",
+       "tested_at": "2026-12-26T09:29:10+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2906,7 +3376,7 @@
        "state": "fail",
        "label": "✗ doesn't install",
        "level": 0,
-       "tested_at": "2026-12-25T09:43:10+00:00",
+       "tested_at": "2026-12-26T09:33:03+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2917,13 +3387,39 @@
        "runtime_id": "ovos-skill-word-of-the-day.openvoiceos",
        "store_id": "OpenVoiceOS-ovos-skill-word-of-the-day",
        "kind": "skill",
-       "state": "pass",
-       "label": "✓ loads",
+       "state": "warn",
+       "label": "✓ loads · 7/10 golden",
        "level": 2,
        "version": "0.8.1a2",
-       "tested_at": "2026-12-25T09:58:52+00:00",
-       "golden": null,
-       "klondike": null,
+       "tested_at": "2026-12-26T10:03:33+00:00",
+       "golden": {
+        "hit": 7,
+        "counted": 10,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "ca-ES": {
+          "counted": 9,
+          "hit": 6,
+          "taken": 3
+         },
+         "da-DK": {
+          "counted": 9,
+          "hit": 6,
+          "taken": 3
+         },
+         "en-US": {
+          "counted": 10,
+          "hit": 7,
+          "taken": 3
+         }
+        }
+       },
+       "klondike": {
+        "hit": 7,
+        "counted": 10
+       },
        "gold": false,
        "note": "word of the day",
        "in_profile": true
@@ -2933,13 +3429,29 @@
        "store_id": "OpenVoiceOS-ovos-skill-wordnet",
        "kind": "skill",
        "state": "pass",
-       "label": "✓ loads",
-       "level": 2,
+       "label": "✓ 5/5 golden",
+       "level": 3,
        "version": "0.15.2a2",
-       "tested_at": "2026-12-25T09:42:57+00:00",
-       "golden": null,
-       "klondike": null,
-       "gold": false,
+       "tested_at": "2026-12-26T09:35:04+00:00",
+       "golden": {
+        "hit": 5,
+        "counted": 5,
+        "langs": [
+         "en-US"
+        ],
+        "by_lang": {
+         "en-US": {
+          "counted": 5,
+          "hit": 5,
+          "taken": 0
+         }
+        }
+       },
+       "klondike": {
+        "hit": 5,
+        "counted": 5
+       },
+       "gold": true,
        "note": "definitions and synonyms",
        "in_profile": true
       },
@@ -2951,7 +3463,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.4.9",
-       "tested_at": "2026-12-25T09:45:22+00:00",
+       "tested_at": "2026-12-26T09:36:29+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2967,19 +3479,19 @@
       "not_testable": 0,
       "untested": 0,
       "not_in_store": 7,
-      "routes": 0,
-      "gold": 0
+      "routes": 6,
+      "gold": 6
      },
      "cumulative": {
       "total": 58,
       "in_store": 51,
-      "loads": 49,
-      "fails": 1,
+      "loads": 50,
+      "fails": 0,
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 7,
-      "routes": 0,
-      "gold": 0
+      "routes": 12,
+      "gold": 12
      }
     }
    ]

@@ -18,26 +18,26 @@ importlib_metadata==10.2.0
 iniconfig==2.3.1
 Jinja2==3.1.6
 json-database==0.10.1
-keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matcher@3f2b75d1e8019edfc014945fcef92ae2ef1e269b
+keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matcher@77e5ead6b2cbceac73b3bc1d766375a625a7632e
 kthread==0.2.3
 langcodes==3.5.2
 lazy-importer==0.1.0
 linguatag==7.8.0a1
-linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@fc6f9dbe47147d56266ae238a006b5a16d0e3642
+linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@e6f54943fdc3ca866ae85e2f94f96a02e18f8b39
 markdown-it-py==4.4.0
 MarkupSafe==3.0.4
 mdurl==0.1.2
 memory-tempfile==2.2.3
 model2vec==0.13.0
 model2vec-rs==0.6.1
-nebulento @ git+https://github.com/OpenVoiceOS/nebulento@070a753fb2e4034183dfa5c368c13a97855e8106
+nebulento @ git+https://github.com/OpenVoiceOS/nebulento@6aa41a8e5290a0c0c33c425453a049253e6f2ef9
 numpy==2.4.6
 ovos-audio==1.2.0
 ovos-config==2.1.1
 ovos-dinkum-listener==0.5.0
 ovos-gui-api-client==0.1.0
-ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@e2d6358e63af7aa7eaa2cede6369eae7454cb426
-ovos-media==4.3.5a2
+ovos-markov-pipeline-plugin @ git+https://github.com/OpenVoiceOS/ovos-markov-pipeline-plugin@a5b73f77f47082360a2bd7e7c4a488ac5d618878
+ovos-media==4.3.6a2
 ovos-number-parser==0.19.13
 ovos-plugin-manager==2.2.0
 ovos-skill-count==0.0.2
@@ -45,7 +45,7 @@ ovos-skill-fallback-unknown==0.1.9
 ovos-skill-hello-world==0.2.1
 ovos-skill-parrot==0.1.25
 ovos-solver-yes-no-plugin==0.2.8
-ovos-spec-tools==1.20.1a1
+ovos-spec-tools==1.20.1a2
 ovos-utterance-plugin-cancel==0.2.8
 ovos-workshop==7.0.6
 ovos_adapt_parser==1.0.9
@@ -63,8 +63,8 @@ ovos_translate_server_plugin==0.0.5
 ovos_utils==0.8.4
 ovoscope==0.13.1
 packaging==26.4
-padacioso @ git+https://github.com/OpenVoiceOS/padacioso@6137efd77962a96615ef7ce63c37679c1402952a
-palavreado @ git+https://github.com/OpenVoiceOS/palavreado@7df4e40f6bbefe8aaf2149c8c817d3d39e72e37a
+padacioso @ git+https://github.com/OpenVoiceOS/padacioso@2b1331cd7fb92cd79c3fb87e0416c488e73d7ecb
+palavreado @ git+https://github.com/OpenVoiceOS/palavreado@c1caece03e66ee95aa976e07dfd3ed9d71a5ef44
 pexpect==4.9.0
 pluggy==1.7.0
 ptyprocess==0.7.0
@@ -80,7 +80,7 @@ python-dateutil==2.9.0.post0
 PyYAML==6.0.5
 quebra-frases==0.3.7
 RapidFuzz==3.14.7
-regex==2026.12.23
+regex==2026.12.25
 requests==2.34.2
 rich==13.9.4
 rich-click==1.9.9
@@ -88,7 +88,7 @@ safetensors==0.8.0
 simplematch==1.4
 six==1.17.0
 snowballstemmer==3.2.1
-SpeechRecognition==3.18.1
+SpeechRecognition==3.19.0
 tokenizers==0.23.3
 tornado==6.6.2
 tqdm==4.70.2
