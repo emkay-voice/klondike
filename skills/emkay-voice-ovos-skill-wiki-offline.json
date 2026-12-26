@@ -26,8 +26,8 @@
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Skill",
-  "type_group": "Skill",
+  "component_type": "Pipeline Plugin",
+  "type_group": "Plugin",
   "stars": 1,
   "forks": 0,
   "open_issues": 1,
@@ -38,7 +38,7 @@
   "requires_api_key": false,
   "settings_fields": [],
   "settings": null,
-  "gui": "basic",
+  "gui": null,
   "setup_notes": [
     {
       "heading": "Install",
@@ -92,11 +92,14 @@
   },
   "in_ovos_localize": true,
   "repo_created_at": "2026-08-17T20:39:40Z",
-  "last_updated": "2026-12-09T21:09:34.901243Z",
-  "pushed_at": "2026-12-13T20:55:39Z",
+  "last_updated": "2026-12-25T11:06:43.946419Z",
+  "pushed_at": "2026-12-25T11:05:43Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "0.3.0",
+  "pypi_released": "2026-12-25T11:06:43.946419Z",
+  "pypi_latest_released": "2026-12-25T11:06:43.946419Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-wiki-offline.emkay-voice",
     "channels": {
@@ -129,8 +132,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-25T11:06:43.946419Z",
-  "pypi_latest_released": "2026-12-25T11:06:43.946419Z",
-  "requires_python": ">=3.10"
+  }
 }

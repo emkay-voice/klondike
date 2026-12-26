@@ -20,7 +20,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 0,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": false,
   "pipeline": null,
@@ -32,19 +32,19 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "The OmniVoice runtime (PyTorch + the multi-GB `omnivoice` package) is a core\ndependency, so a plain install is enough to synthesize:\n\npip install ovos-tts-plugin-omnivoice\n\nIt runs on **CPU or GPU**. A GPU is optional and only makes synthesis faster; it is **not required**. The\ndefault install pulls PyPI's default torch build (CPU-capable). To target a\nspecific accelerator, reinstall torch from the matching index:"
+      "content": "PyPI has only pre-release versions of the package, so the command allows pre-releases:\n\nuv pip install --prerelease=allow ovos-tts-plugin-omnivoice\n\nRun it in the environment that runs OpenVoiceOS, and restart OpenVoiceOS.\n\n- The install includes `omnivoice`, `torch` and `torchaudio`.\n- The plugin requires `ovos-plugin-manager` below 3.0.0.\n- The model `k2-fsa/OmniVoice` is several GB. It downloads the first time the plugin loads it.\n\n### CPU or GPU\n\nA GPU is optional. The plugin uses CUDA when `torch` reports it, and the CPU otherwise.\n\nOn x86_64 Linux, the default `torch` wheels on PyPI include CUDA libraries of several GB.\nTo select another build, install `torch` first from the PyTorch index, then install the plugin:\n\nuv pip install torch torchaudio --index-url https://download.pytorch.\u2026"
     },
     {
       "heading": "Configuration",
-      "content": "`mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-omnivoice\",\n    \"ovos-tts-plugin-omnivoice\": {\n      \"lang\": \"en\",\n      \"voice\": \"auto\",\n      \"num_step\": 32\n    }\n  }\n}\n\nConfig keys:\n\n| Key | Default | Meaning |\n|-----|---------|---------|\n| `lang` | session lang | BCP-47 tag, mapped to an OmniVoice `language_id` (tables above) |\n| `voice` | `auto` | `auto`, `female`, `male`, or a preset name |\n| `instruct` | none | free-text voice-design string (overrides `voice`) |\n| `ref_audio` | none | path to a 3 to 10 s reference clip \u2192 voice cloning mode |\n| `ref_text` | none | transcript of `ref_audio` (auto-transcribed if omitted) |\n| `device` | auto | `cuda:0`, `cpu`, `mps`, or `xpu`, auto-detected (CUDA if available, else CPU) |\n| `dtype` | auto | torch dtype, `float16` on CUDA, `\u2026"
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-omnivoice\",\n    \"ovos-tts-plugin-omnivoice\": {\n      \"num_step\": 32\n    }\n  }\n}\n\nKeys of the plugin, all in the `tts.ovos-tts-plugin-omnivoice` block:\n\n| Key | Default | Effect |\n|---|---|---|\n| `model` | `k2-fsa/OmniVoice` | Model that the plugin loads. |\n| `device` | not set | Torch device. When not set, `cuda:0` if CUDA is available, else `cpu`. |\n| `dtype` | not set | Name of a torch dtype. When not set, `float16` on CUDA, else `float32`. |\n| `num_step` | `32` | Diffusion steps. `16` is faster. |\n| `speed` | not set | Speaking rate. More than 1.0 is faster, less than 1.0 is slower. |\n| `ref_audio` | not set | Path of a reference clip. Selects voice cloning. |\n| `ref_text` | not set | Transcript of `ref_audio`. |\n|\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-07-15T00:44:41Z",
-  "last_updated": "2026-08-02T16:54:28.130491Z",
-  "pushed_at": "2026-12-24T18:57:17Z",
+  "last_updated": "2026-12-25T12:24:44.555793Z",
+  "pushed_at": "2026-12-25T12:24:14Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.2a2",

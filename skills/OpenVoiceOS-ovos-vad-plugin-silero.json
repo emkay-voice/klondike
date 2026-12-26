@@ -20,11 +20,11 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Vad Plugin",
+  "component_type": "Wake Word Plugin",
   "type_group": "Plugin",
   "stars": 2,
   "forks": 3,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,7 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-vad-plugin-silero"
+      "content": "uv pip install --prerelease=allow ovos-vad-plugin-silero\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe `--prerelease=allow` option is necessary. The stable release scores the wake word audio with a different method. It does not read `min_speech_ratio` or `window_seconds`.\n\nThe input audio must be 16 kHz, 16-bit, mono PCM. The plugin does not convert 32-bit samples ([issue 34](https://github.com/OpenVoiceOS/ovos-vad-plugin-silero/issues/34))."
+    },
+    {
+      "heading": "Configuration",
+      "content": "### VAD\n\n{\n  \"listener\": {\n    \"VAD\": {\n      \"module\": \"ovos-vad-plugin-silero\",\n      \"ovos-vad-plugin-silero\": {\n        \"threshold\": 0.2\n      }\n    }\n  }\n}\n\n<!-- keys: SileroVAD threshold -->\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `threshold` | `0.2` | A chunk with a speech probability below this value is silence |\n\n[VAD configuration](docs/configuration.md) lists all the keys.\n\n### Wake word verifier\n\nThe verifier is off in the stock `mycroft.conf` of the `ovos-config` prereleases. It needs a prerelease of the listener:\n\nuv pip install --prerelease=allow \"ovos-dinkum-listener>=0.6.0a1\"\n\n{\n  \"listener\": {\n    \"vad_pre_wake_enabled\": false,\n    \"ww_verifiers\": {\n      \"ovos-ww-verifier-silero\": {\n        \"enabled\": true\n      }\n    }\n  }\n}\n\n[Wake word verifier](docs/wake-w\u2026"
     }
   ],
   "languages": [],
@@ -44,7 +48,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2022-03-04T20:42:35Z",
   "last_updated": "2025-11-04T15:03:28.211903Z",
-  "pushed_at": "2026-12-24T18:57:28Z",
+  "pushed_at": "2026-12-25T12:27:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.6a2",

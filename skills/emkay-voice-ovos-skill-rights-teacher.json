@@ -277,6 +277,9 @@
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.0a5",
+  "pypi_released": "2026-12-09T21:51:34.210383Z",
+  "pypi_latest_released": "2026-12-09T21:51:34.210383Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-rights-teacher.emkay-voice",
     "channels": {
@@ -309,8 +312,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-09T21:51:34.210383Z",
-  "pypi_latest_released": "2026-12-09T21:51:34.210383Z",
-  "requires_python": ">=3.10"
+  }
 }

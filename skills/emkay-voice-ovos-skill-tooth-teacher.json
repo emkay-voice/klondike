@@ -229,6 +229,9 @@
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.1",
+  "pypi_released": "2026-12-10T23:11:29.650173Z",
+  "pypi_latest_released": "2026-12-10T23:11:29.650173Z",
+  "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-tooth-teacher.emkay-voice",
     "channels": {
@@ -261,8 +264,5 @@
         "channel_pinned": false
       }
     }
-  },
-  "pypi_released": "2026-12-10T23:11:29.650173Z",
-  "pypi_latest_released": "2026-12-10T23:11:29.650173Z",
-  "requires_python": ">=3.10"
+  }
 }

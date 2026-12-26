@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-voice-embeddings-plugin",
   "skill_id": null,
   "name": "ovos-voice-embeddings-plugin",
-  "description": "An OVOS voice embeddings plugin. It turns a speech clip into a speaker",
+  "description": "covers: what the plugin does, install, the two configuration keys, a first example, links",
   "examples": [],
   "tags": [],
   "category": "Other",
@@ -32,19 +32,19 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-voice-embeddings-plugin"
+      "content": "uv pip install --prerelease=allow ovos-voice-embeddings-plugin\n\nThe `--prerelease=allow` option is necessary.\nPyPI has only prereleases of this plugin, and the plugin needs a prerelease of `ovos-plugin-manager`.\n\nThe first use of a model alias downloads the model from Hugging Face, so that run needs an internet connection."
     },
     {
       "heading": "Configuration",
-      "content": "| key | default | description |\n|---|---|---|\n| `model` | `\"wespeaker-resnet34\"` | speakeronnx model alias or path to an ONNX file |\n| `sample_rate` | `16000` | sample rate of the audio passed to `get_embeddings` |"
+      "content": "Give the configuration to the class as a dictionary.\nThe plugin does not read `mycroft.conf`.\n\nfrom ovos_plugin_manager.embeddings import load_voice_embeddings_plugin\n\nplugin_class = load_voice_embeddings_plugin(\"ovos-voice-embeddings-plugin\")\nembedder = plugin_class({\"model\": \"wespeaker-resnet34\", \"sample_rate\": 16000})\n\n| Key | Default | Effect |\n|---|---|---|\n| `model` | `\"wespeaker-resnet34\"` | A speakeronnx model alias, or the path of an ONNX file. See [Models](docs/models.md). |\n| `sample_rate` | `16000` | The sample rate, in Hz, of the audio that you give to `get_embeddings`. |"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2024-07-19T22:59:25Z",
-  "last_updated": "2026-09-12T00:49:38.420268Z",
-  "pushed_at": "2026-09-12T00:49:29Z",
+  "last_updated": "2026-12-25T13:24:16.189087Z",
+  "pushed_at": "2026-12-25T13:23:58Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.0.1a2",

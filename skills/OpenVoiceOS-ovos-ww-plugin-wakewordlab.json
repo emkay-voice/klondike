@@ -32,19 +32,19 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-ww-plugin-wakewordlab"
+      "content": "PyPI does not have this plugin. Install it from the source code:\n\ngit clone https://github.com/OpenVoiceOS/ovos-ww-plugin-wakewordlab\nuv pip install ./ovos-ww-plugin-wakewordlab\n\nRun the install in the environment that runs OpenVoiceOS.\n\nCheck your machine first:\n\n- `wakewordlab` 0.1.1 has wheels for x86_64 Linux with glibc, macOS and x86_64 Windows.\n- Its source package does not build. The install thus fails on ARM Linux, for example on a Raspberry Pi.\n- `pyproject.toml` requires a Python version below 3.13, because `wakewordlab` has no wheel for 3.13 or later."
     },
     {
       "heading": "Configuration",
-      "content": "Add the plugin to `mycroft.conf`:\n\n{\n  \"hotwords\": {\n    \"hey jarvis\": {\n      \"module\": \"ovos-ww-plugin-wakewordlab\",\n      \"model\": \"hey_jarvis\",\n      \"threshold\": 0.5,\n      \"vad\": true,\n      \"vad_threshold\": 0.5\n    }\n  }\n}\n\n| Key | Default | Description |\n|-----|---------|-------------|\n| `model` | key phrase | Wake word slug or path to a `.wkw`/`.onnx` model file |\n| `threshold` | model default | Confidence threshold (0.0-1.0) |\n| `vad` | `true` | Enable the Silero VAD pre-filter |\n| `vad_threshold` | `0.5` | VAD sensitivity |\n| `license_key` | `null` | License key for commercial models |"
+      "content": "Add this to `mycroft.conf`, then restart OpenVoiceOS:\n\n{\n  \"listener\": {\n    \"wake_word\": \"hey_jarvis\"\n  },\n  \"hotwords\": {\n    \"hey_jarvis\": {\n      \"module\": \"ovos-ww-plugin-wakewordlab\",\n      \"listen\": true\n    }\n  }\n}\n\nThe name of the `hotwords` entry is also the default model name.\nWrite it with `_` between the words.\n`ovos-dinkum-listener` replaces each space with `_` before it loads the entry, so a name with a space does not load.\n\nThe first load needs an internet connection, because `wakewordlab` downloads the model.\n\n| Key | Default | Effect |\n|---|---|---|\n| `model` | the entry name | Name of a public `wakewordlab` model. A path to a model file does not load. |\n| `threshold` | unset | Minimum score for a detection, from 0.0 to 1.0. When unset, `wakewordlab` uses 0.5. |\n| `vad` |\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-12T21:42:27Z",
-  "last_updated": "2026-12-22T05:00:56Z",
-  "pushed_at": "2026-12-22T05:00:56Z",
+  "last_updated": "2026-12-25T13:26:35Z",
+  "pushed_at": "2026-12-25T13:26:35Z",
   "is_new_repo": false,
-  "is_recently_updated": true
+  "is_recently_updated": false
 }

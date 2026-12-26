@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-ww-plugin-openWakeWord",
   "skill_id": null,
   "name": "ovos-ww-plugin-openWakeWord",
-  "description": "This plugin adds openWakeWord support to OpenVoiceOS (OVOS). openWakeWord is an open-source wake word detection system. It trains on synthetic data and runs on a single core of a Raspberry Pi 3.",
+  "description": "covers: what the plugin does, how to install it, the mycroft.conf block, the config keys and a Python example",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -36,11 +36,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "On Python 3.11 and older, run this command:\n\npip install ovos-ww-plugin-openwakeword\n\nOn Python 3.12 and newer, a plain install fails to resolve: openwakeword\nrequires tflite-runtime, and tflite-runtime has no wheels for these\ninterpreters. Install openwakeword without its declared dependencies, then\nlet this plugin provide the dependencies the onnx path needs:\n\npip install --no-deps \"openwakeword>=0.5.0,<1\"\npip install \"ovos-ww-plugin-openwakeword[onnx]\"\n\nSet your wake word in `mycroft.conf`. Do not set the `models` key if you want the default model (\"hey jarvis\").\n\n\"listener\": {\n    \"wake_word\": \"hey_jarvis\"\n},\n\"hotwords\": {\n  \"hey_jarvis\": {\n      \"module\": \"ovos-ww-plugin-openwakeword\"\n  }\n}"
+      "content": "Install the plugin in the environment that runs OpenVoiceOS:\n\nuv pip install --prerelease=allow ovos-ww-plugin-openwakeword\n\nThe `--prerelease=allow` flag is necessary because the correct scoring of multi-class models, such\nas `timer`, is in prereleases only.\n\nWith Python 3.12 and newer, use these two commands instead:\n\nuv pip install --no-deps \"openwakeword>=0.5.0,<1\"\nuv pip install --prerelease=allow \"ovos-ww-plugin-openwakeword[onnx]\"\n\nOn Linux, `openwakeword` requires `tflite-runtime`, which has no package for these Python\nversions. For this reason the plugin does not declare `openwakeword` as a dependency for them. The\n`onnx` extra installs the packages that ONNX inference needs.\n\nWith Python before 3.12, the plugin requires `numpy<2`."
     },
     {
       "heading": "Configuration",
-      "content": "The plugin accepts these extra options:\n\n\"listener\": {\n    \"wake_word\": \"hey_jarvis\"\n},\n\"hotwords\": {\n  \"hey_jarvis\": {\n      \"module\": \"ovos-ww-plugin-openwakeword\",\n      \"models\": [\"path/to/openwakeword/model/hey_jarvis.tflite\"],\n      \"inference_framework\": \"tflite\",\n      \"custom_verifier_models\": {\"hey_jarvis\": \"path/to/openwakeword/custom/verifier/model.pkl\"},\n      \"threshold\": 0.3,\n      \"custom_verifier_threshold\": 0.1\n  }\n}\n\n- `models`: paths to one or more openWakeWord models, in `.onnx` or `.tflite` format. Any model in the list can activate OVOS.\n- `inference_framework`: the format of the models in `models`. Use `tflite` or `onnx`. The plugin picks `tflite` when tflite-runtime is installed and `onnx` when it is not \u2014 on Python 3.12+ tflite-runtime is usually not installable,\u2026"
+      "content": "Add this to `~/.config/mycroft/mycroft.conf`, then restart the listener:\n\n{\n  \"listener\": {\n    \"wake_word\": \"hey_jarvis\"\n  },\n  \"hotwords\": {\n    \"hey_jarvis\": {\n      \"module\": \"ovos-ww-plugin-openwakeword\"\n    }\n  }\n}\n\nThe section name is the key phrase. The plugin loads the pretrained model with that name.\n\n**Caution:** when no pretrained model file name contains the key phrase, the plugin loads all the\npretrained models. Then each of their phrases activates the wake word. To use a different phrase,\nset `models`.\n\n| Key | Default | Effect |\n|---|---|---|\n| `models` | not set | A list of model file paths. The plugin loads these files and downloads nothing. See [your own model files](docs/configuration.md#your-own-model-files). |\n| `inference_framework` | `tflite` or `onnx` | The format\u2026"
     }
   ],
   "languages": [],
@@ -48,7 +48,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-03-02T18:26:44Z",
   "last_updated": "2026-10-01T13:03:30.354807Z",
-  "pushed_at": "2026-10-25T02:15:20Z",
+  "pushed_at": "2026-12-25T13:26:30Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.4.9a2",

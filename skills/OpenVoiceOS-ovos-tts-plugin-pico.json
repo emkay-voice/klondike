@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 10,
+  "open_issues": 9,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,11 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-tts-plugin-pico\n\n`pico2wave` must be available. On a Raspberry Pi, install it with:\n\napt-get install libttspico0\napt-get install libttspico-utils\n\nYou can also install it from [source](https://github.com/naggety/picotts)."
+      "content": "uv pip install --prerelease=allow ovos-tts-plugin-pico\n\nRun this command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nThe `--prerelease=allow` flag is necessary, because these pages describe prerelease code.\nThe stable release 0.0.3.post1 runs only `pico2wave`.\n\nThe plugin also needs one of three programs: `nanotts`, `pico2wave` or `pico-tts`.\nOn Ubuntu or a Raspberry Pi, these packages give `pico2wave`:\n\nsudo apt-get install libttspico0 libttspico-utils\n\nYou can also build the engine from [source](https://github.com/ihuguet/picotts)."
     },
     {
       "heading": "Configuration",
-      "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-pico\"\n }\n\nThe voice corresponds to a language code. OVOS auto-detects it from the global config.\n\nYou can also set it explicitly to one of `\"de-DE\", \"es-ES\", \"fr-FR\", \"it-IT\", \"en-US\"`:\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-pico\",\n    \"ovos-tts-plugin-pico\": {\n      \"voice\": \"en-US\"\n    }\n }"
+      "content": "Set the plugin in `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-pico\",\n    \"ovos-tts-plugin-pico\": {}\n  }\n}\n\nThe two keys below go in the `ovos-tts-plugin-pico` block.\n\n| Key | Default | Effect |\n|---|---|---|\n| `voice` | from `lang` | Selects the voice: `de-DE`, `en-GB`, `en-US`, `es-ES`, `fr-FR` or `it-IT`. |\n| `lang` | the global `lang` | Sets the default voice. |\n\nThe configured language must be German, English, Spanish, French or Italian.\nWith a different language, the plugin does not load, also when you set `voice`.\n\nA request in a different language does not change the voice.\nOpenVoiceOS speaks the reply with the configured voice.\n[Issue #46](https://github.com/OpenVoiceOS/ovos-tts-plugin-pico/issues/46) tracks this limit."
     }
   ],
   "languages": [],
@@ -49,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-06-22T01:12:19Z",
   "last_updated": "2022-02-17T16:41:47.955656Z",
-  "pushed_at": "2026-12-24T18:57:18Z",
+  "pushed_at": "2026-12-25T12:26:00Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.2a2",

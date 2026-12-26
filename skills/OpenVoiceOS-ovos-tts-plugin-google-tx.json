@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 9,
+  "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,11 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-tts-plugin-google-tx"
+      "content": "uv pip install --prerelease=allow ovos-tts-plugin-google-tx\n\nThe stable release on PyPI requires an `ovos-plugin-manager` older than 2.0.0, so install a prerelease.\n\nInstall the plugin in the Python environment that runs OpenVoiceOS, then restart OpenVoiceOS.\nThe plugin needs an internet connection. It needs no API key."
     },
     {
       "heading": "Configuration",
-      "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-google-tx\"\n  }\n\n### Extra options\n\nYou can override the language. Otherwise the plugin uses the system\nlanguage.\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-google-tx\",\n    \"ovos-tts-plugin-google-tx\": {\n      \"slow\": false,\n      \"lang\": \"fr\",\n      \"tld\": \"ca\"\n    }\n  }\n\nSet the `tld` option to [force an accent](https://gtts.readthedocs.io/en/latest/module.html#localized-accents).\nThis option also helps when a network blocks `google.com` but allows a\nlocal or different Google host.\n\nThe plugin recognizes the following regional accents and dialects, and\npicks the matching `tld` for each:"
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-google-tx\",\n    \"ovos-tts-plugin-google-tx\": {\n      \"tld\": \"com\",\n      \"slow\": false,\n      \"lang_check\": false\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `tld` | `\"com\"` | The host is `translate.google.<tld>`. A [regional tag](docs/languages.md#regional-tags) replaces this value. |\n| `slow` | `false` | `true` requests slow speech. |\n| `lang_check` | `false` | `true` makes gTTS check the language code before the request. Read the [limits](docs/languages.md#limits) first. |\n| `lang` | the `lang` of the `tts` section, or else the top-level `lang` | Applies only to a call that carries no language. See [where the tag comes from](docs/languages.md#where-the-tag-comes-from). |\n\nThe plugin has no voic\u2026"
     }
   ],
   "languages": [],
@@ -49,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-07-07T16:39:59Z",
   "last_updated": "2025-06-08T18:30:24.699986Z",
-  "pushed_at": "2026-12-24T18:58:15Z",
+  "pushed_at": "2026-12-25T12:24:06Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "1.0.6a2",

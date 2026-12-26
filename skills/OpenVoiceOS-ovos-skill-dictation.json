@@ -25,7 +25,7 @@
   "type_group": "Skill",
   "stars": 9,
   "forks": 8,
-  "open_issues": 9,
+  "open_issues": 8,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,7 +34,12 @@
   "settings_fields": [],
   "settings": null,
   "gui": "basic",
-  "setup_notes": [],
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-skill-dictation\n\nWithout `--prerelease=allow` you get the stable release, which has fewer languages than these pages describe. Run the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\nThe skill needs a listener that obeys the `recognizer_loop:state.set` message, such as [ovos-dinkum-listener](https://github.com/OpenVoiceOS/ovos-dinkum-listener). The skill itself needs no network. Your speech-to-text plugin makes the text."
+    }
+  ],
   "languages": [
     "ca-es",
     "da-dk",
@@ -205,7 +210,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2017-03-05T18:10:49Z",
   "last_updated": "2026-02-27T13:12:27.828536Z",
-  "pushed_at": "2026-12-24T18:57:36Z",
+  "pushed_at": "2026-12-25T12:28:57Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.7.2a2",

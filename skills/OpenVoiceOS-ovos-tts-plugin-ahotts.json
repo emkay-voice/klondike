@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-tts-plugin-ahotts",
   "skill_id": null,
   "name": "ovos-tts-plugin-ahotts",
-  "description": "An OVOS text-to-speech plugin for AhoTTS. It generates",
+  "description": "covers: what the plugin does, how to install it and how to configure it",
   "examples": [],
   "tags": [
     "ilenia",
@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 1,
   "forks": 0,
-  "open_issues": 11,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,11 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-tts-plugin-ahotts"
+      "content": "uv pip install --prerelease=allow ovos-tts-plugin-ahotts\n\nThe flag lets `uv` select a prerelease. It is necessary because the stable version 0.1.1 requires an `ovos-plugin-manager` older than 2.0.0.\n\nInstall the plugin in the Python environment that runs OpenVoiceOS. The engine inside `pyahotts` runs on Linux `x86_64` and `aarch64`."
     },
     {
       "heading": "Configuration",
-      "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-ahotts\",\n    \"ovos-tts-plugin-ahotts\": {\n        \"lang\": \"eu\"\n    }\n  }"
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-ahotts\",\n    \"ovos-tts-plugin-ahotts\": {\n      \"sentence_tokenize\": true\n    }\n  }\n}\n\n| Key in `tts.ovos-tts-plugin-ahotts` | Default | Effect |\n| :--- | :--- | :--- |\n| `lang` | `tts.lang`, then the global `lang` | The language at load. It must be Basque (`eu`) or Spanish (`es`), with or without a region. Another value stops the load with a `ValueError`. |\n| `sentence_tokenize` | `false` | With `true`, the OpenVoiceOS TTS base class splits a spoken message into sentences and gives the plugin one sentence in each call. |\n\nIf your assistant uses another language, add `\"lang\": \"eu\"` or `\"lang\": \"es\"` to the plugin block. The language of a spoken message has priority over this key. See [how the plugin selects the languag\u2026"
     }
   ],
   "languages": [],
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-12-15T13:02:19Z",
   "last_updated": "2025-06-08T18:38:05.015639Z",
-  "pushed_at": "2026-12-24T18:57:06Z",
+  "pushed_at": "2026-12-25T12:23:45Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.2.1a2",

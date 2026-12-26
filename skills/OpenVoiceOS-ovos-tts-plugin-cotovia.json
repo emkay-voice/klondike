@@ -26,7 +26,7 @@
   "type_group": "Plugin",
   "stars": 3,
   "forks": 1,
-  "open_issues": 13,
+  "open_issues": 12,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -38,11 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "Install the plugin.\n\npip install ovos-tts-plugin-cotovia\n\nThen download and install [Cotovia](https://sourceforge.net/projects/cotovia/files/Debian%20packages/).\n\n### Debian\n\nTo run Cotovia, install these packages:\n\n    cotovia_0.5_amd64.deb          --- Cotovia executable\n    cotovia-lang-gl_0.5_all.deb    --- Galician linguistic data\n    cotovia-lang-es_0.5_all.deb    --- Spanish linguistic data\n\nAlso install at least one voice:\n\n    cotovia-voice-iago_0.5_all.deb\n    cotovia-voice-sabela-large_0.5_all.deb\n    cotovia-voice-sabela_0.5_all.deb\n\n### Arch\n\nArch Linux users can find packages converted with `debtap` on the\n[releases page](https://github.com/OpenVoiceOS/ovos-tts-plugin-cotovia/releases/tag/0.4.1).\n\nsudo pacman -U ./cotovia-0.5-1-x86_64.pkg.tar.zst \\\n  ./cotovia-lang-es-0.5-1-a\u2026"
+      "content": "uv pip install --prerelease=allow ovos-tts-plugin-cotovia\n\nRun it in the environment that runs OpenVoiceOS.\nThe command needs `--prerelease=allow` because the newest stable release requires `ovos-plugin-manager` below 2.0.0.\n\nThen [install Cotovia](docs/install-cotovia.md): the program, the language data and at least one voice.\nRestart OpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-cotovia\",\n    \"ovos-tts-plugin-cotovia\": {\n      \"voice\": \"iago\"\n    }\n  }\n\n### Advanced config\n\nYou can set these additional parameters:\n\n- `lang`: `gl` for Galician or `es` for Spanish.\n- `voice`: `iago` or `sabela`.\n- `pitch_scale_factor`: changes pitch (default `100`).\n- `time_scale_factor`: changes speed (default `100`).\n- `bin`: path to the executable (default `/usr/bin/cotovia`).\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-cotovia\",\n    \"ovos-tts-plugin-cotovia\": {\n      \"voice\": \"sabela\",\n      \"lang\": \"es\",\n      \"pitch_scale_factor\": 80,\n      \"time_scale_factor\": 80,\n      \"bin\": \"/usr/bin/cotovia\"\n    }\n  }"
+      "content": "Add the plugin to `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-cotovia\",\n    \"ovos-tts-plugin-cotovia\": {}\n  }\n}\n\nThe `lang` that the plugin gets must be a Galician (`gl`) or Spanish (`es`) tag.\nThe default global `lang` of OpenVoiceOS is `en-US`.\nWith that value and no other `lang`, the plugin does not load.\nSet the global `lang`, or add `lang` to the plugin section.\n\n| Key | Default | Effect |\n|---|---|---|\n| `lang` | the `tts` or global `lang` | Language of the engine. It starts with `gl` or `es`. |\n| `voice` | first voice in `data_path` | Voice name, for example `iago` or `sabela`. |\n| `pitch_scale_factor` | `100` | Pitch scale, in percent. |\n| `time_scale_factor` | `100` | Time scale, in percent. |\n| `data_path` | `/usr/share/cotovia/data` | Folder with the voices and\u2026"
     }
   ],
   "languages": [],
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-12-01T23:17:15Z",
   "last_updated": "2025-06-08T18:36:54.429503Z",
-  "pushed_at": "2026-12-24T18:58:08Z",
+  "pushed_at": "2026-12-25T12:22:20Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.5.2a2",

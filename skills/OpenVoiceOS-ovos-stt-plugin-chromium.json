@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 2,
   "forks": 2,
-  "open_issues": 3,
+  "open_issues": 2,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,11 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-stt-plugin-chromium"
+      "content": "uv pip install --prerelease=allow \"ovos-stt-plugin-chromium==0.1.1a9\"\n\n`0.1.1a9` is a prerelease, so the command uses `--prerelease=allow`. PyPI also holds a `0.1.2` release that is older than this code. Its version number is higher, so an install without the pin gets that release.\n\nInstall the package in the environment that runs the OVOS listener, then restart the listener.\n\nThe plugin also needs these:\n\n- The `flac` command line encoder on `PATH`. The OVOS plugin manager runs it to encode the audio.\n- `ovos-plugin-manager` 2.1.1 or later, below 3.0.0."
     },
     {
       "heading": "Configuration",
-      "content": "By default, the plugin uses the global language set in your OVOS configuration.\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-chromium\"\n  }\n\n### Advanced configuration\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-chromium\",\n    \"ovos-stt-plugin-chromium\": {\n        \"lang\": \"en-US\",\n        \"pfilter\": false,\n        \"debug\": false\n    }\n  }\n\n- `lang` \u2014 overrides the global language. Use a code from the supported languages list.\n- `pfilter` \u2014 profanity filter. When `true`, the plugin censors profanity, showing only the first character and replacing the rest with asterisks, for example `f***`.\n- `debug` \u2014 when `true`, logs the confidence score and alternative transcriptions."
+      "content": "Set this in `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-chromium\",\n    \"ovos-stt-plugin-chromium\": {\n      \"pfilter\": false,\n      \"debug\": false\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `lang` | the global `lang` | The language of a call that gives no language. |\n| `key` | a key in the source | The API key that goes with each request. |\n| `pfilter` | `false` | Profanity filter. The plugin sends the value to the service as `pFilter`. |\n| `debug` | `false` | When `true`, the plugin writes the alternatives from the service to the debug log. |\n\n`ovos-dinkum-listener` gives a language with each call, so the `lang` key of the plugin section does not change the language there. Set the global `lang`. See [Languages](docs/languages.md)."
     }
   ],
   "languages": [],
@@ -49,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-12-04T12:43:57Z",
   "last_updated": "2022-09-29T17:25:18.561924Z",
-  "pushed_at": "2026-12-24T18:57:33Z",
+  "pushed_at": "2026-12-25T12:28:22Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.2",

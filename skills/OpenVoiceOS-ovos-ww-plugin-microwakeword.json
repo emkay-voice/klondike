@@ -31,22 +31,22 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-ww-plugin-microwakeword\n\nThe package installs `ai-edge-litert` (on Linux x86_64) or `tflite-runtime`\n(on other platforms) as a runtime dependency, along with `pymicro-features`\n(the TFLite Micro audio frontend wrapper)."
+      "heading": "Install",
+      "content": "PyPI holds only prereleases of this package, so the install command allows them.\n\nuv pip install --prerelease=allow ovos-ww-plugin-microwakeword\n\nInstall it in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The first load of a model from a URL needs internet access.\n\nThe TFLite runtime that the package installs depends on the platform.\n\n| Platform | TFLite runtime |\n| :--- | :--- |\n| Linux x86_64 | `ai-edge-litert` |\n| All other platforms | `tflite-runtime` |\n\nPyPI has no `tflite-runtime` wheel for Linux on ARM with Python 3.12 or higher. It also has no wheel for macOS or Windows for a Python version that this package accepts. The install fails on those systems."
     },
     {
-      "heading": "Configuration reference",
-      "content": "| Key                  | Type    | Default      | Description |\n|----------------------|---------|--------------|-------------|\n| `model`              | `str`   | *(auto)*     | Absolute path to a `.tflite` file, or an `https://` URL. This setting takes precedence over `model_name`. |\n| `model_name`         | `str`   | `okay_nabu`  | Short name of an official ESPHome model. The plugin downloads it on first use. |\n| `model_version`      | `int`   | `1`          | `1` or `2`. Selects the model subdirectory in the ESPHome repository. |\n| `probability_cutoff` | `float` | `0.5`        | Dequantized probability threshold, in the range [0, 1]. A higher value gives fewer false positives. A lower value gives fewer missed detections. |\n| `sliding_window_size`| `int`   | `10`         | Number of cons\u2026"
+      "heading": "Configuration",
+      "content": "Add this to `~/.config/mycroft/mycroft.conf`:\n\n{\n  \"listener\": {\n    \"wake_word\": \"okay_nabu\"\n  },\n  \"hotwords\": {\n    \"okay_nabu\": {\n      \"module\": \"ovos-ww-plugin-microwakeword\",\n      \"listen\": true\n    }\n  }\n}\n\nWith this configuration, `okay_nabu` is the wake word in place of `hey_mycroft`. The plugin downloads the `okay_nabu` v1 model from the ESPHome repository.\n\n- The name of the `hotwords` entry gives the model name when you set no `model_name` and no `model`.\n- Write the name with underscores. The listener replaces spaces with underscores before it reads the entry, so a name with a space does not load.\n- `listener.wake_word` makes the entry the main wake word, and the listener enables it. An extra wake word needs `\"active\": true`.\n- Do not use the entry name `hey_mycroft` for thi\u2026"
     }
   ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-06-10T15:00:00Z",
-  "last_updated": "2026-12-22T05:02:33.361423Z",
-  "pushed_at": "2026-12-22T05:02:39Z",
+  "last_updated": "2026-12-25T13:30:12.116387Z",
+  "pushed_at": "2026-12-25T13:29:54Z",
   "is_new_repo": false,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "0.0.4a2",
   "pypi_released": "2026-12-25T13:30:12.116387Z",
   "pypi_latest_released": "2026-12-25T13:30:12.116387Z",

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-plugin-arena",
   "skill_id": null,
   "name": "ovos-plugin-arena",
-  "description": "*Which plugin should I use?* This arena answers with data.",
+  "description": "covers: what the arena is, the leagues, install from a clone, one quickstart, links into docs/",
   "examples": [],
   "tags": [
     "plugin",
@@ -23,7 +23,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 0,
-  "open_issues": 10,
+  "open_issues": 9,
   "on_pypi": false,
   "has_release": false,
   "pipeline": null,
@@ -32,13 +32,18 @@
   "settings_fields": [],
   "settings": null,
   "gui": null,
-  "setup_notes": [],
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "Install from a clone. The `audio` and `test` extras need prerelease versions\nof some OVOS packages, so the command allows prereleases.\n\ngit clone https://github.com/OpenVoiceOS/ovos-plugin-arena\ncd ovos-plugin-arena\nuv venv\nsource .venv/bin/activate\nuv pip install --prerelease=allow -e \".[hf,audio]\"\n\nThe arena does not install the plugins it measures, except the ones that an\nextra names. Install the plugin of each fighter that you run."
+    }
+  ],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-01-06T11:10:29Z",
-  "last_updated": "2026-12-24T18:58:26Z",
-  "pushed_at": "2026-12-24T18:58:26Z",
+  "last_updated": "2026-12-25T12:25:56Z",
+  "pushed_at": "2026-12-25T12:25:56Z",
   "is_new_repo": false,
   "is_recently_updated": false
 }

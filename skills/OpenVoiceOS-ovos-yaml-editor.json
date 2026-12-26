@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-yaml-editor",
   "skill_id": null,
   "name": "ovos-yaml-editor",
-  "description": "The OpenVoiceOS Config Editor is a web application for OpenVoiceOS configuration files. It supports YAML and JSON formats. The editor gives you a simple interface to view, change, and save configuration data.",
+  "description": "covers: what the editor does, how to install it and how to start it",
   "examples": [],
   "tags": [
     "openvoiceos"
@@ -34,7 +34,7 @@
   "setup_notes": [
     {
       "heading": "OpenVoiceOS YAML Config Editor",
-      "content": "The OpenVoiceOS Config Editor is a web application for OpenVoiceOS configuration files. It supports YAML and JSON formats. The editor gives you a simple interface to view, change, and save configuration data.\n\nYou can edit the configuration in two formats:\n- **YAML**: this is the default format when you open the editor.\n- **JSON**: switch to this format with the tabs in the editor.\n\n![](yaml.png)\n![](json.png)\n\n## Features\n\n- **Authentication**: the editor is protected with basic HTTP authentication.\n- **Editor interface**: an interactive editor with syntax highlighting for YAML and JSON, powered by CodeMirror.\n- **Save and reload**: save changes to the configuration files, or reload the current configuration into the editor.\n- **Issue reporting**: a direct link to report issues on GitHub.\u2026"
+      "content": "<!-- agent-hint\ncovers: what the editor does, how to install it and how to start it\nsource: setup.py, requirements.txt, ovos_yaml_editor/__init__.py\ngenerated: no\nverify: python3 docs/check_examples.py\nsee: docs/index.md\n-->\n\nThis web application shows your [OpenVoiceOS](https://github.com/OpenVoiceOS) configuration in a browser, as YAML or JSON. It saves your changes to your user configuration file.\n\n![The editor with the YAML view open](yaml.png)\n\nThe page also has a **Reset Config** button, which the picture does not show.\n\n## Install\n\nuv pip install --prerelease=allow ovos-yaml-editor\n\nUse `--prerelease=allow` because the stable release on PyPI is older than the prereleases. The stable release has no `/status` route. It also keeps a value in your file when you set it back to the defaul\u2026"
     }
   ],
   "languages": [],
@@ -42,7 +42,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-04-12T17:01:06Z",
   "last_updated": "2025-06-17T15:12:49.273973Z",
-  "pushed_at": "2026-10-22T21:08:42Z",
+  "pushed_at": "2026-12-25T13:22:09Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a3",

@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-transcription-validator-plugin",
   "skill_id": null,
   "name": "ovos-transcription-validator-plugin",
-  "description": "This plugin is a utterance transformer for OVOS. It uses an OpenAI-compatible large language model (LLM) to check speech-to-text (STT) transcriptions before your voice assistant processes them.",
+  "description": "covers: what the plugin does, how to install it and how to configure it",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -25,7 +25,7 @@
   "type_group": "Tool",
   "stars": 0,
   "forks": 1,
-  "open_issues": 4,
+  "open_issues": 3,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -36,12 +36,12 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-transcription-validator-plugin\n\n---"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-transcription-validator-plugin\n\nUse `--prerelease=allow`.\nThe stable release 0.1.0 does not match these pages: for example, it has no `da-DK` and no `sv-SE` prompts.\nInstall the plugin in the environment that runs `ovos-core`, add the configuration, and restart OpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "Add the plugin to the `utterance_transformers` section of your `mycroft.conf`.\n\nBy default, the plugin uses `https://llama.smartgic.io/v1` with the `qwen2.5:7b` model and a placeholder API key `sk-xxxx`.\n\n{\n  \"utterance_transformers\": {\n    \"ovos-transcription-validator-plugin\": {\n      \"api_url\": \"https://llama.smartgic.io/v1\",\n      \"api_key\": \"sk-xxxx\",\n      \"model\": \"qwen2.5:7b\",\n      \"prompt_template_system\": \"/path/to/system_template.txt\",\n      \"prompt_template_user\": \"/path/to/user_template.txt\",\n      \"error_sound\": true,\n      \"mode\": \"ignore\"\n    }\n  }\n}\n\n---\n\n### Available Settings\n\n| Key                     | Description                                                                                             | Default Value                 |\n|:------------------------|:--\u2026"
+      "content": "Add the two blocks to `mycroft.conf`.\nReplace the URL and the key with the values of your server.\n\n{\n  \"utterance_transformers\": {\n    \"ovos-transcription-validator-plugin\": {},\n    \"ovos-transcription-validator\": {\n      \"api_url\": \"https://llm.example.org/v1\",\n      \"api_key\": \"YOUR_KEY\",\n      \"mode\": \"reprompt\"\n    }\n  }\n}\n\nThe two names have different functions:\n\n- `ovos-transcription-validator-plugin` is the entry point name. This block loads the plugin. `\"active\": false` in this block turns the plugin off.\n- `ovos-transcription-validator` holds the settings. The plugin does not read its settings from the other block.\n\novos-core can log a warning that `ovos-transcription-validator` is not installed.\nThe plugin reads the settings from that block all the same.\n\n| Key | Default | Effect\u2026"
     }
   ],
   "languages": [
@@ -63,7 +63,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2025-04-14T14:22:06Z",
   "last_updated": "2025-07-21T17:24:01.263013Z",
-  "pushed_at": "2026-12-24T18:51:48Z",
+  "pushed_at": "2026-12-25T12:22:07Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.6a3",

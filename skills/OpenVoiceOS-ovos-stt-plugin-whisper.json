@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-stt-plugin-whisper",
   "skill_id": null,
   "name": "ovos-stt-plugin-whisper",
-  "description": "This is an OpenVoiceOS STT plugin for Whisper. It uses the `transformers` library to run the model.",
+  "description": "covers: install, mycroft.conf block, configuration keys and one Python example",
   "examples": [],
   "tags": [
     "plugin",
@@ -38,11 +38,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "`pip install ovos-stt-plugin-whisper`"
+      "content": "uv pip install ovos-stt-plugin-whisper torch\n\nThe command names `torch` because the plugin imports it and the package dependencies do not include it.\n\nInstall the `ffmpeg` program too. Transformers uses it to decode the audio that the plugin sends.\n\nInstall into the environment that runs OpenVoiceOS, then restart OpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "This example uses the large model with a GPU.\n\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-whisper\",\n    \"ovos-stt-plugin-whisper\": {\n        \"model\": \"openai/whisper-large-v3\",\n        \"use_cuda\": true\n    }\n  }\n\nYou can also pass the full path to a local model, or any Hugging Face `repo_id`, for example `\"projecte-aina/whisper-large-v3-ca-3catparla\"`."
+      "content": "Add this to `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-whisper\",\n    \"ovos-stt-plugin-whisper\": {\n      \"use_cuda\": true\n    }\n  }\n}\n\n`use_cuda` needs a CUDA GPU. If `use_cuda` is not `true`, the plugin runs on the CPU and logs a warning that inference is slow.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `model` | `openai/whisper-large-v3-turbo` | A Hugging Face repository ID or the path of a local model. See [Models](docs/models.md). |\n| `use_cuda` | `false` | Run the model on the CUDA device. If CUDA is not available, the plugin logs an error and uses the CPU. |\n| `ignore_warnings` | `false` | Do not log a message when `model` is not in the list of known models. |\n| `lang` | the `lang` of the `stt` section, or the global `lang` | The language of a call that pas\u2026"
     }
   ],
   "languages": [],
@@ -50,7 +50,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-09-29T04:45:05Z",
   "last_updated": "2025-07-30T15:07:49.984221Z",
-  "pushed_at": "2026-12-24T18:56:54Z",
+  "pushed_at": "2026-12-25T12:21:29Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.5a3",

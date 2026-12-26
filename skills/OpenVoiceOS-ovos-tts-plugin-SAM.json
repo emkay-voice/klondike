@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 1,
-  "open_issues": 11,
+  "open_issues": 10,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,11 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-tts-plugin-SAM"
+      "content": "uv pip install --prerelease=allow ovos-tts-plugin-SAM\n\nUse `--prerelease=allow`, because the releases that behave as these pages describe are prereleases. Run the command in the environment that runs OpenVoiceOS. Then restart OpenVoiceOS.\n\nThe package holds no `sam` program. When the system has none, the plugin builds it at the first synthesis. The build needs network access, `git`, `make`, `gcc` and the SDL 1.2 development files. On Debian:\n\nsudo apt-get install build-essential git libsdl1.2-dev\n\n[The sam program](docs/binary.md) tells you how the plugin finds or builds it."
     },
     {
       "heading": "Configuration",
-      "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-SAM\"\n }\n\nThe original manual lists these typical voice values:\n\n    DESCRIPTION          SPEED     PITCH     THROAT    MOUTH\n    Elf                   72        64        110       160\n    Little Robot          92        60        190       190\n    Stuffy Guy            82        72        110       105\n    Little Old Lady       82        32        145       145\n    Extra-Terrestrial    100        64        150       200\n    SAM                   72        64        128       128\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-SAM\",\n    \"ovos-tts-plugin-SAM\": {\n      \"voice\": \"stuffy guy\"\n    }\n }"
+      "content": "Put this block in `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-SAM\",\n    \"ovos-tts-plugin-SAM\": {}\n  }\n}\n\nThese keys go in the `ovos-tts-plugin-SAM` block:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `voice` | unset, which gives the values of the `SAM` preset | The [voice preset](docs/voices.md). |\n| `binary` | unset | The full path of the `sam` program. |\n| `lang` | the `lang` of the `tts` block, else the `lang` of the whole configuration | The language tag. It must name English. |\n| `enable_cache` | `true` | Keeps the synthesized audio and uses it again. See [Python use](docs/python.md#cache). |\n| `sentence_tokenize` | unset | `true` splits an utterance into sentences and synthesizes each one. |\n\nThe `sam` program cuts long input with no error. It can stop after\u2026"
     }
   ],
   "languages": [],
@@ -49,7 +49,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-09-23T19:57:38Z",
   "last_updated": "2021-09-23T20:05:09.869867Z",
-  "pushed_at": "2026-12-24T18:58:17Z",
+  "pushed_at": "2026-12-25T12:24:46Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.6a2",

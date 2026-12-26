@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-tts-plugin-mimic",
   "skill_id": null,
   "name": "ovos-tts-plugin-mimic",
-  "description": "This plugin connects Mimic 1 to OpenVoiceOS through",
+  "description": "covers: what the plugin does, how to install it, the configuration keys and a Python example",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -25,7 +25,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 4,
-  "open_issues": 8,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -37,11 +37,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "pip install ovos-tts-plugin-mimic\n\nThe plugin needs the `mimic` binary. [Compile it from source](https://github.com/MycroftAI/mycroft-core/blob/dev/scripts/install-mimic.sh),\nor install a prebuilt package from [forslund's repo](https://forslund.github.io/mycroft-desktop-repo/)."
+      "content": "The plugin needs the Python package and the `mimic` program.\n\nuv pip install --prerelease=allow ovos-tts-plugin-mimic\n\nThe flag is necessary because release 0.3.0 requires `ovos-plugin-manager` below 1.0.0.\nThe releases that accept `ovos-plugin-manager` 2.1.0 or later are prereleases.\n\nRun the command in the environment that runs OpenVoiceOS.\nThen get the [`mimic` program](docs/mimic-binary.md) and restart OpenVoiceOS."
     },
     {
       "heading": "Configuration",
-      "content": "If `mimic` is on the system path, set only a voice:\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-mimic\",\n    \"ovos-tts-plugin-mimic\": {\n      \"voice\": \"ap\"\n    }\n  }\n\n### Advanced config\n\nA voice can be a URL, a file path, or one of the voices built into `mimic`. You can find\ncompatible festvox voices on the [festvox flite voice page](http://www.festvox.org/flite/packed/flite-2.0/voices/).\n\nSet the path to the `mimic` binary if it is not on the system path:\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-mimic\",\n    \"ovos-tts-plugin-mimic\": {\n      \"voice\": \"http://www.festvox.org/flite/packed/flite-2.0/voices/cmu_us_fem.flitevox\",\n      \"binary\": \"~/mimic1/mimic\"\n    }\n  }\n\nMycroft premium subscribers get a female voice called `trinity`. This voice is a\nprecompiled `mimic` binary with the voice\u2026"
+      "content": "Select the plugin in `mycroft.conf`:\n\n{\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-mimic\",\n    \"ovos-tts-plugin-mimic\": {}\n  }\n}\n\nPut these keys in the `ovos-tts-plugin-mimic` block. Each key is optional.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `voice` | `ap` | The voice that the plugin gives to `mimic -voice`. See [Voices](docs/voices.md). |\n| `binary` | unset | The path of the `mimic` program. When unset, the plugin [searches for it](docs/mimic-binary.md). |\n| `duration_stretch` | unset | The value of the mimic `duration_stretch` setting. When unset, the plugin does not set it. |"
     }
   ],
   "languages": [
@@ -51,7 +51,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2021-06-07T19:04:43Z",
   "last_updated": "2024-09-11T02:43:20.197791Z",
-  "pushed_at": "2026-12-24T18:57:13Z",
+  "pushed_at": "2026-12-25T12:25:03Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.4.2a2",

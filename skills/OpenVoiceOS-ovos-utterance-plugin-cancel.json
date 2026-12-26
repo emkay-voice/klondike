@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-utterance-plugin-cancel",
   "skill_id": null,
   "name": "ovos-utterance-plugin-cancel",
-  "description": "This is an OpenVoiceOS utterance transformer plugin. It cancels an utterance when the user says a cancel or \"nevermind\" phrase at the end.",
+  "description": "covers: what the plugin does, install, configuration, one Python example",
   "examples": [],
   "tags": [
     "openvoiceos",
@@ -23,7 +23,7 @@
   "type_group": "Plugin",
   "stars": 0,
   "forks": 8,
-  "open_issues": 8,
+  "open_issues": 7,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -34,12 +34,12 @@
   "gui": null,
   "setup_notes": [
     {
-      "heading": "Installation",
-      "content": "pip install ovos-utterance-plugin-cancel"
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-utterance-plugin-cancel\n\nThe option is necessary because the stable release 0.2.8 registers under the entry point group `ovos.utterance.transformer`.\n`ovos-plugin-manager` 2.2.0 and later read the group `opm.transformer.text`, so they do not load that release.\n\nRun the command in the environment that runs OpenVoiceOS, then restart `ovos-core`."
     },
     {
       "heading": "Configuration",
-      "content": "This plugin is **enabled by default** in `ovos-config` alongside the other standard utterance transformers:\n\n\"utterance_transformers\": {\n    \"ovos-utterance-normalizer\": {},\n    \"ovos-utterance-plugin-cancel\": {},\n    \"ovos-utterance-corrections-plugin\": {}\n}\n\nTo disable it, add `\"enable\": false` to your config:\n\n\"utterance_transformers\": {\n    \"ovos-utterance-plugin-cancel\": {\"enable\": false}\n}"
+      "content": "The plugin loads when its entry point name is in the `utterance_transformers` section of `mycroft.conf`.\n\n{\n  \"utterance_transformers\": {\n    \"ovos-utterance-cancel-plugin\": {}\n  }\n}\n\nThe key is `ovos-utterance-cancel-plugin`.\nIt is not the package name.\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `active` | `true` | `false` stops the load of the plugin. |\n\nThe plugin reads no key of its own.\n\nThe default `mycroft.conf` of `ovos-config` 3.5.1a1 and later has this entry.\nThe default of `ovos-config` 2.1.1 has the key `ovos-utterance-plugin-cancel`, which matches no entry point.\nWith that release, add the entry above to your `mycroft.conf`."
     }
   ],
   "languages": [
@@ -60,7 +60,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2024-01-18T00:46:39Z",
   "last_updated": "2026-04-17T16:14:20.154307Z",
-  "pushed_at": "2026-12-24T18:52:11Z",
+  "pushed_at": "2026-12-25T12:24:56Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.3.5a2",

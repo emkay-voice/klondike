@@ -2,7 +2,7 @@
   "id": "OpenVoiceOS-ovos-utterance-normalizer",
   "skill_id": null,
   "name": "ovos-utterance-normalizer",
-  "description": "`ovos-utterance-normalizer` is an utterance transformer plugin for OpenVoiceOS. It runs after speech-to-text and before the intent engines. It gives the intent pipeline extra candidate utterances, and one of these candidates writes numbers as digits.",
+  "description": "covers: what the plugin does, install, configuration, one example, the page list",
   "examples": [],
   "tags": [
     "openvoiceos"
@@ -34,11 +34,11 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "The package needs Python 3.11 or newer.\n\nuv pip install --prerelease=allow ovos-utterance-normalizer"
+      "content": "uv pip install --prerelease=allow --upgrade ovos-utterance-normalizer\n\nThe stable release 0.2.3 on PyPI does not read numbers with numtag, so the command installs the prerelease that these pages describe. Run it in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. The `plugins` extra of `ovos-core` also depends on this package."
     },
     {
       "heading": "Configuration",
-      "content": "The default `mycroft.conf` of [ovos-config](https://github.com/OpenVoiceOS/ovos-config) turns the plugin on:\n\n\"utterance_transformers\": {\n   \"ovos-utterance-normalizer\": {}\n}\n\n| Key | Default | What it does |\n|---|---|---|\n| `lang` | `\"en-us\"` | The language to use when the message context has no `lang` |\n| `fix_encoding_errors` | `true` | Repairs encoding errors with ftfy |\n| `strip_punctuation` | `true` | Removes punctuation from the start and the end of each candidate |\n| `active` | `true` | When it is `false`, the plugin does not load |\n\nSee [docs/configuration.md](docs/configuration.md)."
+      "content": "The default `mycroft.conf` of [ovos-config](https://github.com/OpenVoiceOS/ovos-config) holds this entry, which turns the plugin on:\n\n{\n  \"utterance_transformers\": {\n    \"ovos-utterance-normalizer\": {}\n  }\n}\n\n<!-- check: keys -->\n| Key | Default | Effect |\n|---|---|---|\n| `lang` | `\"en-us\"` | The language when the call gives no `lang` in its context. `ovos-core` always gives one |\n| `fix_encoding_errors` | `true` | Repairs encoding errors with [ftfy](https://github.com/rspeer/python-ftfy) |\n| `strip_punctuation` | `true` | Removes ASCII punctuation from the start and the end of each candidate |\n\nSee [Configuration](docs/configuration.md) to turn the plugin off or to set its place in the transformer chain."
     }
   ],
   "languages": [],
@@ -46,7 +46,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2024-08-05T15:23:53Z",
   "last_updated": "2025-11-05T00:59:16.044516Z",
-  "pushed_at": "2026-11-16T20:14:11Z",
+  "pushed_at": "2026-12-25T13:26:56Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.2.8a2",
