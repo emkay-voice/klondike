@@ -1,6 +1,6 @@
 {
  "schema": "ovos-profile-report/1",
- "generated_at": "2026-12-26T13:09:11+00:00",
+ "generated_at": "2026-12-27T13:31:30+00:00",
  "channels": {
   "stable": {
    "run_at": "2026-12-22T13:38:31+00:00",
@@ -1032,7 +1032,7 @@
   },
   "testing": {
    "run_at": "2026-12-26T13:09:11+00:00",
-   "klondike_run_at": "2026-12-26T13:09:11+00:00",
+   "klondike_run_at": "2026-12-27T13:31:30+00:00",
    "pipeline_not_loaded": [
     "ovos-m2v-pipeline-high"
    ],
@@ -2074,8 +2074,8 @@
    ]
   },
   "alpha": {
-   "run_at": "2026-12-26T13:09:11+00:00",
-   "klondike_run_at": "2026-12-26T13:09:11+00:00",
+   "run_at": "2026-12-27T13:31:30+00:00",
+   "klondike_run_at": "2026-12-27T13:31:30+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
    "profiles": [
@@ -2136,7 +2136,7 @@
        "pipeline_route": {
         "measured": true,
         "reaches": 0,
-        "takes": 7,
+        "takes": 6,
         "examples": [
          {
           "from": "OpenVoiceOS-ovos-skill-date-time",
@@ -2185,7 +2185,7 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 9,
+        "reaches": 11,
         "takes": 4,
         "examples": [
          {
@@ -2234,7 +2234,7 @@
         "examples": [
          {
           "from": "andlo-ovos-skill-rhythm-box",
-          "kind": "unhandled",
+          "kind": "hang",
           "taken_by": null,
           "utterance": "play a rock beat at 120 bpm"
          },
@@ -2252,7 +2252,7 @@
          },
          {
           "from": "andlo-ovos-skill-rhythm-box",
-          "kind": "hang",
+          "kind": "unhandled",
           "taken_by": null,
           "utterance": "start a drum loop"
          },
@@ -2279,8 +2279,8 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 732,
-        "takes": 41,
+        "reaches": 734,
+        "takes": 38,
         "examples": [
          {
           "from": "emkay-voice-ovos-skill-about-emkay",
@@ -2389,8 +2389,8 @@
         }
        },
        "klondike": {
-        "hit": 43,
-        "counted": 45
+        "hit": 47,
+        "counted": 49
        },
        "gold": true
       },
@@ -2440,8 +2440,8 @@
        "state": "warn",
        "label": "✓ 4/5 golden",
        "level": 3,
-       "version": "1.14.9a1",
-       "tested_at": "2026-12-26T09:00:56+00:00",
+       "version": "1.14.10a1",
+       "tested_at": "2026-12-27T09:24:28+00:00",
        "golden": {
         "hit": 4,
         "counted": 5,
@@ -2449,11 +2449,6 @@
          "en-US"
         ],
         "by_lang": {
-         "da-DK": {
-          "counted": 4,
-          "hit": 4,
-          "taken": 0
-         },
          "en-US": {
           "counted": 5,
           "hit": 4,
