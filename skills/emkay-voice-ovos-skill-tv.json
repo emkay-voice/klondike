@@ -1,0 +1,219 @@
+{
+  "id": "emkay-voice-ovos-skill-tv",
+  "skill_id": "ovos-skill-tv.emkay-voice",
+  "name": "Television",
+  "description": "A television for channels from providers you install or add yourself: turn it on, change channel, and ask what is on tonight or when a programme is on.",
+  "examples": [
+    "what is on tv tonight",
+    "when is the news on tv",
+    "turn on the tv channels",
+    "next channel",
+    "which tv channels are there"
+  ],
+  "tags": [
+    "emkay",
+    "television",
+    "tv guide",
+    "video"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tv/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-tv",
+  "package_name": "ovos-skill-tv",
+  "pypi_version": "0.1.0a13",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Televisi\u00f3",
+      "description": "Una televisi\u00f3 per a canals de prove\u00efdors que instal\u00b7les o que hi afegeixes: engega-la, canvia de canal i pregunta qu\u00e8 fan aquesta nit o quan fan un programa.",
+      "examples": [
+        "qu\u00e8 fan a la tele aquesta nit",
+        "quan fan el telenot\u00edcies",
+        "engega els canals de tele",
+        "canal seg\u00fcent",
+        "quins canals de televisi\u00f3 hi ha"
+      ]
+    },
+    "da-dk": {
+      "name": "Fjernsyn",
+      "description": "Et fjernsyn til kanaler fra udbydere, du installerer eller selv tilf\u00f8jer: t\u00e6nd det, skift kanal, og sp\u00f8rg, hvad der er i tv i aften, eller hvorn\u00e5r et program vises.",
+      "examples": [
+        "hvad er der i tv i aften",
+        "hvorn\u00e5r vises tv avisen",
+        "t\u00e6nd tv kanalerne",
+        "n\u00e6ste kanal",
+        "hvilke tv kanaler er der"
+      ]
+    },
+    "de-de": {
+      "name": "Fernseher",
+      "description": "Ein Fernseher f\u00fcr Kan\u00e4le von Anbietern, die du installierst oder selbst hinzuf\u00fcgst: einschalten, umschalten und fragen, was heute Abend l\u00e4uft oder wann eine Sendung kommt.",
+      "examples": [
+        "was l\u00e4uft heute abend im fernsehen",
+        "wann l\u00e4uft die tagesschau",
+        "zeig die fernsehkan\u00e4le",
+        "n\u00e4chster kanal",
+        "welche fernsehkan\u00e4le gibt es"
+      ]
+    },
+    "es-es": {
+      "name": "Televisi\u00f3n",
+      "description": "Una televisi\u00f3n para canales de proveedores que instalas o que a\u00f1ades t\u00fa: enci\u00e9ndela, cambia de canal y pregunta qu\u00e9 ponen esta noche o cu\u00e1ndo ponen un programa.",
+      "examples": [
+        "qu\u00e9 ponen en la tele esta noche",
+        "cu\u00e1ndo ponen el telediario",
+        "pon los canales de televisi\u00f3n",
+        "siguiente canal",
+        "qu\u00e9 canales de televisi\u00f3n hay"
+      ]
+    },
+    "eu-es": {
+      "name": "Telebista",
+      "description": "Instalatzen dituzun edo zuk gehitzen dituzun hornitzaileen kanaletarako telebista: piztu, aldatu kanala, eta galdetu gaur gauean zer dagoen edo saio bat noiz ematen duten.",
+      "examples": [
+        "zer ematen dute telebistan gaur gauean",
+        "noiz ematen dute gaur egun",
+        "piztu telebista kateak",
+        "hurrengo kanala",
+        "zein telebista kate daude"
+      ]
+    },
+    "fr-fr": {
+      "name": "T\u00e9l\u00e9vision",
+      "description": "Une t\u00e9l\u00e9vision pour les cha\u00eenes de fournisseurs que tu installes ou que tu ajoutes : allume-la, change de cha\u00eene et demande ce qui passe ce soir ou quand passe une \u00e9mission.",
+      "examples": [
+        "que passe \u00e0 la t\u00e9l\u00e9 ce soir",
+        "quand passe le journal \u00e0 la t\u00e9l\u00e9",
+        "allume les cha\u00eenes de t\u00e9l\u00e9",
+        "cha\u00eene suivante",
+        "quelles cha\u00eenes de t\u00e9l\u00e9 y a-t-il"
+      ]
+    },
+    "gl-es": {
+      "name": "Televisi\u00f3n",
+      "description": "Unha televisi\u00f3n para canles de provedores que instalas ou que engades ti: ac\u00e9ndea, cambia de canle e pregunta que botan esta noite ou cando botan un programa.",
+      "examples": [
+        "que botan na tele esta noite",
+        "cando botan o telexornal",
+        "acende as canles da tele",
+        "seguinte canle",
+        "que canles de televisi\u00f3n hai"
+      ]
+    },
+    "it-it": {
+      "name": "Televisione",
+      "description": "Una televisione per i canali di fornitori che installi o che aggiungi tu: accendila, cambia canale e chiedi cosa danno stasera o quando va in onda un programma.",
+      "examples": [
+        "cosa danno in tv stasera",
+        "quando danno il telegiornale",
+        "accendi i canali tv",
+        "prossimo canale",
+        "quali canali tv ci sono"
+      ]
+    },
+    "nb-no": {
+      "name": "Fjernsyn",
+      "description": "Et fjernsyn for kanaler fra leverand\u00f8rer du installerer eller selv legger til: sl\u00e5 det p\u00e5, bytt kanal, og sp\u00f8r hva som g\u00e5r p\u00e5 tv i kveld eller n\u00e5r et program vises.",
+      "examples": [
+        "hva g\u00e5r p\u00e5 tv i kveld",
+        "n\u00e5r g\u00e5r dagsrevyen p\u00e5 tv",
+        "sl\u00e5 p\u00e5 tv kanalene",
+        "neste kanal",
+        "hvilke tv kanaler er det"
+      ]
+    },
+    "nl-nl": {
+      "name": "Televisie",
+      "description": "Een televisie voor zenders van aanbieders die je installeert of zelf toevoegt: zet hem aan, wissel van zender en vraag wat er vanavond is of wanneer een programma komt.",
+      "examples": [
+        "wat is er vanavond op tv",
+        "wanneer is het journaal op tv",
+        "zet de tv zenders aan",
+        "volgende zender",
+        "welke tv zenders zijn er"
+      ]
+    },
+    "pt-br": {
+      "name": "Televis\u00e3o",
+      "description": "Uma televis\u00e3o para canais de provedores que voc\u00ea instala ou adiciona: ligue, mude de canal e pergunte o que passa hoje \u00e0 noite ou quando passa um programa.",
+      "examples": [
+        "o que est\u00e1 passando na televis\u00e3o hoje \u00e0 noite",
+        "quando passa o jornal nacional",
+        "liga os canais de televis\u00e3o",
+        "pr\u00f3ximo canal",
+        "que canais de televis\u00e3o h\u00e1"
+      ]
+    },
+    "pt-pt": {
+      "name": "Televis\u00e3o",
+      "description": "Uma televis\u00e3o para canais de fornecedores que instalas ou acrescentas: liga-a, muda de canal e pergunta o que passa esta noite ou quando passa um programa.",
+      "examples": [
+        "o que est\u00e1 a dar na televis\u00e3o esta noite",
+        "quando passa o telejornal",
+        "liga os canais de televis\u00e3o",
+        "pr\u00f3ximo canal",
+        "que canais de televis\u00e3o h\u00e1"
+      ]
+    },
+    "sv-se": {
+      "name": "Teve",
+      "description": "En teve f\u00f6r kanaler fr\u00e5n leverant\u00f6rer du installerar eller sj\u00e4lv l\u00e4gger till: s\u00e4tt p\u00e5 den, byt kanal och fr\u00e5ga vad som g\u00e5r p\u00e5 tv i kv\u00e4ll eller n\u00e4r ett program visas.",
+      "examples": [
+        "vad g\u00e5r p\u00e5 tv i kv\u00e4ll",
+        "n\u00e4r g\u00e5r rapport p\u00e5 tv",
+        "s\u00e4tt p\u00e5 tv kanalerna",
+        "n\u00e4sta kanal",
+        "vilka tv kanaler finns det"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-27T15:00:44Z",
+  "last_updated": "2026-12-27T18:59:18.738270Z",
+  "pushed_at": "2026-12-27T18:57:56Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a13",
+  "pypi_released": "2026-12-27T18:59:18.738270Z",
+  "pypi_latest_released": "2026-12-27T18:59:18.738270Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-tv.emkay-voice",
+    "channels": {}
+  }
+}

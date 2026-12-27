@@ -1982,8 +1982,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-20T16:50:53Z",
-    "last_updated": "2026-12-27T06:50:29Z",
-    "pushed_at": "2026-12-27T06:50:29Z",
+    "last_updated": "2026-12-27T15:50:40Z",
+    "pushed_at": "2026-12-27T15:50:40Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -2425,231 +2425,6 @@
     "repo_created_at": "2026-05-21T17:30:05Z",
     "last_updated": "2026-12-24T18:33:06Z",
     "pushed_at": "2026-12-24T18:33:06Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
-    "id": "emkay-voice-ovos-skill-archive-tv",
-    "skill_id": "ovos-skill-archive-tv.emkay-voice",
-    "name": "Archive TV",
-    "description": "Old television with channels, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made. The films are chosen by hand and free to show, and every device shows the same at the same time.",
-    "examples": [
-      "show the cartoon channel",
-      "show archive tv",
-      "switch to the space channel",
-      "next channel",
-      "what is on archive tv",
-      "turn on the subtitles"
-    ],
-    "tags": [
-      "emkay",
-      "television",
-      "films",
-      "cartoons"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-archive-tv/main/icon.png",
-    "icon_source": "skill.json",
-    "icon_color": null,
-    "source": "https://github.com/emkay-voice/ovos-skill-archive-tv",
-    "package_name": "ovos-skill-archive-tv",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": "page",
-    "gui": "basic",
-    "setup_notes": [],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "eu-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nb-no",
-      "nl-nl",
-      "pt-br",
-      "pt-pt",
-      "sv-se"
-    ],
-    "locale_content": {
-      "ca-es": {
-        "name": "Arxiu TV",
-        "description": "Televisi\u00f3 antiga amb canals, de l'Internet Archive: dibuixos animats, l'espai, trens, com\u00e8dia muda i les primeres pel\u00b7l\u00edcules de la hist\u00f2ria. Les pel\u00b7l\u00edcules estan triades a m\u00e0 i s\u00f3n lliures, i tots els dispositius mostren el mateix alhora.",
-        "examples": [
-          "posa el canal de dibuixos animats",
-          "posa arxiu tv",
-          "mostra el canal de l'espai",
-          "canal seg\u00fcent",
-          "qu\u00e8 hi ha a arxiu tv",
-          "activa els subt\u00edtols"
-        ]
-      },
-      "da-dk": {
-        "name": "Arkiv-TV",
-        "description": "Gammelt fjernsyn med kanaler, fra Internet Archive: tegnefilm, rummet, tog, stumfilmskomik og de f\u00f8rste film, der blev lavet. Filmene er valgt med h\u00e5nden og frie at vise, og alle enheder viser det samme p\u00e5 samme tid.",
-        "examples": [
-          "vis tegnefilmskanalen",
-          "vis arkiv tv",
-          "skift til rumkanalen",
-          "n\u00e6ste kanal",
-          "hvad er der i arkiv tv",
-          "sl\u00e5 undertekster til"
-        ]
-      },
-      "de-de": {
-        "name": "Archiv-TV",
-        "description": "Altes Fernsehen mit Kan\u00e4len, aus dem Internet Archive: Zeichentrick, Weltraum, Z\u00fcge, Stummfilmkomik und die ersten Filme \u00fcberhaupt. Die Filme sind von Hand ausgew\u00e4hlt und frei, und alle Ger\u00e4te zeigen zur selben Zeit dasselbe.",
-        "examples": [
-          "zeig den weltraumkanal",
-          "zeig archiv tv",
-          "schalte auf den kinokanal",
-          "n\u00e4chster kanal",
-          "was l\u00e4uft auf archiv tv",
-          "schalte die untertitel ein"
-        ]
-      },
-      "es-es": {
-        "name": "Archivo TV",
-        "description": "Televisi\u00f3n antigua con canales, del Internet Archive: dibujos animados, el espacio, trenes, comedia muda y las primeras pel\u00edculas de la historia. Las pel\u00edculas est\u00e1n elegidas a mano y son libres, y todos los dispositivos muestran lo mismo a la vez.",
-        "examples": [
-          "pon el canal de dibujos animados",
-          "pon archivo tv",
-          "muestra el canal del espacio",
-          "siguiente canal",
-          "qu\u00e9 hay en archivo tv",
-          "activa los subt\u00edtulos"
-        ]
-      },
-      "eu-es": {
-        "name": "Artxibo TB",
-        "description": "Telebista zaharra kanalekin, Internet Archivetik: marrazki bizidunak, espazioa, trenak, komedia mutua eta inoiz egindako lehen filmak. Filmak eskuz aukeratuak eta libreak dira, eta gailu guztiek gauza bera erakusten dute une berean.",
-        "examples": [
-          "jarri marrazki bizidunen kanala",
-          "jarri artxibo telebista",
-          "erakutsi espazioaren kanala",
-          "hurrengo kanala",
-          "zer ematen dute artxibo telebistan",
-          "aktibatu azpitituluak"
-        ]
-      },
-      "fr-fr": {
-        "name": "Archives TV",
-        "description": "Une vieille t\u00e9l\u00e9vision avec des cha\u00eenes, tir\u00e9e de l'Internet Archive : dessins anim\u00e9s, espace, trains, comique muet et les tout premiers films. Les films sont choisis \u00e0 la main et libres, et tous les appareils montrent la m\u00eame chose au m\u00eame moment.",
-        "examples": [
-          "mets la cha\u00eene des dessins anim\u00e9s",
-          "mets archives tv",
-          "passe sur la cha\u00eene de l'espace",
-          "cha\u00eene suivante",
-          "que passe sur archives tv",
-          "active les sous-titres"
-        ]
-      },
-      "gl-es": {
-        "name": "Arquivo TV",
-        "description": "Televisi\u00f3n antiga con canles, do Internet Archive: debuxos animados, o espazo, trens, comedia muda e as primeiras pel\u00edculas da historia. As pel\u00edculas est\u00e1n escollidas a man e son libres, e todos os dispositivos amosan o mesmo \u00e1 vez.",
-        "examples": [
-          "pon a canle de debuxos animados",
-          "pon arquivo tv",
-          "amosa a canle do espazo",
-          "seguinte canle",
-          "que hai en arquivo tv",
-          "activa os subt\u00edtulos"
-        ]
-      },
-      "it-it": {
-        "name": "Archivio TV",
-        "description": "Vecchia televisione con canali, dall'Internet Archive: cartoni animati, lo spazio, treni, comiche mute e i primi film della storia. I film sono scelti a mano e liberi, e tutti i dispositivi mostrano la stessa cosa nello stesso momento.",
-        "examples": [
-          "metti il canale dei cartoni animati",
-          "metti archivio tv",
-          "mostra il canale dello spazio",
-          "prossimo canale",
-          "cosa c'\u00e8 su archivio tv",
-          "attiva i sottotitoli"
-        ]
-      },
-      "nb-no": {
-        "name": "Arkiv-TV",
-        "description": "Gammelt fjernsyn med kanaler, fra Internet Archive: tegnefilm, verdensrommet, tog, stumfilmkomikk og de f\u00f8rste filmene som ble laget. Filmene er valgt for h\u00e5nd og frie \u00e5 vise, og alle enheter viser det samme til samme tid.",
-        "examples": [
-          "vis tegnefilmkanalen",
-          "vis arkiv tv",
-          "bytt til romkanalen",
-          "neste kanal",
-          "hva er det p\u00e5 arkiv tv",
-          "sl\u00e5 p\u00e5 undertekster"
-        ]
-      },
-      "nl-nl": {
-        "name": "Archief-tv",
-        "description": "Oude televisie met zenders, uit het Internet Archive: tekenfilms, de ruimte, treinen, stomme komedies en de allereerste films. De films zijn met de hand gekozen en vrij te tonen, en elk apparaat toont op hetzelfde moment hetzelfde.",
-        "examples": [
-          "toon de tekenfilmzender",
-          "toon archief tv",
-          "ga naar de ruimtezender",
-          "volgende zender",
-          "wat is er op archief tv",
-          "zet de ondertiteling aan"
-        ]
-      },
-      "pt-br": {
-        "name": "Arquivo TV",
-        "description": "Televis\u00e3o antiga com canais, do Internet Archive: desenhos animados, o espa\u00e7o, trens, com\u00e9dia muda e os primeiros filmes de sempre. Os filmes s\u00e3o escolhidos \u00e0 m\u00e3o e livres, e todos os dispositivos mostram o mesmo ao mesmo tempo.",
-        "examples": [
-          "coloca o canal de desenhos animados",
-          "coloca arquivo tv",
-          "muda para o canal do espa\u00e7o",
-          "pr\u00f3ximo canal",
-          "o que h\u00e1 no arquivo tv",
-          "ativa as legendas"
-        ]
-      },
-      "pt-pt": {
-        "name": "Arquivo TV",
-        "description": "Televis\u00e3o antiga com canais, do Internet Archive: desenhos animados, o espa\u00e7o, comboios, com\u00e9dia muda e os primeiros filmes de sempre. Os filmes s\u00e3o escolhidos \u00e0 m\u00e3o e livres, e todos os dispositivos mostram o mesmo ao mesmo tempo.",
-        "examples": [
-          "p\u00f5e o canal de desenhos animados",
-          "p\u00f5e arquivo tv",
-          "muda para o canal do espa\u00e7o",
-          "pr\u00f3ximo canal",
-          "o que h\u00e1 no arquivo tv",
-          "ativa as legendas"
-        ]
-      },
-      "sv-se": {
-        "name": "Arkiv-TV",
-        "description": "Gammal tv med kanaler, fr\u00e5n Internet Archive: tecknat, rymden, t\u00e5g, stumfilmskomik och de f\u00f6rsta filmerna som gjordes. Filmerna \u00e4r valda f\u00f6r hand och fria att visa, och alla enheter visar samma sak samtidigt.",
-        "examples": [
-          "visa den tecknade kanalen",
-          "visa arkiv tv",
-          "byt till rymdkanalen",
-          "n\u00e4sta kanal",
-          "vad visas p\u00e5 arkiv tv",
-          "sl\u00e5 p\u00e5 undertexter"
-        ]
-      }
-    },
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T13:04:54Z",
-    "last_updated": "2026-12-27T13:04:58Z",
-    "pushed_at": "2026-12-27T13:04:58Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -10237,8 +10012,8 @@
           "label": "\u2713 4/5 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "1.14.9a1",
-          "tested_at": "2026-12-26T09:00:56+00:00",
+          "version_tested": "1.14.10a1",
+          "tested_at": "2026-12-27T09:24:28+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 4,
@@ -10573,7 +10348,7 @@
     "type_group": "Infrastructure",
     "stars": 0,
     "forks": 0,
-    "open_issues": 5,
+    "open_issues": 4,
     "on_pypi": false,
     "has_release": false,
     "pipeline": null,
@@ -10587,8 +10362,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-04T18:14:28Z",
-    "last_updated": "2026-12-27T13:05:17Z",
-    "pushed_at": "2026-12-27T13:05:17Z",
+    "last_updated": "2026-12-27T18:41:01Z",
+    "pushed_at": "2026-12-27T18:41:01Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -11813,8 +11588,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-14T19:56:56Z",
-    "last_updated": "2026-12-27T12:13:59Z",
-    "pushed_at": "2026-12-27T12:13:59Z",
+    "last_updated": "2026-12-27T17:47:55Z",
+    "pushed_at": "2026-12-27T17:47:55Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -12519,8 +12294,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T15:34:56Z",
-    "last_updated": "2026-12-24T09:22:52Z",
-    "pushed_at": "2026-12-24T09:22:52Z",
+    "last_updated": "2026-12-27T18:41:05Z",
+    "pushed_at": "2026-12-27T18:41:05Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -16235,10 +16010,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-03-09T13:23:49Z",
-    "last_updated": "2026-12-23T14:21:45Z",
-    "pushed_at": "2026-12-23T14:21:45Z",
+    "last_updated": "2026-12-27T19:29:55Z",
+    "pushed_at": "2026-12-27T19:29:55Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "JarbasHiveMind-hivemind-audio-binary-protocol",
@@ -16409,7 +16184,7 @@
     "last_updated": "2026-12-25T18:57:53Z",
     "pushed_at": "2026-12-25T18:57:53Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "JarbasHiveMind-HiveMind-core",
@@ -16568,7 +16343,7 @@
     "last_updated": "2026-12-23T22:58:17Z",
     "pushed_at": "2026-12-23T22:58:17Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "JarbasHiveMind-hivemind-http-protocol",
@@ -16735,7 +16510,7 @@
     "last_updated": "2026-12-26T04:46:39.443414Z",
     "pushed_at": "2026-12-26T04:46:24Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.7a1",
     "pypi_released": "2026-12-26T04:46:39.443414Z",
     "pypi_latest_released": "2026-12-26T04:46:39.443414Z",
@@ -16853,7 +16628,7 @@
     "last_updated": "2026-12-25T16:29:01.815413Z",
     "pushed_at": "2026-12-25T16:28:55Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.3.5a2",
     "pypi_released": "2026-12-25T16:29:01.815413Z",
     "pypi_latest_released": "2026-12-25T16:29:01.815413Z",
@@ -17076,7 +16851,7 @@
     "last_updated": "2026-12-25T16:47:26Z",
     "pushed_at": "2026-12-25T16:47:26Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "JarbasHiveMind-HiveMind-voice-relay",
@@ -19213,7 +18988,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-05-26T13:21:29Z",
     "last_updated": "2026-12-01T13:10:15.221234Z",
-    "pushed_at": "2026-12-25T18:58:27Z",
+    "pushed_at": "2026-12-27T17:35:39Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.15a1",
@@ -21483,8 +21258,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-18T20:54:26Z",
-    "last_updated": "2026-12-27T05:42:40Z",
-    "pushed_at": "2026-12-27T05:42:40Z",
+    "last_updated": "2026-12-27T13:31:31Z",
+    "pushed_at": "2026-12-27T13:31:31Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -30060,6 +29835,59 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-broadcast-guide",
+    "skill_id": null,
+    "name": "ovos-broadcast-guide",
+    "description": "Programme guides for OpenVoiceOS skills: read XMLTV, find what is on and when. Shared by the television and the radio skill",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "epg",
+      "openvoiceos",
+      "ovos",
+      "radio-guide",
+      "tv-guide",
+      "xmltv"
+    ],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-broadcast-guide",
+    "package_name": "ovos-broadcast-guide",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T17:19:54Z",
+    "last_updated": "2026-12-27T18:20:11.711884Z",
+    "pushed_at": "2026-12-27T18:19:27Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-27T18:20:11.711884Z",
+    "pypi_latest_released": "2026-12-27T18:20:11.711884Z",
+    "requires_python": ">=3.10"
+  },
+  {
     "id": "emkay-voice-ovos-build-buddy-plugin-ikea",
     "skill_id": null,
     "name": "ovos-build-buddy-plugin-ikea",
@@ -31084,7 +30912,7 @@
     "icon_color": null,
     "source": "https://github.com/OpenVoiceOS/ovos-control-panel",
     "package_name": "ovos-control-panel",
-    "pypi_version": "0.0.1a122",
+    "pypi_version": "0.0.1a123",
     "license": "Apache-2.0",
     "archived": false,
     "author": "OpenVoiceOS",
@@ -31118,13 +30946,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-10T17:37:33Z",
-    "last_updated": "2026-12-27T12:52:16.361689Z",
-    "pushed_at": "2026-12-27T12:52:03Z",
+    "last_updated": "2026-12-27T17:05:55.045531Z",
+    "pushed_at": "2026-12-27T17:05:40Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.0.1a122",
-    "pypi_released": "2026-12-27T12:52:16.361689Z",
-    "pypi_latest_released": "2026-12-27T12:52:16.361689Z",
+    "pypi_latest": "0.0.1a123",
+    "pypi_released": "2026-12-27T17:05:55.045531Z",
+    "pypi_latest_released": "2026-12-27T17:05:55.045531Z",
     "requires_python": ">=3.10"
   },
   {
@@ -31776,8 +31604,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2022-05-07T17:20:53Z",
-    "last_updated": "2026-12-26T12:55:27Z",
-    "pushed_at": "2026-12-26T12:55:27Z",
+    "last_updated": "2026-12-27T13:08:14Z",
+    "pushed_at": "2026-12-27T13:08:14Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -32969,7 +32797,7 @@
     "type_group": "Infrastructure",
     "stars": 0,
     "forks": 0,
-    "open_issues": 5,
+    "open_issues": 4,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -32998,8 +32826,8 @@
     "locale_content": {},
     "in_ovos_localize": true,
     "repo_created_at": "2026-12-15T16:32:52Z",
-    "last_updated": "2026-12-27T13:05:22Z",
-    "pushed_at": "2026-12-27T13:05:22Z",
+    "last_updated": "2026-12-27T15:30:08Z",
+    "pushed_at": "2026-12-27T15:30:08Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -34157,10 +33985,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2024-06-04T15:01:45Z",
-    "last_updated": "2026-12-16T18:28:29Z",
-    "pushed_at": "2026-12-16T18:28:29Z",
+    "last_updated": "2026-12-27T15:56:05Z",
+    "pushed_at": "2026-12-27T15:56:05Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-lang-detector-classics-plugin",
@@ -34491,7 +34319,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-03-18T01:39:28Z",
     "last_updated": "2026-12-25T14:04:05.598051Z",
-    "pushed_at": "2026-12-27T08:39:03Z",
+    "pushed_at": "2026-12-27T18:55:51Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a48",
@@ -34989,7 +34817,7 @@
     "icon_color": "#4285F4",
     "source": "https://github.com/emkay-voice/ovos-media-output-plugin-cast",
     "package_name": "ovos-media-output-plugin-cast",
-    "pypi_version": "0.1.1",
+    "pypi_version": "0.1.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -35017,13 +34845,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T11:34:31Z",
-    "last_updated": "2026-12-09T21:19:39.608257Z",
-    "pushed_at": "2026-12-13T20:52:34Z",
+    "last_updated": "2026-12-27T16:16:08.812323Z",
+    "pushed_at": "2026-12-27T16:15:13Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.1",
-    "pypi_released": "2026-12-09T21:19:39.608257Z",
-    "pypi_latest_released": "2026-12-09T21:19:39.608257Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.2",
+    "pypi_released": "2026-12-27T16:16:08.812323Z",
+    "pypi_latest_released": "2026-12-27T16:16:08.812323Z",
     "requires_python": ">=3.10"
   },
   {
@@ -35046,7 +34874,7 @@
     "icon_color": "#18BCF2",
     "source": "https://github.com/emkay-voice/ovos-media-output-plugin-ha",
     "package_name": "ovos-media-output-plugin-ha",
-    "pypi_version": "0.1.1",
+    "pypi_version": "0.1.2",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -35074,13 +34902,71 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-05T11:39:33Z",
-    "last_updated": "2026-12-09T21:18:34.241888Z",
-    "pushed_at": "2026-12-19T10:56:37Z",
+    "last_updated": "2026-12-27T16:19:03.182378Z",
+    "pushed_at": "2026-12-27T16:18:09Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.1",
-    "pypi_released": "2026-12-09T21:18:34.241888Z",
-    "pypi_latest_released": "2026-12-09T21:18:34.241888Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.2",
+    "pypi_released": "2026-12-27T16:19:03.182378Z",
+    "pypi_latest_released": "2026-12-27T16:19:03.182378Z",
+    "requires_python": ">=3.10"
+  },
+  {
+    "id": "emkay-voice-ovos-media-output-plugin-kodi",
+    "skill_id": null,
+    "name": "ovos-media-output-plugin-kodi",
+    "description": "Kodi as one of the house's screens and speakers for OpenVoiceOS: films, streams and music on a Kodi in a room, found on the network. Made for Emkay Home, works on any OpenVoiceOS",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "kodi",
+      "media-player",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "television"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-media-output-plugin-kodi/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#17B2E7",
+    "source": "https://github.com/emkay-voice/ovos-media-output-plugin-kodi",
+    "package_name": "ovos-media-output-plugin-kodi",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Output Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "lan",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Configuration",
+        "content": "In the manager's `plugins`, if you don't use the control panel:\n\n\"plugins\": {\"kodi\": {\"hosts\": \"192.168.1.30:8080\", \"user\": \"kodi\", \"password\": \"...\"}}"
+      }
+    ],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T16:16:51Z",
+    "last_updated": "2026-12-27T16:55:15.266526Z",
+    "pushed_at": "2026-12-27T16:54:15Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-27T16:55:15.266526Z",
+    "pypi_latest_released": "2026-12-27T16:55:15.266526Z",
     "requires_python": ">=3.10"
   },
   {
@@ -35243,63 +35129,6 @@
     "pypi_latest": "1.0.4a2",
     "pypi_released": "2026-12-26T06:24:03.638399Z",
     "pypi_latest_released": "2026-12-26T06:24:03.638399Z"
-  },
-  {
-    "id": "OpenVoiceOS-ovos-media-plugin-ffplay",
-    "skill_id": null,
-    "name": "ovos-media-plugin-ffplay",
-    "description": "covers: what the plugin does, install, configuration for ovos-media and ovos-audio, one Python example",
-    "examples": [],
-    "tags": [
-      "plugin",
-      "tigregotico"
-    ],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-plugin-ffplay",
-    "package_name": "ovos-media-plugin-ffplay",
-    "pypi_version": "1.1.0a2",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Audio Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 4,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "uv pip install --prerelease=allow ovos-media-plugin-ffplay\n\nThe plugin needs a prerelease of `ovos-plugin-manager`, so the command needs `--prerelease=allow`.\n\n1. Run the command in the environment that runs ovos-media or ovos-audio.\n2. Install FFmpeg. The `ffplay` command must be on the `PATH`.\n3. Restart ovos-media or ovos-audio.\n\nThe plugin needs `ovos-plugin-manager` 3.2.4a1 or later, below 4.\nUse a release of ovos-media or ovos-audio that accepts that range."
-      },
-      {
-        "heading": "Configuration",
-        "content": "ovos-media loads the plugin with no configuration.\nTo make it the preferred audio player, add this to `mycroft.conf`:\n\n{\n  \"enable_old_audioservice\": false,\n  \"media\": {\n    \"preferred_audio_services\": [\"ffplay\"]\n  }\n}\n\nThe legacy audio service of ovos-audio needs a backend entry:\n\n{\n  \"Audio\": {\n    \"default-backend\": \"ffplay\",\n    \"backends\": {\n      \"ffplay\": {\"type\": \"ovos_ffplay\", \"active\": true}\n    }\n  }\n}\n\nThe plugin reads two keys from its entry:\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `initial_volume` | `100` | The volume that comes back after the plugin lowers it. It does not set the volume of the first track. |\n| `low_volume` | `50` | The volume while OpenVoiceOS speaks. The legacy service also uses it while OpenVoiceOS listens. |"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-01-28T18:41:30Z",
-    "last_updated": "2026-12-24T19:48:55.545679Z",
-    "pushed_at": "2026-12-24T19:48:37Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "1.1.0a2",
-    "pypi_released": "2026-12-24T19:48:55.545679Z",
-    "pypi_latest_released": "2026-12-24T19:48:55.545679Z",
-    "requires_python": ">=3.10"
   },
   {
     "id": "OpenVoiceOS-ovos-media-plugin-mass",
@@ -35690,73 +35519,6 @@
     "is_recently_updated": false
   },
   {
-    "id": "OpenVoiceOS-ovos-media-provider-bandcamp",
-    "skill_id": null,
-    "name": "ovos-media-provider-bandcamp",
-    "description": "OVOS MediaProvider plugin for Bandcamp (replaces ovos-skill-bandcamp)",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-bandcamp",
-    "package_name": "ovos-media-provider-bandcamp",
-    "pypi_version": "0.0.1a9",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Provider Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 4,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "uv pip install --prerelease=allow ovos-media-provider-bandcamp ovos-ocp-bandcamp-plugin \"ovos-ocp-pipeline-plugin>=1.5.0a1\"\n\nRun the command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS.\n\n- `--prerelease=allow` is necessary because every release of this plugin is a prerelease, and it needs prereleases of other packages.\n- The newest stable release of `ovos-ocp-pipeline-plugin` does not load media providers. Releases from 1.5.0a1 also read the media type that this plugin declares.\n- `ovos-ocp-bandcamp-plugin` gets the audio from a Bandcamp page when a result plays."
-      },
-      {
-        "heading": "Configuration",
-        "content": "The plugin needs no configuration. To change a value, put it in `mycroft.conf`:\n\n{\n  \"intents\": {\n    \"ovos-ocp-pipeline-plugin\": {\n      \"media_providers\": {\n        \"bandcamp\": {\n          \"enabled\": true,\n          \"max_pages\": 1\n        }\n      }\n    }\n  }\n}\n\n| Key | Default | Effect |\n| --- | --- | --- |\n| `enabled` | `true` | `false` stops the pipeline from loading the plugin. |\n| `max_pages` | `1` | The most pages of Bandcamp search results that the plugin reads for each text that it searches. |\n\nThe pipeline also reads a top-level `media_providers` block, but only when its own block has no `media_providers` key.\nMore pages need more requests to Bandcamp.\nThe pipeline drops a provider that does not answer within its `max_timeout`."
-      }
-    ],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nl-nl",
-      "pl-pl",
-      "pt-pt",
-      "ru-ru"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-06-22T22:52:36Z",
-    "last_updated": "2026-12-26T04:33:06.443090Z",
-    "pushed_at": "2026-12-26T04:32:53Z",
-    "is_new_repo": false,
-    "is_recently_updated": true,
-    "pypi_latest": "0.0.1a9",
-    "pypi_released": "2026-12-26T04:33:06.443090Z",
-    "pypi_latest_released": "2026-12-26T04:33:06.443090Z",
-    "requires_python": ">=3.10"
-  },
-  {
     "id": "emkay-voice-ovos-media-provider-ha-music",
     "skill_id": null,
     "name": "ovos-media-provider-ha-music",
@@ -35829,73 +35591,6 @@
     "pypi_released": "2026-12-09T21:19:40.196677Z",
     "pypi_latest_released": "2026-12-09T21:19:40.196677Z",
     "requires_python": ">=3.10"
-  },
-  {
-    "id": "OpenVoiceOS-ovos-media-provider-mass",
-    "skill_id": null,
-    "name": "ovos-media-provider-mass",
-    "description": "OVOS **MediaProvider** plugin for Music Assistant.",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-mass",
-    "package_name": "ovos-media-provider-mass",
-    "pypi_version": "0.0.2a2",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Provider Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 1,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install ovos-media-provider-mass\n\nThe `opm.media.provider` plugin type is available in `ovos-plugin-manager` 2.11.6a1 and later."
-      },
-      {
-        "heading": "Configure",
-        "content": "Per-provider settings live under `media_providers` in `mycroft.conf`, keyed by\nthe provider's entry-point name:\n\n{\n  \"media_providers\": {\n    \"music_assistant\": {\n      \"url\": \"http://192.168.1.100:8095\",\n      \"token\": \"your-mass-api-token\",\n      \"max_results\": 10\n    }\n  }\n}\n\n`url` is required (the provider reports itself unavailable without it). `token`\nis required by Music Assistant 2.11+ (create one in the MA web UI under\nSettings \u2192 Users); older, unauthenticated servers keep working without it. Set\n`\"enabled\": false` to disable without uninstalling."
-      }
-    ],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nl-nl",
-      "pl-pl",
-      "pt-pt",
-      "ru-ru"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-06-23T17:15:35Z",
-    "last_updated": "2026-12-23T22:16:44.474994Z",
-    "pushed_at": "2026-12-23T22:16:22Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.0.2a2",
-    "pypi_released": "2026-12-23T22:16:44.474994Z",
-    "pypi_latest_released": "2026-12-23T22:16:44.474994Z",
-    "requires_python": ">=3.12"
   },
   {
     "id": "emkay-voice-ovos-media-provider-my-radio",
@@ -36280,73 +35975,6 @@
     "pypi_released": "2026-12-25T13:34:25.127225Z",
     "pypi_latest_released": "2026-12-25T13:34:25.127225Z",
     "requires_python": ">=3.10"
-  },
-  {
-    "id": "OpenVoiceOS-ovos-media-provider-spotify",
-    "skill_id": null,
-    "name": "ovos-media-provider-spotify",
-    "description": "covers: what the plugin does, install, the config block, a Python example",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/OpenVoiceOS/ovos-media-provider-spotify",
-    "package_name": "ovos-media-provider-spotify",
-    "pypi_version": "0.0.1a11",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "OpenVoiceOS",
-    "tier": 1,
-    "component_type": "Provider Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 7,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "Install the plugin in the environment that runs OpenVoiceOS:\n\nuv pip install --prerelease=allow ovos-media-provider-spotify \"ovos-ocp-pipeline-plugin>=1.6.2a1\"\n\nEach release of this plugin is a prerelease, so the command needs `--prerelease=allow`.\nThe stable releases of the OCP pipeline up to 1.1.18 do not load MediaProvider plugins.\n\nThe plugin needs internet access and a Spotify token. It reads the token that the setup command of\nthe playback plugin stores:\n\nuv pip install --prerelease=allow ovos-media ovos-media-plugin-spotify\novos-spotify-oauth\novos-spotify-autoconfigure\n\nThe last command writes the playback config. It needs a Spotify Connect device that is online on\nthe same account. [Setup](docs/setup.md) tells you how to start `ovos-media`. Then restart\nOpenVoiceOS."
-      },
-      {
-        "heading": "Configuration",
-        "content": "The pipeline loads the plugin with no configuration. To change a value, add the `spotify` block to\n`mycroft.conf`:\n\n{\n  \"intents\": {\n    \"ovos-ocp-pipeline-plugin\": {\n      \"media_providers\": {\n        \"spotify\": {\n          \"max_tracks\": 25\n        }\n      }\n    }\n  }\n}\n\n| Key | Default | Effect |\n|-----|---------|--------|\n| `max_tracks` | `25` | The artist search and the album search stop at this number of tracks. It is [not a hard limit](docs/search.md#the-three-searches). |\n| `enabled` | `true` | With `false`, the pipeline does not load the plugin. |"
-      }
-    ],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nl-nl",
-      "pl-pl",
-      "pt-pt",
-      "ru-ru"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-06-25T22:45:16Z",
-    "last_updated": "2026-12-26T05:01:14.671187Z",
-    "pushed_at": "2026-12-26T05:01:08Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.0.1a11",
-    "pypi_released": "2026-12-26T05:01:14.671187Z",
-    "pypi_latest_released": "2026-12-26T05:01:14.671187Z",
-    "requires_python": ">=3.11"
   },
   {
     "id": "OpenVoiceOS-ovos-media-provider-youtube",
@@ -37285,7 +36913,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 4,
-    "open_issues": 19,
+    "open_issues": 20,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -37323,7 +36951,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2024-10-14T03:10:31Z",
     "last_updated": "2025-11-05T00:41:36.237265Z",
-    "pushed_at": "2026-12-26T05:23:19Z",
+    "pushed_at": "2026-12-27T15:36:51Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.6.14a2",
@@ -39328,7 +38956,7 @@
     "icon_color": "#18BCF2",
     "source": "https://github.com/emkay-voice/ovos-phal-plugin-ha-link",
     "package_name": "ovos-phal-plugin-ha-link",
-    "pypi_version": "0.1.4",
+    "pypi_version": "0.1.5",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -39374,13 +39002,13 @@
     "locale_content": {},
     "in_ovos_localize": true,
     "repo_created_at": "2026-11-17T20:26:08Z",
-    "last_updated": "2026-12-09T21:27:40.909017Z",
-    "pushed_at": "2026-12-19T11:21:53Z",
+    "last_updated": "2026-12-27T16:15:45.837788Z",
+    "pushed_at": "2026-12-27T16:15:04Z",
     "is_new_repo": false,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.4",
-    "pypi_released": "2026-12-09T21:27:40.909017Z",
-    "pypi_latest_released": "2026-12-09T21:27:40.909017Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.5",
+    "pypi_released": "2026-12-27T16:15:45.837788Z",
+    "pypi_latest_released": "2026-12-27T16:15:45.837788Z",
     "requires_python": ">=3.10"
   },
   {
@@ -39823,7 +39451,7 @@
     "icon_color": "#C2185B",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-media-output",
     "package_name": "ovos-PHAL-plugin-media-output",
-    "pypi_version": "0.1.3",
+    "pypi_version": "0.3.0",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -39844,7 +39472,7 @@
     "setup_notes": [
       {
         "heading": "Configuration",
-        "content": "\"PHAL\": {\n  \"ovos-PHAL-plugin-media-output\": {\n    \"plugins\": {\"snapcast\": {\"host\": \"192.168.1.20\"}},\n    \"rooms\": {\"cast:6f1c\u2026\": \"Stue\"},\n    \"prefer\": [\"snapcast\", \"cast\", \"dlna\", \"ha\"],\n    \"rewrite\": {\"https://house.local/media/\": \"http://192.168.1.5:8395/\"}\n  }\n}\n\n`rewrite` turns an address the speakers can't fetch as it is (an https\naddress with the house's own certificate: a Chromecast won't take it) into\none they can. What the control panel sets is kept in the plugin's own folder."
+        "content": "\"PHAL\": {\n  \"ovos-PHAL-plugin-media-output\": {\n    \"plugins\": {\"snapcast\": {\"host\": \"192.168.1.20\"}},\n    \"rooms\": {\"cast:6f1c\u2026\": \"Stue\"},\n    \"prefer\": [\"snapcast\", \"cast\", \"dlna\", \"ha\", \"kodi\"],\n    \"prefer_video\": [\"kodi\", \"cast\", \"ha\", \"dlna\"],\n    \"rewrite\": {\"https://house.local/media/\": \"http://192.168.1.5:8395/\"}\n  }\n}\n\n`rewrite` turns an address the speakers can't fetch as it is (an https\naddress with the house's own certificate: a Chromecast won't take it) into\none they can. What the control panel sets is kept in the plugin's own folder."
       }
     ],
     "languages": [
@@ -39866,13 +39494,13 @@
     "locale_content": {},
     "in_ovos_localize": true,
     "repo_created_at": "2026-12-05T11:31:31Z",
-    "last_updated": "2026-12-09T21:28:22.280591Z",
-    "pushed_at": "2026-12-19T11:13:20Z",
+    "last_updated": "2026-12-27T16:53:33.676789Z",
+    "pushed_at": "2026-12-27T16:52:44Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.3",
-    "pypi_released": "2026-12-09T21:28:22.280591Z",
-    "pypi_latest_released": "2026-12-09T21:28:22.280591Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.3.0",
+    "pypi_released": "2026-12-27T16:53:33.676789Z",
+    "pypi_latest_released": "2026-12-27T16:53:33.676789Z",
     "requires_python": ">=3.10"
   },
   {
@@ -40512,7 +40140,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
     "package_name": "ovos-PHAL-plugin-peers",
-    "pypi_version": "0.3.6",
+    "pypi_version": "0.3.9",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -40559,13 +40187,13 @@
     "locale_content": {},
     "in_ovos_localize": true,
     "repo_created_at": "2026-12-03T13:37:34Z",
-    "last_updated": "2026-12-22T16:14:00.897797Z",
-    "pushed_at": "2026-12-22T17:30:10Z",
+    "last_updated": "2026-12-27T18:00:09.795453Z",
+    "pushed_at": "2026-12-27T17:58:27Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.3.6",
-    "pypi_released": "2026-12-22T16:14:00.897797Z",
-    "pypi_latest_released": "2026-12-22T16:14:00.897797Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.3.9",
+    "pypi_released": "2026-12-27T18:00:09.795453Z",
+    "pypi_latest_released": "2026-12-27T18:00:09.795453Z",
     "requires_python": ">=3.9"
   },
   {
@@ -40775,7 +40403,7 @@
     "component_type": "PHAL Plugin",
     "type_group": "Plugin",
     "stars": 0,
-    "forks": 4,
+    "forks": 5,
     "open_issues": 5,
     "on_pypi": true,
     "has_release": true,
@@ -40800,7 +40428,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2022-03-14T14:03:04Z",
     "last_updated": "2025-11-05T00:48:35.337188Z",
-    "pushed_at": "2026-12-25T12:17:54Z",
+    "pushed_at": "2026-12-27T17:30:23Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "1.3.10a2",
@@ -41323,7 +40951,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2021-01-14T01:33:04Z",
     "last_updated": "2026-01-28T22:36:22.628403Z",
-    "pushed_at": "2026-12-26T05:30:10Z",
+    "pushed_at": "2026-12-27T15:13:36Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "3.3.5a2",
@@ -41595,6 +41223,112 @@
     "requires_python": ">=3.9"
   },
   {
+    "id": "emkay-voice-ovos-radio-provider-dr",
+    "skill_id": null,
+    "name": "ovos-radio-provider-dr",
+    "description": "Danmarks Radio for ovos-skill-radio: P1 to P8 with their programmes. Off until you have read DR's terms and turn it on. Not made by DR",
+    "examples": [],
+    "tags": [
+      "danish",
+      "emkay",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "radio",
+      "radio-guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-dr/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#880E4F",
+    "source": "https://github.com/emkay-voice/ovos-radio-provider-dr",
+    "package_name": "ovos-radio-provider-dr",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T17:36:53Z",
+    "last_updated": "2026-12-27T18:06:48.727846Z",
+    "pushed_at": "2026-12-27T18:05:59Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-27T18:06:48.727846Z",
+    "pypi_latest_released": "2026-12-27T18:06:48.727846Z",
+    "requires_python": ">=3.10"
+  },
+  {
+    "id": "emkay-voice-ovos-radio-provider-freeview",
+    "skill_id": null,
+    "name": "ovos-radio-provider-freeview",
+    "description": "Freeview-EPG for ovos-skill-radio: programmes for the British and Irish radio stations you add. Off until you have read its terms and turn it on",
+    "examples": [],
+    "tags": [
+      "bbc",
+      "emkay",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "radio",
+      "radio-guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-freeview/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#880E4F",
+    "source": "https://github.com/emkay-voice/ovos-radio-provider-freeview",
+    "package_name": "ovos-radio-provider-freeview",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T19:37:31Z",
+    "last_updated": "2026-12-27T19:39:09.247598Z",
+    "pushed_at": "2026-12-27T19:38:14Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1",
+    "pypi_released": "2026-12-27T19:39:09.247598Z",
+    "pypi_latest_released": "2026-12-27T19:39:09.247598Z",
+    "requires_python": ">=3.10"
+  },
+  {
     "id": "reklis-ovos-remote-music-service",
     "skill_id": null,
     "name": "ovos-remote-music-service",
@@ -41751,6 +41485,50 @@
     "repo_created_at": "2024-05-20T18:14:21Z",
     "last_updated": "2026-10-16T02:03:18Z",
     "pushed_at": "2026-10-16T02:03:18Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "timonvanhasselt-ovos-selfiecamera-mac-skill",
+    "skill_id": null,
+    "name": "ovos-selfiecamera-mac-skill",
+    "description": "",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/timonvanhasselt/ovos-selfiecamera-mac-skill",
+    "package_name": "ovos-selfiecamera-mac-skill",
+    "pypi_version": null,
+    "license": null,
+    "archived": false,
+    "author": "timonvanhasselt",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "en-us",
+      "nl-nl"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-02-05T08:49:17Z",
+    "last_updated": "2026-02-05T08:50:01Z",
+    "pushed_at": "2026-02-05T08:50:01Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -56433,56 +56211,6 @@
     "requires_python": "<3.13,>=3.10"
   },
   {
-    "id": "aka0kuro-ovos-tts-plugin-lingva",
-    "skill_id": null,
-    "name": "ovos-tts-plugin-lingva",
-    "description": "OVOS TTS plugin for Lingva.ml",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/aka0kuro/ovos-tts-plugin-lingva",
-    "package_name": "ovos-tts-plugin-lingva",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "aka0kuro",
-    "tier": 2,
-    "component_type": "Tool",
-    "type_group": "Tool",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "pip install git+https://github.com/aka0kuro/ovos-tts-plugin-lingva.git"
-      },
-      {
-        "heading": "Configuration",
-        "content": "\"tts\": {\n    \"module\": \"ovos-tts-plugin-lingva\"\n  }\n \n\n### Extra options\n\nYou can configure the Lingva instance and language settings:\n\n  \"tts\": {\n    \"module\": \"ovos-tts-plugin-lingva\",\n    \"ovos-tts-plugin-lingva\": {\n      \"lingva_instance\": \"https://lingva.ml\",\n      \"lang\": \"en\"\n    }\n\n### Supported Languages\n\nThe plugin supports a wide range of languages including:\n\n- **English**: en, en-US, en-GB, en-AU, en-CA, en-IN, en-IE, en-ZA, en-NG\n- **Spanish**: es, es-ES, es-US, es-MX\n- **French**: fr, fr-FR, fr-CA\n- **Portuguese**: pt, pt-PT, pt-BR\n- **German**: de, de-DE, de-AT, de-CH\n- **Italian**: it, it-IT\n- **Dutch**: nl, nl-NL, nl-BE\n- **Russian**: ru, ru-RU\n- **Japanese**: ja, ja-JP\n- **Korean**: ko, ko-KR\n- **Chinese**: zh, zh-CN, zh-TW\n- **Arabic**: ar, ar-SA\n- **Hindi**: hi, hi-IN\u2026"
-      }
-    ],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2025-08-09T20:54:13Z",
-    "last_updated": "2025-08-10T18:26:33Z",
-    "pushed_at": "2025-08-10T18:26:33Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "OpenVoiceOS-ovos-tts-plugin-lux",
     "skill_id": null,
     "name": "ovos-tts-plugin-lux",
@@ -57696,6 +57424,264 @@
     "pypi_released": "2026-10-01T08:21:20.235976Z",
     "pypi_latest_released": "2026-10-08T14:06:48.504409Z",
     "requires_python": ">=3.9"
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-archive",
+    "skill_id": null,
+    "name": "ovos-tv-provider-archive",
+    "description": "Old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made. Made for Emkay, works on any OpenVoiceOS",
+    "examples": [],
+    "tags": [
+      "cartoons",
+      "emkay",
+      "internet-archive",
+      "nasa",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "public-domain",
+      "silent-film",
+      "television"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-archive/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#B71C1C",
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-archive",
+    "package_name": "ovos-tv-provider-archive",
+    "pypi_version": "0.1.0a5",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T13:04:54Z",
+    "last_updated": "2026-12-27T15:05:58.891872Z",
+    "pushed_at": "2026-12-27T15:04:52Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a5",
+    "pypi_released": "2026-12-27T15:05:58.891872Z",
+    "pypi_latest_released": "2026-12-27T15:05:58.891872Z",
+    "requires_python": ">=3.10"
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-dr",
+    "skill_id": null,
+    "name": "ovos-tv-provider-dr",
+    "description": "DR1, DR2 and DR Ramasjang, live and in Denmark, for ovos-skill-tv. Off until you have read DR's terms and turn it on. Not made by DR",
+    "examples": [],
+    "tags": [
+      "danish",
+      "emkay",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "television"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dr/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#827717",
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-dr",
+    "package_name": "ovos-tv-provider-dr",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T18:06:08Z",
+    "last_updated": "2026-12-27T18:12:54.065787Z",
+    "pushed_at": "2026-12-27T18:11:56Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1",
+    "pypi_released": "2026-12-27T18:12:54.065787Z",
+    "pypi_latest_released": "2026-12-27T18:12:54.065787Z",
+    "requires_python": ">=3.10"
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-public",
+    "skill_id": null,
+    "name": "ovos-tv-provider-public",
+    "description": "The United Nations' and the European Union's own television, for ovos-skill-tv. Made for Emkay, works on any OpenVoiceOS",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "european-union",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "television",
+      "united-nations"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-public/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#006978",
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-public",
+    "package_name": "ovos-tv-provider-public",
+    "pypi_version": "0.1.0a1",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T15:00:53Z",
+    "last_updated": "2026-12-27T15:12:12.662102Z",
+    "pushed_at": "2026-12-27T15:04:54Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a1",
+    "pypi_released": "2026-12-27T15:12:12.662102Z",
+    "pypi_latest_released": "2026-12-27T15:12:12.662102Z",
+    "requires_python": ">=3.10"
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-youtube",
+    "skill_id": null,
+    "name": "ovos-tv-provider-youtube",
+    "description": "Follow YouTube channels as television channels, for ovos-skill-tv: the newest videos one after the other, in YouTube's own player. Made for Emkay, works on any OpenVoiceOS",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "openvoiceos",
+      "ovos",
+      "ovos-plugin",
+      "television",
+      "youtube"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-youtube/main/icon.png",
+    "icon_source": "readme",
+    "icon_color": "#5E35B1",
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-youtube",
+    "package_name": "ovos-tv-provider-youtube",
+    "pypi_version": "0.1.0a3",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Tool",
+    "type_group": "Tool",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T16:01:33Z",
+    "last_updated": "2026-12-27T19:14:29.962897Z",
+    "pushed_at": "2026-12-27T19:13:35Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a3",
+    "pypi_released": "2026-12-27T19:14:29.962897Z",
+    "pypi_latest_released": "2026-12-27T19:14:29.962897Z",
+    "requires_python": ">=3.10"
   },
   {
     "id": "OpenVoiceOS-ovos-ui-enclosure-protocol",
@@ -61768,6 +61754,211 @@
           "channel_pinned": true
         }
       }
+    }
+  },
+  {
+    "id": "emkay-voice-ovos-skill-radio",
+    "skill_id": "ovos-skill-radio.emkay-voice",
+    "name": "Radio",
+    "description": "Ask what is on the radio, when a programme is on and on which station, and play it. The stations and their programmes come from providers you install or add yourself.",
+    "examples": [
+      "what is on the radio",
+      "what is on P1 tonight",
+      "when is the archers on the radio",
+      "what radio programme is this"
+    ],
+    "tags": [
+      "emkay",
+      "radio",
+      "radio guide",
+      "music"
+    ],
+    "category": "Music",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-radio/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-radio",
+    "package_name": "ovos-skill-radio",
+    "pypi_version": "0.1.0a8",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "R\u00e0dio",
+        "description": "Pregunta qu\u00e8 hi ha a la r\u00e0dio, quan fan un programa i en quina emissora, i escolta'l. Les emissores i els programes venen de prove\u00efdors que instal\u00b7les o afegeixes tu.",
+        "examples": [
+          "qu\u00e8 hi ha a la r\u00e0dio",
+          "qu\u00e8 fan a Catalunya R\u00e0dio aquest vespre",
+          "quan fan les not\u00edcies a la r\u00e0dio",
+          "quin programa de r\u00e0dio \u00e9s aquest"
+        ]
+      },
+      "da-dk": {
+        "name": "Radio",
+        "description": "Sp\u00f8rg, hvad der er i radioen, hvorn\u00e5r et program sendes og p\u00e5 hvilken station, og h\u00f8r det. Stationerne og deres programmer kommer fra udbydere, du installerer eller selv tilf\u00f8jer.",
+        "examples": [
+          "hvad er der i radioen",
+          "hvad er der p\u00e5 P1 i aften",
+          "hvorn\u00e5r er der Brinkmanns briks i radioen",
+          "hvilket radioprogram er det her"
+        ]
+      },
+      "de-de": {
+        "name": "Radio",
+        "description": "Frag, was im Radio l\u00e4uft, wann eine Sendung kommt und auf welchem Sender, und h\u00f6re sie. Die Sender und ihre Sendungen kommen von Anbietern, die du installierst oder selbst hinzuf\u00fcgst.",
+        "examples": [
+          "was l\u00e4uft im radio",
+          "was l\u00e4uft auf WDR 2",
+          "wann l\u00e4uft das zeitzeichen im radio",
+          "welche radiosendung ist das"
+        ]
+      },
+      "es-es": {
+        "name": "Radio",
+        "description": "Pregunta qu\u00e9 hay en la radio, cu\u00e1ndo ponen un programa y en qu\u00e9 emisora, y esc\u00fachalo. Las emisoras y sus programas vienen de proveedores que instalas o a\u00f1ades t\u00fa.",
+        "examples": [
+          "qu\u00e9 hay en la radio",
+          "qu\u00e9 ponen en Radio Cl\u00e1sica esta noche",
+          "cu\u00e1ndo ponen las noticias en la radio",
+          "qu\u00e9 programa de radio es este"
+        ]
+      },
+      "eu-es": {
+        "name": "Irratia",
+        "description": "Galdetu zer dagoen irratian, noiz eta zein katetan ematen duten saio bat, eta entzun. Kateak eta saioak instalatzen edo gehitzen dituzun hornitzaileetatik datoz.",
+        "examples": [
+          "zer dago irratian",
+          "zer dago Euskadi Irratia katean gaur gauean",
+          "noiz ematen dituzte albisteak irratian",
+          "zein irratsaio da hau"
+        ]
+      },
+      "fr-fr": {
+        "name": "Radio",
+        "description": "Demande ce qui passe \u00e0 la radio, quand passe une \u00e9mission et sur quelle station, et \u00e9coute-la. Les stations et leurs programmes viennent de fournisseurs que tu installes ou ajoutes toi-m\u00eame.",
+        "examples": [
+          "que passe \u00e0 la radio",
+          "que passe sur France Inter ce soir",
+          "quand passe le journal \u00e0 la radio",
+          "quelle est cette \u00e9mission de radio"
+        ]
+      },
+      "gl-es": {
+        "name": "Radio",
+        "description": "Pregunta que hai na radio, cando botan un programa e en que emisora, e esc\u00f3itao. As emisoras e os seus programas ve\u00f1en de provedores que instalas ou engades ti.",
+        "examples": [
+          "que hai na radio",
+          "que botan en Radio Galega esta noite",
+          "cando botan as noticias na radio",
+          "que programa de radio \u00e9 este"
+        ]
+      },
+      "it-it": {
+        "name": "Radio",
+        "description": "Chiedi cosa c'\u00e8 alla radio, quando va in onda un programma e su quale stazione, e ascoltalo. Le stazioni e i loro programmi vengono da fornitori che installi o aggiungi tu.",
+        "examples": [
+          "cosa c'\u00e8 alla radio",
+          "cosa danno su Rai Radio 1 stasera",
+          "quando danno il giornale radio alla radio",
+          "che programma radio \u00e8 questo"
+        ]
+      },
+      "nb-no": {
+        "name": "Radio",
+        "description": "Sp\u00f8r hva som er p\u00e5 radioen, n\u00e5r et program sendes og p\u00e5 hvilken stasjon, og h\u00f8r det. Stasjonene og programmene kommer fra leverand\u00f8rer du installerer eller legger til selv.",
+        "examples": [
+          "hva er det p\u00e5 radioen",
+          "hva er det p\u00e5 P1 i kveld",
+          "n\u00e5r g\u00e5r Nitimen p\u00e5 radioen",
+          "hvilket radioprogram er dette"
+        ]
+      },
+      "nl-nl": {
+        "name": "Radio",
+        "description": "Vraag wat er op de radio is, wanneer een programma komt en op welke zender, en luister ernaar. De zenders en hun programma's komen van aanbieders die je installeert of zelf toevoegt.",
+        "examples": [
+          "wat is er op de radio",
+          "wat is er vanavond op NPO Radio 1",
+          "wanneer is Vroege Vogels op de radio",
+          "welk radioprogramma is dit"
+        ]
+      },
+      "pt-br": {
+        "name": "R\u00e1dio",
+        "description": "Pergunte o que h\u00e1 na r\u00e1dio, quando passa um programa e em qual esta\u00e7\u00e3o, e ou\u00e7a. As esta\u00e7\u00f5es e os programas v\u00eam de fornecedores instalados ou adicionados.",
+        "examples": [
+          "o que est\u00e1 passando na r\u00e1dio",
+          "o que h\u00e1 em R\u00e1dio MEC esta noite",
+          "quando passa o notici\u00e1rio na r\u00e1dio",
+          "que programa de r\u00e1dio \u00e9 este"
+        ]
+      },
+      "pt-pt": {
+        "name": "R\u00e1dio",
+        "description": "Pergunta o que h\u00e1 na r\u00e1dio, quando passa um programa e em que esta\u00e7\u00e3o, e ouve-o. As esta\u00e7\u00f5es e os programas v\u00eam de fornecedores instalados ou adicionados.",
+        "examples": [
+          "o que est\u00e1 a dar na r\u00e1dio",
+          "o que h\u00e1 em Antena 1 esta noite",
+          "quando passa o notici\u00e1rio na r\u00e1dio",
+          "que programa de r\u00e1dio \u00e9 este"
+        ]
+      },
+      "sv-se": {
+        "name": "Radio",
+        "description": "Fr\u00e5ga vad som \u00e4r p\u00e5 radio, n\u00e4r ett program s\u00e4nds och p\u00e5 vilken station, och lyssna p\u00e5 det. Stationerna och deras program kommer fr\u00e5n leverant\u00f6rer du installerar eller l\u00e4gger till sj\u00e4lv.",
+        "examples": [
+          "vad \u00e4r det p\u00e5 radio",
+          "vad \u00e4r det p\u00e5 P1 ikv\u00e4ll",
+          "n\u00e4r g\u00e5r Ekot p\u00e5 radio",
+          "vilket radioprogram \u00e4r det h\u00e4r"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T17:34:23Z",
+    "last_updated": "2026-12-27T19:36:57.890013Z",
+    "pushed_at": "2026-12-27T19:36:00Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a8",
+    "pypi_released": "2026-12-27T19:45:24.251157Z",
+    "pypi_latest_released": "2026-12-27T19:45:24.251157Z",
+    "requires_python": ">=3.10",
+    "compat": {
+      "badge_id": "ovos-skill-radio.emkay-voice",
+      "channels": {}
     }
   },
   {
@@ -65962,54 +66153,6 @@
     "is_recently_updated": false
   },
   {
-    "id": "TigreGotico-skill-ovos-radio-spain",
-    "skill_id": null,
-    "name": "skill-ovos-radio-spain",
-    "description": "Deprecated: superseded by the OVOS MediaProvider plugins.",
-    "examples": [],
-    "tags": [
-      "skill",
-      "spanish",
-      "tigregotico"
-    ],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/TigreGotico/skill-ovos-radio-spain",
-    "package_name": "ovos-skill-radio-spain",
-    "pypi_version": null,
-    "license": "Apache-2.0",
-    "archived": true,
-    "author": "TigreGotico",
-    "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 10,
-    "on_pypi": false,
-    "has_release": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [],
-    "languages": [
-      "en-us",
-      "pt-pt"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2024-08-31T19:32:10Z",
-    "last_updated": "2026-10-11T12:08:27Z",
-    "pushed_at": "2026-10-11T12:08:27Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
     "id": "TigreGotico-skill-ovos-radio-tuga",
     "skill_id": null,
     "name": "skill-ovos-radio-tuga",
@@ -69362,6 +69505,225 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-skill-tv",
+    "skill_id": "ovos-skill-tv.emkay-voice",
+    "name": "Television",
+    "description": "A television for channels from providers you install or add yourself: turn it on, change channel, and ask what is on tonight or when a programme is on.",
+    "examples": [
+      "what is on tv tonight",
+      "when is the news on tv",
+      "turn on the tv channels",
+      "next channel",
+      "which tv channels are there"
+    ],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide",
+      "video"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-tv/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-tv",
+    "package_name": "ovos-skill-tv",
+    "pypi_version": "0.1.0a13",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Televisi\u00f3",
+        "description": "Una televisi\u00f3 per a canals de prove\u00efdors que instal\u00b7les o que hi afegeixes: engega-la, canvia de canal i pregunta qu\u00e8 fan aquesta nit o quan fan un programa.",
+        "examples": [
+          "qu\u00e8 fan a la tele aquesta nit",
+          "quan fan el telenot\u00edcies",
+          "engega els canals de tele",
+          "canal seg\u00fcent",
+          "quins canals de televisi\u00f3 hi ha"
+        ]
+      },
+      "da-dk": {
+        "name": "Fjernsyn",
+        "description": "Et fjernsyn til kanaler fra udbydere, du installerer eller selv tilf\u00f8jer: t\u00e6nd det, skift kanal, og sp\u00f8rg, hvad der er i tv i aften, eller hvorn\u00e5r et program vises.",
+        "examples": [
+          "hvad er der i tv i aften",
+          "hvorn\u00e5r vises tv avisen",
+          "t\u00e6nd tv kanalerne",
+          "n\u00e6ste kanal",
+          "hvilke tv kanaler er der"
+        ]
+      },
+      "de-de": {
+        "name": "Fernseher",
+        "description": "Ein Fernseher f\u00fcr Kan\u00e4le von Anbietern, die du installierst oder selbst hinzuf\u00fcgst: einschalten, umschalten und fragen, was heute Abend l\u00e4uft oder wann eine Sendung kommt.",
+        "examples": [
+          "was l\u00e4uft heute abend im fernsehen",
+          "wann l\u00e4uft die tagesschau",
+          "zeig die fernsehkan\u00e4le",
+          "n\u00e4chster kanal",
+          "welche fernsehkan\u00e4le gibt es"
+        ]
+      },
+      "es-es": {
+        "name": "Televisi\u00f3n",
+        "description": "Una televisi\u00f3n para canales de proveedores que instalas o que a\u00f1ades t\u00fa: enci\u00e9ndela, cambia de canal y pregunta qu\u00e9 ponen esta noche o cu\u00e1ndo ponen un programa.",
+        "examples": [
+          "qu\u00e9 ponen en la tele esta noche",
+          "cu\u00e1ndo ponen el telediario",
+          "pon los canales de televisi\u00f3n",
+          "siguiente canal",
+          "qu\u00e9 canales de televisi\u00f3n hay"
+        ]
+      },
+      "eu-es": {
+        "name": "Telebista",
+        "description": "Instalatzen dituzun edo zuk gehitzen dituzun hornitzaileen kanaletarako telebista: piztu, aldatu kanala, eta galdetu gaur gauean zer dagoen edo saio bat noiz ematen duten.",
+        "examples": [
+          "zer ematen dute telebistan gaur gauean",
+          "noiz ematen dute gaur egun",
+          "piztu telebista kateak",
+          "hurrengo kanala",
+          "zein telebista kate daude"
+        ]
+      },
+      "fr-fr": {
+        "name": "T\u00e9l\u00e9vision",
+        "description": "Une t\u00e9l\u00e9vision pour les cha\u00eenes de fournisseurs que tu installes ou que tu ajoutes : allume-la, change de cha\u00eene et demande ce qui passe ce soir ou quand passe une \u00e9mission.",
+        "examples": [
+          "que passe \u00e0 la t\u00e9l\u00e9 ce soir",
+          "quand passe le journal \u00e0 la t\u00e9l\u00e9",
+          "allume les cha\u00eenes de t\u00e9l\u00e9",
+          "cha\u00eene suivante",
+          "quelles cha\u00eenes de t\u00e9l\u00e9 y a-t-il"
+        ]
+      },
+      "gl-es": {
+        "name": "Televisi\u00f3n",
+        "description": "Unha televisi\u00f3n para canles de provedores que instalas ou que engades ti: ac\u00e9ndea, cambia de canle e pregunta que botan esta noite ou cando botan un programa.",
+        "examples": [
+          "que botan na tele esta noite",
+          "cando botan o telexornal",
+          "acende as canles da tele",
+          "seguinte canle",
+          "que canles de televisi\u00f3n hai"
+        ]
+      },
+      "it-it": {
+        "name": "Televisione",
+        "description": "Una televisione per i canali di fornitori che installi o che aggiungi tu: accendila, cambia canale e chiedi cosa danno stasera o quando va in onda un programma.",
+        "examples": [
+          "cosa danno in tv stasera",
+          "quando danno il telegiornale",
+          "accendi i canali tv",
+          "prossimo canale",
+          "quali canali tv ci sono"
+        ]
+      },
+      "nb-no": {
+        "name": "Fjernsyn",
+        "description": "Et fjernsyn for kanaler fra leverand\u00f8rer du installerer eller selv legger til: sl\u00e5 det p\u00e5, bytt kanal, og sp\u00f8r hva som g\u00e5r p\u00e5 tv i kveld eller n\u00e5r et program vises.",
+        "examples": [
+          "hva g\u00e5r p\u00e5 tv i kveld",
+          "n\u00e5r g\u00e5r dagsrevyen p\u00e5 tv",
+          "sl\u00e5 p\u00e5 tv kanalene",
+          "neste kanal",
+          "hvilke tv kanaler er det"
+        ]
+      },
+      "nl-nl": {
+        "name": "Televisie",
+        "description": "Een televisie voor zenders van aanbieders die je installeert of zelf toevoegt: zet hem aan, wissel van zender en vraag wat er vanavond is of wanneer een programma komt.",
+        "examples": [
+          "wat is er vanavond op tv",
+          "wanneer is het journaal op tv",
+          "zet de tv zenders aan",
+          "volgende zender",
+          "welke tv zenders zijn er"
+        ]
+      },
+      "pt-br": {
+        "name": "Televis\u00e3o",
+        "description": "Uma televis\u00e3o para canais de provedores que voc\u00ea instala ou adiciona: ligue, mude de canal e pergunte o que passa hoje \u00e0 noite ou quando passa um programa.",
+        "examples": [
+          "o que est\u00e1 passando na televis\u00e3o hoje \u00e0 noite",
+          "quando passa o jornal nacional",
+          "liga os canais de televis\u00e3o",
+          "pr\u00f3ximo canal",
+          "que canais de televis\u00e3o h\u00e1"
+        ]
+      },
+      "pt-pt": {
+        "name": "Televis\u00e3o",
+        "description": "Uma televis\u00e3o para canais de fornecedores que instalas ou acrescentas: liga-a, muda de canal e pergunta o que passa esta noite ou quando passa um programa.",
+        "examples": [
+          "o que est\u00e1 a dar na televis\u00e3o esta noite",
+          "quando passa o telejornal",
+          "liga os canais de televis\u00e3o",
+          "pr\u00f3ximo canal",
+          "que canais de televis\u00e3o h\u00e1"
+        ]
+      },
+      "sv-se": {
+        "name": "Teve",
+        "description": "En teve f\u00f6r kanaler fr\u00e5n leverant\u00f6rer du installerar eller sj\u00e4lv l\u00e4gger till: s\u00e4tt p\u00e5 den, byt kanal och fr\u00e5ga vad som g\u00e5r p\u00e5 tv i kv\u00e4ll eller n\u00e4r ett program visas.",
+        "examples": [
+          "vad g\u00e5r p\u00e5 tv i kv\u00e4ll",
+          "n\u00e4r g\u00e5r rapport p\u00e5 tv",
+          "s\u00e4tt p\u00e5 tv kanalerna",
+          "n\u00e4sta kanal",
+          "vilka tv kanaler finns det"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T15:00:44Z",
+    "last_updated": "2026-12-27T18:59:18.738270Z",
+    "pushed_at": "2026-12-27T18:57:56Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a13",
+    "pypi_released": "2026-12-27T18:59:18.738270Z",
+    "pypi_latest_released": "2026-12-27T18:59:18.738270Z",
+    "requires_python": ">=3.10",
+    "compat": {
+      "badge_id": "ovos-skill-tv.emkay-voice",
+      "channels": {}
+    }
+  },
+  {
     "id": "emkay-voice-terminal",
     "skill_id": null,
     "name": "terminal",
@@ -69514,7 +69876,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-09-01T14:12:17Z",
     "last_updated": "2026-10-11T21:07:05.577426Z",
-    "pushed_at": "2026-12-26T16:01:15Z",
+    "pushed_at": "2026-12-27T18:09:01Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.6",

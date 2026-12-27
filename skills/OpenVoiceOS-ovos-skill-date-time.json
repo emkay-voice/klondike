@@ -393,8 +393,8 @@
         "label": "\u2713 4/5 golden",
         "state": "warn",
         "level": 3,
-        "version_tested": "1.14.9a1",
-        "tested_at": "2026-12-26T09:00:56+00:00",
+        "version_tested": "1.14.10a1",
+        "tested_at": "2026-12-27T09:24:28+00:00",
         "channel_pinned": true,
         "golden": {
           "hit": 4,

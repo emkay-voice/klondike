@@ -1,0 +1,205 @@
+{
+  "id": "emkay-voice-ovos-skill-radio",
+  "skill_id": "ovos-skill-radio.emkay-voice",
+  "name": "Radio",
+  "description": "Ask what is on the radio, when a programme is on and on which station, and play it. The stations and their programmes come from providers you install or add yourself.",
+  "examples": [
+    "what is on the radio",
+    "what is on P1 tonight",
+    "when is the archers on the radio",
+    "what radio programme is this"
+  ],
+  "tags": [
+    "emkay",
+    "radio",
+    "radio guide",
+    "music"
+  ],
+  "category": "Music",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-radio/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-radio",
+  "package_name": "ovos-skill-radio",
+  "pypi_version": "0.1.0a8",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": "page",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "R\u00e0dio",
+      "description": "Pregunta qu\u00e8 hi ha a la r\u00e0dio, quan fan un programa i en quina emissora, i escolta'l. Les emissores i els programes venen de prove\u00efdors que instal\u00b7les o afegeixes tu.",
+      "examples": [
+        "qu\u00e8 hi ha a la r\u00e0dio",
+        "qu\u00e8 fan a Catalunya R\u00e0dio aquest vespre",
+        "quan fan les not\u00edcies a la r\u00e0dio",
+        "quin programa de r\u00e0dio \u00e9s aquest"
+      ]
+    },
+    "da-dk": {
+      "name": "Radio",
+      "description": "Sp\u00f8rg, hvad der er i radioen, hvorn\u00e5r et program sendes og p\u00e5 hvilken station, og h\u00f8r det. Stationerne og deres programmer kommer fra udbydere, du installerer eller selv tilf\u00f8jer.",
+      "examples": [
+        "hvad er der i radioen",
+        "hvad er der p\u00e5 P1 i aften",
+        "hvorn\u00e5r er der Brinkmanns briks i radioen",
+        "hvilket radioprogram er det her"
+      ]
+    },
+    "de-de": {
+      "name": "Radio",
+      "description": "Frag, was im Radio l\u00e4uft, wann eine Sendung kommt und auf welchem Sender, und h\u00f6re sie. Die Sender und ihre Sendungen kommen von Anbietern, die du installierst oder selbst hinzuf\u00fcgst.",
+      "examples": [
+        "was l\u00e4uft im radio",
+        "was l\u00e4uft auf WDR 2",
+        "wann l\u00e4uft das zeitzeichen im radio",
+        "welche radiosendung ist das"
+      ]
+    },
+    "es-es": {
+      "name": "Radio",
+      "description": "Pregunta qu\u00e9 hay en la radio, cu\u00e1ndo ponen un programa y en qu\u00e9 emisora, y esc\u00fachalo. Las emisoras y sus programas vienen de proveedores que instalas o a\u00f1ades t\u00fa.",
+      "examples": [
+        "qu\u00e9 hay en la radio",
+        "qu\u00e9 ponen en Radio Cl\u00e1sica esta noche",
+        "cu\u00e1ndo ponen las noticias en la radio",
+        "qu\u00e9 programa de radio es este"
+      ]
+    },
+    "eu-es": {
+      "name": "Irratia",
+      "description": "Galdetu zer dagoen irratian, noiz eta zein katetan ematen duten saio bat, eta entzun. Kateak eta saioak instalatzen edo gehitzen dituzun hornitzaileetatik datoz.",
+      "examples": [
+        "zer dago irratian",
+        "zer dago Euskadi Irratia katean gaur gauean",
+        "noiz ematen dituzte albisteak irratian",
+        "zein irratsaio da hau"
+      ]
+    },
+    "fr-fr": {
+      "name": "Radio",
+      "description": "Demande ce qui passe \u00e0 la radio, quand passe une \u00e9mission et sur quelle station, et \u00e9coute-la. Les stations et leurs programmes viennent de fournisseurs que tu installes ou ajoutes toi-m\u00eame.",
+      "examples": [
+        "que passe \u00e0 la radio",
+        "que passe sur France Inter ce soir",
+        "quand passe le journal \u00e0 la radio",
+        "quelle est cette \u00e9mission de radio"
+      ]
+    },
+    "gl-es": {
+      "name": "Radio",
+      "description": "Pregunta que hai na radio, cando botan un programa e en que emisora, e esc\u00f3itao. As emisoras e os seus programas ve\u00f1en de provedores que instalas ou engades ti.",
+      "examples": [
+        "que hai na radio",
+        "que botan en Radio Galega esta noite",
+        "cando botan as noticias na radio",
+        "que programa de radio \u00e9 este"
+      ]
+    },
+    "it-it": {
+      "name": "Radio",
+      "description": "Chiedi cosa c'\u00e8 alla radio, quando va in onda un programma e su quale stazione, e ascoltalo. Le stazioni e i loro programmi vengono da fornitori che installi o aggiungi tu.",
+      "examples": [
+        "cosa c'\u00e8 alla radio",
+        "cosa danno su Rai Radio 1 stasera",
+        "quando danno il giornale radio alla radio",
+        "che programma radio \u00e8 questo"
+      ]
+    },
+    "nb-no": {
+      "name": "Radio",
+      "description": "Sp\u00f8r hva som er p\u00e5 radioen, n\u00e5r et program sendes og p\u00e5 hvilken stasjon, og h\u00f8r det. Stasjonene og programmene kommer fra leverand\u00f8rer du installerer eller legger til selv.",
+      "examples": [
+        "hva er det p\u00e5 radioen",
+        "hva er det p\u00e5 P1 i kveld",
+        "n\u00e5r g\u00e5r Nitimen p\u00e5 radioen",
+        "hvilket radioprogram er dette"
+      ]
+    },
+    "nl-nl": {
+      "name": "Radio",
+      "description": "Vraag wat er op de radio is, wanneer een programma komt en op welke zender, en luister ernaar. De zenders en hun programma's komen van aanbieders die je installeert of zelf toevoegt.",
+      "examples": [
+        "wat is er op de radio",
+        "wat is er vanavond op NPO Radio 1",
+        "wanneer is Vroege Vogels op de radio",
+        "welk radioprogramma is dit"
+      ]
+    },
+    "pt-br": {
+      "name": "R\u00e1dio",
+      "description": "Pergunte o que h\u00e1 na r\u00e1dio, quando passa um programa e em qual esta\u00e7\u00e3o, e ou\u00e7a. As esta\u00e7\u00f5es e os programas v\u00eam de fornecedores instalados ou adicionados.",
+      "examples": [
+        "o que est\u00e1 passando na r\u00e1dio",
+        "o que h\u00e1 em R\u00e1dio MEC esta noite",
+        "quando passa o notici\u00e1rio na r\u00e1dio",
+        "que programa de r\u00e1dio \u00e9 este"
+      ]
+    },
+    "pt-pt": {
+      "name": "R\u00e1dio",
+      "description": "Pergunta o que h\u00e1 na r\u00e1dio, quando passa um programa e em que esta\u00e7\u00e3o, e ouve-o. As esta\u00e7\u00f5es e os programas v\u00eam de fornecedores instalados ou adicionados.",
+      "examples": [
+        "o que est\u00e1 a dar na r\u00e1dio",
+        "o que h\u00e1 em Antena 1 esta noite",
+        "quando passa o notici\u00e1rio na r\u00e1dio",
+        "que programa de r\u00e1dio \u00e9 este"
+      ]
+    },
+    "sv-se": {
+      "name": "Radio",
+      "description": "Fr\u00e5ga vad som \u00e4r p\u00e5 radio, n\u00e4r ett program s\u00e4nds och p\u00e5 vilken station, och lyssna p\u00e5 det. Stationerna och deras program kommer fr\u00e5n leverant\u00f6rer du installerar eller l\u00e4gger till sj\u00e4lv.",
+      "examples": [
+        "vad \u00e4r det p\u00e5 radio",
+        "vad \u00e4r det p\u00e5 P1 ikv\u00e4ll",
+        "n\u00e4r g\u00e5r Ekot p\u00e5 radio",
+        "vilket radioprogram \u00e4r det h\u00e4r"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-27T17:34:23Z",
+  "last_updated": "2026-12-27T19:36:57.890013Z",
+  "pushed_at": "2026-12-27T19:36:00Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a8",
+  "pypi_released": "2026-12-27T19:45:24.251157Z",
+  "pypi_latest_released": "2026-12-27T19:45:24.251157Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-radio.emkay-voice",
+    "channels": {}
+  }
+}

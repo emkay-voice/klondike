@@ -1,10 +1,10 @@
 {
-  "total_candidates_reviewed": 1176,
-  "total_entries_included": 733,
-  "processed_this_run": 80,
-  "new_candidates_processed_this_run": 7,
+  "total_candidates_reviewed": 1178,
+  "total_entries_included": 737,
+  "processed_this_run": 93,
+  "new_candidates_processed_this_run": 12,
   "new_candidates_remaining": 0,
-  "changed_candidates_processed_this_run": 13,
-  "known_candidates_count": 1169,
-  "generated_at": "2026-12-27T13:12:54+00:00"
+  "changed_candidates_processed_this_run": 21,
+  "known_candidates_count": 1166,
+  "generated_at": "2026-12-27T19:50:06+00:00"
 }
