@@ -22,7 +22,14 @@ def test_media_providers_are_as_before():
     assert kind("opm.media.provider") == "Provider Plugin"
 
 
+def test_a_skill_with_a_media_provider_is_a_skill():
+    both = {"opm.media.provider", "opm.skill"}
+    assert g.derive_component_type(both) == "Skill"
+    assert g.derive_component_type({"opm.pipeline", "opm.media.provider"}) == "Provider Plugin"   # the same every time
+
+
 if __name__ == "__main__":
+    test_a_skill_with_a_media_provider_is_a_skill()
     test_radio_and_tv_sources()
     test_media_providers_are_as_before()
     print("ok")

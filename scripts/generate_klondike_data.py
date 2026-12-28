@@ -531,8 +531,13 @@ def derive_component_type(entry_point_groups):
     names, or None if the set is empty. See KNOWN_COMPONENT_TYPES for
     the matched labels; anything else still gets a readable label
     derived from its own group name rather than being dropped -
-    "opm.some_new_thing" becomes "Some New Thing Plugin"."""
-    for group in entry_point_groups:
+    "opm.some_new_thing" becomes "Some New Thing Plugin".
+
+    A package can register more than one kind: ovos-skill-tv was a skill
+    with a media provider beside it. It is a skill when it registers one;
+    else the first by name - a set has no order of its own, so the type
+    changed from run to run, and the skill was in and out of the store."""
+    for group in sorted(entry_point_groups, key=lambda g: (g not in ("opm.skill", "ovos.plugin.skill"), g)):
         suffix = group.replace("ovos.plugin.", "").replace("opm.", "")
         for key, label in KNOWN_COMPONENT_TYPES.items():
             if key in suffix:
