@@ -1,0 +1,158 @@
+{
+  "id": "emkay-voice-ovos-tv-provider-voa",
+  "skill_id": "ovos-tv-provider-voa.emkay-voice",
+  "name": "Voice of America",
+  "description": "Voice of America live: Persian, Russian and Mandarin. Paid for by the US government.",
+  "examples": [
+    "play Voice of America"
+  ],
+  "tags": [
+    "emkay",
+    "television",
+    "tv guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-voa/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-tv-provider-voa",
+  "package_name": "ovos-tv-provider-voa",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "TV Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Voice of America",
+      "description": "Voice of America en directe: persa, rus i xin\u00e8s. La paga el govern dels Estats Units.",
+      "examples": [
+        "posa Voice of America"
+      ]
+    },
+    "da-dk": {
+      "name": "Voice of America",
+      "description": "Voice of America live: persisk, russisk og kinesisk. Betalt af USA\u2019s regering.",
+      "examples": [
+        "spil Voice of America"
+      ]
+    },
+    "de-de": {
+      "name": "Voice of America",
+      "description": "Voice of America live: Persisch, Russisch und Chinesisch. Von der US-Regierung bezahlt.",
+      "examples": [
+        "spiele Voice of America"
+      ]
+    },
+    "es-es": {
+      "name": "Voice of America",
+      "description": "Voice of America en directo: persa, ruso y chino. La paga el gobierno de Estados Unidos.",
+      "examples": [
+        "pon Voice of America"
+      ]
+    },
+    "eu-es": {
+      "name": "Voice of America",
+      "description": "Voice of America zuzenean: persiera, errusiera eta txinera. Estatu Batuetako gobernuak ordaintzen du.",
+      "examples": [
+        "jarri Voice of America"
+      ]
+    },
+    "fr-fr": {
+      "name": "Voice of America",
+      "description": "Voice of America en direct : persan, russe et chinois. Pay\u00e9e par le gouvernement des \u00c9tats-Unis.",
+      "examples": [
+        "mets Voice of America"
+      ]
+    },
+    "gl-es": {
+      "name": "Voice of America",
+      "description": "Voice of America en directo: persa, ruso e chin\u00e9s. P\u00e1gaa o goberno dos Estados Unidos.",
+      "examples": [
+        "pon Voice of America"
+      ]
+    },
+    "it-it": {
+      "name": "Voice of America",
+      "description": "Voice of America in diretta: persiano, russo e cinese. Pagata dal governo degli Stati Uniti.",
+      "examples": [
+        "metti Voice of America"
+      ]
+    },
+    "nb-no": {
+      "name": "Voice of America",
+      "description": "Voice of America direkte: persisk, russisk og kinesisk. Betalt av USAs regjering.",
+      "examples": [
+        "spill Voice of America"
+      ]
+    },
+    "nl-nl": {
+      "name": "Voice of America",
+      "description": "Voice of America live: Perzisch, Russisch en Chinees. Betaald door de Amerikaanse regering.",
+      "examples": [
+        "speel Voice of America af"
+      ]
+    },
+    "pt-br": {
+      "name": "Voice of America",
+      "description": "Voice of America ao vivo: persa, russo e chin\u00eas. Paga pelo governo dos Estados Unidos.",
+      "examples": [
+        "toque Voice of America"
+      ]
+    },
+    "pt-pt": {
+      "name": "Voice of America",
+      "description": "Voice of America em direto: persa, russo e chin\u00eas. Paga pelo governo dos Estados Unidos.",
+      "examples": [
+        "toca Voice of America"
+      ]
+    },
+    "sv-se": {
+      "name": "Voice of America",
+      "description": "Voice of America live: persiska, ryska och kinesiska. Betalas av USA:s regering.",
+      "examples": [
+        "spela Voice of America"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T20:16:35Z",
+  "last_updated": "2026-12-28T20:22:16.026726Z",
+  "pushed_at": "2026-12-28T20:21:20Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T20:22:16.026726Z",
+  "pypi_latest_released": "2026-12-28T20:22:16.026726Z",
+  "requires_python": ">=3.10"
+}

@@ -1,0 +1,172 @@
+{
+  "id": "emkay-voice-ovos-radio-provider-abc",
+  "skill_id": "ovos-radio-provider-abc.emkay-voice",
+  "name": "ABC Australia",
+  "description": "ABC, Australia's public radio, with its programmes.",
+  "examples": [
+    "play Radio National",
+    "what is on triple j"
+  ],
+  "tags": [
+    "emkay",
+    "radio",
+    "radio guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-abc/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-radio-provider-abc",
+  "package_name": "ovos-radio-provider-abc",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "ABC Australia",
+      "description": "ABC, la r\u00e0dio p\u00fablica d'Austr\u00e0lia, amb els seus programes.",
+      "examples": [
+        "posa Radio National",
+        "qu\u00e8 fan a triple j"
+      ]
+    },
+    "da-dk": {
+      "name": "ABC Australia",
+      "description": "ABC, Australiens public service-radio, med programmerne.",
+      "examples": [
+        "spil Radio National",
+        "hvad er der p\u00e5 triple j"
+      ]
+    },
+    "de-de": {
+      "name": "ABC Australia",
+      "description": "ABC, Australiens \u00f6ffentlich-rechtliches Radio, mit den Programmen.",
+      "examples": [
+        "spiele Radio National",
+        "was l\u00e4uft auf triple j"
+      ]
+    },
+    "es-es": {
+      "name": "ABC Australia",
+      "description": "ABC, la radio p\u00fablica de Australia, con sus programas.",
+      "examples": [
+        "pon Radio National",
+        "qu\u00e9 hay en triple j"
+      ]
+    },
+    "eu-es": {
+      "name": "ABC Australia",
+      "description": "ABC, Australiako irrati publikoa, bere programekin.",
+      "examples": [
+        "jarri Radio National",
+        "zer dago triple j irratian"
+      ]
+    },
+    "fr-fr": {
+      "name": "ABC Australia",
+      "description": "ABC, la radio publique australienne, avec ses programmes.",
+      "examples": [
+        "mets Radio National",
+        "qu'y a-t-il sur triple j"
+      ]
+    },
+    "gl-es": {
+      "name": "ABC Australia",
+      "description": "ABC, a radio p\u00fablica de Australia, cos seus programas.",
+      "examples": [
+        "pon Radio National",
+        "que hai en triple j"
+      ]
+    },
+    "it-it": {
+      "name": "ABC Australia",
+      "description": "ABC, la radio pubblica australiana, con i suoi programmi.",
+      "examples": [
+        "metti Radio National",
+        "cosa c'\u00e8 su triple j"
+      ]
+    },
+    "nb-no": {
+      "name": "ABC Australia",
+      "description": "ABC, Australias allmennkringkaster, med programmene.",
+      "examples": [
+        "spill Radio National",
+        "hva er det p\u00e5 triple j"
+      ]
+    },
+    "nl-nl": {
+      "name": "ABC Australia",
+      "description": "ABC, de publieke radio van Australi\u00eb, met de programma's.",
+      "examples": [
+        "speel Radio National",
+        "wat is er op triple j"
+      ]
+    },
+    "pt-br": {
+      "name": "ABC Australia",
+      "description": "ABC, a r\u00e1dio p\u00fablica da Austr\u00e1lia, com seus programas.",
+      "examples": [
+        "toque Radio National",
+        "o que est\u00e1 passando na triple j"
+      ]
+    },
+    "pt-pt": {
+      "name": "ABC Australia",
+      "description": "ABC, a r\u00e1dio p\u00fablica da Austr\u00e1lia, com os seus programas.",
+      "examples": [
+        "p\u00f5e a Radio National",
+        "o que est\u00e1 a dar na triple j"
+      ]
+    },
+    "sv-se": {
+      "name": "ABC Australia",
+      "description": "ABC, Australiens public service-radio, med programmen.",
+      "examples": [
+        "spela Radio National",
+        "vad \u00e4r det p\u00e5 triple j"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T21:39:04Z",
+  "last_updated": "2026-12-28T21:47:19.057935Z",
+  "pushed_at": "2026-12-28T21:46:12Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T21:47:19.057935Z",
+  "pypi_latest_released": "2026-12-28T21:47:19.057935Z",
+  "requires_python": ">=3.10"
+}

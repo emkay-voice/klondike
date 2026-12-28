@@ -1,0 +1,172 @@
+{
+  "id": "emkay-voice-ovos-radio-provider-err",
+  "skill_id": "ovos-radio-provider-err.emkay-voice",
+  "name": "ERR",
+  "description": "ERR, Estonia's public radio, with its programmes.",
+  "examples": [
+    "play Vikerraadio",
+    "what is on Vikerraadio"
+  ],
+  "tags": [
+    "emkay",
+    "radio",
+    "radio guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-err/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-radio-provider-err",
+  "package_name": "ovos-radio-provider-err",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "ERR",
+      "description": "ERR, la r\u00e0dio p\u00fablica d'Est\u00f2nia, amb els seus programes.",
+      "examples": [
+        "posa Vikerraadio",
+        "qu\u00e8 fan a Vikerraadio"
+      ]
+    },
+    "da-dk": {
+      "name": "ERR",
+      "description": "ERR, Estlands public service-radio, med programmerne.",
+      "examples": [
+        "spil Vikerraadio",
+        "hvad er der p\u00e5 Vikerraadio"
+      ]
+    },
+    "de-de": {
+      "name": "ERR",
+      "description": "ERR, Estlands \u00f6ffentlich-rechtliches Radio, mit den Programmen.",
+      "examples": [
+        "spiele Vikerraadio",
+        "was l\u00e4uft auf Vikerraadio"
+      ]
+    },
+    "es-es": {
+      "name": "ERR",
+      "description": "ERR, la radio p\u00fablica de Estonia, con sus programas.",
+      "examples": [
+        "pon Vikerraadio",
+        "qu\u00e9 hay en Vikerraadio"
+      ]
+    },
+    "eu-es": {
+      "name": "ERR",
+      "description": "ERR, Estoniako irrati publikoa, bere programekin.",
+      "examples": [
+        "jarri Vikerraadio",
+        "zer dago Vikerraadio irratian"
+      ]
+    },
+    "fr-fr": {
+      "name": "ERR",
+      "description": "ERR, la radio publique estonienne, avec ses programmes.",
+      "examples": [
+        "mets Vikerraadio",
+        "qu'y a-t-il sur Vikerraadio"
+      ]
+    },
+    "gl-es": {
+      "name": "ERR",
+      "description": "ERR, a radio p\u00fablica de Estonia, cos seus programas.",
+      "examples": [
+        "pon Vikerraadio",
+        "que hai en Vikerraadio"
+      ]
+    },
+    "it-it": {
+      "name": "ERR",
+      "description": "ERR, la radio pubblica estone, con i suoi programmi.",
+      "examples": [
+        "metti Vikerraadio",
+        "cosa c'\u00e8 su Vikerraadio"
+      ]
+    },
+    "nb-no": {
+      "name": "ERR",
+      "description": "ERR, Estlands allmennkringkaster, med programmene.",
+      "examples": [
+        "spill Vikerraadio",
+        "hva er det p\u00e5 Vikerraadio"
+      ]
+    },
+    "nl-nl": {
+      "name": "ERR",
+      "description": "ERR, de publieke radio van Estland, met de programma's.",
+      "examples": [
+        "speel Vikerraadio",
+        "wat is er op Vikerraadio"
+      ]
+    },
+    "pt-br": {
+      "name": "ERR",
+      "description": "ERR, a r\u00e1dio p\u00fablica da Est\u00f4nia, com seus programas.",
+      "examples": [
+        "toque Vikerraadio",
+        "o que est\u00e1 passando na Vikerraadio"
+      ]
+    },
+    "pt-pt": {
+      "name": "ERR",
+      "description": "ERR, a r\u00e1dio p\u00fablica da Est\u00f3nia, com os seus programas.",
+      "examples": [
+        "p\u00f5e a Vikerraadio",
+        "o que est\u00e1 a dar na Vikerraadio"
+      ]
+    },
+    "sv-se": {
+      "name": "ERR",
+      "description": "ERR, Estlands public service-radio, med programmen.",
+      "examples": [
+        "spela Vikerraadio",
+        "vad \u00e4r det p\u00e5 Vikerraadio"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T22:22:28Z",
+  "last_updated": "2026-12-28T22:22:33Z",
+  "pushed_at": "2026-12-28T22:22:33Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T22:36:16.868998Z",
+  "pypi_latest_released": "2026-12-28T22:36:16.868998Z",
+  "requires_python": ">=3.10"
+}

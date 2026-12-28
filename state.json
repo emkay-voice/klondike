@@ -1,5 +1,5 @@
 {
-  "cursor": 403,
+  "cursor": 463,
   "attempted": [
     "0xjc65eth-cypher-trading-noncustodial",
     "0xrushi-EWON-ovos-skills",
@@ -762,10 +762,13 @@
     "emkay-voice-ovos-phal-plugin-midi",
     "emkay-voice-ovos-phal-plugin-quiet-hours-example",
     "emkay-voice-ovos-prospector",
+    "emkay-voice-ovos-radio-provider-abc",
     "emkay-voice-ovos-radio-provider-camara",
     "emkay-voice-ovos-radio-provider-dr",
     "emkay-voice-ovos-radio-provider-ebc",
+    "emkay-voice-ovos-radio-provider-err",
     "emkay-voice-ovos-radio-provider-freeview",
+    "emkay-voice-ovos-radio-provider-freie-radios",
     "emkay-voice-ovos-radio-provider-fro",
     "emkay-voice-ovos-radio-provider-kexp",
     "emkay-voice-ovos-radio-provider-rnz",
@@ -914,6 +917,7 @@
     "emkay-voice-ovos-tv-provider-peertube",
     "emkay-voice-ovos-tv-provider-public",
     "emkay-voice-ovos-tv-provider-twitch",
+    "emkay-voice-ovos-tv-provider-voa",
     "emkay-voice-ovos-tv-provider-youtube",
     "emkay-voice-ovos-video-plugin-browser",
     "emkay-voice-ovos-xray",

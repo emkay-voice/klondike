@@ -306,12 +306,12 @@
   "in_ovos_localize": true,
   "repo_created_at": "2023-12-16T13:07:08Z",
   "last_updated": "2025-06-08T23:21:30.100946Z",
-  "pushed_at": "2026-12-27T23:22:30Z",
+  "pushed_at": "2026-12-28T19:19:12Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.7.6a1",
+  "pypi_latest": "0.7.7a1",
   "pypi_released": "2025-06-08T23:21:30.100946Z",
-  "pypi_latest_released": "2026-12-27T23:22:34.321369Z",
+  "pypi_latest_released": "2026-12-28T19:19:20.484620Z",
   "compat": {
     "badge_id": "ovos-skill-moviemaster.openvoiceos",
     "channels": {
