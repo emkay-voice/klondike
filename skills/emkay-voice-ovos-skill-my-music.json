@@ -26,8 +26,8 @@
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Provider Plugin",
-  "type_group": "Plugin",
+  "component_type": "Skill",
+  "type_group": "Skill",
   "stars": 0,
   "forks": 0,
   "open_issues": 1,
@@ -223,5 +223,9 @@
   "pypi_latest": "0.1.0a1",
   "pypi_released": "2026-12-28T13:44:28.703704Z",
   "pypi_latest_released": "2026-12-28T13:44:28.703704Z",
-  "requires_python": ">=3.10"
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-my-music.emkay-voice",
+    "channels": {}
+  }
 }
