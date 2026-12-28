@@ -1,32 +1,30 @@
 {
   "id": "emkay-voice-ovos-radio-provider-fro",
-  "skill_id": null,
-  "name": "ovos-radio-provider-fro",
-  "description": "Radio FRO (Linz, Austria) for ovos-skill-radio, with its programmes about a week ahead. Off until you have read its terms and turn it on",
-  "examples": [],
+  "skill_id": "ovos-radio-provider-fro.emkay-voice",
+  "name": "Radio FRO",
+  "description": "The free radio of Linz in Austria, with its programmes.",
+  "examples": [
+    "play Radio FRO",
+    "what is on Radio FRO"
+  ],
   "tags": [
-    "austria",
-    "community-radio",
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "radio",
-    "radio-guide"
+    "radio guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-fro/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#880E4F",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-fro",
   "package_name": "ovos-radio-provider-fro",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -39,16 +37,136 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Radio FRO",
+      "description": "La r\u00e0dio lliure de Linz, a \u00c0ustria, amb els seus programes.",
+      "examples": [
+        "posa Radio FRO",
+        "qu\u00e8 fan a Radio FRO"
+      ]
+    },
+    "da-dk": {
+      "name": "Radio FRO",
+      "description": "Den frie radio i Linz i \u00d8strig, med programmerne.",
+      "examples": [
+        "spil Radio FRO",
+        "hvad er der p\u00e5 Radio FRO"
+      ]
+    },
+    "de-de": {
+      "name": "Radio FRO",
+      "description": "Das freie Radio in Linz, \u00d6sterreich, mit den Programmen.",
+      "examples": [
+        "spiele Radio FRO",
+        "was l\u00e4uft auf Radio FRO"
+      ]
+    },
+    "es-es": {
+      "name": "Radio FRO",
+      "description": "La radio libre de Linz, en Austria, con sus programas.",
+      "examples": [
+        "pon Radio FRO",
+        "qu\u00e9 ponen en Radio FRO"
+      ]
+    },
+    "eu-es": {
+      "name": "Radio FRO",
+      "description": "Austriako Linz hiriko irrati librea, bere saioekin.",
+      "examples": [
+        "jarri Radio FRO",
+        "zer dago Radio FRO katean"
+      ]
+    },
+    "fr-fr": {
+      "name": "Radio FRO",
+      "description": "La radio libre de Linz, en Autriche, avec ses programmes.",
+      "examples": [
+        "mets Radio FRO",
+        "qu\u2019y a-t-il sur Radio FRO"
+      ]
+    },
+    "gl-es": {
+      "name": "Radio FRO",
+      "description": "A radio libre de Linz, en Austria, cos seus programas.",
+      "examples": [
+        "pon Radio FRO",
+        "que botan en Radio FRO"
+      ]
+    },
+    "it-it": {
+      "name": "Radio FRO",
+      "description": "La radio libera di Linz, in Austria, con i suoi programmi.",
+      "examples": [
+        "metti Radio FRO",
+        "cosa c\u2019\u00e8 su Radio FRO"
+      ]
+    },
+    "nb-no": {
+      "name": "Radio FRO",
+      "description": "Den frie radioen i Linz i \u00d8sterrike, med programmene.",
+      "examples": [
+        "spill Radio FRO",
+        "hva er det p\u00e5 Radio FRO"
+      ]
+    },
+    "nl-nl": {
+      "name": "Radio FRO",
+      "description": "De vrije radio van Linz in Oostenrijk, met de programma\u2019s.",
+      "examples": [
+        "speel Radio FRO af",
+        "wat is er op Radio FRO"
+      ]
+    },
+    "pt-br": {
+      "name": "Radio FRO",
+      "description": "A r\u00e1dio livre de Linz, na \u00c1ustria, com seus programas.",
+      "examples": [
+        "toque Radio FRO",
+        "o que est\u00e1 passando na Radio FRO"
+      ]
+    },
+    "pt-pt": {
+      "name": "Radio FRO",
+      "description": "A r\u00e1dio livre de Linz, na \u00c1ustria, com os seus programas.",
+      "examples": [
+        "toca Radio FRO",
+        "o que est\u00e1 a dar na Radio FRO"
+      ]
+    },
+    "sv-se": {
+      "name": "Radio FRO",
+      "description": "Den fria radion i Linz i \u00d6sterrike, med programmen.",
+      "examples": [
+        "spela Radio FRO",
+        "vad \u00e4r det p\u00e5 Radio FRO"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T20:13:08Z",
-  "last_updated": "2026-12-27T21:02:30.540550Z",
-  "pushed_at": "2026-12-28T00:50:44Z",
+  "last_updated": "2026-12-28T15:40:30.802331Z",
+  "pushed_at": "2026-12-28T16:24:42Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T21:02:30.540550Z",
-  "pypi_latest_released": "2026-12-27T21:02:30.540550Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T15:40:30.802331Z",
+  "pypi_latest_released": "2026-12-28T15:40:30.802331Z",
   "requires_python": ">=3.10"
 }

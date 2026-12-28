@@ -1,31 +1,30 @@
 {
   "id": "emkay-voice-ovos-radio-provider-freeview",
-  "skill_id": null,
-  "name": "ovos-radio-provider-freeview",
-  "description": "Freeview-EPG for ovos-skill-radio: programmes for the British and Irish radio stations you add. Off until you have read its terms and turn it on",
-  "examples": [],
+  "skill_id": "ovos-radio-provider-freeview.emkay-voice",
+  "name": "Freeview",
+  "description": "What is on the British and Irish stations you add yourself, a week ahead.",
+  "examples": [
+    "play BBC Radio 4",
+    "what is on BBC Radio 4"
+  ],
   "tags": [
-    "bbc",
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "radio",
-    "radio-guide"
+    "radio guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-freeview/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#880E4F",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-freeview",
   "package_name": "ovos-radio-provider-freeview",
-  "pypi_version": "0.1.0a2",
+  "pypi_version": "0.1.0a4",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -38,16 +37,136 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Freeview",
+      "description": "El que fan a les emissores brit\u00e0niques i irlandeses que hi afegeixes tu, amb una setmana d\u2019antelaci\u00f3.",
+      "examples": [
+        "posa BBC Radio 4",
+        "qu\u00e8 fan a BBC Radio 4"
+      ]
+    },
+    "da-dk": {
+      "name": "Freeview",
+      "description": "Hvad der sendes p\u00e5 de britiske og irske stationer, du selv tilf\u00f8jer, en uge frem.",
+      "examples": [
+        "spil BBC Radio 4",
+        "hvad er der p\u00e5 BBC Radio 4"
+      ]
+    },
+    "de-de": {
+      "name": "Freeview",
+      "description": "Was auf den britischen und irischen Sendern l\u00e4uft, die du selbst hinzuf\u00fcgst, eine Woche im Voraus.",
+      "examples": [
+        "spiele BBC Radio 4",
+        "was l\u00e4uft auf BBC Radio 4"
+      ]
+    },
+    "es-es": {
+      "name": "Freeview",
+      "description": "Lo que ponen en las emisoras brit\u00e1nicas e irlandesas que a\u00f1ades t\u00fa, con una semana de antelaci\u00f3n.",
+      "examples": [
+        "pon BBC Radio 4",
+        "qu\u00e9 ponen en BBC Radio 4"
+      ]
+    },
+    "eu-es": {
+      "name": "Freeview",
+      "description": "Zuk gehitutako irrati britainiar eta irlandarretan zer dagoen, astebete lehenago.",
+      "examples": [
+        "jarri BBC Radio 4",
+        "zer dago BBC Radio 4 katean"
+      ]
+    },
+    "fr-fr": {
+      "name": "Freeview",
+      "description": "Ce qui passe sur les stations britanniques et irlandaises que tu ajoutes toi-m\u00eame, une semaine \u00e0 l\u2019avance.",
+      "examples": [
+        "mets BBC Radio 4",
+        "qu\u2019y a-t-il sur BBC Radio 4"
+      ]
+    },
+    "gl-es": {
+      "name": "Freeview",
+      "description": "O que botan nas emisoras brit\u00e1nicas e irlandesas que engades ti, cunha semana de antelaci\u00f3n.",
+      "examples": [
+        "pon BBC Radio 4",
+        "que botan en BBC Radio 4"
+      ]
+    },
+    "it-it": {
+      "name": "Freeview",
+      "description": "Cosa c\u2019\u00e8 sulle stazioni britanniche e irlandesi che aggiungi tu, con una settimana di anticipo.",
+      "examples": [
+        "metti BBC Radio 4",
+        "cosa c\u2019\u00e8 su BBC Radio 4"
+      ]
+    },
+    "nb-no": {
+      "name": "Freeview",
+      "description": "Hva som sendes p\u00e5 de britiske og irske stasjonene du selv legger til, en uke fram.",
+      "examples": [
+        "spill BBC Radio 4",
+        "hva er det p\u00e5 BBC Radio 4"
+      ]
+    },
+    "nl-nl": {
+      "name": "Freeview",
+      "description": "Wat er te horen is op de Britse en Ierse zenders die je zelf toevoegt, een week vooruit.",
+      "examples": [
+        "speel BBC Radio 4 af",
+        "wat is er op BBC Radio 4"
+      ]
+    },
+    "pt-br": {
+      "name": "Freeview",
+      "description": "O que passa nas esta\u00e7\u00f5es brit\u00e2nicas e irlandesas que voc\u00ea adiciona, com uma semana de anteced\u00eancia.",
+      "examples": [
+        "toque BBC Radio 4",
+        "o que est\u00e1 passando na BBC Radio 4"
+      ]
+    },
+    "pt-pt": {
+      "name": "Freeview",
+      "description": "O que passa nas esta\u00e7\u00f5es brit\u00e2nicas e irlandesas que tu adicionas, com uma semana de anteced\u00eancia.",
+      "examples": [
+        "toca BBC Radio 4",
+        "o que est\u00e1 a dar na BBC Radio 4"
+      ]
+    },
+    "sv-se": {
+      "name": "Freeview",
+      "description": "Vad som s\u00e4nds p\u00e5 de brittiska och irl\u00e4ndska stationer du sj\u00e4lv l\u00e4gger till, en vecka fram\u00e5t.",
+      "examples": [
+        "spela BBC Radio 4",
+        "vad \u00e4r det p\u00e5 BBC Radio 4"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T19:37:31Z",
-  "last_updated": "2026-12-27T21:01:58.594291Z",
-  "pushed_at": "2026-12-28T00:50:41Z",
+  "last_updated": "2026-12-28T15:40:02.790357Z",
+  "pushed_at": "2026-12-28T16:24:24Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a2",
-  "pypi_released": "2026-12-27T21:01:58.594291Z",
-  "pypi_latest_released": "2026-12-27T21:01:58.594291Z",
+  "pypi_latest": "0.1.0a4",
+  "pypi_released": "2026-12-28T15:40:02.790357Z",
+  "pypi_latest_released": "2026-12-28T15:40:02.790357Z",
   "requires_python": ">=3.10"
 }

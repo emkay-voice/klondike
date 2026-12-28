@@ -1,32 +1,30 @@
 {
   "id": "emkay-voice-ovos-radio-provider-ebc",
-  "skill_id": null,
-  "name": "ovos-radio-provider-ebc",
-  "description": "R\u00e1dio MEC and R\u00e1dio Nacional (EBC, Brazil) for ovos-skill-radio, with a week of programmes. Off until you have read its terms and turn it on",
-  "examples": [],
+  "skill_id": "ovos-radio-provider-ebc.emkay-voice",
+  "name": "EBC",
+  "description": "R\u00e1dio MEC and R\u00e1dio Nacional, Brazil's public radio, with their programmes.",
+  "examples": [
+    "play R\u00e1dio MEC",
+    "what is on R\u00e1dio MEC"
+  ],
   "tags": [
-    "brazil",
-    "ebc",
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "radio",
-    "radio-guide"
+    "radio guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-ebc/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#880E4F",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-ebc",
   "package_name": "ovos-radio-provider-ebc",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -39,16 +37,136 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC i R\u00e1dio Nacional, la r\u00e0dio p\u00fablica del Brasil, amb els seus programes.",
+      "examples": [
+        "posa R\u00e1dio MEC",
+        "qu\u00e8 fan a R\u00e1dio MEC"
+      ]
+    },
+    "da-dk": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC og R\u00e1dio Nacional, Brasiliens offentlige radio, med deres programmer.",
+      "examples": [
+        "spil R\u00e1dio MEC",
+        "hvad er der p\u00e5 R\u00e1dio MEC"
+      ]
+    },
+    "de-de": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC und R\u00e1dio Nacional, Brasiliens \u00f6ffentliches Radio, mit ihren Programmen.",
+      "examples": [
+        "spiele R\u00e1dio MEC",
+        "was l\u00e4uft auf R\u00e1dio MEC"
+      ]
+    },
+    "es-es": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC y R\u00e1dio Nacional, la radio p\u00fablica de Brasil, con sus programas.",
+      "examples": [
+        "pon R\u00e1dio MEC",
+        "qu\u00e9 ponen en R\u00e1dio MEC"
+      ]
+    },
+    "eu-es": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC eta R\u00e1dio Nacional, Brasilgo irrati publikoa, beren saioekin.",
+      "examples": [
+        "jarri R\u00e1dio MEC",
+        "zer dago R\u00e1dio MEC katean"
+      ]
+    },
+    "fr-fr": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC et R\u00e1dio Nacional, la radio publique du Br\u00e9sil, avec leurs programmes.",
+      "examples": [
+        "mets R\u00e1dio MEC",
+        "qu\u2019y a-t-il sur R\u00e1dio MEC"
+      ]
+    },
+    "gl-es": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC e R\u00e1dio Nacional, a radio p\u00fablica do Brasil, cos seus programas.",
+      "examples": [
+        "pon R\u00e1dio MEC",
+        "que botan en R\u00e1dio MEC"
+      ]
+    },
+    "it-it": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC e R\u00e1dio Nacional, la radio pubblica del Brasile, con i loro programmi.",
+      "examples": [
+        "metti R\u00e1dio MEC",
+        "cosa c\u2019\u00e8 su R\u00e1dio MEC"
+      ]
+    },
+    "nb-no": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC og R\u00e1dio Nacional, Brasils offentlige radio, med programmene deres.",
+      "examples": [
+        "spill R\u00e1dio MEC",
+        "hva er det p\u00e5 R\u00e1dio MEC"
+      ]
+    },
+    "nl-nl": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC en R\u00e1dio Nacional, de publieke radio van Brazili\u00eb, met hun programma\u2019s.",
+      "examples": [
+        "speel R\u00e1dio MEC af",
+        "wat is er op R\u00e1dio MEC"
+      ]
+    },
+    "pt-br": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC e R\u00e1dio Nacional, a r\u00e1dio p\u00fablica do Brasil, com seus programas.",
+      "examples": [
+        "toque R\u00e1dio MEC",
+        "o que est\u00e1 passando na R\u00e1dio MEC"
+      ]
+    },
+    "pt-pt": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC e R\u00e1dio Nacional, a r\u00e1dio p\u00fablica do Brasil, com os seus programas.",
+      "examples": [
+        "toca R\u00e1dio MEC",
+        "o que est\u00e1 a dar na R\u00e1dio MEC"
+      ]
+    },
+    "sv-se": {
+      "name": "EBC",
+      "description": "R\u00e1dio MEC och R\u00e1dio Nacional, Brasiliens offentliga radio, med deras program.",
+      "examples": [
+        "spela R\u00e1dio MEC",
+        "vad \u00e4r det p\u00e5 R\u00e1dio MEC"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T20:12:52Z",
-  "last_updated": "2026-12-27T20:53:33.360962Z",
-  "pushed_at": "2026-12-28T00:50:38Z",
+  "last_updated": "2026-12-28T15:40:16.138050Z",
+  "pushed_at": "2026-12-28T16:24:35Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T20:53:33.360962Z",
-  "pypi_latest_released": "2026-12-27T20:53:33.360962Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T15:40:16.138050Z",
+  "pypi_latest_released": "2026-12-28T15:40:16.138050Z",
   "requires_python": ">=3.10"
 }

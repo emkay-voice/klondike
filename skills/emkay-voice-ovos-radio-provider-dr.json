@@ -1,31 +1,30 @@
 {
   "id": "emkay-voice-ovos-radio-provider-dr",
-  "skill_id": null,
-  "name": "ovos-radio-provider-dr",
-  "description": "Danmarks Radio for ovos-skill-radio: P1 to P8 with their programmes. Off until you have read DR's terms and turn it on. Not made by DR",
-  "examples": [],
+  "skill_id": "ovos-radio-provider-dr.emkay-voice",
+  "name": "Danmarks Radio",
+  "description": "P1 to P8 from Danmarks Radio, with their programmes and the newest recordings.",
+  "examples": [
+    "play P1",
+    "what is on P1"
+  ],
   "tags": [
-    "danish",
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "radio",
-    "radio-guide"
+    "radio guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-dr/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#880E4F",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-dr",
   "package_name": "ovos-radio-provider-dr",
-  "pypi_version": "0.1.0a2",
+  "pypi_version": "0.1.0a3",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -38,16 +37,136 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Danmarks Radio",
+      "description": "De P1 a P8 de Danmarks Radio, a Dinamarca, amb els seus programes i els enregistraments m\u00e9s recents.",
+      "examples": [
+        "posa P1",
+        "qu\u00e8 fan a P1"
+      ]
+    },
+    "da-dk": {
+      "name": "Danmarks Radio",
+      "description": "P1 til P8 fra Danmarks Radio, med deres programmer og de nyeste udsendelser.",
+      "examples": [
+        "spil P1",
+        "hvad er der p\u00e5 P1"
+      ]
+    },
+    "de-de": {
+      "name": "Danmarks Radio",
+      "description": "P1 bis P8 von Danmarks Radio aus D\u00e4nemark, mit ihren Programmen und den neuesten Aufnahmen.",
+      "examples": [
+        "spiele P1",
+        "was l\u00e4uft auf P1"
+      ]
+    },
+    "es-es": {
+      "name": "Danmarks Radio",
+      "description": "De P1 a P8 de Danmarks Radio, en Dinamarca, con sus programas y las grabaciones m\u00e1s recientes.",
+      "examples": [
+        "pon P1",
+        "qu\u00e9 ponen en P1"
+      ]
+    },
+    "eu-es": {
+      "name": "Danmarks Radio",
+      "description": "Danimarkako Danmarks Radioren P1etik P8ra, beren saioekin eta azken grabazioekin.",
+      "examples": [
+        "jarri P1",
+        "zer dago P1 katean"
+      ]
+    },
+    "fr-fr": {
+      "name": "Danmarks Radio",
+      "description": "P1 \u00e0 P8 de Danmarks Radio, au Danemark, avec leurs programmes et les derniers enregistrements.",
+      "examples": [
+        "mets P1",
+        "qu\u2019y a-t-il sur P1"
+      ]
+    },
+    "gl-es": {
+      "name": "Danmarks Radio",
+      "description": "De P1 a P8 de Danmarks Radio, en Dinamarca, cos seus programas e as gravaci\u00f3ns m\u00e1is recentes.",
+      "examples": [
+        "pon P1",
+        "que botan en P1"
+      ]
+    },
+    "it-it": {
+      "name": "Danmarks Radio",
+      "description": "Da P1 a P8 di Danmarks Radio, in Danimarca, con i loro programmi e le registrazioni pi\u00f9 recenti.",
+      "examples": [
+        "metti P1",
+        "cosa c\u2019\u00e8 su P1"
+      ]
+    },
+    "nb-no": {
+      "name": "Danmarks Radio",
+      "description": "P1 til P8 fra Danmarks Radio, med programmene deres og de nyeste sendingene.",
+      "examples": [
+        "spill P1",
+        "hva er det p\u00e5 P1"
+      ]
+    },
+    "nl-nl": {
+      "name": "Danmarks Radio",
+      "description": "P1 tot en met P8 van Danmarks Radio uit Denemarken, met hun programma\u2019s en de nieuwste opnamen.",
+      "examples": [
+        "speel P1 af",
+        "wat is er op P1"
+      ]
+    },
+    "pt-br": {
+      "name": "Danmarks Radio",
+      "description": "Da P1 \u00e0 P8 da Danmarks Radio, na Dinamarca, com seus programas e as grava\u00e7\u00f5es mais recentes.",
+      "examples": [
+        "toque P1",
+        "o que est\u00e1 passando na P1"
+      ]
+    },
+    "pt-pt": {
+      "name": "Danmarks Radio",
+      "description": "Da P1 \u00e0 P8 da Danmarks Radio, na Dinamarca, com os seus programas e as grava\u00e7\u00f5es mais recentes.",
+      "examples": [
+        "toca P1",
+        "o que est\u00e1 a dar na P1"
+      ]
+    },
+    "sv-se": {
+      "name": "Danmarks Radio",
+      "description": "P1 till P8 fr\u00e5n Danmarks Radio, med deras program och de senaste s\u00e4ndningarna.",
+      "examples": [
+        "spela P1",
+        "vad \u00e4r det p\u00e5 P1"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T17:36:53Z",
-  "last_updated": "2026-12-27T18:06:48.727846Z",
-  "pushed_at": "2026-12-28T00:50:35Z",
+  "last_updated": "2026-12-28T15:40:03.073207Z",
+  "pushed_at": "2026-12-28T16:24:21Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a2",
-  "pypi_released": "2026-12-27T18:06:48.727846Z",
-  "pypi_latest_released": "2026-12-27T18:06:48.727846Z",
+  "pypi_latest": "0.1.0a3",
+  "pypi_released": "2026-12-28T15:40:03.073207Z",
+  "pypi_latest_released": "2026-12-28T15:40:03.073207Z",
   "requires_python": ">=3.10"
 }

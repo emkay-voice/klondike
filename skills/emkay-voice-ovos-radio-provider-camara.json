@@ -1,32 +1,30 @@
 {
   "id": "emkay-voice-ovos-radio-provider-camara",
-  "skill_id": null,
-  "name": "ovos-radio-provider-camara",
-  "description": "R\u00e1dio C\u00e2mara (Brazil's Chamber of Deputies) for ovos-skill-radio, with its week of programmes. Off until you have read its terms and turn it on",
-  "examples": [],
+  "skill_id": "ovos-radio-provider-camara.emkay-voice",
+  "name": "R\u00e1dio C\u00e2mara",
+  "description": "The radio of Brazil's Chamber of Deputies, with its programmes.",
+  "examples": [
+    "play R\u00e1dio C\u00e2mara",
+    "what is on R\u00e1dio C\u00e2mara"
+  ],
   "tags": [
-    "brazil",
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
-    "parliament",
     "radio",
-    "radio-guide"
+    "radio guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-camara/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#880E4F",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-camara",
   "package_name": "ovos-radio-provider-camara",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -39,16 +37,136 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "La r\u00e0dio de la Cambra de Diputats del Brasil, amb els seus programes.",
+      "examples": [
+        "posa R\u00e1dio C\u00e2mara",
+        "qu\u00e8 fan a R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "da-dk": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "Radioen fra Brasiliens Deputeretkammer, med programmerne.",
+      "examples": [
+        "spil R\u00e1dio C\u00e2mara",
+        "hvad er der p\u00e5 R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "de-de": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "Das Radio der brasilianischen Abgeordnetenkammer, mit den Programmen.",
+      "examples": [
+        "spiele R\u00e1dio C\u00e2mara",
+        "was l\u00e4uft auf R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "es-es": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "La radio de la C\u00e1mara de Diputados de Brasil, con sus programas.",
+      "examples": [
+        "pon R\u00e1dio C\u00e2mara",
+        "qu\u00e9 ponen en R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "eu-es": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "Brasilgo Diputatuen Ganberaren irratia, bere saioekin.",
+      "examples": [
+        "jarri R\u00e1dio C\u00e2mara",
+        "zer dago R\u00e1dio C\u00e2mara katean"
+      ]
+    },
+    "fr-fr": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "La radio de la Chambre des d\u00e9put\u00e9s du Br\u00e9sil, avec ses programmes.",
+      "examples": [
+        "mets R\u00e1dio C\u00e2mara",
+        "qu\u2019y a-t-il sur R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "gl-es": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "A radio da C\u00e1mara dos Deputados do Brasil, cos seus programas.",
+      "examples": [
+        "pon R\u00e1dio C\u00e2mara",
+        "que botan en R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "it-it": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "La radio della Camera dei deputati del Brasile, con i suoi programmi.",
+      "examples": [
+        "metti R\u00e1dio C\u00e2mara",
+        "cosa c\u2019\u00e8 su R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "nb-no": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "Radioen til Brasils deputertkammer, med programmene.",
+      "examples": [
+        "spill R\u00e1dio C\u00e2mara",
+        "hva er det p\u00e5 R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "nl-nl": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "De radio van de Braziliaanse Kamer van Afgevaardigden, met de programma\u2019s.",
+      "examples": [
+        "speel R\u00e1dio C\u00e2mara af",
+        "wat is er op R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "pt-br": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "A r\u00e1dio da C\u00e2mara dos Deputados, com seus programas.",
+      "examples": [
+        "toque R\u00e1dio C\u00e2mara",
+        "o que est\u00e1 passando na R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "pt-pt": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "A r\u00e1dio da C\u00e2mara dos Deputados do Brasil, com os seus programas.",
+      "examples": [
+        "toca R\u00e1dio C\u00e2mara",
+        "o que est\u00e1 a dar na R\u00e1dio C\u00e2mara"
+      ]
+    },
+    "sv-se": {
+      "name": "R\u00e1dio C\u00e2mara",
+      "description": "Brasiliens deputeradekammares radio, med programmen.",
+      "examples": [
+        "spela R\u00e1dio C\u00e2mara",
+        "vad \u00e4r det p\u00e5 R\u00e1dio C\u00e2mara"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T20:13:00Z",
-  "last_updated": "2026-12-27T20:53:44.949011Z",
-  "pushed_at": "2026-12-28T00:50:31Z",
+  "last_updated": "2026-12-28T15:40:34.312683Z",
+  "pushed_at": "2026-12-28T16:24:38Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T20:53:44.949011Z",
-  "pypi_latest_released": "2026-12-27T20:53:44.949011Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T15:40:34.312683Z",
+  "pypi_latest_released": "2026-12-28T15:40:34.312683Z",
   "requires_python": ">=3.10"
 }

@@ -20,7 +20,7 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Video Plugin",
+  "component_type": "Audio Plugin",
   "type_group": "Plugin",
   "stars": 1,
   "forks": 3,
@@ -50,7 +50,7 @@
   "last_updated": "2026-12-26T06:22:28.521954Z",
   "pushed_at": "2026-12-26T06:22:22Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "2.0.5a2",
   "pypi_released": "2026-12-26T06:22:28.521954Z",
   "pypi_latest_released": "2026-12-26T06:22:28.521954Z"

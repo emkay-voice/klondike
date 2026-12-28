@@ -1,32 +1,30 @@
 {
   "id": "emkay-voice-ovos-radio-provider-kexp",
-  "skill_id": null,
-  "name": "ovos-radio-provider-kexp",
-  "description": "KEXP Seattle for ovos-skill-radio: the station with its shows and hosts, a week ahead. Off until you have read its terms and turn it on",
-  "examples": [],
+  "skill_id": "ovos-radio-provider-kexp.emkay-voice",
+  "name": "KEXP",
+  "description": "KEXP, music radio from Seattle, with its programmes.",
+  "examples": [
+    "play KEXP",
+    "what is on KEXP"
+  ],
   "tags": [
     "emkay",
-    "kexp",
-    "music",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "radio",
-    "radio-guide"
+    "radio guide"
   ],
-  "category": "Music",
+  "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-kexp/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#880E4F",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-kexp",
   "package_name": "ovos-radio-provider-kexp",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -39,16 +37,136 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "KEXP",
+      "description": "KEXP, la r\u00e0dio musical de Seattle, amb els seus programes.",
+      "examples": [
+        "posa KEXP",
+        "qu\u00e8 fan a KEXP"
+      ]
+    },
+    "da-dk": {
+      "name": "KEXP",
+      "description": "KEXP, musikradio fra Seattle, med programmerne.",
+      "examples": [
+        "spil KEXP",
+        "hvad er der p\u00e5 KEXP"
+      ]
+    },
+    "de-de": {
+      "name": "KEXP",
+      "description": "KEXP, Musikradio aus Seattle, mit den Programmen.",
+      "examples": [
+        "spiele KEXP",
+        "was l\u00e4uft auf KEXP"
+      ]
+    },
+    "es-es": {
+      "name": "KEXP",
+      "description": "KEXP, la radio musical de Seattle, con sus programas.",
+      "examples": [
+        "pon KEXP",
+        "qu\u00e9 ponen en KEXP"
+      ]
+    },
+    "eu-es": {
+      "name": "KEXP",
+      "description": "KEXP, Seattleko musika-irratia, bere saioekin.",
+      "examples": [
+        "jarri KEXP",
+        "zer dago KEXP katean"
+      ]
+    },
+    "fr-fr": {
+      "name": "KEXP",
+      "description": "KEXP, la radio musicale de Seattle, avec ses programmes.",
+      "examples": [
+        "mets KEXP",
+        "qu\u2019y a-t-il sur KEXP"
+      ]
+    },
+    "gl-es": {
+      "name": "KEXP",
+      "description": "KEXP, a radio musical de Seattle, cos seus programas.",
+      "examples": [
+        "pon KEXP",
+        "que botan en KEXP"
+      ]
+    },
+    "it-it": {
+      "name": "KEXP",
+      "description": "KEXP, la radio musicale di Seattle, con i suoi programmi.",
+      "examples": [
+        "metti KEXP",
+        "cosa c\u2019\u00e8 su KEXP"
+      ]
+    },
+    "nb-no": {
+      "name": "KEXP",
+      "description": "KEXP, musikkradio fra Seattle, med programmene.",
+      "examples": [
+        "spill KEXP",
+        "hva er det p\u00e5 KEXP"
+      ]
+    },
+    "nl-nl": {
+      "name": "KEXP",
+      "description": "KEXP, muziekradio uit Seattle, met de programma\u2019s.",
+      "examples": [
+        "speel KEXP af",
+        "wat is er op KEXP"
+      ]
+    },
+    "pt-br": {
+      "name": "KEXP",
+      "description": "KEXP, a r\u00e1dio musical de Seattle, com seus programas.",
+      "examples": [
+        "toque KEXP",
+        "o que est\u00e1 passando na KEXP"
+      ]
+    },
+    "pt-pt": {
+      "name": "KEXP",
+      "description": "KEXP, a r\u00e1dio musical de Seattle, com os seus programas.",
+      "examples": [
+        "toca KEXP",
+        "o que est\u00e1 a dar na KEXP"
+      ]
+    },
+    "sv-se": {
+      "name": "KEXP",
+      "description": "KEXP, musikradio fr\u00e5n Seattle, med programmen.",
+      "examples": [
+        "spela KEXP",
+        "vad \u00e4r det p\u00e5 KEXP"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T20:12:44Z",
-  "last_updated": "2026-12-27T20:53:22.761295Z",
-  "pushed_at": "2026-12-28T00:50:48Z",
+  "last_updated": "2026-12-28T15:41:20.920167Z",
+  "pushed_at": "2026-12-28T16:24:32Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T20:53:22.761295Z",
-  "pypi_latest_released": "2026-12-27T20:53:22.761295Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T15:41:20.920167Z",
+  "pypi_latest_released": "2026-12-28T15:41:20.920167Z",
   "requires_python": ">=3.10"
 }

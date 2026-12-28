@@ -43,7 +43,7 @@
   "setup_notes": [
     {
       "heading": "Setup",
-      "content": "pip install ovos-audio-transformer-plugin-noise-level\n\nName it in `mycroft.conf` (that is the opt-in):\n\n{\n  \"audio_transformers\": {\n    \"ovos-audio-transformer-plugin-noise-level\": {}\n  }\n}\n\n(On an older OpenVoiceOS the section belongs inside `\"listener\"`.)\n\n`\"active\": false` in the same place turns it off again, and its settings go there too:\n\n| key | default | |\n|---|---|---|\n| `tail_seconds` | `2` | it waits this long after the device made a sound itself |\n| `repeat_seconds` | `5` | while it stays too loud, `ovos.noise.loud` is sent again this often |"
+      "content": "pip install ovos-audio-transformer-plugin-noise-level\n\nName it in `mycroft.conf` (that is the opt-in):\n\n{\n  \"audio_transformers\": {\n    \"ovos-audio-transformer-plugin-noise-level\": {}\n  }\n}\n\n(On an older OpenVoiceOS the section belongs inside `\"listener\"`.)"
     }
   ],
   "languages": [],
@@ -51,7 +51,7 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-22T17:32:22Z",
   "last_updated": "2026-12-22T17:50:10.059234Z",
-  "pushed_at": "2026-12-22T17:47:32Z",
+  "pushed_at": "2026-12-27T21:44:37Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.0",

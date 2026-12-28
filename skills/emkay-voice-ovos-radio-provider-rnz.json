@@ -1,32 +1,30 @@
 {
   "id": "emkay-voice-ovos-radio-provider-rnz",
-  "skill_id": null,
-  "name": "ovos-radio-provider-rnz",
-  "description": "RNZ for ovos-skill-radio: RNZ National and RNZ Concert with a week of programmes. Off until you have read its terms and turn it on",
-  "examples": [],
+  "skill_id": "ovos-radio-provider-rnz.emkay-voice",
+  "name": "RNZ",
+  "description": "RNZ National and RNZ Concert from New Zealand, with their programmes.",
+  "examples": [
+    "play RNZ National",
+    "what is on RNZ National"
+  ],
   "tags": [
     "emkay",
-    "new-zealand",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "radio",
-    "radio-guide",
-    "rnz"
+    "radio guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-rnz/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#880E4F",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-rnz",
   "package_name": "ovos-radio-provider-rnz",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Tool",
-  "type_group": "Tool",
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
   "stars": 0,
   "forks": 0,
   "open_issues": 0,
@@ -39,16 +37,136 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "RNZ",
+      "description": "RNZ National i RNZ Concert, de Nova Zelanda, amb els seus programes.",
+      "examples": [
+        "posa RNZ National",
+        "qu\u00e8 fan a RNZ National"
+      ]
+    },
+    "da-dk": {
+      "name": "RNZ",
+      "description": "RNZ National og RNZ Concert fra New Zealand, med deres programmer.",
+      "examples": [
+        "spil RNZ National",
+        "hvad er der p\u00e5 RNZ National"
+      ]
+    },
+    "de-de": {
+      "name": "RNZ",
+      "description": "RNZ National und RNZ Concert aus Neuseeland, mit ihren Programmen.",
+      "examples": [
+        "spiele RNZ National",
+        "was l\u00e4uft auf RNZ National"
+      ]
+    },
+    "es-es": {
+      "name": "RNZ",
+      "description": "RNZ National y RNZ Concert, de Nueva Zelanda, con sus programas.",
+      "examples": [
+        "pon RNZ National",
+        "qu\u00e9 ponen en RNZ National"
+      ]
+    },
+    "eu-es": {
+      "name": "RNZ",
+      "description": "Zeelanda Berriko RNZ National eta RNZ Concert, beren saioekin.",
+      "examples": [
+        "jarri RNZ National",
+        "zer dago RNZ National katean"
+      ]
+    },
+    "fr-fr": {
+      "name": "RNZ",
+      "description": "RNZ National et RNZ Concert, de Nouvelle-Z\u00e9lande, avec leurs programmes.",
+      "examples": [
+        "mets RNZ National",
+        "qu\u2019y a-t-il sur RNZ National"
+      ]
+    },
+    "gl-es": {
+      "name": "RNZ",
+      "description": "RNZ National e RNZ Concert, de Nova Zelandia, cos seus programas.",
+      "examples": [
+        "pon RNZ National",
+        "que botan en RNZ National"
+      ]
+    },
+    "it-it": {
+      "name": "RNZ",
+      "description": "RNZ National e RNZ Concert dalla Nuova Zelanda, con i loro programmi.",
+      "examples": [
+        "metti RNZ National",
+        "cosa c\u2019\u00e8 su RNZ National"
+      ]
+    },
+    "nb-no": {
+      "name": "RNZ",
+      "description": "RNZ National og RNZ Concert fra New Zealand, med programmene deres.",
+      "examples": [
+        "spill RNZ National",
+        "hva er det p\u00e5 RNZ National"
+      ]
+    },
+    "nl-nl": {
+      "name": "RNZ",
+      "description": "RNZ National en RNZ Concert uit Nieuw-Zeeland, met hun programma\u2019s.",
+      "examples": [
+        "speel RNZ National af",
+        "wat is er op RNZ National"
+      ]
+    },
+    "pt-br": {
+      "name": "RNZ",
+      "description": "RNZ National e RNZ Concert, da Nova Zel\u00e2ndia, com seus programas.",
+      "examples": [
+        "toque RNZ National",
+        "o que est\u00e1 passando na RNZ National"
+      ]
+    },
+    "pt-pt": {
+      "name": "RNZ",
+      "description": "RNZ National e RNZ Concert, da Nova Zel\u00e2ndia, com os seus programas.",
+      "examples": [
+        "toca RNZ National",
+        "o que est\u00e1 a dar na RNZ National"
+      ]
+    },
+    "sv-se": {
+      "name": "RNZ",
+      "description": "RNZ National och RNZ Concert fr\u00e5n Nya Zeeland, med deras program.",
+      "examples": [
+        "spela RNZ National",
+        "vad \u00e4r det p\u00e5 RNZ National"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T20:12:36Z",
-  "last_updated": "2026-12-27T20:49:30.654443Z",
-  "pushed_at": "2026-12-28T00:50:52Z",
+  "last_updated": "2026-12-28T15:40:05.317124Z",
+  "pushed_at": "2026-12-28T16:24:28Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T20:49:30.654443Z",
-  "pypi_latest_released": "2026-12-27T20:49:30.654443Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T15:40:05.317124Z",
+  "pypi_latest_released": "2026-12-28T15:40:05.317124Z",
   "requires_python": ">=3.10"
 }

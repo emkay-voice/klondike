@@ -29,7 +29,7 @@
   "type_group": "Infrastructure",
   "stars": 0,
   "forks": 0,
-  "open_issues": 4,
+  "open_issues": 5,
   "on_pypi": false,
   "has_release": true,
   "pipeline": null,
@@ -58,8 +58,8 @@
   "locale_content": {},
   "in_ovos_localize": true,
   "repo_created_at": "2026-12-15T16:32:52Z",
-  "last_updated": "2026-12-27T15:30:08Z",
-  "pushed_at": "2026-12-27T15:30:08Z",
+  "last_updated": "2026-12-28T13:15:24Z",
+  "pushed_at": "2026-12-28T13:15:24Z",
   "is_new_repo": true,
   "is_recently_updated": false
 }
