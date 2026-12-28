@@ -40,18 +40,13 @@
   "settings_fields": [],
   "settings": null,
   "gui": null,
-  "setup_notes": [
-    {
-      "heading": "Config",
-      "content": "\"tts\": {\n  \"module\": \"ovos-tts-plugin-browser\",\n  \"fallback_module\": \"ovos-tts-plugin-piper-browser\",\n  \"ovos-tts-plugin-browser\": {\"voice\": \"Sara\", \"rate\": 1, \"pitch\": 1}\n}\n\nAll of `voice`, `rate` and `pitch` are optional. Without `voice`, the best\nvoice for OVOS' language (`lang`) is used, one on the device first."
-    }
-  ],
+  "setup_notes": [],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-11-30T19:33:25Z",
   "last_updated": "2026-12-09T21:19:13.721127Z",
-  "pushed_at": "2026-12-13T20:56:01Z",
+  "pushed_at": "2026-12-27T21:52:22Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.1",

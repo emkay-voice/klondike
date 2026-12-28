@@ -20,7 +20,7 @@
   "icon_color": "#000000",
   "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
   "package_name": "ovos-PHAL-plugin-peers",
-  "pypi_version": "0.3.9",
+  "pypi_version": "0.3.10",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -41,7 +41,7 @@
   "setup_notes": [
     {
       "heading": "Configuration",
-      "content": "In mycroft.conf under `PHAL.ovos-PHAL-plugin-peers`:\n\n| key | default | |\n|---|---|---|\n| `offer` | `[]` | what this device lends: presets (`\"ovos.home\"`) or the `ns` of a custom offer |\n| `offer_groups` | preset's | `{\"ovos.home\": [\"read\", \"control\"]}`: what the others may do with it |\n| `custom_offers` | `[]` | `{\"ns\", \"title\", \"requests\": {\"read\": [...], \"control\": [...]}, \"events\": [...]}` |\n| `borrow` | all | `{\"ovos.home\": {\"enabled\": true, \"from\": null}}` |\n| `interval` | `30` | seconds between looks at the groups' storage (2 while connecting) |\n| `timeout` | `5` | seconds a request may take on the lending device |\n| `room` | `\"\"` | the room this device stands in (`\"kitchen\"`), so a message can be sent to the room |\n\nEmkay Home with the home lends it with `\"offer\": [\"ovos.home\"]`. A\u2026"
+      "content": "Emkay Home with the home lends it with `\"offer\": [\"ovos.home\"]`. A device\nwith `ovos-PHAL-plugin-home` installed has its own home and borrows none.\n\nThe house's secret is kept in the plugin's own state file\n(`~/.local/state/ovos-peers/state.json`, readable only by the user), never in\nmycroft.conf."
     },
     {
       "heading": "Install",
@@ -67,12 +67,12 @@
   "locale_content": {},
   "in_ovos_localize": true,
   "repo_created_at": "2026-12-03T13:37:34Z",
-  "last_updated": "2026-12-27T18:00:09.795453Z",
-  "pushed_at": "2026-12-27T17:58:27Z",
+  "last_updated": "2026-12-27T23:04:10.893840Z",
+  "pushed_at": "2026-12-27T23:09:42Z",
   "is_new_repo": true,
   "is_recently_updated": false,
-  "pypi_latest": "0.3.9",
-  "pypi_released": "2026-12-27T18:00:09.795453Z",
-  "pypi_latest_released": "2026-12-27T18:00:09.795453Z",
+  "pypi_latest": "0.3.10",
+  "pypi_released": "2026-12-27T23:04:10.893840Z",
+  "pypi_latest_released": "2026-12-27T23:04:10.893840Z",
   "requires_python": ">=3.9"
 }

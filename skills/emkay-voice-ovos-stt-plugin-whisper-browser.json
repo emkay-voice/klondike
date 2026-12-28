@@ -44,7 +44,7 @@
   "setup_notes": [
     {
       "heading": "Configuration",
-      "content": "{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-whisper-browser\",\n    \"fallback_module\": \"ovos-stt-plugin-server\",\n    \"ovos-stt-plugin-whisper-browser\": {}\n  }\n}\n\nWhile the model downloads the first time, the plugin fails so\n`fallback_module` hears you. With `\"wait_for_download\": true` it waits for the\nmodel instead; for when there is no network to fall back on (Emkay's \"local\nonly\" mode sets it).\n\nThe model follows the language, as Piper's voice does: a language with a\nmodel of its own that does better uses that one (`MODELS`), every other\nlanguage the multilingual `onnx-community/whisper-base`.\n\n| language | model | download |\n|---|---|---|\n| English | `onnx-community/whisper-base.en` (English-only: better and faster) | ~140 MB |\n| Danish | `emkay-voice/roest-wav2vec2-315m-onnx` ([R\u00f8st](htt\u2026"
+      "content": "While the model downloads the first time, the plugin fails so\n`fallback_module` hears you. With `\"wait_for_download\": true` it waits for the\nmodel instead; for when there is no network to fall back on (Emkay's \"local\nonly\" mode sets it).\n\nThe model follows the language, as Piper's voice does: a language with a\nmodel of its own that does better uses that one (`MODELS`), every other\nlanguage the multilingual `onnx-community/whisper-base`.\n\n| language | model | download |\n|---|---|---|\n| English | `onnx-community/whisper-base.en` (English-only: better and faster) | ~140 MB |\n| Danish | `emkay-voice/roest-wav2vec2-315m-onnx` ([R\u00f8st](https://huggingface.co/CoRal-project/roest-v3-wav2vec2-315m) from CoRal, trained on Danish speech) | ~320 MB |\n| others | `onnx-community/whisper-base` | ~140 MB |\u2026"
     }
   ],
   "languages": [
@@ -67,7 +67,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2026-11-16T18:15:26Z",
   "last_updated": "2026-12-09T21:20:32.450921Z",
-  "pushed_at": "2026-12-13T20:55:49Z",
+  "pushed_at": "2026-12-27T21:52:10Z",
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.1.3",
