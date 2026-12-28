@@ -19,7 +19,7 @@
   "icon_color": "#BF360C",
   "source": "https://github.com/emkay-voice/ovos-tv-provider-peertube",
   "package_name": "ovos-tv-provider-peertube",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -61,8 +61,8 @@
   "pushed_at": "2026-12-28T16:22:13Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T20:47:09.524240Z",
-  "pypi_latest_released": "2026-12-27T20:47:09.524240Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T17:10:02.163934Z",
+  "pypi_latest_released": "2026-12-28T17:10:02.163934Z",
   "requires_python": ">=3.10"
 }

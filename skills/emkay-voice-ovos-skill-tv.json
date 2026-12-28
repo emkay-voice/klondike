@@ -22,13 +22,13 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-tv",
   "package_name": "ovos-skill-tv",
-  "pypi_version": "0.1.0a17",
+  "pypi_version": "0.1.0a18",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
   "tier": 1,
-  "component_type": "Provider Plugin",
-  "type_group": "Plugin",
+  "component_type": "Skill",
+  "type_group": "Skill",
   "stars": 0,
   "forks": 0,
   "open_issues": 1,
@@ -39,7 +39,7 @@
   "requires_api_key": false,
   "settings_fields": [],
   "settings": "page",
-  "gui": null,
+  "gui": "basic",
   "setup_notes": [],
   "languages": [
     "ca-es",
@@ -205,11 +205,38 @@
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T15:00:44Z",
   "last_updated": "2026-12-28T11:21:16.415206Z",
-  "pushed_at": "2026-12-28T16:22:07Z",
+  "pushed_at": "2026-12-28T17:02:55Z",
   "is_new_repo": true,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a17",
-  "pypi_released": "2026-12-28T11:21:16.415206Z",
-  "pypi_latest_released": "2026-12-28T11:21:16.415206Z",
-  "requires_python": ">=3.10"
+  "pypi_latest": "0.1.0a18",
+  "pypi_released": "2026-12-28T17:07:56.789846Z",
+  "pypi_latest_released": "2026-12-28T17:07:56.789846Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-tv.emkay-voice",
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-28T10:21:48+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-28T10:22:03+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a16",
+        "tested_at": "2026-12-28T10:20:38+00:00",
+        "channel_pinned": false
+      }
+    }
+  }
 }

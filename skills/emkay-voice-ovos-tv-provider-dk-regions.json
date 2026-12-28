@@ -18,7 +18,7 @@
   "icon_color": "#827717",
   "source": "https://github.com/emkay-voice/ovos-tv-provider-dk-regions",
   "package_name": "ovos-tv-provider-dk-regions",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -45,8 +45,8 @@
   "pushed_at": "2026-12-28T16:22:22Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T21:39:28.078772Z",
-  "pypi_latest_released": "2026-12-27T21:39:28.078772Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T17:11:03.734926Z",
+  "pypi_latest_released": "2026-12-28T17:11:03.734926Z",
   "requires_python": ">=3.10"
 }

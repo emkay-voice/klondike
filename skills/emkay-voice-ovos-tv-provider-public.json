@@ -19,7 +19,7 @@
   "icon_color": "#006978",
   "source": "https://github.com/emkay-voice/ovos-tv-provider-public",
   "package_name": "ovos-tv-provider-public",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -61,8 +61,8 @@
   "pushed_at": "2026-12-28T16:22:11Z",
   "is_new_repo": true,
   "is_recently_updated": true,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T15:12:12.662102Z",
-  "pypi_latest_released": "2026-12-27T15:12:12.662102Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T17:09:47.437334Z",
+  "pypi_latest_released": "2026-12-28T17:09:47.437334Z",
   "requires_python": ">=3.10"
 }

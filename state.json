@@ -1,5 +1,5 @@
 {
-  "cursor": 283,
+  "cursor": 343,
   "attempted": [
     "0xjc65eth-cypher-trading-noncustodial",
     "0xrushi-EWON-ovos-skills",
@@ -281,6 +281,7 @@
     "OpenVoiceOS-ovos-media-plugin-qt5",
     "OpenVoiceOS-ovos-media-plugin-spotify",
     "OpenVoiceOS-ovos-media-plugin-vlc",
+    "OpenVoiceOS-ovos-media-provider-bandcamp",
     "OpenVoiceOS-ovos-media-provider-news",
     "OpenVoiceOS-ovos-media-provider-pyradios",
     "OpenVoiceOS-ovos-media-provider-somafm",
@@ -882,6 +883,7 @@
     "emkay-voice-ovos-skill-store",
     "emkay-voice-ovos-skill-tooth-teacher",
     "emkay-voice-ovos-skill-trivia-quiz",
+    "emkay-voice-ovos-skill-tv",
     "emkay-voice-ovos-skill-voices-of-tomorrow",
     "emkay-voice-ovos-skill-water-break-example",
     "emkay-voice-ovos-skill-when",
