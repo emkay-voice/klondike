@@ -113,7 +113,7 @@ LAN_LIBS = {"zeroconf"}
 # Either quote: OVOS's own skill template writes
 # entry_points={'opm.skill': ...} (#54: ovos-skill-hello-world and
 # ovos-skill-fallback-unknown were filed as Infrastructure for it).
-ENTRY_POINT_GROUP_PATTERN = re.compile(r"""["'](ovos\.plugin\.[\w.]+|opm\.[\w.]+|ovos\.adventure)["']""")
+ENTRY_POINT_GROUP_PATTERN = re.compile(r"""["'](ovos\.plugin\.[\w.]+|opm\.[\w.]+|ovos\.adventure|ovos\.(?:radio|tv)\.provider)["']""")
 
 # Readable labels for known entry-point group suffixes (prefix
 # "ovos.plugin."/"opm." stripped before matching). Checked as
@@ -142,6 +142,11 @@ KNOWN_COMPONENT_TYPES = {
     # data for that skill, with a skill.json per language for the stores -
     # which must not make them count as skills
     "adventure": "Adventure Plugin",
+    # the sources of ovos-media-provider-radio and -tv (entry point groups
+    # "ovos.radio.provider" and "ovos.tv.provider"): one broadcaster or site
+    # each, of no use without them
+    "radio.provider": "Radio Source Plugin",
+    "tv.provider": "TV Source Plugin",
 }
 
 # Signs of a real OVOS skill in __init__.py - used as a fallback only
