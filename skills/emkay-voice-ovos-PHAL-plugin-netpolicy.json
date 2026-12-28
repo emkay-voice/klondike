@@ -39,7 +39,7 @@
   "setup_notes": [
     {
       "heading": "Install",
-      "content": "sudo dnf install nftables      # or: sudo apt install nftables\npip install ovos-PHAL-plugin-netpolicy   # in OVOS' environment\n\nand enable it for the PHAL admin service (`ovos-phal-admin`) in mycroft.conf:\n\n{\n  \"PHAL\": {\n    \"admin\": {\n      \"ovos-PHAL-plugin-netpolicy\": {\n        \"enabled\": true,\n        \"routes\": {\"ovos-core\": \"blocked\"}\n      }\n    }\n  }\n}\n\n| setting | default | |\n|---|---|---|\n| `enabled` | `false` | nothing happens until it is true |\n| `default` | `\"direct\"` | the mode of a service not in `routes` |\n| `routes` | `{}` | mode per service: `\"ovos-core\"` or `\"ovos-core.service\"` |\n| `lan_allow` | private IPv4 ranges | what stays open when blocked |\n| `lan_allow6` | `::1`, `fe80::/10`, `fc00::/7`, `ff00::/8` | the same for IPv6 |\n| `require_local_speech` | `true` | refuse\u2026"
+      "content": "sudo dnf install nftables      # or: sudo apt install nftables\npip install ovos-PHAL-plugin-netpolicy   # in OVOS' environment\n\nand enable it for the PHAL admin service (`ovos-phal-admin`), [below](#without-the-control-panel).\n\nmycroft.conf belongs to the OVOS user, so OVOS itself could change it. Where\nthat matters, put the policy (`default`, `routes`, `lan_allow`, `lan_allow6`,\n`require_local_speech`, `local_speech`) in `/etc/ovos-netpolicy/policy.json`:\nit is read only when root owns it and nobody else may write it, and it wins\nover mycroft.conf. The status and the panel page say which one is in force.\n\nTo take everything away: `sudo nft delete table inet ovos_netpolicy`."
     }
   ],
   "languages": [
@@ -62,7 +62,7 @@
   "in_ovos_localize": true,
   "repo_created_at": "2026-10-30T22:31:53Z",
   "last_updated": "2026-12-13T17:01:46.808861Z",
-  "pushed_at": "2026-12-19T11:02:15Z",
+  "pushed_at": "2026-12-27T21:46:57Z",
   "is_new_repo": false,
   "is_recently_updated": true,
   "pypi_latest": "0.1.4",

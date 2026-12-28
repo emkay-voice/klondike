@@ -38,18 +38,13 @@
   "settings_fields": [],
   "settings": null,
   "gui": null,
-  "setup_notes": [
-    {
-      "heading": "Configuration",
-      "content": "\"PHAL\": {\n  \"ovos-PHAL-plugin-media-lender\": {\n    \"public_url\": \"https://house.local/media\",\n    \"host\": \"127.0.0.1\",\n    \"port\": 8395,\n    \"max_results\": 15,\n    \"timeout\": 3.5,\n    \"exclude\": [\"peer\"]\n  }\n}\n\n`public_url` is where the other devices reach the streams \u2013 usually a path a\nreverse proxy (with the address and certificate they already trust) sends to\n`host:port`. Without it, `http://<host>:<port>/media`. `exclude`: providers\nnever lent (never what this OVOS borrows itself). The providers' own settings\nare `media_providers`, as OCP reads them.\n\nMade for [Emkay Home](https://github.com/emkay-voice/emkay-home), meant for\nany OpenVoiceOS."
-    }
-  ],
+  "setup_notes": [],
   "languages": [],
   "locale_content": {},
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-05T10:16:45Z",
   "last_updated": "2026-12-23T01:05:00.029333Z",
-  "pushed_at": "2026-12-23T01:03:44Z",
+  "pushed_at": "2026-12-27T21:46:45Z",
   "is_new_repo": true,
   "is_recently_updated": true,
   "pypi_latest": "0.1.3",

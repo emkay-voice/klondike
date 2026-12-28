@@ -1,0 +1,255 @@
+{
+  "id": "emkay-voice-ovos-skill-kitchen-basics",
+  "skill_id": "ovos-skill-kitchen-basics.emkay-voice",
+  "name": "Kitchen Basics",
+  "description": "The plain, everyday recipes \u2013 pancakes, bread, gravy \u2013 what goes in them, and what to use instead when you are out of something.",
+  "examples": [
+    "what goes in pancakes",
+    "what goes into white bread",
+    "what can i use instead of buttermilk",
+    "i have run out of yeast for the recipe",
+    "what is a substitute for egg",
+    "what does yeast do in baking"
+  ],
+  "tags": [
+    "cooking",
+    "food",
+    "recipes",
+    "kitchen",
+    "emkay"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kitchen-basics/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-kitchen-basics",
+  "package_name": "ovos-skill-kitchen-basics",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "offer_recipe",
+      "type": "checkbox",
+      "label": "Offer the whole recipe after saying what goes in a dish"
+    },
+    {
+      "name": "show_pictures",
+      "type": "checkbox",
+      "label": "Show it on the screen"
+    },
+    {
+      "name": "answer_seconds",
+      "type": "number",
+      "label": "Time to answer yes or no (seconds)"
+    }
+  ],
+  "settings": "fields",
+  "gui": "basic",
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-kitchen-basics"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "B\u00e0sics de cuina",
+      "description": "Les receptes de cada dia \u2013 pa amb tom\u00e0quet, truita, beixamel \u2013 qu\u00e8 porten, i qu\u00e8 pots fer servir quan et falta alguna cosa.",
+      "examples": [
+        "qu\u00e8 porta pa amb tom\u00e0quet",
+        "qu\u00e8 hi ha en truita de patates",
+        "qu\u00e8 puc fer servir en lloc de llet de mantega",
+        "em falta llevat per a la recepta",
+        "amb qu\u00e8 puc substituir ou",
+        "per a qu\u00e8 serveix llevat a la massa"
+      ]
+    },
+    "da-dk": {
+      "name": "K\u00f8kkenbasis",
+      "description": "De helt almindelige opskrifter \u2013 pandekager, boller, rugbr\u00f8d og brun sovs \u2013 hvad der skal i dem, og hvad du kan bruge i stedet, n\u00e5r du mangler noget.",
+      "examples": [
+        "hvad skal der i pandekager",
+        "hvad er der i teboller",
+        "hvad kan jeg bruge i stedet for k\u00e6rnem\u00e6lk",
+        "er der en erstatning for g\u00e6r",
+        "hvad kan erstatte \u00e6g",
+        "hvad g\u00f8r g\u00e6r i bagv\u00e6rk"
+      ]
+    },
+    "de-de": {
+      "name": "K\u00fcchenbasis",
+      "description": "Die ganz normalen Rezepte \u2013 Pfannkuchen, Frikadellen, helle So\u00dfe \u2013 was hineingeh\u00f6rt und was du stattdessen nehmen kannst, wenn etwas fehlt.",
+      "examples": [
+        "was kommt in Pfannkuchen",
+        "was ist in Frikadellen drin",
+        "was kann ich statt Buttermilch nehmen",
+        "mir fehlt Hefe f\u00fcr das rezept",
+        "was kann Ei ersetzen",
+        "was macht Hefe beim backen"
+      ]
+    },
+    "es-es": {
+      "name": "B\u00e1sicos de cocina",
+      "description": "Las recetas de siempre \u2013 tortilla, croquetas, bechamel \u2013 qu\u00e9 llevan, y qu\u00e9 puedes usar cuando te falta algo.",
+      "examples": [
+        "qu\u00e9 lleva tortilla de patatas",
+        "qu\u00e9 llevan croquetas de jam\u00f3n",
+        "qu\u00e9 puedo usar en lugar de suero de mantequilla",
+        "me falta levadura para la receta",
+        "con qu\u00e9 puedo sustituir huevo",
+        "para qu\u00e9 sirve levadura en la masa"
+      ]
+    },
+    "eu-es": {
+      "name": "Sukaldeko oinarriak",
+      "description": "Eguneroko errezetak \u2013 patata-tortilla, marmitako, bexamela \u2013 zer daramaten, eta zer erabil dezakezun zerbait falta zaizunean.",
+      "examples": [
+        "zer darama patata-tortilla",
+        "zer daramate marmitako",
+        "zer erabil dezaket gurin-esnea ordez",
+        "legamia falta zait errezetarako",
+        "zerk ordezka dezake arrautza",
+        "zertarako balio du legamia masan"
+      ]
+    },
+    "fr-fr": {
+      "name": "Bases de cuisine",
+      "description": "Les recettes de tous les jours \u2013 cr\u00eapes, b\u00e9chamel, vinaigrette \u2013 ce qu'il y a dedans, et ce que tu peux utiliser quand il te manque quelque chose.",
+      "examples": [
+        "qu'est-ce qu'il y a dans cr\u00eapes",
+        "que met-on dans sauce b\u00e9chamel",
+        "par quoi remplacer babeurre",
+        "il me manque levure de boulanger pour la recette",
+        "que puis-je utiliser \u00e0 la place de \u0153uf",
+        "\u00e0 quoi sert levure de boulanger dans un g\u00e2teau"
+      ]
+    },
+    "gl-es": {
+      "name": "B\u00e1sicos de coci\u00f1a",
+      "description": "As receitas de sempre \u2013 filloas, tortilla, caldo galego \u2013 que levan, e que podes usar cando che falta algo.",
+      "examples": [
+        "que leva filloas",
+        "que levan tortilla de patacas",
+        "que podo usar en lugar de soro de manteiga",
+        "f\u00e1ltame fermento para a receita",
+        "con que podo substitu\u00edr ovo",
+        "para que serve fermento na masa"
+      ]
+    },
+    "it-it": {
+      "name": "Basi di cucina",
+      "description": "Le ricette di tutti i giorni \u2013 pesto, sugo di pomodoro, besciamella \u2013 cosa ci va, e cosa puoi usare quando ti manca qualcosa.",
+      "examples": [
+        "cosa ci va in pesto alla genovese",
+        "cosa c'\u00e8 in sugo di pomodoro",
+        "cosa posso usare al posto di latticello",
+        "mi manca lievito di birra per la ricetta",
+        "con cosa posso sostituire uovo",
+        "a cosa serve lievito di birra nell'impasto"
+      ]
+    },
+    "nb-no": {
+      "name": "Kj\u00f8kkenbasis",
+      "description": "De helt vanlige oppskriftene \u2013 pannekaker, vafler, brun saus \u2013 hva som skal i dem, og hva du kan bruke i stedet n\u00e5r du mangler noe.",
+      "examples": [
+        "hva skal det v\u00e6re i pannekaker",
+        "hva er det i vafler",
+        "hva kan jeg bruke i stedet for kulturmelk",
+        "jeg mangler gj\u00e6r til oppskriften",
+        "hva kan erstatte egg",
+        "hva gj\u00f8r gj\u00e6r i bakst"
+      ]
+    },
+    "nl-nl": {
+      "name": "Keukenbasis",
+      "description": "De heel gewone recepten \u2013 pannenkoeken, gehaktballen, witte saus \u2013 wat erin gaat, en wat je kunt gebruiken als je iets mist.",
+      "examples": [
+        "wat gaat er in pannenkoeken",
+        "wat zit er in poffertjes",
+        "wat kan ik gebruiken in plaats van karnemelk",
+        "ik mis gist voor het recept",
+        "wat kan ei vervangen",
+        "wat doet gist bij het bakken"
+      ]
+    },
+    "pt-br": {
+      "name": "B\u00e1sico da cozinha",
+      "description": "As receitas do dia a dia \u2013 brigadeiro, p\u00e3o de queijo, molho branco \u2013 o que vai nelas, e o que voc\u00ea pode usar quando falta alguma coisa.",
+      "examples": [
+        "o que vai em brigadeiro",
+        "o que vai no p\u00e3o de queijo",
+        "o que posso usar no lugar de buttermilk",
+        "est\u00e1 faltando fermento biol\u00f3gico para a receita",
+        "com o que posso substituir ovo",
+        "para que serve fermento biol\u00f3gico na massa"
+      ]
+    },
+    "pt-pt": {
+      "name": "B\u00e1sico da cozinha",
+      "description": "As receitas do dia a dia \u2013 arroz doce, caldo verde, bechamel \u2013 o que levam, e o que podes usar quando falta alguma coisa.",
+      "examples": [
+        "o que leva arroz doce",
+        "o que levam caldo verde",
+        "o que posso usar em vez de leitelho",
+        "falta-me fermento de padeiro para a receita",
+        "com que posso substituir ovo",
+        "para que serve fermento de padeiro na massa"
+      ]
+    },
+    "sv-se": {
+      "name": "K\u00f6ksgrunder",
+      "description": "De helt vanliga recepten \u2013 pannkakor, k\u00f6ttbullar, bruns\u00e5s \u2013 vad som ska i dem, och vad du kan anv\u00e4nda i st\u00e4llet n\u00e4r n\u00e5got saknas.",
+      "examples": [
+        "vad ska det vara i pannkakor",
+        "vad \u00e4r det i k\u00f6ttbullar",
+        "vad kan jag anv\u00e4nda i st\u00e4llet f\u00f6r k\u00e4rnmj\u00f6lk",
+        "jag saknar j\u00e4st till receptet",
+        "vad kan ers\u00e4tta \u00e4gg",
+        "vad g\u00f6r j\u00e4st i bakverk"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T03:50:23Z",
+  "last_updated": "2026-12-28T09:39:21.758809Z",
+  "pushed_at": "2026-12-28T09:38:28Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T09:39:21.758809Z",
+  "pypi_latest_released": "2026-12-28T09:39:21.758809Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-kitchen-basics.emkay-voice",
+    "channels": {}
+  }
+}

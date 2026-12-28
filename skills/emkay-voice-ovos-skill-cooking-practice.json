@@ -1,0 +1,264 @@
+{
+  "id": "emkay-voice-ovos-skill-cooking-practice",
+  "skill_id": "ovos-skill-cooking-practice.emkay-voice",
+  "name": "Cooking Practice",
+  "description": "Practice everyday food knowledge: what goes in pancakes and gravy, what yeast does, and what to use instead. Learn it, and be quizzed on it.",
+  "examples": [
+    "quiz me on recipes",
+    "quiz me on substitutes",
+    "quiz me on kitchen knowledge",
+    "teach me what goes in pancakes",
+    "teach me some basic dishes",
+    "teach me substitutes",
+    "quiz me on the dishes you taught me"
+  ],
+  "tags": [
+    "cooking",
+    "food",
+    "quiz",
+    "education",
+    "emkay"
+  ],
+  "category": "Education",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-practice/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-cooking-practice",
+  "package_name": "ovos-skill-cooking-practice",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "show_pictures",
+      "type": "checkbox",
+      "label": "Show pictures on the screen"
+    },
+    {
+      "name": "answer_seconds",
+      "type": "number",
+      "label": "Time to think (seconds)"
+    }
+  ],
+  "settings": "fields",
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "pip install ovos-skill-cooking-practice"
+    }
+  ],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Pr\u00e0ctica de cuina",
+      "description": "Practica els coneixements b\u00e0sics de cuina: qu\u00e8 porten la truita i la beixamel, qu\u00e8 fa el llevat i qu\u00e8 pots fer servir en lloc seu. Apr\u00e8n-ho, i fes el q\u00fcestionari.",
+      "examples": [
+        "pregunta'm sobre receptes",
+        "pregunta'm sobre substituts d'ingredients",
+        "pregunta'm sobre coneixements de cuina",
+        "ensenya'm qu\u00e8 porta pa amb tom\u00e0quet",
+        "ensenya'm unes receptes b\u00e0siques",
+        "ensenya'm substituts d'ingredients",
+        "pregunta'm sobre els plats que m'has ensenyat"
+      ]
+    },
+    "da-dk": {
+      "name": "Mad\u00f8velser",
+      "description": "\u00d8v paratviden om mad: hvad der skal i pandekager og brun sovs, hvad g\u00e6ren g\u00f8r, og hvad du kan bruge i stedet. L\u00e6r det, og bliv quizzet i det.",
+      "examples": [
+        "quiz mig i opskrifter",
+        "quiz mig i erstatninger",
+        "quiz mig i k\u00f8kkenviden",
+        "l\u00e6r mig hvad der skal i pandekager",
+        "l\u00e6r mig nogle basisretter",
+        "l\u00e6r mig erstatninger",
+        "quiz mig i de retter du l\u00e6rte mig"
+      ]
+    },
+    "de-de": {
+      "name": "Kochtraining",
+      "description": "\u00dcbe Alltagswissen \u00fcbers Kochen: was in Pfannkuchen und helle So\u00dfe kommt, was die Hefe macht und was du stattdessen nehmen kannst. Lerne es, und lass dich abfragen.",
+      "examples": [
+        "frag mich rezepte ab",
+        "frag mich ab was man ersetzen kann",
+        "frag mich k\u00fcchenwissen ab",
+        "bring mir bei was in Pfannkuchen kommt",
+        "bring mir ein paar grundrezepte bei",
+        "bring mir ersatzzutaten bei",
+        "frag mich die gerichte ab die du mir beigebracht hast"
+      ]
+    },
+    "es-es": {
+      "name": "Pr\u00e1ctica de cocina",
+      "description": "Practica lo b\u00e1sico de la cocina: qu\u00e9 lleva la tortilla o la bechamel, qu\u00e9 hace la levadura y qu\u00e9 puedes usar en su lugar. Apr\u00e9ndelo, y haz el quiz.",
+      "examples": [
+        "preg\u00fantame sobre recetas",
+        "preg\u00fantame sobre sustitutos de ingredientes",
+        "preg\u00fantame sobre conocimientos de cocina",
+        "ens\u00e9\u00f1ame qu\u00e9 lleva tortilla de patatas",
+        "ens\u00e9\u00f1ame unas recetas b\u00e1sicas",
+        "ens\u00e9\u00f1ame sustitutos de ingredientes",
+        "preg\u00fantame sobre los platos que me ense\u00f1aste"
+      ]
+    },
+    "eu-es": {
+      "name": "Sukaldaritza-ariketak",
+      "description": "Landu sukaldeko oinarriak: zer daramaten tortillak eta bexamelak, zer egiten duen legamiak, eta zer erabil dezakezun haren ordez. Ikasi, eta egin galdetegia.",
+      "examples": [
+        "galdetu errezetei buruz",
+        "galdetu osagaien ordezkoei buruz",
+        "galdetu sukaldeko jakintzari buruz",
+        "irakatsi zer daraman patata-tortilla",
+        "irakatsi oinarrizko errezeta batzuk",
+        "irakatsi osagaien ordezkoak",
+        "galdetu irakatsi dizkidazun platerei buruz"
+      ]
+    },
+    "fr-fr": {
+      "name": "Exercices de cuisine",
+      "description": "Exerce tes connaissances de tous les jours en cuisine : ce qu'il y a dans les cr\u00eapes et la b\u00e9chamel, ce que fait la levure, et par quoi remplacer. Apprends, puis fais le quiz.",
+      "examples": [
+        "interroge-moi sur les recettes",
+        "interroge-moi sur les substituts",
+        "interroge-moi sur les bases de la cuisine",
+        "apprends-moi ce qu'il y a dans cr\u00eapes",
+        "apprends-moi des recettes de base",
+        "apprends-moi les substituts",
+        "interroge-moi sur les plats que tu m'as appris"
+      ]
+    },
+    "gl-es": {
+      "name": "Pr\u00e1ctica de coci\u00f1a",
+      "description": "Practica o b\u00e1sico da coci\u00f1a: que levan as filloas e a bechamel, que fai o fermento e que podes usar no seu lugar. Apr\u00e9ndeo, e fai o cuestionario.",
+      "examples": [
+        "preg\u00fantame sobre receitas",
+        "preg\u00fantame sobre substitutos de ingredientes",
+        "preg\u00fantame sobre co\u00f1ecementos de coci\u00f1a",
+        "ens\u00edname que leva filloas",
+        "ens\u00edname unhas receitas b\u00e1sicas",
+        "ens\u00edname substitutos de ingredientes",
+        "preg\u00fantame sobre os pratos que me ensinaches"
+      ]
+    },
+    "it-it": {
+      "name": "Esercizi di cucina",
+      "description": "Allena le conoscenze di tutti i giorni in cucina: cosa va nel pesto e nella besciamella, cosa fa il lievito, e cosa puoi usare al suo posto. Impara, e poi fai il quiz.",
+      "examples": [
+        "interrogami sulle ricette",
+        "interrogami sui sostituti degli ingredienti",
+        "interrogami sulle basi della cucina",
+        "insegnami cosa ci va in pesto alla genovese",
+        "insegnami delle ricette di base",
+        "insegnami i sostituti degli ingredienti",
+        "interrogami sui piatti che mi hai insegnato"
+      ]
+    },
+    "nb-no": {
+      "name": "Mattrening",
+      "description": "\u00d8v p\u00e5 hverdagskunnskap om mat: hva som skal i pannekaker og brun saus, hva gj\u00e6ren gj\u00f8r, og hva du kan bruke i stedet. L\u00e6r det, og bli quizet i det.",
+      "examples": [
+        "quiz meg i oppskrifter",
+        "quiz meg i erstatninger",
+        "quiz meg i kj\u00f8kkenkunnskap",
+        "l\u00e6r meg hva som skal i pannekaker",
+        "l\u00e6r meg noen basisretter",
+        "l\u00e6r meg erstatninger",
+        "quiz meg i rettene du l\u00e6rte meg"
+      ]
+    },
+    "nl-nl": {
+      "name": "Kookoefeningen",
+      "description": "Oefen dagelijkse kennis over eten: wat er in pannenkoeken en witte saus gaat, wat gist doet, en wat je in plaats daarvan kunt nemen. Leer het, en laat je overhoren.",
+      "examples": [
+        "overhoor me over recepten",
+        "overhoor me over vervangers",
+        "overhoor me over keukenkennis",
+        "leer me wat er in pannenkoeken gaat",
+        "leer me een paar basisgerechten",
+        "leer me vervangers",
+        "overhoor me over de gerechten die je me leerde"
+      ]
+    },
+    "pt-br": {
+      "name": "Pr\u00e1tica de cozinha",
+      "description": "Pratique o b\u00e1sico da cozinha: o que vai no brigadeiro e no molho branco, o que o fermento faz e o que usar no lugar. Aprenda, e depois fa\u00e7a o quiz.",
+      "examples": [
+        "me pergunte sobre receitas",
+        "me pergunte sobre substitutos de ingredientes",
+        "me pergunte sobre conhecimentos de cozinha",
+        "me ensine o que vai em brigadeiro",
+        "me ensine umas receitas b\u00e1sicas",
+        "me ensine substitutos de ingredientes",
+        "me pergunte sobre os pratos que voc\u00ea me ensinou"
+      ]
+    },
+    "pt-pt": {
+      "name": "Pr\u00e1tica de cozinha",
+      "description": "Pratica o b\u00e1sico da cozinha: o que leva o arroz doce e o bechamel, o que faz o fermento e o que usar em vez dele. Aprende, e depois faz o quiz.",
+      "examples": [
+        "pergunta-me sobre receitas",
+        "pergunta-me sobre substitutos de ingredientes",
+        "pergunta-me sobre conhecimentos de cozinha",
+        "ensina-me o que leva arroz doce",
+        "ensina-me umas receitas b\u00e1sicas",
+        "ensina-me substitutos de ingredientes",
+        "pergunta-me sobre os pratos que me ensinaste"
+      ]
+    },
+    "sv-se": {
+      "name": "Mattr\u00e4ning",
+      "description": "\u00d6va vardagskunskap om mat: vad som ska i pannkakor och bruns\u00e5s, vad j\u00e4sten g\u00f6r, och vad du kan ta i st\u00e4llet. L\u00e4r dig det, och f\u00e5 fr\u00e5gor om det.",
+      "examples": [
+        "f\u00f6rh\u00f6r mig p\u00e5 recept",
+        "f\u00f6rh\u00f6r mig p\u00e5 ers\u00e4ttningar",
+        "f\u00f6rh\u00f6r mig p\u00e5 k\u00f6kskunskap",
+        "l\u00e4r mig vad det ska vara i pannkakor",
+        "l\u00e4r mig n\u00e5gra basr\u00e4tter",
+        "l\u00e4r mig ers\u00e4ttningar i k\u00f6ket",
+        "f\u00f6rh\u00f6r mig p\u00e5 r\u00e4tterna du l\u00e4rde mig"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T03:59:15Z",
+  "last_updated": "2026-12-28T09:44:44.816420Z",
+  "pushed_at": "2026-12-28T09:43:42Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T09:44:44.816420Z",
+  "pypi_latest_released": "2026-12-28T09:44:44.816420Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-cooking-practice.emkay-voice",
+    "channels": {}
+  }
+}
