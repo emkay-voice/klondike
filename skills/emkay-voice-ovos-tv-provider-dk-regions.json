@@ -1,21 +1,20 @@
 {
   "id": "emkay-voice-ovos-tv-provider-dk-regions",
-  "skill_id": null,
-  "name": "ovos-tv-provider-dk-regions",
-  "description": "Danish regional television, live, for ovos-skill-tv: TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 \u00d8stjylland. Off until you have read the terms and turn it on",
-  "examples": [],
+  "skill_id": "ovos-tv-provider-dk-regions.emkay-voice",
+  "name": "Danish regional TV",
+  "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd and TV2 \u00d8stjylland, live. Only in Denmark.",
+  "examples": [
+    "play TV 2 Fyn"
+  ],
   "tags": [
-    "danish",
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
-    "television"
+    "television",
+    "tv guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dk-regions/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#827717",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-tv-provider-dk-regions",
   "package_name": "ovos-tv-provider-dk-regions",
   "pypi_version": "0.1.0a2",
@@ -37,12 +36,119 @@
   "settings": null,
   "gui": null,
   "setup_notes": [],
-  "languages": [],
-  "locale_content": {},
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Televisions regionals daneses",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd i TV2 \u00d8stjylland, en directe. Nom\u00e9s a Dinamarca.",
+      "examples": [
+        "posa TV 2 Fyn"
+      ]
+    },
+    "da-dk": {
+      "name": "Danske regioner",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd og TV2 \u00d8stjylland, live. Kun i Danmark.",
+      "examples": [
+        "spil TV 2 Fyn"
+      ]
+    },
+    "de-de": {
+      "name": "D\u00e4nisches Regionalfernsehen",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd und TV2 \u00d8stjylland, live. Nur in D\u00e4nemark.",
+      "examples": [
+        "spiele TV 2 Fyn"
+      ]
+    },
+    "es-es": {
+      "name": "Televisiones regionales danesas",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd y TV2 \u00d8stjylland, en directo. Solo en Dinamarca.",
+      "examples": [
+        "pon TV 2 Fyn"
+      ]
+    },
+    "eu-es": {
+      "name": "Danimarkako eskualdeko telebistak",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd eta TV2 \u00d8stjylland, zuzenean. Danimarkan bakarrik.",
+      "examples": [
+        "jarri TV 2 Fyn"
+      ]
+    },
+    "fr-fr": {
+      "name": "T\u00e9l\u00e9s r\u00e9gionales danoises",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd et TV2 \u00d8stjylland, en direct. Uniquement au Danemark.",
+      "examples": [
+        "mets TV 2 Fyn"
+      ]
+    },
+    "gl-es": {
+      "name": "Televisi\u00f3ns rexionais danesas",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, en directo. S\u00f3 en Dinamarca.",
+      "examples": [
+        "pon TV 2 Fyn"
+      ]
+    },
+    "it-it": {
+      "name": "TV regionali danesi",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, in diretta. Solo in Danimarca.",
+      "examples": [
+        "metti TV 2 Fyn"
+      ]
+    },
+    "nb-no": {
+      "name": "Danske regionkanaler",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd og TV2 \u00d8stjylland, direkte. Bare i Danmark.",
+      "examples": [
+        "spill TV 2 Fyn"
+      ]
+    },
+    "nl-nl": {
+      "name": "Deense regionale tv",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd en TV2 \u00d8stjylland, live. Alleen in Denemarken.",
+      "examples": [
+        "speel TV 2 Fyn af"
+      ]
+    },
+    "pt-br": {
+      "name": "TVs regionais dinamarquesas",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, ao vivo. S\u00f3 na Dinamarca.",
+      "examples": [
+        "toque TV 2 Fyn"
+      ]
+    },
+    "pt-pt": {
+      "name": "Televis\u00f5es regionais dinamarquesas",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, em direto. S\u00f3 na Dinamarca.",
+      "examples": [
+        "toca TV 2 Fyn"
+      ]
+    },
+    "sv-se": {
+      "name": "Dansk regional-tv",
+      "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd och TV2 \u00d8stjylland, live. Bara i Danmark.",
+      "examples": [
+        "spela TV 2 Fyn"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T21:19:08Z",
-  "last_updated": "2026-12-27T21:39:28.078772Z",
-  "pushed_at": "2026-12-28T16:22:22Z",
+  "last_updated": "2026-12-28T17:11:03.734926Z",
+  "pushed_at": "2026-12-28T17:20:04Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a2",

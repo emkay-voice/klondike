@@ -1,0 +1,154 @@
+{
+  "id": "emkay-voice-ovos-tv-provider-ebc",
+  "skill_id": "ovos-tv-provider-ebc.emkay-voice",
+  "name": "EBC (Brasil)",
+  "description": "TV Brasil, Canal Gov and Canal Educa\u00e7\u00e3o from Brazil's public broadcaster, live.",
+  "examples": [
+    "play TV Brasil"
+  ],
+  "tags": [
+    "emkay",
+    "television",
+    "tv guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-ebc/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-tv-provider-ebc",
+  "package_name": "ovos-tv-provider-ebc",
+  "pypi_version": null,
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 2,
+  "component_type": "TV Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": false,
+  "has_release": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov i Canal Educa\u00e7\u00e3o, de la televisi\u00f3 p\u00fablica del Brasil, en directe.",
+      "examples": [
+        "posa TV Brasil"
+      ]
+    },
+    "da-dk": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov og Canal Educa\u00e7\u00e3o fra Brasiliens public service-station, live.",
+      "examples": [
+        "spil TV Brasil"
+      ]
+    },
+    "de-de": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov und Canal Educa\u00e7\u00e3o vom \u00f6ffentlichen Sender Brasiliens, live.",
+      "examples": [
+        "spiele TV Brasil"
+      ]
+    },
+    "es-es": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov y Canal Educa\u00e7\u00e3o, de la televisi\u00f3n p\u00fablica de Brasil, en directo.",
+      "examples": [
+        "pon TV Brasil"
+      ]
+    },
+    "eu-es": {
+      "name": "EBC (Brasil)",
+      "description": "Brasilgo telebista publikoaren TV Brasil, Canal Gov eta Canal Educa\u00e7\u00e3o, zuzenean.",
+      "examples": [
+        "jarri TV Brasil"
+      ]
+    },
+    "fr-fr": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov et Canal Educa\u00e7\u00e3o, de la t\u00e9l\u00e9vision publique br\u00e9silienne, en direct.",
+      "examples": [
+        "mets TV Brasil"
+      ]
+    },
+    "gl-es": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o, da televisi\u00f3n p\u00fablica do Brasil, en directo.",
+      "examples": [
+        "pon TV Brasil"
+      ]
+    },
+    "it-it": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o della televisione pubblica brasiliana, in diretta.",
+      "examples": [
+        "metti TV Brasil"
+      ]
+    },
+    "nb-no": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov og Canal Educa\u00e7\u00e3o fra Brasils allmennkringkaster, direkte.",
+      "examples": [
+        "spill TV Brasil"
+      ]
+    },
+    "nl-nl": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov en Canal Educa\u00e7\u00e3o van de Braziliaanse publieke omroep, live.",
+      "examples": [
+        "speel TV Brasil af"
+      ]
+    },
+    "pt-br": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o, da televis\u00e3o p\u00fablica do Brasil, ao vivo.",
+      "examples": [
+        "toque TV Brasil"
+      ]
+    },
+    "pt-pt": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o, da televis\u00e3o p\u00fablica do Brasil, em direto.",
+      "examples": [
+        "toca TV Brasil"
+      ]
+    },
+    "sv-se": {
+      "name": "EBC (Brasil)",
+      "description": "TV Brasil, Canal Gov och Canal Educa\u00e7\u00e3o fr\u00e5n Brasiliens public service-bolag, live.",
+      "examples": [
+        "spela TV Brasil"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T17:19:27Z",
+  "last_updated": "2026-12-28T17:19:33Z",
+  "pushed_at": "2026-12-28T17:19:33Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

@@ -2383,6 +2383,164 @@
     "is_recently_updated": true
   },
   {
+    "id": "emkay-voice-ovos-tv-provider-archive",
+    "skill_id": "ovos-tv-provider-archive.emkay-voice",
+    "name": "Archive TV",
+    "description": "Old films, cartoons and silent comedy from the Internet Archive, chosen by hand and free to show.",
+    "examples": [
+      "play Big Buck Bunny"
+    ],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-archive/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-archive",
+    "package_name": "ovos-tv-provider-archive",
+    "pypi_version": "0.1.0a6",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "TV d\u2019arxiu",
+        "description": "Pel\u00b7l\u00edcules antigues, dibuixos animats i cinema mut de l\u2019Internet Archive, triats a m\u00e0 i lliures de mostrar.",
+        "examples": [
+          "posa Big Buck Bunny"
+        ]
+      },
+      "da-dk": {
+        "name": "Arkiv-TV",
+        "description": "Gamle film, tegnefilm og stumfilm fra Internet Archive, valgt i h\u00e5nden og frie at vise.",
+        "examples": [
+          "spil Big Buck Bunny"
+        ]
+      },
+      "de-de": {
+        "name": "Archiv-TV",
+        "description": "Alte Filme, Zeichentrick und Stummfilme aus dem Internet Archive, von Hand ausgesucht und frei zu zeigen.",
+        "examples": [
+          "spiele Big Buck Bunny"
+        ]
+      },
+      "es-es": {
+        "name": "TV de archivo",
+        "description": "Pel\u00edculas antiguas, dibujos animados y cine mudo del Internet Archive, elegidos a mano y libres para mostrar.",
+        "examples": [
+          "pon Big Buck Bunny"
+        ]
+      },
+      "eu-es": {
+        "name": "Artxiboko telebista",
+        "description": "Internet Archive-ko film zaharrak, marrazki bizidunak eta zinema mutua, eskuz aukeratuak eta erakusteko libreak.",
+        "examples": [
+          "jarri Big Buck Bunny"
+        ]
+      },
+      "fr-fr": {
+        "name": "T\u00e9l\u00e9 des archives",
+        "description": "Vieux films, dessins anim\u00e9s et films muets de l\u2019Internet Archive, choisis \u00e0 la main et libres de diffusion.",
+        "examples": [
+          "mets Big Buck Bunny"
+        ]
+      },
+      "gl-es": {
+        "name": "TV de arquivo",
+        "description": "Pel\u00edculas antigas, debuxos animados e cine mudo do Internet Archive, escollidos a man e libres para amosar.",
+        "examples": [
+          "pon Big Buck Bunny"
+        ]
+      },
+      "it-it": {
+        "name": "TV d\u2019archivio",
+        "description": "Vecchi film, cartoni animati e comiche mute dall\u2019Internet Archive, scelti a mano e liberi da mostrare.",
+        "examples": [
+          "metti Big Buck Bunny"
+        ]
+      },
+      "nb-no": {
+        "name": "Arkiv-TV",
+        "description": "Gamle filmer, tegnefilmer og stumfilm fra Internet Archive, valgt for h\u00e5nd og frie \u00e5 vise.",
+        "examples": [
+          "spill Big Buck Bunny"
+        ]
+      },
+      "nl-nl": {
+        "name": "Archief-tv",
+        "description": "Oude films, tekenfilms en stomme films uit het Internet Archive, met de hand gekozen en vrij te vertonen.",
+        "examples": [
+          "speel Big Buck Bunny af"
+        ]
+      },
+      "pt-br": {
+        "name": "TV de arquivo",
+        "description": "Filmes antigos, desenhos animados e cinema mudo do Internet Archive, escolhidos \u00e0 m\u00e3o e livres para exibir.",
+        "examples": [
+          "toque Big Buck Bunny"
+        ]
+      },
+      "pt-pt": {
+        "name": "TV de arquivo",
+        "description": "Filmes antigos, desenhos animados e cinema mudo do Internet Archive, escolhidos \u00e0 m\u00e3o e livres para mostrar.",
+        "examples": [
+          "toca Big Buck Bunny"
+        ]
+      },
+      "sv-se": {
+        "name": "Arkiv-tv",
+        "description": "Gamla filmer, tecknat och stumfilm fr\u00e5n Internet Archive, handplockade och fria att visa.",
+        "examples": [
+          "spela Big Buck Bunny"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T13:04:54Z",
+    "last_updated": "2026-12-28T17:09:50.682422Z",
+    "pushed_at": "2026-12-28T17:20:09Z",
+    "is_new_repo": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a6",
+    "pypi_released": "2026-12-28T17:09:50.682422Z",
+    "pypi_latest_released": "2026-12-28T17:09:50.682422Z",
+    "requires_python": ">=3.10"
+  },
+  {
     "id": "emkay-voice-ovos-skill-arxiv-papers",
     "skill_id": "ovos-skill-arxiv-papers.emkay-voice",
     "name": "arXiv Papers (provider)",
@@ -9740,6 +9898,164 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-tv-provider-dk-regions",
+    "skill_id": "ovos-tv-provider-dk-regions.emkay-voice",
+    "name": "Danish regional TV",
+    "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd and TV2 \u00d8stjylland, live. Only in Denmark.",
+    "examples": [
+      "play TV 2 Fyn"
+    ],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dk-regions/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-dk-regions",
+    "package_name": "ovos-tv-provider-dk-regions",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Televisions regionals daneses",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd i TV2 \u00d8stjylland, en directe. Nom\u00e9s a Dinamarca.",
+        "examples": [
+          "posa TV 2 Fyn"
+        ]
+      },
+      "da-dk": {
+        "name": "Danske regioner",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd og TV2 \u00d8stjylland, live. Kun i Danmark.",
+        "examples": [
+          "spil TV 2 Fyn"
+        ]
+      },
+      "de-de": {
+        "name": "D\u00e4nisches Regionalfernsehen",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd und TV2 \u00d8stjylland, live. Nur in D\u00e4nemark.",
+        "examples": [
+          "spiele TV 2 Fyn"
+        ]
+      },
+      "es-es": {
+        "name": "Televisiones regionales danesas",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd y TV2 \u00d8stjylland, en directo. Solo en Dinamarca.",
+        "examples": [
+          "pon TV 2 Fyn"
+        ]
+      },
+      "eu-es": {
+        "name": "Danimarkako eskualdeko telebistak",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd eta TV2 \u00d8stjylland, zuzenean. Danimarkan bakarrik.",
+        "examples": [
+          "jarri TV 2 Fyn"
+        ]
+      },
+      "fr-fr": {
+        "name": "T\u00e9l\u00e9s r\u00e9gionales danoises",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd et TV2 \u00d8stjylland, en direct. Uniquement au Danemark.",
+        "examples": [
+          "mets TV 2 Fyn"
+        ]
+      },
+      "gl-es": {
+        "name": "Televisi\u00f3ns rexionais danesas",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, en directo. S\u00f3 en Dinamarca.",
+        "examples": [
+          "pon TV 2 Fyn"
+        ]
+      },
+      "it-it": {
+        "name": "TV regionali danesi",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, in diretta. Solo in Danimarca.",
+        "examples": [
+          "metti TV 2 Fyn"
+        ]
+      },
+      "nb-no": {
+        "name": "Danske regionkanaler",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd og TV2 \u00d8stjylland, direkte. Bare i Danmark.",
+        "examples": [
+          "spill TV 2 Fyn"
+        ]
+      },
+      "nl-nl": {
+        "name": "Deense regionale tv",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd en TV2 \u00d8stjylland, live. Alleen in Denemarken.",
+        "examples": [
+          "speel TV 2 Fyn af"
+        ]
+      },
+      "pt-br": {
+        "name": "TVs regionais dinamarquesas",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, ao vivo. S\u00f3 na Dinamarca.",
+        "examples": [
+          "toque TV 2 Fyn"
+        ]
+      },
+      "pt-pt": {
+        "name": "Televis\u00f5es regionais dinamarquesas",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd e TV2 \u00d8stjylland, em direto. S\u00f3 na Dinamarca.",
+        "examples": [
+          "toca TV 2 Fyn"
+        ]
+      },
+      "sv-se": {
+        "name": "Dansk regional-tv",
+        "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd och TV2 \u00d8stjylland, live. Bara i Danmark.",
+        "examples": [
+          "spela TV 2 Fyn"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T21:19:08Z",
+    "last_updated": "2026-12-28T17:11:03.734926Z",
+    "pushed_at": "2026-12-28T17:20:04Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-28T17:11:03.734926Z",
+    "pypi_latest_released": "2026-12-28T17:11:03.734926Z",
+    "requires_python": ">=3.10"
+  },
+  {
     "id": "emkay-voice-ovos-radio-provider-dr",
     "skill_id": "ovos-radio-provider-dr.emkay-voice",
     "name": "Danmarks Radio",
@@ -11512,6 +11828,164 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-tv-provider-dr",
+    "skill_id": "ovos-tv-provider-dr.emkay-voice",
+    "name": "DR TV",
+    "description": "DR1, DR2 and DR Ramasjang from Danmarks Radio, live. Only in Denmark.",
+    "examples": [
+      "play DR1"
+    ],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dr/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-dr",
+    "package_name": "ovos-tv-provider-dr",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "DR TV",
+        "description": "DR1, DR2 i DR Ramasjang de Danmarks Radio, en directe. Nom\u00e9s a Dinamarca.",
+        "examples": [
+          "posa DR1"
+        ]
+      },
+      "da-dk": {
+        "name": "DR TV",
+        "description": "DR1, DR2 og DR Ramasjang, live. Kun i Danmark.",
+        "examples": [
+          "spil DR1"
+        ]
+      },
+      "de-de": {
+        "name": "DR TV",
+        "description": "DR1, DR2 und DR Ramasjang von Danmarks Radio, live. Nur in D\u00e4nemark.",
+        "examples": [
+          "spiele DR1"
+        ]
+      },
+      "es-es": {
+        "name": "DR TV",
+        "description": "DR1, DR2 y DR Ramasjang de Danmarks Radio, en directo. Solo en Dinamarca.",
+        "examples": [
+          "pon DR1"
+        ]
+      },
+      "eu-es": {
+        "name": "DR TV",
+        "description": "Danmarks Radioren DR1, DR2 eta DR Ramasjang, zuzenean. Danimarkan bakarrik.",
+        "examples": [
+          "jarri DR1"
+        ]
+      },
+      "fr-fr": {
+        "name": "DR TV",
+        "description": "DR1, DR2 et DR Ramasjang de Danmarks Radio, en direct. Uniquement au Danemark.",
+        "examples": [
+          "mets DR1"
+        ]
+      },
+      "gl-es": {
+        "name": "DR TV",
+        "description": "DR1, DR2 e DR Ramasjang de Danmarks Radio, en directo. S\u00f3 en Dinamarca.",
+        "examples": [
+          "pon DR1"
+        ]
+      },
+      "it-it": {
+        "name": "DR TV",
+        "description": "DR1, DR2 e DR Ramasjang di Danmarks Radio, in diretta. Solo in Danimarca.",
+        "examples": [
+          "metti DR1"
+        ]
+      },
+      "nb-no": {
+        "name": "DR TV",
+        "description": "DR1, DR2 og DR Ramasjang fra Danmarks Radio, direkte. Bare i Danmark.",
+        "examples": [
+          "spill DR1"
+        ]
+      },
+      "nl-nl": {
+        "name": "DR TV",
+        "description": "DR1, DR2 en DR Ramasjang van Danmarks Radio, live. Alleen in Denemarken.",
+        "examples": [
+          "speel DR1 af"
+        ]
+      },
+      "pt-br": {
+        "name": "DR TV",
+        "description": "DR1, DR2 e DR Ramasjang da Danmarks Radio, ao vivo. S\u00f3 na Dinamarca.",
+        "examples": [
+          "toque DR1"
+        ]
+      },
+      "pt-pt": {
+        "name": "DR TV",
+        "description": "DR1, DR2 e DR Ramasjang da Danmarks Radio, em direto. S\u00f3 na Dinamarca.",
+        "examples": [
+          "toca DR1"
+        ]
+      },
+      "sv-se": {
+        "name": "DR TV",
+        "description": "DR1, DR2 och DR Ramasjang fr\u00e5n Danmarks Radio, live. Bara i Danmark.",
+        "examples": [
+          "spela DR1"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T18:06:08Z",
+    "last_updated": "2026-12-28T17:10:19.226615Z",
+    "pushed_at": "2026-12-28T17:20:02Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-28T17:10:19.226615Z",
+    "pypi_latest_released": "2026-12-28T17:10:19.226615Z",
+    "requires_python": ">=3.10"
+  },
+  {
     "id": "emkay-voice-ovos-skill-drawing",
     "skill_id": "ovos-skill-drawing.emkay-voice",
     "name": "Draw and Guess",
@@ -11939,6 +12413,160 @@
     "pypi_released": "2026-12-28T15:40:16.138050Z",
     "pypi_latest_released": "2026-12-28T15:40:16.138050Z",
     "requires_python": ">=3.10"
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-ebc",
+    "skill_id": "ovos-tv-provider-ebc.emkay-voice",
+    "name": "EBC (Brasil)",
+    "description": "TV Brasil, Canal Gov and Canal Educa\u00e7\u00e3o from Brazil's public broadcaster, live.",
+    "examples": [
+      "play TV Brasil"
+    ],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-ebc/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-ebc",
+    "package_name": "ovos-tv-provider-ebc",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov i Canal Educa\u00e7\u00e3o, de la televisi\u00f3 p\u00fablica del Brasil, en directe.",
+        "examples": [
+          "posa TV Brasil"
+        ]
+      },
+      "da-dk": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov og Canal Educa\u00e7\u00e3o fra Brasiliens public service-station, live.",
+        "examples": [
+          "spil TV Brasil"
+        ]
+      },
+      "de-de": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov und Canal Educa\u00e7\u00e3o vom \u00f6ffentlichen Sender Brasiliens, live.",
+        "examples": [
+          "spiele TV Brasil"
+        ]
+      },
+      "es-es": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov y Canal Educa\u00e7\u00e3o, de la televisi\u00f3n p\u00fablica de Brasil, en directo.",
+        "examples": [
+          "pon TV Brasil"
+        ]
+      },
+      "eu-es": {
+        "name": "EBC (Brasil)",
+        "description": "Brasilgo telebista publikoaren TV Brasil, Canal Gov eta Canal Educa\u00e7\u00e3o, zuzenean.",
+        "examples": [
+          "jarri TV Brasil"
+        ]
+      },
+      "fr-fr": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov et Canal Educa\u00e7\u00e3o, de la t\u00e9l\u00e9vision publique br\u00e9silienne, en direct.",
+        "examples": [
+          "mets TV Brasil"
+        ]
+      },
+      "gl-es": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o, da televisi\u00f3n p\u00fablica do Brasil, en directo.",
+        "examples": [
+          "pon TV Brasil"
+        ]
+      },
+      "it-it": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o della televisione pubblica brasiliana, in diretta.",
+        "examples": [
+          "metti TV Brasil"
+        ]
+      },
+      "nb-no": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov og Canal Educa\u00e7\u00e3o fra Brasils allmennkringkaster, direkte.",
+        "examples": [
+          "spill TV Brasil"
+        ]
+      },
+      "nl-nl": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov en Canal Educa\u00e7\u00e3o van de Braziliaanse publieke omroep, live.",
+        "examples": [
+          "speel TV Brasil af"
+        ]
+      },
+      "pt-br": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o, da televis\u00e3o p\u00fablica do Brasil, ao vivo.",
+        "examples": [
+          "toque TV Brasil"
+        ]
+      },
+      "pt-pt": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov e Canal Educa\u00e7\u00e3o, da televis\u00e3o p\u00fablica do Brasil, em direto.",
+        "examples": [
+          "toca TV Brasil"
+        ]
+      },
+      "sv-se": {
+        "name": "EBC (Brasil)",
+        "description": "TV Brasil, Canal Gov och Canal Educa\u00e7\u00e3o fr\u00e5n Brasiliens public service-bolag, live.",
+        "examples": [
+          "spela TV Brasil"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-28T17:19:27Z",
+    "last_updated": "2026-12-28T17:19:33Z",
+    "pushed_at": "2026-12-28T17:19:33Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
   },
   {
     "id": "emkay-voice-emkay",
@@ -22013,8 +22641,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-18T20:54:26Z",
-    "last_updated": "2026-12-28T16:57:34Z",
-    "pushed_at": "2026-12-28T16:57:34Z",
+    "last_updated": "2026-12-28T17:14:22Z",
+    "pushed_at": "2026-12-28T17:14:22Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -36693,7 +37321,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-28T16:21:57Z",
     "last_updated": "2026-12-28T17:04:42.846553Z",
-    "pushed_at": "2026-12-28T16:58:41Z",
+    "pushed_at": "2026-12-28T17:20:23Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.1.0a1",
@@ -53034,7 +53662,7 @@
     "last_updated": "2026-12-26T05:14:17.154433Z",
     "pushed_at": "2026-12-26T05:14:06Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "1.20.1a2",
     "pypi_released": "2026-12-26T05:14:17.154433Z",
     "pypi_latest_released": "2026-12-26T05:14:17.154433Z",
@@ -53139,7 +53767,7 @@
     "last_updated": "2026-12-25T17:45:51Z",
     "pushed_at": "2026-12-25T17:45:51Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "OpenVoiceOS-ovos-start-launcher",
@@ -53195,7 +53823,7 @@
     "last_updated": "2026-12-25T18:10:17Z",
     "pushed_at": "2026-12-25T18:10:17Z",
     "is_new_repo": false,
-    "is_recently_updated": false
+    "is_recently_updated": true
   },
   {
     "id": "timonvanhasselt-ovos-stt-plugin-apple",
@@ -57921,451 +58549,6 @@
     "requires_python": ">=3.9"
   },
   {
-    "id": "emkay-voice-ovos-tv-provider-archive",
-    "skill_id": null,
-    "name": "ovos-tv-provider-archive",
-    "description": "Old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made. Made for Emkay, works on any OpenVoiceOS",
-    "examples": [],
-    "tags": [
-      "cartoons",
-      "emkay",
-      "internet-archive",
-      "nasa",
-      "openvoiceos",
-      "ovos",
-      "ovos-plugin",
-      "public-domain",
-      "silent-film",
-      "television"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-archive/main/icon.png",
-    "icon_source": "readme",
-    "icon_color": "#B71C1C",
-    "source": "https://github.com/emkay-voice/ovos-tv-provider-archive",
-    "package_name": "ovos-tv-provider-archive",
-    "pypi_version": "0.1.0a6",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 1,
-    "component_type": "TV Source Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 1,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": "page",
-    "gui": null,
-    "setup_notes": [],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "eu-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nb-no",
-      "nl-nl",
-      "pt-br",
-      "pt-pt",
-      "sv-se"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T13:04:54Z",
-    "last_updated": "2026-12-27T15:05:58.891872Z",
-    "pushed_at": "2026-12-28T16:22:09Z",
-    "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.0a6",
-    "pypi_released": "2026-12-28T17:09:50.682422Z",
-    "pypi_latest_released": "2026-12-28T17:09:50.682422Z",
-    "requires_python": ">=3.10"
-  },
-  {
-    "id": "emkay-voice-ovos-tv-provider-dk-regions",
-    "skill_id": null,
-    "name": "ovos-tv-provider-dk-regions",
-    "description": "Danish regional television, live, for ovos-skill-tv: TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 \u00d8stjylland. Off until you have read the terms and turn it on",
-    "examples": [],
-    "tags": [
-      "danish",
-      "emkay",
-      "openvoiceos",
-      "ovos",
-      "ovos-plugin",
-      "television"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dk-regions/main/icon.png",
-    "icon_source": "readme",
-    "icon_color": "#827717",
-    "source": "https://github.com/emkay-voice/ovos-tv-provider-dk-regions",
-    "package_name": "ovos-tv-provider-dk-regions",
-    "pypi_version": "0.1.0a2",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 1,
-    "component_type": "TV Source Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T21:19:08Z",
-    "last_updated": "2026-12-27T21:39:28.078772Z",
-    "pushed_at": "2026-12-28T16:22:22Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.1.0a2",
-    "pypi_released": "2026-12-28T17:11:03.734926Z",
-    "pypi_latest_released": "2026-12-28T17:11:03.734926Z",
-    "requires_python": ">=3.10"
-  },
-  {
-    "id": "emkay-voice-ovos-tv-provider-dr",
-    "skill_id": null,
-    "name": "ovos-tv-provider-dr",
-    "description": "DR1, DR2 and DR Ramasjang, live and in Denmark, for ovos-skill-tv. Off until you have read DR's terms and turn it on. Not made by DR",
-    "examples": [],
-    "tags": [
-      "danish",
-      "emkay",
-      "openvoiceos",
-      "ovos",
-      "ovos-plugin",
-      "television"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dr/main/icon.png",
-    "icon_source": "readme",
-    "icon_color": "#827717",
-    "source": "https://github.com/emkay-voice/ovos-tv-provider-dr",
-    "package_name": "ovos-tv-provider-dr",
-    "pypi_version": "0.1.0a1",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 1,
-    "component_type": "TV Source Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [],
-    "languages": [],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T18:06:08Z",
-    "last_updated": "2026-12-27T18:12:54.065787Z",
-    "pushed_at": "2026-12-28T16:22:20Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.1.0a1",
-    "pypi_released": "2026-12-27T18:12:54.065787Z",
-    "pypi_latest_released": "2026-12-27T18:12:54.065787Z",
-    "requires_python": ">=3.10"
-  },
-  {
-    "id": "emkay-voice-ovos-tv-provider-peertube",
-    "skill_id": null,
-    "name": "ovos-tv-provider-peertube",
-    "description": "Follow channels and playlists on any PeerTube server as television channels, for ovos-skill-tv, in the server's own player. Made for Emkay, works on any OpenVoiceOS",
-    "examples": [],
-    "tags": [
-      "emkay",
-      "fediverse",
-      "openvoiceos",
-      "ovos",
-      "ovos-plugin",
-      "peertube",
-      "television"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-peertube/main/icon.png",
-    "icon_source": "readme",
-    "icon_color": "#BF360C",
-    "source": "https://github.com/emkay-voice/ovos-tv-provider-peertube",
-    "package_name": "ovos-tv-provider-peertube",
-    "pypi_version": "0.1.0a2",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 1,
-    "component_type": "TV Source Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": "page",
-    "gui": null,
-    "setup_notes": [],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "eu-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nb-no",
-      "nl-nl",
-      "pt-br",
-      "pt-pt",
-      "sv-se"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T20:08:22Z",
-    "last_updated": "2026-12-27T20:47:09.524240Z",
-    "pushed_at": "2026-12-28T16:22:13Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.1.0a2",
-    "pypi_released": "2026-12-28T17:10:02.163934Z",
-    "pypi_latest_released": "2026-12-28T17:10:02.163934Z",
-    "requires_python": ">=3.10"
-  },
-  {
-    "id": "emkay-voice-ovos-tv-provider-public",
-    "skill_id": null,
-    "name": "ovos-tv-provider-public",
-    "description": "The United Nations' and the European Union's own television, for ovos-skill-tv. Made for Emkay, works on any OpenVoiceOS",
-    "examples": [],
-    "tags": [
-      "emkay",
-      "european-union",
-      "openvoiceos",
-      "ovos",
-      "ovos-plugin",
-      "television",
-      "united-nations"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-public/main/icon.png",
-    "icon_source": "readme",
-    "icon_color": "#006978",
-    "source": "https://github.com/emkay-voice/ovos-tv-provider-public",
-    "package_name": "ovos-tv-provider-public",
-    "pypi_version": "0.1.0a2",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 1,
-    "component_type": "TV Source Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": null,
-    "setup_notes": [],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "eu-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nb-no",
-      "nl-nl",
-      "pt-br",
-      "pt-pt",
-      "sv-se"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T15:00:53Z",
-    "last_updated": "2026-12-27T15:12:12.662102Z",
-    "pushed_at": "2026-12-28T16:22:11Z",
-    "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.0a2",
-    "pypi_released": "2026-12-28T17:09:47.437334Z",
-    "pypi_latest_released": "2026-12-28T17:09:47.437334Z",
-    "requires_python": ">=3.10"
-  },
-  {
-    "id": "emkay-voice-ovos-tv-provider-twitch",
-    "skill_id": null,
-    "name": "ovos-tv-provider-twitch",
-    "description": "Follow Twitch channels as television channels, live, for ovos-skill-tv, in Twitch's own player. Off until you have read Twitch's conditions and turn it on",
-    "examples": [],
-    "tags": [
-      "emkay",
-      "openvoiceos",
-      "ovos",
-      "ovos-plugin",
-      "television",
-      "twitch"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-twitch/main/icon.png",
-    "icon_source": "readme",
-    "icon_color": "#7E57C2",
-    "source": "https://github.com/emkay-voice/ovos-tv-provider-twitch",
-    "package_name": "ovos-tv-provider-twitch",
-    "pypi_version": "0.1.0a1",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 1,
-    "component_type": "TV Source Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": "page",
-    "gui": null,
-    "setup_notes": [],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "eu-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nb-no",
-      "nl-nl",
-      "pt-br",
-      "pt-pt",
-      "sv-se"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T20:08:31Z",
-    "last_updated": "2026-12-27T20:44:27.751200Z",
-    "pushed_at": "2026-12-28T16:22:15Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
-    "pypi_latest": "0.1.0a1",
-    "pypi_released": "2026-12-27T20:44:27.751200Z",
-    "pypi_latest_released": "2026-12-27T20:44:27.751200Z",
-    "requires_python": ">=3.10"
-  },
-  {
-    "id": "emkay-voice-ovos-tv-provider-youtube",
-    "skill_id": null,
-    "name": "ovos-tv-provider-youtube",
-    "description": "Follow YouTube channels as television channels, for ovos-skill-tv: the newest videos one after the other, in YouTube's own player. Made for Emkay, works on any OpenVoiceOS",
-    "examples": [],
-    "tags": [
-      "emkay",
-      "openvoiceos",
-      "ovos",
-      "ovos-plugin",
-      "television",
-      "youtube"
-    ],
-    "category": "Other",
-    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-youtube/main/icon.png",
-    "icon_source": "readme",
-    "icon_color": "#5E35B1",
-    "source": "https://github.com/emkay-voice/ovos-tv-provider-youtube",
-    "package_name": "ovos-tv-provider-youtube",
-    "pypi_version": "0.1.0a4",
-    "license": "Apache-2.0",
-    "archived": false,
-    "author": "emkay-voice",
-    "tier": 1,
-    "component_type": "TV Source Plugin",
-    "type_group": "Plugin",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": true,
-    "has_release": true,
-    "pipeline": null,
-    "connectivity": "online",
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": "page",
-    "gui": null,
-    "setup_notes": [],
-    "languages": [
-      "ca-es",
-      "da-dk",
-      "de-de",
-      "en-us",
-      "es-es",
-      "eu-es",
-      "fr-fr",
-      "gl-es",
-      "it-it",
-      "nb-no",
-      "nl-nl",
-      "pt-br",
-      "pt-pt",
-      "sv-se"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-12-27T16:01:33Z",
-    "last_updated": "2026-12-27T19:14:29.962897Z",
-    "pushed_at": "2026-12-28T16:22:18Z",
-    "is_new_repo": true,
-    "is_recently_updated": false,
-    "pypi_latest": "0.1.0a4",
-    "pypi_released": "2026-12-28T17:10:15.903657Z",
-    "pypi_latest_released": "2026-12-28T17:10:15.903657Z",
-    "requires_python": ">=3.10"
-  },
-  {
     "id": "OpenVoiceOS-ovos-ui-enclosure-protocol",
     "skill_id": null,
     "name": "ovos-ui-enclosure-protocol",
@@ -60635,6 +60818,160 @@
     "is_recently_updated": false
   },
   {
+    "id": "emkay-voice-ovos-tv-provider-parliaments",
+    "skill_id": "ovos-tv-provider-parliaments.emkay-voice",
+    "name": "Parliaments",
+    "description": "The parliaments of Ireland, the Netherlands, Italy, Spain, New Zealand, Brazil and Chile, live.",
+    "examples": [
+      "play Oireachtas TV"
+    ],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-parliaments/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-parliaments",
+    "package_name": "ovos-tv-provider-parliaments",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Parlaments",
+        "description": "Els parlaments d\u2019Irlanda, els Pa\u00efsos Baixos, It\u00e0lia, Espanya, Nova Zelanda, el Brasil i Xile, en directe.",
+        "examples": [
+          "posa Oireachtas TV"
+        ]
+      },
+      "da-dk": {
+        "name": "Parlamenter",
+        "description": "Parlamenterne i Irland, Holland, Italien, Spanien, New Zealand, Brasilien og Chile, live.",
+        "examples": [
+          "spil Oireachtas TV"
+        ]
+      },
+      "de-de": {
+        "name": "Parlamente",
+        "description": "Die Parlamente von Irland, den Niederlanden, Italien, Spanien, Neuseeland, Brasilien und Chile, live.",
+        "examples": [
+          "spiele Oireachtas TV"
+        ]
+      },
+      "es-es": {
+        "name": "Parlamentos",
+        "description": "Los parlamentos de Irlanda, Pa\u00edses Bajos, Italia, Espa\u00f1a, Nueva Zelanda, Brasil y Chile, en directo.",
+        "examples": [
+          "pon Oireachtas TV"
+        ]
+      },
+      "eu-es": {
+        "name": "Parlamentuak",
+        "description": "Irlandako, Herbehereetako, Italiako, Espainiako, Zeelanda Berriko, Brasilgo eta Txileko parlamentuak, zuzenean.",
+        "examples": [
+          "jarri Oireachtas TV"
+        ]
+      },
+      "fr-fr": {
+        "name": "Parlements",
+        "description": "Les parlements d\u2019Irlande, des Pays-Bas, d\u2019Italie, d\u2019Espagne, de Nouvelle-Z\u00e9lande, du Br\u00e9sil et du Chili, en direct.",
+        "examples": [
+          "mets Oireachtas TV"
+        ]
+      },
+      "gl-es": {
+        "name": "Parlamentos",
+        "description": "Os parlamentos de Irlanda, Pa\u00edses Baixos, Italia, Espa\u00f1a, Nova Zelandia, Brasil e Chile, en directo.",
+        "examples": [
+          "pon Oireachtas TV"
+        ]
+      },
+      "it-it": {
+        "name": "Parlamenti",
+        "description": "I parlamenti di Irlanda, Paesi Bassi, Italia, Spagna, Nuova Zelanda, Brasile e Cile, in diretta.",
+        "examples": [
+          "metti Oireachtas TV"
+        ]
+      },
+      "nb-no": {
+        "name": "Parlamenter",
+        "description": "Parlamentene i Irland, Nederland, Italia, Spania, New Zealand, Brasil og Chile, direkte.",
+        "examples": [
+          "spill Oireachtas TV"
+        ]
+      },
+      "nl-nl": {
+        "name": "Parlementen",
+        "description": "De parlementen van Ierland, Nederland, Itali\u00eb, Spanje, Nieuw-Zeeland, Brazili\u00eb en Chili, live.",
+        "examples": [
+          "speel Oireachtas TV af"
+        ]
+      },
+      "pt-br": {
+        "name": "Parlamentos",
+        "description": "Os parlamentos da Irlanda, Pa\u00edses Baixos, It\u00e1lia, Espanha, Nova Zel\u00e2ndia, Brasil e Chile, ao vivo.",
+        "examples": [
+          "toque Oireachtas TV"
+        ]
+      },
+      "pt-pt": {
+        "name": "Parlamentos",
+        "description": "Os parlamentos da Irlanda, Pa\u00edses Baixos, It\u00e1lia, Espanha, Nova Zel\u00e2ndia, Brasil e Chile, em direto.",
+        "examples": [
+          "toca Oireachtas TV"
+        ]
+      },
+      "sv-se": {
+        "name": "Parlament",
+        "description": "Parlamenten i Irland, Nederl\u00e4nderna, Italien, Spanien, Nya Zeeland, Brasilien och Chile, live.",
+        "examples": [
+          "spela Oireachtas TV"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-28T17:19:46Z",
+    "last_updated": "2026-12-28T17:19:50Z",
+    "pushed_at": "2026-12-28T17:19:50Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "OpenVoiceOS-ovos-skill-parrot",
     "skill_id": "ovos-skill-parrot.openvoiceos",
     "name": "Parrot",
@@ -61018,6 +61355,123 @@
         }
       }
     }
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-peertube",
+    "skill_id": "ovos-tv-provider-peertube.emkay-voice",
+    "name": "PeerTube",
+    "description": "Channels and playlists you follow on any PeerTube server, in the server's own player.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-peertube/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-peertube",
+    "package_name": "ovos-tv-provider-peertube",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "PeerTube",
+        "description": "Els canals i llistes que segueixes a qualsevol servidor PeerTube, al reproductor del servidor."
+      },
+      "da-dk": {
+        "name": "PeerTube",
+        "description": "Kanaler og afspilningslister, du f\u00f8lger p\u00e5 en hvilken som helst PeerTube-server, i serverens egen afspiller."
+      },
+      "de-de": {
+        "name": "PeerTube",
+        "description": "Kan\u00e4le und Playlists, denen du auf einem beliebigen PeerTube-Server folgst, im Player des Servers."
+      },
+      "es-es": {
+        "name": "PeerTube",
+        "description": "Los canales y listas que sigues en cualquier servidor PeerTube, en el reproductor del servidor."
+      },
+      "eu-es": {
+        "name": "PeerTube",
+        "description": "Edozein PeerTube zerbitzaritan jarraitzen dituzun kanalak eta zerrendak, zerbitzariaren erreproduzigailuan."
+      },
+      "fr-fr": {
+        "name": "PeerTube",
+        "description": "Les cha\u00eenes et listes que tu suis sur n\u2019importe quel serveur PeerTube, dans le lecteur du serveur."
+      },
+      "gl-es": {
+        "name": "PeerTube",
+        "description": "As canles e listas que segues en calquera servidor PeerTube, no reprodutor do servidor."
+      },
+      "it-it": {
+        "name": "PeerTube",
+        "description": "I canali e le playlist che segui su qualsiasi server PeerTube, nel lettore del server."
+      },
+      "nb-no": {
+        "name": "PeerTube",
+        "description": "Kanaler og spillelister du f\u00f8lger p\u00e5 en hvilken som helst PeerTube-server, i serverens egen spiller."
+      },
+      "nl-nl": {
+        "name": "PeerTube",
+        "description": "Kanalen en afspeellijsten die je volgt op een PeerTube-server naar keuze, in de speler van de server."
+      },
+      "pt-br": {
+        "name": "PeerTube",
+        "description": "Os canais e playlists que voc\u00ea segue em qualquer servidor PeerTube, no player do servidor."
+      },
+      "pt-pt": {
+        "name": "PeerTube",
+        "description": "Os canais e listas que segues em qualquer servidor PeerTube, no leitor do servidor."
+      },
+      "sv-se": {
+        "name": "PeerTube",
+        "description": "Kanaler och spellistor du f\u00f6ljer p\u00e5 valfri PeerTube-server, i serverns egen spelare."
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T20:08:22Z",
+    "last_updated": "2026-12-28T17:10:02.163934Z",
+    "pushed_at": "2026-12-28T17:20:13Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-28T17:10:02.163934Z",
+    "pypi_latest_released": "2026-12-28T17:10:02.163934Z",
+    "requires_python": ">=3.10"
   },
   {
     "id": "phmasc-pereira_ovos",
@@ -73674,6 +74128,240 @@
     }
   },
   {
+    "id": "emkay-voice-ovos-tv-provider-twitch",
+    "skill_id": "ovos-tv-provider-twitch.emkay-voice",
+    "name": "Twitch",
+    "description": "Twitch channels you follow, live, in Twitch's own player.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-twitch/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-twitch",
+    "package_name": "ovos-tv-provider-twitch",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "Twitch",
+        "description": "Els canals de Twitch que segueixes, en directe, al reproductor de Twitch."
+      },
+      "da-dk": {
+        "name": "Twitch",
+        "description": "Twitch-kanaler, du f\u00f8lger, live, i Twitchs egen afspiller."
+      },
+      "de-de": {
+        "name": "Twitch",
+        "description": "Twitch-Kan\u00e4le, denen du folgst, live, im Player von Twitch."
+      },
+      "es-es": {
+        "name": "Twitch",
+        "description": "Los canales de Twitch que sigues, en directo, en el reproductor de Twitch."
+      },
+      "eu-es": {
+        "name": "Twitch",
+        "description": "Jarraitzen dituzun Twitch kanalak, zuzenean, Twitchen erreproduzigailuan."
+      },
+      "fr-fr": {
+        "name": "Twitch",
+        "description": "Les cha\u00eenes Twitch que tu suis, en direct, dans le lecteur de Twitch."
+      },
+      "gl-es": {
+        "name": "Twitch",
+        "description": "As canles de Twitch que segues, en directo, no reprodutor de Twitch."
+      },
+      "it-it": {
+        "name": "Twitch",
+        "description": "I canali Twitch che segui, in diretta, nel lettore di Twitch."
+      },
+      "nb-no": {
+        "name": "Twitch",
+        "description": "Twitch-kanaler du f\u00f8lger, direkte, i Twitch sin egen spiller."
+      },
+      "nl-nl": {
+        "name": "Twitch",
+        "description": "Twitch-kanalen die je volgt, live, in de speler van Twitch."
+      },
+      "pt-br": {
+        "name": "Twitch",
+        "description": "Os canais da Twitch que voc\u00ea segue, ao vivo, no player da Twitch."
+      },
+      "pt-pt": {
+        "name": "Twitch",
+        "description": "Os canais da Twitch que segues, em direto, no leitor da Twitch."
+      },
+      "sv-se": {
+        "name": "Twitch",
+        "description": "Twitch-kanaler du f\u00f6ljer, live, i Twitchs egen spelare."
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T20:08:31Z",
+    "last_updated": "2026-12-28T17:10:16.621935Z",
+    "pushed_at": "2026-12-28T17:20:15Z",
+    "is_new_repo": false,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-28T17:10:16.621935Z",
+    "pypi_latest_released": "2026-12-28T17:10:16.621935Z",
+    "requires_python": ">=3.10"
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-public",
+    "skill_id": "ovos-tv-provider-public.emkay-voice",
+    "name": "UN and EU",
+    "description": "The United Nations' and the European Union's own television, live, with what is on.",
+    "examples": [],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-public/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-public",
+    "package_name": "ovos-tv-provider-public",
+    "pypi_version": "0.1.0a2",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "ONU i UE",
+        "description": "La televisi\u00f3 de les Nacions Unides i de la Uni\u00f3 Europea, en directe, amb la programaci\u00f3."
+      },
+      "da-dk": {
+        "name": "FN og EU",
+        "description": "FN's og EU's eget fjernsyn, live, med program."
+      },
+      "de-de": {
+        "name": "UN und EU",
+        "description": "Das eigene Fernsehen der Vereinten Nationen und der Europ\u00e4ischen Union, live, mit Programm."
+      },
+      "es-es": {
+        "name": "ONU y UE",
+        "description": "La televisi\u00f3n de las Naciones Unidas y de la Uni\u00f3n Europea, en directo, con la programaci\u00f3n."
+      },
+      "eu-es": {
+        "name": "NBE eta EB",
+        "description": "Nazio Batuen eta Europar Batasunaren telebista, zuzenean, programazioarekin."
+      },
+      "fr-fr": {
+        "name": "ONU et UE",
+        "description": "La t\u00e9l\u00e9vision des Nations unies et de l\u2019Union europ\u00e9enne, en direct, avec le programme."
+      },
+      "gl-es": {
+        "name": "ONU e UE",
+        "description": "A televisi\u00f3n das Naci\u00f3ns Unidas e da Uni\u00f3n Europea, en directo, coa programaci\u00f3n."
+      },
+      "it-it": {
+        "name": "ONU e UE",
+        "description": "La televisione delle Nazioni Unite e dell\u2019Unione europea, in diretta, con il programma."
+      },
+      "nb-no": {
+        "name": "FN og EU",
+        "description": "FNs og EUs eget fjernsyn, direkte, med program."
+      },
+      "nl-nl": {
+        "name": "VN en EU",
+        "description": "De eigen televisie van de Verenigde Naties en de Europese Unie, live, met het programma."
+      },
+      "pt-br": {
+        "name": "ONU e UE",
+        "description": "A televis\u00e3o das Na\u00e7\u00f5es Unidas e da Uni\u00e3o Europeia, ao vivo, com a programa\u00e7\u00e3o."
+      },
+      "pt-pt": {
+        "name": "ONU e UE",
+        "description": "A televis\u00e3o das Na\u00e7\u00f5es Unidas e da Uni\u00e3o Europeia, em direto, com a programa\u00e7\u00e3o."
+      },
+      "sv-se": {
+        "name": "FN och EU",
+        "description": "FN:s och EU:s egen tv, live, med programtabl\u00e5."
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T15:00:53Z",
+    "last_updated": "2026-12-28T17:09:47.437334Z",
+    "pushed_at": "2026-12-28T17:20:07Z",
+    "is_new_repo": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a2",
+    "pypi_released": "2026-12-28T17:09:47.437334Z",
+    "pypi_latest_released": "2026-12-28T17:09:47.437334Z",
+    "requires_python": ">=3.10"
+  },
+  {
     "id": "emkay-voice-ovos-skill-convert",
     "skill_id": "ovos-skill-convert.emkay-voice",
     "name": "Unit Converter",
@@ -78154,6 +78842,164 @@
         }
       }
     }
+  },
+  {
+    "id": "emkay-voice-ovos-tv-provider-youtube",
+    "skill_id": "ovos-tv-provider-youtube.emkay-voice",
+    "name": "YouTube",
+    "description": "YouTube channels you follow, and live news such as France 24 and Al Jazeera, in YouTube's own player.",
+    "examples": [
+      "play Al Jazeera"
+    ],
+    "tags": [
+      "emkay",
+      "television",
+      "tv guide"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-youtube/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-tv-provider-youtube",
+    "package_name": "ovos-tv-provider-youtube",
+    "pypi_version": "0.1.0a4",
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 1,
+    "component_type": "TV Source Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": true,
+    "has_release": true,
+    "pipeline": null,
+    "connectivity": "online",
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": "page",
+    "gui": null,
+    "setup_notes": [],
+    "languages": [
+      "ca-es",
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "eu-es",
+      "fr-fr",
+      "gl-es",
+      "it-it",
+      "nb-no",
+      "nl-nl",
+      "pt-br",
+      "pt-pt",
+      "sv-se"
+    ],
+    "locale_content": {
+      "ca-es": {
+        "name": "YouTube",
+        "description": "Els canals de YouTube que segueixes i not\u00edcies en directe, com France 24 i Al Jazeera, al reproductor de YouTube.",
+        "examples": [
+          "posa Al Jazeera"
+        ]
+      },
+      "da-dk": {
+        "name": "YouTube",
+        "description": "YouTube-kanaler, du f\u00f8lger, og nyheder live som France 24 og Al Jazeera, i YouTubes egen afspiller.",
+        "examples": [
+          "spil Al Jazeera"
+        ]
+      },
+      "de-de": {
+        "name": "YouTube",
+        "description": "YouTube-Kan\u00e4le, denen du folgst, und Live-Nachrichten wie France 24 und Al Jazeera, im Player von YouTube.",
+        "examples": [
+          "spiele Al Jazeera"
+        ]
+      },
+      "es-es": {
+        "name": "YouTube",
+        "description": "Los canales de YouTube que sigues y noticias en directo, como France 24 y Al Jazeera, en el reproductor de YouTube.",
+        "examples": [
+          "pon Al Jazeera"
+        ]
+      },
+      "eu-es": {
+        "name": "YouTube",
+        "description": "Jarraitzen dituzun YouTube kanalak eta zuzeneko albisteak, hala nola France 24 eta Al Jazeera, YouTuberen erreproduzigailuan.",
+        "examples": [
+          "jarri Al Jazeera"
+        ]
+      },
+      "fr-fr": {
+        "name": "YouTube",
+        "description": "Les cha\u00eenes YouTube que tu suis, et l\u2019info en direct comme France 24 et Al Jazeera, dans le lecteur de YouTube.",
+        "examples": [
+          "mets Al Jazeera"
+        ]
+      },
+      "gl-es": {
+        "name": "YouTube",
+        "description": "As canles de YouTube que segues e novas en directo, como France 24 e Al Jazeera, no reprodutor de YouTube.",
+        "examples": [
+          "pon Al Jazeera"
+        ]
+      },
+      "it-it": {
+        "name": "YouTube",
+        "description": "I canali YouTube che segui e le notizie in diretta, come France 24 e Al Jazeera, nel lettore di YouTube.",
+        "examples": [
+          "metti Al Jazeera"
+        ]
+      },
+      "nb-no": {
+        "name": "YouTube",
+        "description": "YouTube-kanaler du f\u00f8lger, og direkte nyheter som France 24 og Al Jazeera, i YouTubes egen spiller.",
+        "examples": [
+          "spill Al Jazeera"
+        ]
+      },
+      "nl-nl": {
+        "name": "YouTube",
+        "description": "YouTube-kanalen die je volgt, en live nieuws zoals France 24 en Al Jazeera, in de speler van YouTube.",
+        "examples": [
+          "speel Al Jazeera af"
+        ]
+      },
+      "pt-br": {
+        "name": "YouTube",
+        "description": "Os canais do YouTube que voc\u00ea segue e not\u00edcias ao vivo, como France 24 e Al Jazeera, no player do YouTube.",
+        "examples": [
+          "toque Al Jazeera"
+        ]
+      },
+      "pt-pt": {
+        "name": "YouTube",
+        "description": "Os canais do YouTube que segues e not\u00edcias em direto, como a France 24 e a Al Jazeera, no leitor do YouTube.",
+        "examples": [
+          "toca Al Jazeera"
+        ]
+      },
+      "sv-se": {
+        "name": "YouTube",
+        "description": "YouTube-kanaler du f\u00f6ljer och direkts\u00e4nda nyheter som France 24 och Al Jazeera, i YouTubes egen spelare.",
+        "examples": [
+          "spela Al Jazeera"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-12-27T16:01:33Z",
+    "last_updated": "2026-12-28T17:10:15.903657Z",
+    "pushed_at": "2026-12-28T17:20:11Z",
+    "is_new_repo": true,
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a4",
+    "pypi_released": "2026-12-28T17:10:15.903657Z",
+    "pypi_latest_released": "2026-12-28T17:10:15.903657Z",
+    "requires_python": ">=3.10"
   },
   {
     "id": "OpenVoiceOS-ovos-skill-youtube-music",

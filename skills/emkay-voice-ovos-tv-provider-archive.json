@@ -1,25 +1,20 @@
 {
   "id": "emkay-voice-ovos-tv-provider-archive",
-  "skill_id": null,
-  "name": "ovos-tv-provider-archive",
-  "description": "Old television for ovos-skill-tv, from the Internet Archive: cartoons, space, trains, silent comedy and the first films ever made. Made for Emkay, works on any OpenVoiceOS",
-  "examples": [],
+  "skill_id": "ovos-tv-provider-archive.emkay-voice",
+  "name": "Archive TV",
+  "description": "Old films, cartoons and silent comedy from the Internet Archive, chosen by hand and free to show.",
+  "examples": [
+    "play Big Buck Bunny"
+  ],
   "tags": [
-    "cartoons",
     "emkay",
-    "internet-archive",
-    "nasa",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
-    "public-domain",
-    "silent-film",
-    "television"
+    "television",
+    "tv guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-archive/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#B71C1C",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-tv-provider-archive",
   "package_name": "ovos-tv-provider-archive",
   "pypi_version": "0.1.0a6",
@@ -57,13 +52,105 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "TV d\u2019arxiu",
+      "description": "Pel\u00b7l\u00edcules antigues, dibuixos animats i cinema mut de l\u2019Internet Archive, triats a m\u00e0 i lliures de mostrar.",
+      "examples": [
+        "posa Big Buck Bunny"
+      ]
+    },
+    "da-dk": {
+      "name": "Arkiv-TV",
+      "description": "Gamle film, tegnefilm og stumfilm fra Internet Archive, valgt i h\u00e5nden og frie at vise.",
+      "examples": [
+        "spil Big Buck Bunny"
+      ]
+    },
+    "de-de": {
+      "name": "Archiv-TV",
+      "description": "Alte Filme, Zeichentrick und Stummfilme aus dem Internet Archive, von Hand ausgesucht und frei zu zeigen.",
+      "examples": [
+        "spiele Big Buck Bunny"
+      ]
+    },
+    "es-es": {
+      "name": "TV de archivo",
+      "description": "Pel\u00edculas antiguas, dibujos animados y cine mudo del Internet Archive, elegidos a mano y libres para mostrar.",
+      "examples": [
+        "pon Big Buck Bunny"
+      ]
+    },
+    "eu-es": {
+      "name": "Artxiboko telebista",
+      "description": "Internet Archive-ko film zaharrak, marrazki bizidunak eta zinema mutua, eskuz aukeratuak eta erakusteko libreak.",
+      "examples": [
+        "jarri Big Buck Bunny"
+      ]
+    },
+    "fr-fr": {
+      "name": "T\u00e9l\u00e9 des archives",
+      "description": "Vieux films, dessins anim\u00e9s et films muets de l\u2019Internet Archive, choisis \u00e0 la main et libres de diffusion.",
+      "examples": [
+        "mets Big Buck Bunny"
+      ]
+    },
+    "gl-es": {
+      "name": "TV de arquivo",
+      "description": "Pel\u00edculas antigas, debuxos animados e cine mudo do Internet Archive, escollidos a man e libres para amosar.",
+      "examples": [
+        "pon Big Buck Bunny"
+      ]
+    },
+    "it-it": {
+      "name": "TV d\u2019archivio",
+      "description": "Vecchi film, cartoni animati e comiche mute dall\u2019Internet Archive, scelti a mano e liberi da mostrare.",
+      "examples": [
+        "metti Big Buck Bunny"
+      ]
+    },
+    "nb-no": {
+      "name": "Arkiv-TV",
+      "description": "Gamle filmer, tegnefilmer og stumfilm fra Internet Archive, valgt for h\u00e5nd og frie \u00e5 vise.",
+      "examples": [
+        "spill Big Buck Bunny"
+      ]
+    },
+    "nl-nl": {
+      "name": "Archief-tv",
+      "description": "Oude films, tekenfilms en stomme films uit het Internet Archive, met de hand gekozen en vrij te vertonen.",
+      "examples": [
+        "speel Big Buck Bunny af"
+      ]
+    },
+    "pt-br": {
+      "name": "TV de arquivo",
+      "description": "Filmes antigos, desenhos animados e cinema mudo do Internet Archive, escolhidos \u00e0 m\u00e3o e livres para exibir.",
+      "examples": [
+        "toque Big Buck Bunny"
+      ]
+    },
+    "pt-pt": {
+      "name": "TV de arquivo",
+      "description": "Filmes antigos, desenhos animados e cinema mudo do Internet Archive, escolhidos \u00e0 m\u00e3o e livres para mostrar.",
+      "examples": [
+        "toca Big Buck Bunny"
+      ]
+    },
+    "sv-se": {
+      "name": "Arkiv-tv",
+      "description": "Gamla filmer, tecknat och stumfilm fr\u00e5n Internet Archive, handplockade och fria att visa.",
+      "examples": [
+        "spela Big Buck Bunny"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T13:04:54Z",
-  "last_updated": "2026-12-27T15:05:58.891872Z",
-  "pushed_at": "2026-12-28T16:22:09Z",
+  "last_updated": "2026-12-28T17:09:50.682422Z",
+  "pushed_at": "2026-12-28T17:20:09Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "0.1.0a6",
   "pypi_released": "2026-12-28T17:09:50.682422Z",
   "pypi_latest_released": "2026-12-28T17:09:50.682422Z",

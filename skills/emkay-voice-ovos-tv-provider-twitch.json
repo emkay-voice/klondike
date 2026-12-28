@@ -1,24 +1,21 @@
 {
   "id": "emkay-voice-ovos-tv-provider-twitch",
-  "skill_id": null,
-  "name": "ovos-tv-provider-twitch",
-  "description": "Follow Twitch channels as television channels, live, for ovos-skill-tv, in Twitch's own player. Off until you have read Twitch's conditions and turn it on",
+  "skill_id": "ovos-tv-provider-twitch.emkay-voice",
+  "name": "Twitch",
+  "description": "Twitch channels you follow, live, in Twitch's own player.",
   "examples": [],
   "tags": [
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "television",
-    "twitch"
+    "tv guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-twitch/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#7E57C2",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-tv-provider-twitch",
   "package_name": "ovos-tv-provider-twitch",
-  "pypi_version": "0.1.0a1",
+  "pypi_version": "0.1.0a2",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -53,15 +50,68 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "Twitch",
+      "description": "Els canals de Twitch que segueixes, en directe, al reproductor de Twitch."
+    },
+    "da-dk": {
+      "name": "Twitch",
+      "description": "Twitch-kanaler, du f\u00f8lger, live, i Twitchs egen afspiller."
+    },
+    "de-de": {
+      "name": "Twitch",
+      "description": "Twitch-Kan\u00e4le, denen du folgst, live, im Player von Twitch."
+    },
+    "es-es": {
+      "name": "Twitch",
+      "description": "Los canales de Twitch que sigues, en directo, en el reproductor de Twitch."
+    },
+    "eu-es": {
+      "name": "Twitch",
+      "description": "Jarraitzen dituzun Twitch kanalak, zuzenean, Twitchen erreproduzigailuan."
+    },
+    "fr-fr": {
+      "name": "Twitch",
+      "description": "Les cha\u00eenes Twitch que tu suis, en direct, dans le lecteur de Twitch."
+    },
+    "gl-es": {
+      "name": "Twitch",
+      "description": "As canles de Twitch que segues, en directo, no reprodutor de Twitch."
+    },
+    "it-it": {
+      "name": "Twitch",
+      "description": "I canali Twitch che segui, in diretta, nel lettore di Twitch."
+    },
+    "nb-no": {
+      "name": "Twitch",
+      "description": "Twitch-kanaler du f\u00f8lger, direkte, i Twitch sin egen spiller."
+    },
+    "nl-nl": {
+      "name": "Twitch",
+      "description": "Twitch-kanalen die je volgt, live, in de speler van Twitch."
+    },
+    "pt-br": {
+      "name": "Twitch",
+      "description": "Os canais da Twitch que voc\u00ea segue, ao vivo, no player da Twitch."
+    },
+    "pt-pt": {
+      "name": "Twitch",
+      "description": "Os canais da Twitch que segues, em direto, no leitor da Twitch."
+    },
+    "sv-se": {
+      "name": "Twitch",
+      "description": "Twitch-kanaler du f\u00f6ljer, live, i Twitchs egen spelare."
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T20:08:31Z",
-  "last_updated": "2026-12-27T20:44:27.751200Z",
-  "pushed_at": "2026-12-28T16:22:15Z",
+  "last_updated": "2026-12-28T17:10:16.621935Z",
+  "pushed_at": "2026-12-28T17:20:15Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a1",
-  "pypi_released": "2026-12-27T20:44:27.751200Z",
-  "pypi_latest_released": "2026-12-27T20:44:27.751200Z",
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-28T17:10:16.621935Z",
+  "pypi_latest_released": "2026-12-28T17:10:16.621935Z",
   "requires_python": ">=3.10"
 }

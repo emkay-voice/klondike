@@ -1,5 +1,5 @@
 {
-  "cursor": 343,
+  "cursor": 403,
   "attempted": [
     "0xjc65eth-cypher-trading-noncustodial",
     "0xrushi-EWON-ovos-skills",
@@ -909,6 +909,8 @@
     "emkay-voice-ovos-tv-provider-archive",
     "emkay-voice-ovos-tv-provider-dk-regions",
     "emkay-voice-ovos-tv-provider-dr",
+    "emkay-voice-ovos-tv-provider-ebc",
+    "emkay-voice-ovos-tv-provider-parliaments",
     "emkay-voice-ovos-tv-provider-peertube",
     "emkay-voice-ovos-tv-provider-public",
     "emkay-voice-ovos-tv-provider-twitch",

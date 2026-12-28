@@ -1,22 +1,18 @@
 {
   "id": "emkay-voice-ovos-tv-provider-public",
-  "skill_id": null,
-  "name": "ovos-tv-provider-public",
-  "description": "The United Nations' and the European Union's own television, for ovos-skill-tv. Made for Emkay, works on any OpenVoiceOS",
+  "skill_id": "ovos-tv-provider-public.emkay-voice",
+  "name": "UN and EU",
+  "description": "The United Nations' and the European Union's own television, live, with what is on.",
   "examples": [],
   "tags": [
     "emkay",
-    "european-union",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "television",
-    "united-nations"
+    "tv guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-public/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#006978",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-tv-provider-public",
   "package_name": "ovos-tv-provider-public",
   "pypi_version": "0.1.0a2",
@@ -54,13 +50,66 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "ONU i UE",
+      "description": "La televisi\u00f3 de les Nacions Unides i de la Uni\u00f3 Europea, en directe, amb la programaci\u00f3."
+    },
+    "da-dk": {
+      "name": "FN og EU",
+      "description": "FN's og EU's eget fjernsyn, live, med program."
+    },
+    "de-de": {
+      "name": "UN und EU",
+      "description": "Das eigene Fernsehen der Vereinten Nationen und der Europ\u00e4ischen Union, live, mit Programm."
+    },
+    "es-es": {
+      "name": "ONU y UE",
+      "description": "La televisi\u00f3n de las Naciones Unidas y de la Uni\u00f3n Europea, en directo, con la programaci\u00f3n."
+    },
+    "eu-es": {
+      "name": "NBE eta EB",
+      "description": "Nazio Batuen eta Europar Batasunaren telebista, zuzenean, programazioarekin."
+    },
+    "fr-fr": {
+      "name": "ONU et UE",
+      "description": "La t\u00e9l\u00e9vision des Nations unies et de l\u2019Union europ\u00e9enne, en direct, avec le programme."
+    },
+    "gl-es": {
+      "name": "ONU e UE",
+      "description": "A televisi\u00f3n das Naci\u00f3ns Unidas e da Uni\u00f3n Europea, en directo, coa programaci\u00f3n."
+    },
+    "it-it": {
+      "name": "ONU e UE",
+      "description": "La televisione delle Nazioni Unite e dell\u2019Unione europea, in diretta, con il programma."
+    },
+    "nb-no": {
+      "name": "FN og EU",
+      "description": "FNs og EUs eget fjernsyn, direkte, med program."
+    },
+    "nl-nl": {
+      "name": "VN en EU",
+      "description": "De eigen televisie van de Verenigde Naties en de Europese Unie, live, met het programma."
+    },
+    "pt-br": {
+      "name": "ONU e UE",
+      "description": "A televis\u00e3o das Na\u00e7\u00f5es Unidas e da Uni\u00e3o Europeia, ao vivo, com a programa\u00e7\u00e3o."
+    },
+    "pt-pt": {
+      "name": "ONU e UE",
+      "description": "A televis\u00e3o das Na\u00e7\u00f5es Unidas e da Uni\u00e3o Europeia, em direto, com a programa\u00e7\u00e3o."
+    },
+    "sv-se": {
+      "name": "FN och EU",
+      "description": "FN:s och EU:s egen tv, live, med programtabl\u00e5."
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T15:00:53Z",
-  "last_updated": "2026-12-27T15:12:12.662102Z",
-  "pushed_at": "2026-12-28T16:22:11Z",
+  "last_updated": "2026-12-28T17:09:47.437334Z",
+  "pushed_at": "2026-12-28T17:20:07Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
+  "is_recently_updated": false,
   "pypi_latest": "0.1.0a2",
   "pypi_released": "2026-12-28T17:09:47.437334Z",
   "pypi_latest_released": "2026-12-28T17:09:47.437334Z",

@@ -1,22 +1,18 @@
 {
   "id": "emkay-voice-ovos-tv-provider-peertube",
-  "skill_id": null,
-  "name": "ovos-tv-provider-peertube",
-  "description": "Follow channels and playlists on any PeerTube server as television channels, for ovos-skill-tv, in the server's own player. Made for Emkay, works on any OpenVoiceOS",
+  "skill_id": "ovos-tv-provider-peertube.emkay-voice",
+  "name": "PeerTube",
+  "description": "Channels and playlists you follow on any PeerTube server, in the server's own player.",
   "examples": [],
   "tags": [
     "emkay",
-    "fediverse",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
-    "peertube",
-    "television"
+    "television",
+    "tv guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-peertube/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#BF360C",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-tv-provider-peertube",
   "package_name": "ovos-tv-provider-peertube",
   "pypi_version": "0.1.0a2",
@@ -54,11 +50,64 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "PeerTube",
+      "description": "Els canals i llistes que segueixes a qualsevol servidor PeerTube, al reproductor del servidor."
+    },
+    "da-dk": {
+      "name": "PeerTube",
+      "description": "Kanaler og afspilningslister, du f\u00f8lger p\u00e5 en hvilken som helst PeerTube-server, i serverens egen afspiller."
+    },
+    "de-de": {
+      "name": "PeerTube",
+      "description": "Kan\u00e4le und Playlists, denen du auf einem beliebigen PeerTube-Server folgst, im Player des Servers."
+    },
+    "es-es": {
+      "name": "PeerTube",
+      "description": "Los canales y listas que sigues en cualquier servidor PeerTube, en el reproductor del servidor."
+    },
+    "eu-es": {
+      "name": "PeerTube",
+      "description": "Edozein PeerTube zerbitzaritan jarraitzen dituzun kanalak eta zerrendak, zerbitzariaren erreproduzigailuan."
+    },
+    "fr-fr": {
+      "name": "PeerTube",
+      "description": "Les cha\u00eenes et listes que tu suis sur n\u2019importe quel serveur PeerTube, dans le lecteur du serveur."
+    },
+    "gl-es": {
+      "name": "PeerTube",
+      "description": "As canles e listas que segues en calquera servidor PeerTube, no reprodutor do servidor."
+    },
+    "it-it": {
+      "name": "PeerTube",
+      "description": "I canali e le playlist che segui su qualsiasi server PeerTube, nel lettore del server."
+    },
+    "nb-no": {
+      "name": "PeerTube",
+      "description": "Kanaler og spillelister du f\u00f8lger p\u00e5 en hvilken som helst PeerTube-server, i serverens egen spiller."
+    },
+    "nl-nl": {
+      "name": "PeerTube",
+      "description": "Kanalen en afspeellijsten die je volgt op een PeerTube-server naar keuze, in de speler van de server."
+    },
+    "pt-br": {
+      "name": "PeerTube",
+      "description": "Os canais e playlists que voc\u00ea segue em qualquer servidor PeerTube, no player do servidor."
+    },
+    "pt-pt": {
+      "name": "PeerTube",
+      "description": "Os canais e listas que segues em qualquer servidor PeerTube, no leitor do servidor."
+    },
+    "sv-se": {
+      "name": "PeerTube",
+      "description": "Kanaler och spellistor du f\u00f6ljer p\u00e5 valfri PeerTube-server, i serverns egen spelare."
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T20:08:22Z",
-  "last_updated": "2026-12-27T20:47:09.524240Z",
-  "pushed_at": "2026-12-28T16:22:13Z",
+  "last_updated": "2026-12-28T17:10:02.163934Z",
+  "pushed_at": "2026-12-28T17:20:13Z",
   "is_new_repo": false,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a2",

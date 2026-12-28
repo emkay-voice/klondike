@@ -1,21 +1,20 @@
 {
   "id": "emkay-voice-ovos-tv-provider-youtube",
-  "skill_id": null,
-  "name": "ovos-tv-provider-youtube",
-  "description": "Follow YouTube channels as television channels, for ovos-skill-tv: the newest videos one after the other, in YouTube's own player. Made for Emkay, works on any OpenVoiceOS",
-  "examples": [],
+  "skill_id": "ovos-tv-provider-youtube.emkay-voice",
+  "name": "YouTube",
+  "description": "YouTube channels you follow, and live news such as France 24 and Al Jazeera, in YouTube's own player.",
+  "examples": [
+    "play Al Jazeera"
+  ],
   "tags": [
     "emkay",
-    "openvoiceos",
-    "ovos",
-    "ovos-plugin",
     "television",
-    "youtube"
+    "tv guide"
   ],
   "category": "Other",
   "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-youtube/main/icon.png",
-  "icon_source": "readme",
-  "icon_color": "#5E35B1",
+  "icon_source": "skill.json",
+  "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-tv-provider-youtube",
   "package_name": "ovos-tv-provider-youtube",
   "pypi_version": "0.1.0a4",
@@ -53,11 +52,103 @@
     "pt-pt",
     "sv-se"
   ],
-  "locale_content": {},
+  "locale_content": {
+    "ca-es": {
+      "name": "YouTube",
+      "description": "Els canals de YouTube que segueixes i not\u00edcies en directe, com France 24 i Al Jazeera, al reproductor de YouTube.",
+      "examples": [
+        "posa Al Jazeera"
+      ]
+    },
+    "da-dk": {
+      "name": "YouTube",
+      "description": "YouTube-kanaler, du f\u00f8lger, og nyheder live som France 24 og Al Jazeera, i YouTubes egen afspiller.",
+      "examples": [
+        "spil Al Jazeera"
+      ]
+    },
+    "de-de": {
+      "name": "YouTube",
+      "description": "YouTube-Kan\u00e4le, denen du folgst, und Live-Nachrichten wie France 24 und Al Jazeera, im Player von YouTube.",
+      "examples": [
+        "spiele Al Jazeera"
+      ]
+    },
+    "es-es": {
+      "name": "YouTube",
+      "description": "Los canales de YouTube que sigues y noticias en directo, como France 24 y Al Jazeera, en el reproductor de YouTube.",
+      "examples": [
+        "pon Al Jazeera"
+      ]
+    },
+    "eu-es": {
+      "name": "YouTube",
+      "description": "Jarraitzen dituzun YouTube kanalak eta zuzeneko albisteak, hala nola France 24 eta Al Jazeera, YouTuberen erreproduzigailuan.",
+      "examples": [
+        "jarri Al Jazeera"
+      ]
+    },
+    "fr-fr": {
+      "name": "YouTube",
+      "description": "Les cha\u00eenes YouTube que tu suis, et l\u2019info en direct comme France 24 et Al Jazeera, dans le lecteur de YouTube.",
+      "examples": [
+        "mets Al Jazeera"
+      ]
+    },
+    "gl-es": {
+      "name": "YouTube",
+      "description": "As canles de YouTube que segues e novas en directo, como France 24 e Al Jazeera, no reprodutor de YouTube.",
+      "examples": [
+        "pon Al Jazeera"
+      ]
+    },
+    "it-it": {
+      "name": "YouTube",
+      "description": "I canali YouTube che segui e le notizie in diretta, come France 24 e Al Jazeera, nel lettore di YouTube.",
+      "examples": [
+        "metti Al Jazeera"
+      ]
+    },
+    "nb-no": {
+      "name": "YouTube",
+      "description": "YouTube-kanaler du f\u00f8lger, og direkte nyheter som France 24 og Al Jazeera, i YouTubes egen spiller.",
+      "examples": [
+        "spill Al Jazeera"
+      ]
+    },
+    "nl-nl": {
+      "name": "YouTube",
+      "description": "YouTube-kanalen die je volgt, en live nieuws zoals France 24 en Al Jazeera, in de speler van YouTube.",
+      "examples": [
+        "speel Al Jazeera af"
+      ]
+    },
+    "pt-br": {
+      "name": "YouTube",
+      "description": "Os canais do YouTube que voc\u00ea segue e not\u00edcias ao vivo, como France 24 e Al Jazeera, no player do YouTube.",
+      "examples": [
+        "toque Al Jazeera"
+      ]
+    },
+    "pt-pt": {
+      "name": "YouTube",
+      "description": "Os canais do YouTube que segues e not\u00edcias em direto, como a France 24 e a Al Jazeera, no leitor do YouTube.",
+      "examples": [
+        "toca Al Jazeera"
+      ]
+    },
+    "sv-se": {
+      "name": "YouTube",
+      "description": "YouTube-kanaler du f\u00f6ljer och direkts\u00e4nda nyheter som France 24 och Al Jazeera, i YouTubes egen spelare.",
+      "examples": [
+        "spela Al Jazeera"
+      ]
+    }
+  },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-27T16:01:33Z",
-  "last_updated": "2026-12-27T19:14:29.962897Z",
-  "pushed_at": "2026-12-28T16:22:18Z",
+  "last_updated": "2026-12-28T17:10:15.903657Z",
+  "pushed_at": "2026-12-28T17:20:11Z",
   "is_new_repo": true,
   "is_recently_updated": false,
   "pypi_latest": "0.1.0a4",

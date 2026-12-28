@@ -1,0 +1,154 @@
+{
+  "id": "emkay-voice-ovos-tv-provider-parliaments",
+  "skill_id": "ovos-tv-provider-parliaments.emkay-voice",
+  "name": "Parliaments",
+  "description": "The parliaments of Ireland, the Netherlands, Italy, Spain, New Zealand, Brazil and Chile, live.",
+  "examples": [
+    "play Oireachtas TV"
+  ],
+  "tags": [
+    "emkay",
+    "television",
+    "tv guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-parliaments/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-tv-provider-parliaments",
+  "package_name": "ovos-tv-provider-parliaments",
+  "pypi_version": null,
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 2,
+  "component_type": "TV Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": false,
+  "has_release": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Parlaments",
+      "description": "Els parlaments d\u2019Irlanda, els Pa\u00efsos Baixos, It\u00e0lia, Espanya, Nova Zelanda, el Brasil i Xile, en directe.",
+      "examples": [
+        "posa Oireachtas TV"
+      ]
+    },
+    "da-dk": {
+      "name": "Parlamenter",
+      "description": "Parlamenterne i Irland, Holland, Italien, Spanien, New Zealand, Brasilien og Chile, live.",
+      "examples": [
+        "spil Oireachtas TV"
+      ]
+    },
+    "de-de": {
+      "name": "Parlamente",
+      "description": "Die Parlamente von Irland, den Niederlanden, Italien, Spanien, Neuseeland, Brasilien und Chile, live.",
+      "examples": [
+        "spiele Oireachtas TV"
+      ]
+    },
+    "es-es": {
+      "name": "Parlamentos",
+      "description": "Los parlamentos de Irlanda, Pa\u00edses Bajos, Italia, Espa\u00f1a, Nueva Zelanda, Brasil y Chile, en directo.",
+      "examples": [
+        "pon Oireachtas TV"
+      ]
+    },
+    "eu-es": {
+      "name": "Parlamentuak",
+      "description": "Irlandako, Herbehereetako, Italiako, Espainiako, Zeelanda Berriko, Brasilgo eta Txileko parlamentuak, zuzenean.",
+      "examples": [
+        "jarri Oireachtas TV"
+      ]
+    },
+    "fr-fr": {
+      "name": "Parlements",
+      "description": "Les parlements d\u2019Irlande, des Pays-Bas, d\u2019Italie, d\u2019Espagne, de Nouvelle-Z\u00e9lande, du Br\u00e9sil et du Chili, en direct.",
+      "examples": [
+        "mets Oireachtas TV"
+      ]
+    },
+    "gl-es": {
+      "name": "Parlamentos",
+      "description": "Os parlamentos de Irlanda, Pa\u00edses Baixos, Italia, Espa\u00f1a, Nova Zelandia, Brasil e Chile, en directo.",
+      "examples": [
+        "pon Oireachtas TV"
+      ]
+    },
+    "it-it": {
+      "name": "Parlamenti",
+      "description": "I parlamenti di Irlanda, Paesi Bassi, Italia, Spagna, Nuova Zelanda, Brasile e Cile, in diretta.",
+      "examples": [
+        "metti Oireachtas TV"
+      ]
+    },
+    "nb-no": {
+      "name": "Parlamenter",
+      "description": "Parlamentene i Irland, Nederland, Italia, Spania, New Zealand, Brasil og Chile, direkte.",
+      "examples": [
+        "spill Oireachtas TV"
+      ]
+    },
+    "nl-nl": {
+      "name": "Parlementen",
+      "description": "De parlementen van Ierland, Nederland, Itali\u00eb, Spanje, Nieuw-Zeeland, Brazili\u00eb en Chili, live.",
+      "examples": [
+        "speel Oireachtas TV af"
+      ]
+    },
+    "pt-br": {
+      "name": "Parlamentos",
+      "description": "Os parlamentos da Irlanda, Pa\u00edses Baixos, It\u00e1lia, Espanha, Nova Zel\u00e2ndia, Brasil e Chile, ao vivo.",
+      "examples": [
+        "toque Oireachtas TV"
+      ]
+    },
+    "pt-pt": {
+      "name": "Parlamentos",
+      "description": "Os parlamentos da Irlanda, Pa\u00edses Baixos, It\u00e1lia, Espanha, Nova Zel\u00e2ndia, Brasil e Chile, em direto.",
+      "examples": [
+        "toca Oireachtas TV"
+      ]
+    },
+    "sv-se": {
+      "name": "Parlament",
+      "description": "Parlamenten i Irland, Nederl\u00e4nderna, Italien, Spanien, Nya Zeeland, Brasilien och Chile, live.",
+      "examples": [
+        "spela Oireachtas TV"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T17:19:46Z",
+  "last_updated": "2026-12-28T17:19:50Z",
+  "pushed_at": "2026-12-28T17:19:50Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}
