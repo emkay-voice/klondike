@@ -138,12 +138,11 @@
         }
       },
       "alpha": {
-        "label": "\u2713 2/2 golden \u00b7 stops",
+        "label": "\u2713 2/2 golden",
         "state": "pass",
         "level": 3,
-        "stop": "stops",
         "version_tested": "0.2.2",
-        "tested_at": "2026-12-26T09:08:30+00:00",
+        "tested_at": "2026-12-29T10:07:31+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 2,

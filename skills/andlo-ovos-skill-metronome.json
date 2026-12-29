@@ -104,7 +104,7 @@
         "level": 3,
         "stop": "stops",
         "version_tested": "0.0.5",
-        "tested_at": "2026-12-26T09:01:26+00:00",
+        "tested_at": "2026-12-29T10:00:17+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 4,

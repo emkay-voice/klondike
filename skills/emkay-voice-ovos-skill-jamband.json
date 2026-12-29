@@ -324,14 +324,14 @@
         }
       },
       "alpha": {
-        "label": "\u2713 loads \u00b7 2/3 golden",
-        "state": "warn",
-        "level": 2,
+        "label": "\u2713 3/3 golden",
+        "state": "pass",
+        "level": 3,
         "version_tested": "0.3.6",
-        "tested_at": "2026-12-26T09:02:08+00:00",
+        "tested_at": "2026-12-29T10:01:20+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 2,
+          "hit": 3,
           "counted": 3
         }
       }

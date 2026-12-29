@@ -219,23 +219,27 @@
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-12-28T10:21:48+00:00",
+        "tested_at": "2026-12-29T11:07:04+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2717 doesn't install",
         "state": "fail",
         "level": 0,
-        "tested_at": "2026-12-28T10:22:03+00:00",
+        "tested_at": "2026-12-29T11:06:13+00:00",
         "channel_pinned": false
       },
       "alpha": {
-        "label": "\u2713 loads",
-        "state": "pass",
-        "level": 2,
-        "version_tested": "0.1.0a16",
-        "tested_at": "2026-12-28T10:20:38+00:00",
-        "channel_pinned": false
+        "label": "\u2713 27/30 golden",
+        "state": "warn",
+        "level": 3,
+        "version_tested": "0.1.0a20",
+        "tested_at": "2026-12-29T10:54:42+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 27,
+          "counted": 30
+        }
       }
     }
   }

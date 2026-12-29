@@ -1,5 +1,5 @@
 {
-  "cursor": 523,
+  "cursor": 583,
   "attempted": [
     "0xjc65eth-cypher-trading-noncustodial",
     "0xrushi-EWON-ovos-skills",
@@ -12,7 +12,6 @@
     "AIIX-ovos-PHAL-plugin-homeassistant",
     "AIIX-skill-ovos-homeassistant-vui",
     "Aether-ract-Ovoschereum-3000",
-    "Ahmed69450-ovos-android-arabic-assistant",
     "AmmarBasha2011-apl-ovos_config",
     "AmmarBasha2011-apl-ovos_media",
     "AmmarBasha2011-apl-ovos_number_parser",
@@ -40,6 +39,7 @@
     "ClaudioRibeiro2023-sivepi-conta-ovos",
     "Collins1738-ovos-openclaw-skill",
     "Collins1738-ovos-stt-plugin-elevenlabs",
+    "Controladoriagranja-bi-custo-ovos-produzidos",
     "Coralidi-Pule-os-ovos",
     "DAYNsLAYER-vanya-ovosh",
     "Daniil002-shopOvoshi",
@@ -281,7 +281,6 @@
     "OpenVoiceOS-ovos-media-plugin-qt5",
     "OpenVoiceOS-ovos-media-plugin-spotify",
     "OpenVoiceOS-ovos-media-plugin-vlc",
-    "OpenVoiceOS-ovos-media-provider-bandcamp",
     "OpenVoiceOS-ovos-media-provider-news",
     "OpenVoiceOS-ovos-media-provider-pyradios",
     "OpenVoiceOS-ovos-media-provider-somafm",
@@ -575,7 +574,6 @@
     "TigreGotico-ovos-xfce-tray-indicator",
     "TigreGotico-precise-onnx-js",
     "TigreGotico-pyAhoTTS",
-    "TigreGotico-skill-ovos-radio-spain",
     "TigreGotico-skill-ovos-radio-tuga",
     "TigreGotico-vad2mqtt",
     "Timur20832-lab2ovos",

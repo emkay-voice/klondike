@@ -318,15 +318,15 @@
         }
       },
       "alpha": {
-        "label": "\u2713 49/49 golden",
+        "label": "\u2713 45/45 golden",
         "state": "pass",
         "level": 3,
         "version_tested": "0.1.5",
-        "tested_at": "2026-12-26T09:35:44+00:00",
+        "tested_at": "2026-12-29T10:34:27+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 49,
-          "counted": 49
+          "hit": 45,
+          "counted": 45
         }
       }
     }

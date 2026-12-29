@@ -152,8 +152,9 @@
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
+        "stop": "stuck",
         "version_tested": "1.4.9",
-        "tested_at": "2026-12-26T09:36:29+00:00",
+        "tested_at": "2026-12-29T10:39:05+00:00",
         "channel_pinned": false
       }
     }
