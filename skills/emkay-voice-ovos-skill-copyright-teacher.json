@@ -2,7 +2,7 @@
   "id": "emkay-voice-ovos-skill-copyright-teacher",
   "skill_id": "ovos-skill-copyright-teacher.emkay-voice",
   "name": "Copyright Teacher",
-  "description": "A patient teacher of copyright, licences and free software: who owns what you make, may I use it, public domain, Creative Commons and gratis vs. free \u2013 always saying where the answer applies.",
+  "description": "A patient teacher of copyright, licences and free software: who owns what you make, may I use it, public domain, Creative Commons and gratis vs. free \u2013 always saying where the answer applies. The texts have not been reviewed by professionals yet.",
   "examples": [
     "Teach me copyright.",
     "Can you teach me the four freedoms?",
@@ -31,7 +31,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-copyright-teacher",
   "package_name": "ovos-skill-copyright-teacher",
-  "pypi_version": "0.1.0a7",
+  "pypi_version": "0.1.0a8",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -69,7 +69,7 @@
   "locale_content": {
     "ca-es": {
       "name": "Professor de drets d'autor",
-      "description": "Un professor pacient de drets d'autor, llic\u00e8ncies i programari lliure: de qui \u00e9s el que fas, ho puc fer servir, domini p\u00fablic, Creative Commons, gratu\u00eft o lliure \u2013 i cada resposta diu on val.",
+      "description": "Un professor pacient de drets d'autor, llic\u00e8ncies i programari lliure: de qui \u00e9s el que fas, ho puc fer servir, domini p\u00fablic, Creative Commons, gratu\u00eft o lliure \u2013 i cada resposta diu on val. Els textos encara no els han revisat professionals.",
       "examples": [
         "Ensenya'm drets d'autor.",
         "Em pots ensenyar les quatre llibertats?",
@@ -84,7 +84,7 @@
     },
     "da-dk": {
       "name": "Ophavsretsl\u00e6rer",
-      "description": "En t\u00e5lmodig l\u00e6rer i ophavsret, licenser og fri software: hvem ejer det, man laver, m\u00e5 jeg bruge det, public domain, Creative Commons og gratis eller fri \u2013 og svaret siger altid, hvor det g\u00e6lder.",
+      "description": "En t\u00e5lmodig l\u00e6rer i ophavsret, licenser og fri software: hvem ejer det, man laver, m\u00e5 jeg bruge det, public domain, Creative Commons og gratis eller fri \u2013 og svaret siger altid, hvor det g\u00e6lder. Teksterne er ikke gennemset af fagfolk endnu.",
       "examples": [
         "L\u00e6r mig ophavsret.",
         "Kan du l\u00e6re mig de fire friheder?",
@@ -99,7 +99,7 @@
     },
     "de-de": {
       "name": "Urheberrechtslehrer",
-      "description": "Ein geduldiger Lehrer f\u00fcr Urheberrecht, Lizenzen und freie Software: wem geh\u00f6rt, was man macht, darf ich es verwenden, gemeinfrei, Creative Commons und kostenlos oder frei \u2013 und jede Antwort sagt, wo sie gilt.",
+      "description": "Ein geduldiger Lehrer f\u00fcr Urheberrecht, Lizenzen und freie Software: wem geh\u00f6rt, was man macht, darf ich es verwenden, gemeinfrei, Creative Commons und kostenlos oder frei \u2013 und jede Antwort sagt, wo sie gilt. Die Texte sind noch nicht von Fachleuten gepr\u00fcft.",
       "examples": [
         "Bring mir Urheberrecht bei.",
         "Kannst du mir die vier Freiheiten beibringen?",
@@ -114,7 +114,7 @@
     },
     "es-es": {
       "name": "Profesor de derechos de autor",
-      "description": "Un profesor paciente de derechos de autor, licencias y software libre: de qui\u00e9n es lo que haces, puedo usarlo, dominio p\u00fablico, Creative Commons, gratis o libre \u2013 y cada respuesta dice d\u00f3nde vale.",
+      "description": "Un profesor paciente de derechos de autor, licencias y software libre: de qui\u00e9n es lo que haces, puedo usarlo, dominio p\u00fablico, Creative Commons, gratis o libre \u2013 y cada respuesta dice d\u00f3nde vale. Los textos todav\u00eda no los han revisado profesionales.",
       "examples": [
         "Ens\u00e9\u00f1ame derechos de autor.",
         "\u00bfMe ense\u00f1as las cuatro libertades?",
@@ -129,7 +129,7 @@
     },
     "eu-es": {
       "name": "Egile eskubideen irakaslea",
-      "description": "Egile eskubideen, lizentzien eta software librearen irakasle pazientea: norena den egiten duzuna, erabil dezakezun, domeinu publikoa, Creative Commons, doakoa ala librea \u2013 eta erantzun bakoitzak non balio duen esaten du.",
+      "description": "Egile eskubideen, lizentzien eta software librearen irakasle pazientea: norena den egiten duzuna, erabil dezakezun, domeinu publikoa, Creative Commons, doakoa ala librea \u2013 eta erantzun bakoitzak non balio duen esaten du. Testuak oraindik ez dituzte profesionalek berrikusi.",
       "examples": [
         "Irakatsi iezadazu egile eskubideak.",
         "Lau askatasunak irakatsiko al didazu?",
@@ -145,7 +145,7 @@
     },
     "fr-fr": {
       "name": "Professeur de droit d'auteur",
-      "description": "Un professeur patient du droit d'auteur, des licences et du logiciel libre : \u00e0 qui appartient ce qu'on fait, puis-je l'utiliser, domaine public, Creative Commons, gratuit ou libre \u2013 et chaque r\u00e9ponse dit o\u00f9 elle s'applique.",
+      "description": "Un professeur patient du droit d'auteur, des licences et du logiciel libre : \u00e0 qui appartient ce qu'on fait, puis-je l'utiliser, domaine public, Creative Commons, gratuit ou libre \u2013 et chaque r\u00e9ponse dit o\u00f9 elle s'applique. Les textes n'ont pas encore \u00e9t\u00e9 relus par des professionnels.",
       "examples": [
         "Apprends-moi le droit d'auteur.",
         "Tu peux m'apprendre les quatre libert\u00e9s ?",
@@ -160,7 +160,7 @@
     },
     "gl-es": {
       "name": "Profesor de dereitos de autor",
-      "description": "Un profesor paciente de dereitos de autor, licenzas e software libre: de quen \u00e9 o que fas, podo usalo, dominio p\u00fablico, Creative Commons, de balde ou libre \u2013 e cada resposta di onde vale.",
+      "description": "Un profesor paciente de dereitos de autor, licenzas e software libre: de quen \u00e9 o que fas, podo usalo, dominio p\u00fablico, Creative Commons, de balde ou libre \u2013 e cada resposta di onde vale. Os textos a\u00ednda non os revisaron profesionais.",
       "examples": [
         "Ens\u00edname dereitos de autor.",
         "Podes ensinarme as catro liberdades?",
@@ -175,7 +175,7 @@
     },
     "it-it": {
       "name": "Insegnante di diritto d'autore",
-      "description": "Un insegnante paziente di diritto d'autore, licenze e software libero: di chi \u00e8 quello che fai, posso usarlo, pubblico dominio, Creative Commons, gratis o libero \u2013 e ogni risposta dice dove vale.",
+      "description": "Un insegnante paziente di diritto d'autore, licenze e software libero: di chi \u00e8 quello che fai, posso usarlo, pubblico dominio, Creative Commons, gratis o libero \u2013 e ogni risposta dice dove vale. I testi non sono ancora stati rivisti da professionisti.",
       "examples": [
         "Insegnami diritto d'autore.",
         "Mi insegni le quattro libert\u00e0?",
@@ -191,7 +191,7 @@
     },
     "nb-no": {
       "name": "Opphavsrettsl\u00e6rer",
-      "description": "En t\u00e5lmodig l\u00e6rer i opphavsrett, lisenser og fri programvare: hvem eier det man lager, f\u00e5r jeg bruke det, public domain, Creative Commons og gratis eller fri \u2013 og svaret sier alltid hvor det gjelder.",
+      "description": "En t\u00e5lmodig l\u00e6rer i opphavsrett, lisenser og fri programvare: hvem eier det man lager, f\u00e5r jeg bruke det, public domain, Creative Commons og gratis eller fri \u2013 og svaret sier alltid hvor det gjelder. Tekstene er enn\u00e5 ikke gjennomg\u00e5tt av fagfolk.",
       "examples": [
         "L\u00e6r meg opphavsrett.",
         "Kan du l\u00e6re meg de fire frihetene?",
@@ -206,7 +206,7 @@
     },
     "nl-nl": {
       "name": "Auteursrechtleraar",
-      "description": "Een geduldige leraar in auteursrecht, licenties en vrije software: van wie is wat je maakt, mag ik het gebruiken, publiek domein, Creative Commons en gratis of vrij \u2013 en elk antwoord zegt waar het geldt.",
+      "description": "Een geduldige leraar in auteursrecht, licenties en vrije software: van wie is wat je maakt, mag ik het gebruiken, publiek domein, Creative Commons en gratis of vrij \u2013 en elk antwoord zegt waar het geldt. De teksten zijn nog niet nagekeken door vakmensen.",
       "examples": [
         "Leer me auteursrecht.",
         "Kun je me de vier vrijheden leren?",
@@ -221,7 +221,7 @@
     },
     "pt-br": {
       "name": "Professor de direito autoral",
-      "description": "Um professor paciente de direito autoral, licen\u00e7as e software livre: de quem \u00e9 o que voc\u00ea faz, posso usar, dom\u00ednio p\u00fablico, Creative Commons, gr\u00e1tis ou livre \u2013 e cada resposta diz onde vale.",
+      "description": "Um professor paciente de direito autoral, licen\u00e7as e software livre: de quem \u00e9 o que voc\u00ea faz, posso usar, dom\u00ednio p\u00fablico, Creative Commons, gr\u00e1tis ou livre \u2013 e cada resposta diz onde vale. Os textos ainda n\u00e3o foram revisados por profissionais.",
       "examples": [
         "Me ensina direito autoral.",
         "Voc\u00ea pode me ensinar as quatro liberdades?",
@@ -236,7 +236,7 @@
     },
     "pt-pt": {
       "name": "Professor de direitos de autor",
-      "description": "Um professor paciente de direitos de autor, licen\u00e7as e software livre: de quem \u00e9 o que fazes, posso usar, dom\u00ednio p\u00fablico, Creative Commons, gr\u00e1tis ou livre \u2013 e cada resposta diz onde vale.",
+      "description": "Um professor paciente de direitos de autor, licen\u00e7as e software livre: de quem \u00e9 o que fazes, posso usar, dom\u00ednio p\u00fablico, Creative Commons, gr\u00e1tis ou livre \u2013 e cada resposta diz onde vale. Os textos ainda n\u00e3o foram revistos por profissionais.",
       "examples": [
         "Ensina-me direitos de autor.",
         "Podes ensinar-me as quatro liberdades?",
@@ -251,7 +251,7 @@
     },
     "sv-se": {
       "name": "Upphovsr\u00e4ttsl\u00e4rare",
-      "description": "En t\u00e5lmodig l\u00e4rare i upphovsr\u00e4tt, licenser och fri programvara: vem \u00e4ger det man g\u00f6r, f\u00e5r jag anv\u00e4nda det, public domain, Creative Commons och gratis eller fri \u2013 och svaret s\u00e4ger alltid var det g\u00e4ller.",
+      "description": "En t\u00e5lmodig l\u00e4rare i upphovsr\u00e4tt, licenser och fri programvara: vem \u00e4ger det man g\u00f6r, f\u00e5r jag anv\u00e4nda det, public domain, Creative Commons och gratis eller fri \u2013 och svaret s\u00e4ger alltid var det g\u00e4ller. Texterna \u00e4r \u00e4nnu inte granskade av fackfolk.",
       "examples": [
         "L\u00e4r mig upphovsr\u00e4tt.",
         "Kan du l\u00e4ra mig de fyra friheterna?",
@@ -267,13 +267,13 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T14:56:01Z",
-  "last_updated": "2026-12-11T07:42:24.597391Z",
-  "pushed_at": "2026-12-27T21:48:12Z",
+  "last_updated": "2026-12-29T17:32:16.211797Z",
+  "pushed_at": "2026-12-29T17:30:41Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
-  "pypi_latest": "0.1.0a7",
-  "pypi_released": "2026-12-11T07:42:24.597391Z",
-  "pypi_latest_released": "2026-12-11T07:42:24.597391Z",
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a8",
+  "pypi_released": "2026-12-29T17:32:16.211797Z",
+  "pypi_latest_released": "2026-12-29T17:32:16.211797Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-copyright-teacher.emkay-voice",

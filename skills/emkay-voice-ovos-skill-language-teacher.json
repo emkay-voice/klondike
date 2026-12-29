@@ -2,7 +2,7 @@
   "id": "emkay-voice-ovos-skill-language-teacher",
   "skill_id": "ovos-skill-language-teacher.emkay-voice",
   "name": "Language Teacher",
-  "description": "Tests you on this week's words both ways \u2013 the word said with the right voice, the answer said or typed \u2013 and tells you how a word is pronounced or spelt.",
+  "description": "Tests you on this week's words both ways \u2013 the word said with the right voice, the answer said or typed \u2013 and tells you how a word is pronounced or spelt. The texts have not been reviewed by professionals yet.",
   "examples": [
     "New word list in German",
     "New word der Hund means dog",
@@ -24,7 +24,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-language-teacher",
   "package_name": "ovos-skill-language-teacher",
-  "pypi_version": "0.1.0a10",
+  "pypi_version": "0.1.0a12",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -62,7 +62,7 @@
   "locale_content": {
     "ca-es": {
       "name": "Professor de lleng\u00fces",
-      "description": "Pregunta el vocabulari de la setmana en els dos sentits \u2013 la paraula dita amb la veu correcta, la resposta dita o escrita \u2013 i diu com es pronuncia o s'escriu una paraula.",
+      "description": "Pregunta el vocabulari de la setmana en els dos sentits \u2013 la paraula dita amb la veu correcta, la resposta dita o escrita \u2013 i diu com es pronuncia o s'escriu una paraula. Els textos encara no els han revisat professionals.",
       "examples": [
         "Nova llista de vocabulari en angl\u00e8s",
         "Paraula nova dog vol dir gos",
@@ -73,7 +73,7 @@
     },
     "da-dk": {
       "name": "Sprogl\u00e6rer",
-      "description": "H\u00f8rer dig i ugens gloser begge veje \u2013 ordet sagt med den rigtige stemme, svaret sagt eller skrevet \u2013 og fort\u00e6ller, hvordan et ord udtales eller staves.",
+      "description": "H\u00f8rer dig i ugens gloser begge veje \u2013 ordet sagt med den rigtige stemme, svaret sagt eller skrevet \u2013 og fort\u00e6ller, hvordan et ord udtales eller staves. Teksterne er ikke gennemset af fagfolk endnu.",
       "examples": [
         "Ny gloseliste p\u00e5 engelsk",
         "Ny glose dog betyder hund",
@@ -84,7 +84,7 @@
     },
     "de-de": {
       "name": "Sprachlehrer",
-      "description": "Fragt die Vokabeln der Woche in beide Richtungen ab \u2013 das Wort mit der richtigen Stimme gesagt, die Antwort gesagt oder geschrieben \u2013 und sagt, wie man ein Wort ausspricht oder schreibt.",
+      "description": "Fragt die Vokabeln der Woche in beide Richtungen ab \u2013 das Wort mit der richtigen Stimme gesagt, die Antwort gesagt oder geschrieben \u2013 und sagt, wie man ein Wort ausspricht oder schreibt. Die Texte sind noch nicht von Fachleuten gepr\u00fcft.",
       "examples": [
         "Neue Vokabelliste auf Englisch",
         "Neue Vokabel dog hei\u00dft Hund",
@@ -95,7 +95,7 @@
     },
     "es-es": {
       "name": "Profesor de idiomas",
-      "description": "Pregunta el vocabulario de la semana en los dos sentidos \u2013 la palabra dicha con la voz correcta, la respuesta dicha o escrita \u2013 y dice c\u00f3mo se pronuncia o se escribe una palabra.",
+      "description": "Pregunta el vocabulario de la semana en los dos sentidos \u2013 la palabra dicha con la voz correcta, la respuesta dicha o escrita \u2013 y dice c\u00f3mo se pronuncia o se escribe una palabra. Los textos todav\u00eda no los han revisado profesionales.",
       "examples": [
         "Nueva lista de vocabulario en ingl\u00e9s",
         "Palabra nueva dog significa perro",
@@ -106,7 +106,7 @@
     },
     "eu-es": {
       "name": "Hizkuntza irakaslea",
-      "description": "Asteko hiztegia bi norabideetan galdetzen du \u2013 hitza ahots egokiarekin esanda, erantzuna esanda edo idatzita \u2013 eta hitz bat nola ahoskatzen edo idazten den esaten du.",
+      "description": "Asteko hiztegia bi norabideetan galdetzen du \u2013 hitza ahots egokiarekin esanda, erantzuna esanda edo idatzita \u2013 eta hitz bat nola ahoskatzen edo idazten den esaten du. Testuak oraindik ez dituzte profesionalek berrikusi.",
       "examples": [
         "Hiztegi zerrenda berria ingelesez",
         "Hitz berria dog txakur da",
@@ -117,7 +117,7 @@
     },
     "fr-fr": {
       "name": "Professeur de langues",
-      "description": "Interroge le vocabulaire de la semaine dans les deux sens \u2013 le mot dit avec la bonne voix, la r\u00e9ponse dite ou \u00e9crite \u2013 et dit comment un mot se prononce ou s'\u00e9crit.",
+      "description": "Interroge le vocabulaire de la semaine dans les deux sens \u2013 le mot dit avec la bonne voix, la r\u00e9ponse dite ou \u00e9crite \u2013 et dit comment un mot se prononce ou s'\u00e9crit. Les textes n'ont pas encore \u00e9t\u00e9 relus par des professionnels.",
       "examples": [
         "Nouvelle liste de vocabulaire en anglais",
         "Nouveau mot dog veut dire chien",
@@ -128,7 +128,7 @@
     },
     "gl-es": {
       "name": "Profesor de linguas",
-      "description": "Pregunta o vocabulario da semana nos dous sentidos \u2013 a palabra dita coa voz correcta, a resposta dita ou escrita \u2013 e di como se pronuncia ou se escribe unha palabra.",
+      "description": "Pregunta o vocabulario da semana nos dous sentidos \u2013 a palabra dita coa voz correcta, a resposta dita ou escrita \u2013 e di como se pronuncia ou se escribe unha palabra. Os textos a\u00ednda non os revisaron profesionais.",
       "examples": [
         "Nova lista de vocabulario en ingl\u00e9s",
         "Palabra nova dog significa can",
@@ -139,7 +139,7 @@
     },
     "it-it": {
       "name": "Insegnante di lingue",
-      "description": "Interroga i vocaboli della settimana nei due sensi \u2013 la parola detta con la voce giusta, la risposta detta o scritta \u2013 e dice come si pronuncia o si scrive una parola.",
+      "description": "Interroga i vocaboli della settimana nei due sensi \u2013 la parola detta con la voce giusta, la risposta detta o scritta \u2013 e dice come si pronuncia o si scrive una parola. I testi non sono ancora stati rivisti da professionisti.",
       "examples": [
         "Nuova lista di vocaboli in inglese",
         "Nuovo vocabolo dog significa cane",
@@ -150,7 +150,7 @@
     },
     "nb-no": {
       "name": "Spr\u00e5kl\u00e6rer",
-      "description": "H\u00f8rer deg i ukas gloser begge veier \u2013 ordet sagt med riktig stemme, svaret sagt eller skrevet \u2013 og forteller hvordan et ord uttales eller staves.",
+      "description": "H\u00f8rer deg i ukas gloser begge veier \u2013 ordet sagt med riktig stemme, svaret sagt eller skrevet \u2013 og forteller hvordan et ord uttales eller staves. Tekstene er enn\u00e5 ikke gjennomg\u00e5tt av fagfolk.",
       "examples": [
         "Ny gloseliste p\u00e5 engelsk",
         "Ny glose dog betyr hund",
@@ -161,7 +161,7 @@
     },
     "nl-nl": {
       "name": "Taalleraar",
-      "description": "Overhoort de woordjes van de week in beide richtingen \u2013 het woord gezegd met de juiste stem, het antwoord gezegd of getypt \u2013 en vertelt hoe je een woord uitspreekt of schrijft.",
+      "description": "Overhoort de woordjes van de week in beide richtingen \u2013 het woord gezegd met de juiste stem, het antwoord gezegd of getypt \u2013 en vertelt hoe je een woord uitspreekt of schrijft. De teksten zijn nog niet nagekeken door vakmensen.",
       "examples": [
         "Nieuwe woordenlijst in het Engels",
         "Nieuw woord dog betekent hond",
@@ -172,7 +172,7 @@
     },
     "pt-br": {
       "name": "Professor de idiomas",
-      "description": "Pergunta o vocabul\u00e1rio da semana nos dois sentidos \u2013 a palavra dita com a voz certa, a resposta dita ou escrita \u2013 e diz como se pronuncia ou escreve uma palavra.",
+      "description": "Pergunta o vocabul\u00e1rio da semana nos dois sentidos \u2013 a palavra dita com a voz certa, a resposta dita ou escrita \u2013 e diz como se pronuncia ou escreve uma palavra. Os textos ainda n\u00e3o foram revisados por profissionais.",
       "examples": [
         "Nova lista de vocabul\u00e1rio em ingl\u00eas",
         "Palavra nova dog significa cachorro",
@@ -183,7 +183,7 @@
     },
     "pt-pt": {
       "name": "Professor de l\u00ednguas",
-      "description": "Pergunta o vocabul\u00e1rio da semana nos dois sentidos \u2013 a palavra dita com a voz certa, a resposta dita ou escrita \u2013 e diz como se pronuncia ou escreve uma palavra.",
+      "description": "Pergunta o vocabul\u00e1rio da semana nos dois sentidos \u2013 a palavra dita com a voz certa, a resposta dita ou escrita \u2013 e diz como se pronuncia ou escreve uma palavra. Os textos ainda n\u00e3o foram revistos por profissionais.",
       "examples": [
         "Nova lista de vocabul\u00e1rio em ingl\u00eas",
         "Palavra nova dog significa c\u00e3o",
@@ -194,7 +194,7 @@
     },
     "sv-se": {
       "name": "Spr\u00e5kl\u00e4rare",
-      "description": "F\u00f6rh\u00f6r veckans glosor \u00e5t b\u00e5da h\u00e5llen \u2013 ordet sagt med r\u00e4tt r\u00f6st, svaret sagt eller skrivet \u2013 och ber\u00e4ttar hur ett ord uttalas eller stavas.",
+      "description": "F\u00f6rh\u00f6r veckans glosor \u00e5t b\u00e5da h\u00e5llen \u2013 ordet sagt med r\u00e4tt r\u00f6st, svaret sagt eller skrivet \u2013 och ber\u00e4ttar hur ett ord uttalas eller stavas. Texterna \u00e4r \u00e4nnu inte granskade av fackfolk.",
       "examples": [
         "Ny gloslista p\u00e5 engelska",
         "Ny glosa dog betyder hund",
@@ -206,13 +206,13 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T10:28:02Z",
-  "last_updated": "2026-12-10T23:16:52.792899Z",
-  "pushed_at": "2026-12-27T21:49:46Z",
+  "last_updated": "2026-12-29T19:55:49.518696Z",
+  "pushed_at": "2026-12-29T19:54:23Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
-  "pypi_latest": "0.1.0a10",
-  "pypi_released": "2026-12-10T23:16:52.792899Z",
-  "pypi_latest_released": "2026-12-10T23:16:52.792899Z",
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a12",
+  "pypi_released": "2026-12-29T19:55:49.518696Z",
+  "pypi_latest_released": "2026-12-29T19:55:49.518696Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-language-teacher.emkay-voice",

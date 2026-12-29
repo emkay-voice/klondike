@@ -2,7 +2,7 @@
   "id": "emkay-voice-ovos-skill-reading-teacher",
   "skill_id": "ovos-skill-reading-teacher.emkay-voice",
   "name": "Reading Teacher",
-  "description": "A patient reading teacher by voice: sound games with no screen \u2013 rhymes, syllables, sounds, blending, stories \u2013 and with a screen letters, reading words and sentences aloud, dictation and spelling rules.",
+  "description": "A patient reading teacher by voice: sound games with no screen \u2013 rhymes, syllables, sounds, blending, stories \u2013 and with a screen letters, reading words and sentences aloud, dictation and spelling rules. The texts have not been reviewed by professionals yet.",
   "examples": [
     "Teach me to read.",
     "Can you teach me letters?",
@@ -32,7 +32,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-reading-teacher",
   "package_name": "ovos-skill-reading-teacher",
-  "pypi_version": "0.1.0a9",
+  "pypi_version": "0.1.0a10",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -70,7 +70,7 @@
   "locale_content": {
     "ca-es": {
       "name": "Mestre de lectura",
-      "description": "Un mestre de lectura pacient, amb la veu: jocs de sons sense pantalla \u2013 rimes, s\u00edl\u00b7labes, sons, ajuntar sons, contes \u2013 i amb pantalla les lletres, llegir paraules i frases en veu alta, dictat i regles d'ortografia. Beta: les llistes de paraules estan pendents de revisi\u00f3.",
+      "description": "Un mestre de lectura pacient, amb la veu: jocs de sons sense pantalla \u2013 rimes, s\u00edl\u00b7labes, sons, ajuntar sons, contes \u2013 i amb pantalla les lletres, llegir paraules i frases en veu alta, dictat i regles d'ortografia. Beta: les llistes de paraules estan pendents de revisi\u00f3. Els textos encara no els han revisat professionals.",
       "examples": [
         "Ensenya'm a llegir.",
         "Em pots ensenyar lletres?",
@@ -88,7 +88,7 @@
     },
     "da-dk": {
       "name": "L\u00e6sel\u00e6rer",
-      "description": "En t\u00e5lmodig l\u00e6sel\u00e6rer med stemmen: lydlege uden sk\u00e6rm \u2013 rim, stavelser, lyde, lydering, historier \u2013 og med sk\u00e6rm bogstaver, at l\u00e6se ord og s\u00e6tninger h\u00f8jt, diktat og staveregler.",
+      "description": "En t\u00e5lmodig l\u00e6sel\u00e6rer med stemmen: lydlege uden sk\u00e6rm \u2013 rim, stavelser, lyde, lydering, historier \u2013 og med sk\u00e6rm bogstaver, at l\u00e6se ord og s\u00e6tninger h\u00f8jt, diktat og staveregler. Teksterne er ikke gennemset af fagfolk endnu.",
       "examples": [
         "L\u00e6r mig at l\u00e6se.",
         "Kan du l\u00e6re mig bogstaver?",
@@ -107,7 +107,7 @@
     },
     "de-de": {
       "name": "Leselehrer",
-      "description": "Ein geduldiger Leselehrer mit der Stimme: Lautspiele ohne Bildschirm \u2013 Reime, Silben, Laute, Lautieren, Geschichten \u2013 und mit Bildschirm Buchstaben, W\u00f6rter und S\u00e4tze vorlesen, Diktat und Rechtschreibregeln. Beta: die Wortlisten warten auf eine Durchsicht.",
+      "description": "Ein geduldiger Leselehrer mit der Stimme: Lautspiele ohne Bildschirm \u2013 Reime, Silben, Laute, Lautieren, Geschichten \u2013 und mit Bildschirm Buchstaben, W\u00f6rter und S\u00e4tze vorlesen, Diktat und Rechtschreibregeln. Beta: die Wortlisten warten auf eine Durchsicht. Die Texte sind noch nicht von Fachleuten gepr\u00fcft.",
       "examples": [
         "Bring mir Lesen bei.",
         "Kannst du mir Buchstaben beibringen?",
@@ -126,7 +126,7 @@
     },
     "es-es": {
       "name": "Profesor de lectura",
-      "description": "Un profesor de lectura paciente, por voz: juegos de sonidos sin pantalla \u2013 rimas, s\u00edlabas, sonidos, unir sonidos, cuentos \u2013 y con pantalla las letras, leer palabras y frases en voz alta, dictado y reglas de ortograf\u00eda. Beta: las listas de palabras est\u00e1n pendientes de revisi\u00f3n.",
+      "description": "Un profesor de lectura paciente, por voz: juegos de sonidos sin pantalla \u2013 rimas, s\u00edlabas, sonidos, unir sonidos, cuentos \u2013 y con pantalla las letras, leer palabras y frases en voz alta, dictado y reglas de ortograf\u00eda. Beta: las listas de palabras est\u00e1n pendientes de revisi\u00f3n. Los textos todav\u00eda no los han revisado profesionales.",
       "examples": [
         "Ens\u00e9\u00f1ame a leer.",
         "\u00bfMe ense\u00f1as letras?",
@@ -145,7 +145,7 @@
     },
     "eu-es": {
       "name": "Irakurketa irakaslea",
-      "description": "Irakurketa irakasle pazientzia handikoa, ahotsez: hots-jokoak pantailarik gabe \u2013 errimak, silabak, hotsak, hotsak batzea, ipuinak \u2013 eta pantailarekin letrak, hitzak eta esaldiak ozen irakurtzea, diktaketa eta ortografia arauak. Beta: hitz-zerrendak berrikusteko daude.",
+      "description": "Irakurketa irakasle pazientzia handikoa, ahotsez: hots-jokoak pantailarik gabe \u2013 errimak, silabak, hotsak, hotsak batzea, ipuinak \u2013 eta pantailarekin letrak, hitzak eta esaldiak ozen irakurtzea, diktaketa eta ortografia arauak. Beta: hitz-zerrendak berrikusteko daude. Testuak oraindik ez dituzte profesionalek berrikusi.",
       "examples": [
         "Irakatsi iezadazu irakurtzen.",
         "Letrak irakatsiko al didazu?",
@@ -165,7 +165,7 @@
     },
     "fr-fr": {
       "name": "Ma\u00eetre de lecture",
-      "description": "Un ma\u00eetre de lecture patient, \u00e0 la voix : des jeux de sons sans \u00e9cran \u2013 rimes, syllabes, sons, fusion, histoires \u2013 et avec un \u00e9cran les lettres, lire des mots et des phrases \u00e0 voix haute, la dict\u00e9e et les r\u00e8gles d'orthographe. B\u00eata : les listes de mots attendent une relecture.",
+      "description": "Un ma\u00eetre de lecture patient, \u00e0 la voix : des jeux de sons sans \u00e9cran \u2013 rimes, syllabes, sons, fusion, histoires \u2013 et avec un \u00e9cran les lettres, lire des mots et des phrases \u00e0 voix haute, la dict\u00e9e et les r\u00e8gles d'orthographe. B\u00eata : les listes de mots attendent une relecture. Les textes n'ont pas encore \u00e9t\u00e9 relus par des professionnels.",
       "examples": [
         "Apprends-moi \u00e0 lire.",
         "Tu peux m'apprendre les lettres ?",
@@ -183,7 +183,7 @@
     },
     "gl-es": {
       "name": "Mestre de lectura",
-      "description": "Un mestre de lectura paciente, coa voz: xogos de sons sen pantalla \u2013 rimas, s\u00edlabas, sons, xuntar sons, contos \u2013 e con pantalla as letras, ler palabras e frases en voz alta, ditado e regras de ortograf\u00eda. Beta: as listas de palabras est\u00e1n pendentes de revisi\u00f3n.",
+      "description": "Un mestre de lectura paciente, coa voz: xogos de sons sen pantalla \u2013 rimas, s\u00edlabas, sons, xuntar sons, contos \u2013 e con pantalla as letras, ler palabras e frases en voz alta, ditado e regras de ortograf\u00eda. Beta: as listas de palabras est\u00e1n pendentes de revisi\u00f3n. Os textos a\u00ednda non os revisaron profesionais.",
       "examples": [
         "Ens\u00edname a ler.",
         "Podes ensinarme letras?",
@@ -203,7 +203,7 @@
     },
     "it-it": {
       "name": "Maestro di lettura",
-      "description": "Un maestro di lettura paziente, a voce: giochi dei suoni senza schermo \u2013 rime, sillabe, suoni, unire i suoni, storie \u2013 e con lo schermo le lettere, leggere parole e frasi ad alta voce, dettato e regole di ortografia. Beta: le liste di parole sono da rivedere.",
+      "description": "Un maestro di lettura paziente, a voce: giochi dei suoni senza schermo \u2013 rime, sillabe, suoni, unire i suoni, storie \u2013 e con lo schermo le lettere, leggere parole e frasi ad alta voce, dettato e regole di ortografia. Beta: le liste di parole sono da rivedere. I testi non sono ancora stati rivisti da professionisti.",
       "examples": [
         "Insegnami a leggere.",
         "Mi insegni lettere?",
@@ -221,7 +221,7 @@
     },
     "nb-no": {
       "name": "Lesel\u00e6rer",
-      "description": "En t\u00e5lmodig lesel\u00e6rer med stemmen: lydleker uten skjerm \u2013 rim, stavelser, lyder, lydering, fortellinger \u2013 og med skjerm bokstaver, lese ord og setninger h\u00f8yt, diktat og rettskrivingsregler. Beta: ordlistene venter p\u00e5 gjennomgang.",
+      "description": "En t\u00e5lmodig lesel\u00e6rer med stemmen: lydleker uten skjerm \u2013 rim, stavelser, lyder, lydering, fortellinger \u2013 og med skjerm bokstaver, lese ord og setninger h\u00f8yt, diktat og rettskrivingsregler. Beta: ordlistene venter p\u00e5 gjennomgang. Tekstene er enn\u00e5 ikke gjennomg\u00e5tt av fagfolk.",
       "examples": [
         "L\u00e6r meg \u00e5 lese.",
         "Kan du l\u00e6re meg bokstaver?",
@@ -240,7 +240,7 @@
     },
     "nl-nl": {
       "name": "Leesleraar",
-      "description": "Een geduldige leesleraar met je stem: klankspelletjes zonder scherm \u2013 rijmen, lettergrepen, klanken, samenvoegen, verhalen \u2013 en met een scherm letters, woorden en zinnen hardop lezen, dictee en spellingregels. B\u00e8ta: de woordenlijsten moeten nog nagekeken worden.",
+      "description": "Een geduldige leesleraar met je stem: klankspelletjes zonder scherm \u2013 rijmen, lettergrepen, klanken, samenvoegen, verhalen \u2013 en met een scherm letters, woorden en zinnen hardop lezen, dictee en spellingregels. B\u00e8ta: de woordenlijsten moeten nog nagekeken worden. De teksten zijn nog niet nagekeken door vakmensen.",
       "examples": [
         "Leer me lezen.",
         "Kun je me letters leren?",
@@ -258,7 +258,7 @@
     },
     "pt-br": {
       "name": "Professor de leitura",
-      "description": "Um professor de leitura paciente, por voz: jogos de sons sem tela \u2013 rimas, s\u00edlabas, sons, juntar sons, hist\u00f3rias \u2013 e com tela as letras, ler palavras e frases em voz alta, ditado e regras de ortografia. Beta: as listas de palavras ainda v\u00e3o ser revisadas.",
+      "description": "Um professor de leitura paciente, por voz: jogos de sons sem tela \u2013 rimas, s\u00edlabas, sons, juntar sons, hist\u00f3rias \u2013 e com tela as letras, ler palavras e frases em voz alta, ditado e regras de ortografia. Beta: as listas de palavras ainda v\u00e3o ser revisadas. Os textos ainda n\u00e3o foram revisados por profissionais.",
       "examples": [
         "Me ensina a ler.",
         "Voc\u00ea pode me ensinar letras?",
@@ -276,7 +276,7 @@
     },
     "pt-pt": {
       "name": "Professor de leitura",
-      "description": "Um professor de leitura paciente, por voz: jogos de sons sem ecr\u00e3 \u2013 rimas, s\u00edlabas, sons, juntar sons, hist\u00f3rias \u2013 e com ecr\u00e3 as letras, ler palavras e frases em voz alta, ditado e regras de ortografia. Beta: as listas de palavras est\u00e3o por rever.",
+      "description": "Um professor de leitura paciente, por voz: jogos de sons sem ecr\u00e3 \u2013 rimas, s\u00edlabas, sons, juntar sons, hist\u00f3rias \u2013 e com ecr\u00e3 as letras, ler palavras e frases em voz alta, ditado e regras de ortografia. Beta: as listas de palavras est\u00e3o por rever. Os textos ainda n\u00e3o foram revistos por profissionais.",
       "examples": [
         "Ensina-me a ler.",
         "Podes ensinar-me letras?",
@@ -294,7 +294,7 @@
     },
     "sv-se": {
       "name": "L\u00e4sl\u00e4rare",
-      "description": "En t\u00e5lmodig l\u00e4sl\u00e4rare med r\u00f6sten: ljudlekar utan sk\u00e4rm \u2013 rim, stavelser, ljud, ljudning, ber\u00e4ttelser \u2013 och med sk\u00e4rm bokst\u00e4ver, l\u00e4sa ord och meningar h\u00f6gt, diktamen och stavningsregler. Beta: ordlistorna v\u00e4ntar p\u00e5 granskning.",
+      "description": "En t\u00e5lmodig l\u00e4sl\u00e4rare med r\u00f6sten: ljudlekar utan sk\u00e4rm \u2013 rim, stavelser, ljud, ljudning, ber\u00e4ttelser \u2013 och med sk\u00e4rm bokst\u00e4ver, l\u00e4sa ord och meningar h\u00f6gt, diktamen och stavningsregler. Beta: ordlistorna v\u00e4ntar p\u00e5 granskning. Texterna \u00e4r \u00e4nnu inte granskade av fackfolk.",
       "examples": [
         "L\u00e4r mig att l\u00e4sa.",
         "Kan du l\u00e4ra mig bokst\u00e4ver?",
@@ -314,13 +314,13 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T10:47:08Z",
-  "last_updated": "2026-12-09T21:52:44.507334Z",
-  "pushed_at": "2026-12-27T21:50:45Z",
+  "last_updated": "2026-12-29T17:35:00.720418Z",
+  "pushed_at": "2026-12-29T17:30:59Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
-  "pypi_latest": "0.1.0a9",
-  "pypi_released": "2026-12-09T21:52:44.507334Z",
-  "pypi_latest_released": "2026-12-09T21:52:44.507334Z",
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a10",
+  "pypi_released": "2026-12-29T17:35:00.720418Z",
+  "pypi_latest_released": "2026-12-29T17:35:00.720418Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-reading-teacher.emkay-voice",

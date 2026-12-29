@@ -2,7 +2,7 @@
   "id": "emkay-voice-ovos-skill-ai-teacher",
   "skill_id": "ovos-skill-ai-teacher.emkay-voice",
   "name": "AI Teacher",
-  "description": "A patient teacher of artificial intelligence, privacy and checking sources, with the assistant itself as the textbook: see live how it hears you and guesses, what is private online, and whether something is true.",
+  "description": "A patient teacher of artificial intelligence, privacy and checking sources, with the assistant itself as the textbook: see live how it hears you and guesses, what is private online, and whether something is true. The texts have not been reviewed by professionals yet.",
   "examples": [
     "Teach me about artificial intelligence.",
     "Can you teach me language models?",
@@ -31,7 +31,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-skill-ai-teacher",
   "package_name": "ovos-skill-ai-teacher",
-  "pypi_version": "0.1.0a11",
+  "pypi_version": "0.1.0a12",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -69,7 +69,7 @@
   "locale_content": {
     "ca-es": {
       "name": "Professor d'IA",
-      "description": "Un professor pacient d'intel\u00b7lig\u00e8ncia artificial, privacitat i esperit cr\u00edtic amb les fonts, amb el mateix assistent com a llibre de text: mira en directe com et sent i endevina, qu\u00e8 \u00e9s privat a internet i si una cosa \u00e9s veritat.",
+      "description": "Un professor pacient d'intel\u00b7lig\u00e8ncia artificial, privacitat i esperit cr\u00edtic amb les fonts, amb el mateix assistent com a llibre de text: mira en directe com et sent i endevina, qu\u00e8 \u00e9s privat a internet i si una cosa \u00e9s veritat. Els textos encara no els han revisat professionals.",
       "examples": [
         "Ensenya'm sobre intel\u00b7lig\u00e8ncia artificial.",
         "Em pots ensenyar models de llenguatge?",
@@ -86,7 +86,7 @@
     },
     "da-dk": {
       "name": "AI-l\u00e6rer",
-      "description": "En t\u00e5lmodig l\u00e6rer i kunstig intelligens, privatliv og kildekritik, med assistenten selv som l\u00e6rebog: se live, hvordan den h\u00f8rer dig og g\u00e6tter, hvad der er privat p\u00e5 nettet, og om noget er sandt.",
+      "description": "En t\u00e5lmodig l\u00e6rer i kunstig intelligens, privatliv og kildekritik, med assistenten selv som l\u00e6rebog: se live, hvordan den h\u00f8rer dig og g\u00e6tter, hvad der er privat p\u00e5 nettet, og om noget er sandt. Teksterne er ikke gennemset af fagfolk endnu.",
       "examples": [
         "L\u00e6r mig om kunstig intelligens.",
         "Kan du l\u00e6re mig sprogmodeller?",
@@ -103,7 +103,7 @@
     },
     "de-de": {
       "name": "KI-Lehrer",
-      "description": "Ein geduldiger Lehrer f\u00fcr k\u00fcnstliche Intelligenz, Privatsph\u00e4re und das Pr\u00fcfen von Quellen, mit dem Assistenten selbst als Lehrbuch: sieh live, wie er dich h\u00f6rt und r\u00e4t, was im Internet privat ist und ob etwas wahr ist.",
+      "description": "Ein geduldiger Lehrer f\u00fcr k\u00fcnstliche Intelligenz, Privatsph\u00e4re und das Pr\u00fcfen von Quellen, mit dem Assistenten selbst als Lehrbuch: sieh live, wie er dich h\u00f6rt und r\u00e4t, was im Internet privat ist und ob etwas wahr ist. Die Texte sind noch nicht von Fachleuten gepr\u00fcft.",
       "examples": [
         "Bring mir k\u00fcnstliche Intelligenz bei.",
         "Kannst du mir Sprachmodelle beibringen?",
@@ -120,7 +120,7 @@
     },
     "es-es": {
       "name": "Profesor de IA",
-      "description": "Un profesor paciente de inteligencia artificial, privacidad y pensamiento cr\u00edtico sobre las fuentes, con el propio asistente como libro de texto: mira en directo c\u00f3mo te oye y adivina, qu\u00e9 es privado en internet y si algo es verdad.",
+      "description": "Un profesor paciente de inteligencia artificial, privacidad y pensamiento cr\u00edtico sobre las fuentes, con el propio asistente como libro de texto: mira en directo c\u00f3mo te oye y adivina, qu\u00e9 es privado en internet y si algo es verdad. Los textos todav\u00eda no los han revisado profesionales.",
       "examples": [
         "Ens\u00e9\u00f1ame sobre inteligencia artificial.",
         "\u00bfMe ense\u00f1as modelos de lenguaje?",
@@ -137,7 +137,7 @@
     },
     "eu-es": {
       "name": "IA irakaslea",
-      "description": "Adimen artifiziala, pribatutasuna eta iturrien aurrean jarrera kritikoa irakasten dituen irakasle pazientea, laguntzailea bera testuliburu gisa: ikusi zuzenean nola entzuten zaituen eta asmatzen duen, zer den pribatua interneten eta zerbait egia den.",
+      "description": "Adimen artifiziala, pribatutasuna eta iturrien aurrean jarrera kritikoa irakasten dituen irakasle pazientea, laguntzailea bera testuliburu gisa: ikusi zuzenean nola entzuten zaituen eta asmatzen duen, zer den pribatua interneten eta zerbait egia den. Testuak oraindik ez dituzte profesionalek berrikusi.",
       "examples": [
         "Irakatsi iezadazu adimen artifiziala.",
         "Hizkuntza ereduak irakatsiko al didazu?",
@@ -154,7 +154,7 @@
     },
     "fr-fr": {
       "name": "Professeur d'IA",
-      "description": "Un professeur patient d'intelligence artificielle, de vie priv\u00e9e et d'esprit critique face aux sources, avec l'assistant lui-m\u00eame comme manuel : vois en direct comment il t'entend et devine, ce qui est priv\u00e9 en ligne, et si quelque chose est vrai.",
+      "description": "Un professeur patient d'intelligence artificielle, de vie priv\u00e9e et d'esprit critique face aux sources, avec l'assistant lui-m\u00eame comme manuel : vois en direct comment il t'entend et devine, ce qui est priv\u00e9 en ligne, et si quelque chose est vrai. Les textes n'ont pas encore \u00e9t\u00e9 relus par des professionnels.",
       "examples": [
         "Apprends-moi l'intelligence artificielle.",
         "Tu peux m'apprendre les mod\u00e8les de langage ?",
@@ -171,7 +171,7 @@
     },
     "gl-es": {
       "name": "Profesor de IA",
-      "description": "Un profesor paciente de intelixencia artificial, privacidade e esp\u00edrito cr\u00edtico coas fontes, co propio asistente como libro de texto: mira en directo como te oe e adivi\u00f1a, que \u00e9 privado en internet e se algo \u00e9 verdade.",
+      "description": "Un profesor paciente de intelixencia artificial, privacidade e esp\u00edrito cr\u00edtico coas fontes, co propio asistente como libro de texto: mira en directo como te oe e adivi\u00f1a, que \u00e9 privado en internet e se algo \u00e9 verdade. Os textos a\u00ednda non os revisaron profesionais.",
       "examples": [
         "Ens\u00edname sobre intelixencia artificial.",
         "Podes ensinarme modelos de linguaxe?",
@@ -188,7 +188,7 @@
     },
     "it-it": {
       "name": "Maestro di IA",
-      "description": "Un maestro paziente di intelligenza artificiale, privacy e senso critico verso le fonti, con l'assistente stesso come libro di testo: guarda dal vivo come ti sente e indovina, cosa \u00e8 privato online e se una cosa \u00e8 vera.",
+      "description": "Un maestro paziente di intelligenza artificiale, privacy e senso critico verso le fonti, con l'assistente stesso come libro di testo: guarda dal vivo come ti sente e indovina, cosa \u00e8 privato online e se una cosa \u00e8 vera. I testi non sono ancora stati rivisti da professionisti.",
       "examples": [
         "Insegnami intelligenza artificiale.",
         "Mi insegni modelli linguistici?",
@@ -206,7 +206,7 @@
     },
     "nb-no": {
       "name": "KI-l\u00e6rer",
-      "description": "En t\u00e5lmodig l\u00e6rer i kunstig intelligens, personvern og kildekritikk, med assistenten selv som l\u00e6rebok: se live hvordan den h\u00f8rer deg og gjetter, hva som er privat p\u00e5 nettet, og om noe er sant.",
+      "description": "En t\u00e5lmodig l\u00e6rer i kunstig intelligens, personvern og kildekritikk, med assistenten selv som l\u00e6rebok: se live hvordan den h\u00f8rer deg og gjetter, hva som er privat p\u00e5 nettet, og om noe er sant. Tekstene er enn\u00e5 ikke gjennomg\u00e5tt av fagfolk.",
       "examples": [
         "L\u00e6r meg om kunstig intelligens.",
         "Kan du l\u00e6re meg spr\u00e5kmodeller?",
@@ -223,7 +223,7 @@
     },
     "nl-nl": {
       "name": "AI-leraar",
-      "description": "Een geduldige leraar in kunstmatige intelligentie, privacy en bronnenkritiek, met de assistent zelf als lesboek: zie live hoe hij je hoort en raadt, wat priv\u00e9 is online, en of iets waar is.",
+      "description": "Een geduldige leraar in kunstmatige intelligentie, privacy en bronnenkritiek, met de assistent zelf als lesboek: zie live hoe hij je hoort en raadt, wat priv\u00e9 is online, en of iets waar is. De teksten zijn nog niet nagekeken door vakmensen.",
       "examples": [
         "Leer me over kunstmatige intelligentie.",
         "Kun je me taalmodellen leren?",
@@ -240,7 +240,7 @@
     },
     "pt-br": {
       "name": "Professor de IA",
-      "description": "Um professor paciente de intelig\u00eancia artificial, privacidade e checagem de fontes, com o pr\u00f3prio assistente como livro: veja ao vivo como ele ouve voc\u00ea e adivinha, o que \u00e9 privado na internet e se uma coisa \u00e9 verdade.",
+      "description": "Um professor paciente de intelig\u00eancia artificial, privacidade e checagem de fontes, com o pr\u00f3prio assistente como livro: veja ao vivo como ele ouve voc\u00ea e adivinha, o que \u00e9 privado na internet e se uma coisa \u00e9 verdade. Os textos ainda n\u00e3o foram revisados por profissionais.",
       "examples": [
         "Me ensina sobre intelig\u00eancia artificial.",
         "Voc\u00ea pode me ensinar modelos de linguagem?",
@@ -257,7 +257,7 @@
     },
     "pt-pt": {
       "name": "Professor de IA",
-      "description": "Um professor paciente de intelig\u00eancia artificial, privacidade e esp\u00edrito cr\u00edtico em rela\u00e7\u00e3o \u00e0s fontes, com o pr\u00f3prio assistente como manual: v\u00ea ao vivo como ele te ouve e adivinha, o que \u00e9 privado na internet e se uma coisa \u00e9 verdade.",
+      "description": "Um professor paciente de intelig\u00eancia artificial, privacidade e esp\u00edrito cr\u00edtico em rela\u00e7\u00e3o \u00e0s fontes, com o pr\u00f3prio assistente como manual: v\u00ea ao vivo como ele te ouve e adivinha, o que \u00e9 privado na internet e se uma coisa \u00e9 verdade. Os textos ainda n\u00e3o foram revistos por profissionais.",
       "examples": [
         "Ensina-me sobre intelig\u00eancia artificial.",
         "Podes ensinar-me modelos de linguagem?",
@@ -274,7 +274,7 @@
     },
     "sv-se": {
       "name": "AI-l\u00e4rare",
-      "description": "En t\u00e5lmodig l\u00e4rare i artificiell intelligens, integritet och k\u00e4llkritik, med assistenten sj\u00e4lv som l\u00e4robok: se live hur den h\u00f6r dig och gissar, vad som \u00e4r privat p\u00e5 n\u00e4tet och om n\u00e5got \u00e4r sant.",
+      "description": "En t\u00e5lmodig l\u00e4rare i artificiell intelligens, integritet och k\u00e4llkritik, med assistenten sj\u00e4lv som l\u00e4robok: se live hur den h\u00f6r dig och gissar, vad som \u00e4r privat p\u00e5 n\u00e4tet och om n\u00e5got \u00e4r sant. Texterna \u00e4r \u00e4nnu inte granskade av fackfolk.",
       "examples": [
         "L\u00e4r mig om artificiell intelligens.",
         "Kan du l\u00e4ra mig spr\u00e5kmodeller?",
@@ -292,13 +292,13 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-08T12:18:31Z",
-  "last_updated": "2026-12-20T20:24:40.836014Z",
-  "pushed_at": "2026-12-27T21:47:14Z",
+  "last_updated": "2026-12-29T17:33:11.060589Z",
+  "pushed_at": "2026-12-29T17:30:35Z",
   "is_new_repo": true,
-  "is_recently_updated": true,
-  "pypi_latest": "0.1.0a11",
-  "pypi_released": "2026-12-20T20:24:40.836014Z",
-  "pypi_latest_released": "2026-12-20T20:24:40.836014Z",
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a12",
+  "pypi_released": "2026-12-29T17:33:11.060589Z",
+  "pypi_latest_released": "2026-12-29T17:33:11.060589Z",
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-ai-teacher.emkay-voice",
