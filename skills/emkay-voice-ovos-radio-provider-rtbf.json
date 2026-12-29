@@ -1,0 +1,172 @@
+{
+  "id": "emkay-voice-ovos-radio-provider-rtbf",
+  "skill_id": "ovos-radio-provider-rtbf.emkay-voice",
+  "name": "RTBF",
+  "description": "RTBF, Belgium's French-language public radio, with its programmes.",
+  "examples": [
+    "play La Premi\u00e8re",
+    "what is on Musiq3"
+  ],
+  "tags": [
+    "emkay",
+    "radio",
+    "radio guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-rtbf/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-radio-provider-rtbf",
+  "package_name": "ovos-radio-provider-rtbf",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "RTBF",
+      "description": "RTBF, la r\u00e0dio p\u00fablica belga en franc\u00e8s, amb els seus programes.",
+      "examples": [
+        "posa La Premi\u00e8re",
+        "qu\u00e8 fan a Musiq3"
+      ]
+    },
+    "da-dk": {
+      "name": "RTBF",
+      "description": "RTBF, Belgiens fransksprogede public service-radio, med programmerne.",
+      "examples": [
+        "spil La Premi\u00e8re",
+        "hvad er der p\u00e5 Musiq3"
+      ]
+    },
+    "de-de": {
+      "name": "RTBF",
+      "description": "RTBF, Belgiens franz\u00f6sischsprachiges \u00f6ffentlich-rechtliches Radio, mit den Programmen.",
+      "examples": [
+        "spiele La Premi\u00e8re",
+        "was l\u00e4uft auf Musiq3"
+      ]
+    },
+    "es-es": {
+      "name": "RTBF",
+      "description": "RTBF, la radio p\u00fablica belga en franc\u00e9s, con sus programas.",
+      "examples": [
+        "pon La Premi\u00e8re",
+        "qu\u00e9 hay en Musiq3"
+      ]
+    },
+    "eu-es": {
+      "name": "RTBF",
+      "description": "RTBF, Belgikako frantsesezko irrati publikoa, bere programekin.",
+      "examples": [
+        "jarri La Premi\u00e8re",
+        "zer dago Musiq3 irratian"
+      ]
+    },
+    "fr-fr": {
+      "name": "RTBF",
+      "description": "La RTBF, la radio publique belge francophone, avec ses programmes.",
+      "examples": [
+        "mets La Premi\u00e8re",
+        "qu'y a-t-il sur Musiq3"
+      ]
+    },
+    "gl-es": {
+      "name": "RTBF",
+      "description": "RTBF, a radio p\u00fablica belga en franc\u00e9s, cos seus programas.",
+      "examples": [
+        "pon La Premi\u00e8re",
+        "que hai en Musiq3"
+      ]
+    },
+    "it-it": {
+      "name": "RTBF",
+      "description": "RTBF, la radio pubblica belga in francese, con i suoi programmi.",
+      "examples": [
+        "metti La Premi\u00e8re",
+        "cosa c'\u00e8 su Musiq3"
+      ]
+    },
+    "nb-no": {
+      "name": "RTBF",
+      "description": "RTBF, Belgias franskspr\u00e5klige allmennkringkaster, med programmene.",
+      "examples": [
+        "spill La Premi\u00e8re",
+        "hva er det p\u00e5 Musiq3"
+      ]
+    },
+    "nl-nl": {
+      "name": "RTBF",
+      "description": "RTBF, de Franstalige publieke radio van Belgi\u00eb, met de programma's.",
+      "examples": [
+        "speel La Premi\u00e8re",
+        "wat is er op Musiq3"
+      ]
+    },
+    "pt-br": {
+      "name": "RTBF",
+      "description": "RTBF, a r\u00e1dio p\u00fablica belga em franc\u00eas, com seus programas.",
+      "examples": [
+        "toque La Premi\u00e8re",
+        "o que est\u00e1 passando na Musiq3"
+      ]
+    },
+    "pt-pt": {
+      "name": "RTBF",
+      "description": "RTBF, a r\u00e1dio p\u00fablica belga em franc\u00eas, com os seus programas.",
+      "examples": [
+        "p\u00f5e a La Premi\u00e8re",
+        "o que est\u00e1 a dar na Musiq3"
+      ]
+    },
+    "sv-se": {
+      "name": "RTBF",
+      "description": "RTBF, Belgiens franskspr\u00e5kiga public service-radio, med programmen.",
+      "examples": [
+        "spela La Premi\u00e8re",
+        "vad \u00e4r det p\u00e5 Musiq3"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T23:00:04Z",
+  "last_updated": "2026-12-28T23:27:57.518983Z",
+  "pushed_at": "2026-12-28T23:27:00Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T23:27:57.518983Z",
+  "pypi_latest_released": "2026-12-28T23:27:57.518983Z",
+  "requires_python": ">=3.10"
+}

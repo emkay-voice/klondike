@@ -1,0 +1,172 @@
+{
+  "id": "emkay-voice-ovos-radio-provider-vatican",
+  "skill_id": "ovos-radio-provider-vatican.emkay-voice",
+  "name": "Vatican Radio",
+  "description": "Vatican Radio in fourteen languages, with its programmes.",
+  "examples": [
+    "play Vatican Radio",
+    "what is on Vatican Radio"
+  ],
+  "tags": [
+    "emkay",
+    "radio",
+    "radio guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-vatican/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-radio-provider-vatican",
+  "package_name": "ovos-radio-provider-vatican",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Vatican Radio",
+      "description": "R\u00e0dio Vatic\u00e0 en catorze lleng\u00fces, amb els seus programes.",
+      "examples": [
+        "posa Vatican Radio",
+        "qu\u00e8 fan a Vatican Radio"
+      ]
+    },
+    "da-dk": {
+      "name": "Vatican Radio",
+      "description": "Vatikanradioen p\u00e5 fjorten sprog, med programmerne.",
+      "examples": [
+        "spil Vatican Radio",
+        "hvad er der p\u00e5 Vatican Radio"
+      ]
+    },
+    "de-de": {
+      "name": "Vatican Radio",
+      "description": "Radio Vatikan in vierzehn Sprachen, mit den Programmen.",
+      "examples": [
+        "spiele Vatican Radio",
+        "was l\u00e4uft auf Vatican Radio"
+      ]
+    },
+    "es-es": {
+      "name": "Vatican Radio",
+      "description": "Radio Vaticano en catorce idiomas, con sus programas.",
+      "examples": [
+        "pon Vatican Radio",
+        "qu\u00e9 hay en Vatican Radio"
+      ]
+    },
+    "eu-es": {
+      "name": "Vatican Radio",
+      "description": "Vatikano Irratia hamalau hizkuntzatan, bere programekin.",
+      "examples": [
+        "jarri Vatican Radio",
+        "zer dago Vatican Radio irratian"
+      ]
+    },
+    "fr-fr": {
+      "name": "Vatican Radio",
+      "description": "Radio Vatican en quatorze langues, avec ses programmes.",
+      "examples": [
+        "mets Vatican Radio",
+        "qu'y a-t-il sur Vatican Radio"
+      ]
+    },
+    "gl-es": {
+      "name": "Vatican Radio",
+      "description": "Radio Vaticano en catorce linguas, cos seus programas.",
+      "examples": [
+        "pon Vatican Radio",
+        "que hai en Vatican Radio"
+      ]
+    },
+    "it-it": {
+      "name": "Vatican Radio",
+      "description": "Radio Vaticana in quattordici lingue, con i suoi programmi.",
+      "examples": [
+        "metti Vatican Radio",
+        "cosa c'\u00e8 su Vatican Radio"
+      ]
+    },
+    "nb-no": {
+      "name": "Vatican Radio",
+      "description": "Vatikanradioen p\u00e5 fjorten spr\u00e5k, med programmene.",
+      "examples": [
+        "spill Vatican Radio",
+        "hva er det p\u00e5 Vatican Radio"
+      ]
+    },
+    "nl-nl": {
+      "name": "Vatican Radio",
+      "description": "Radio Vaticaan in veertien talen, met de programma's.",
+      "examples": [
+        "speel Vatican Radio",
+        "wat is er op Vatican Radio"
+      ]
+    },
+    "pt-br": {
+      "name": "Vatican Radio",
+      "description": "A R\u00e1dio Vaticano em quatorze idiomas, com seus programas.",
+      "examples": [
+        "toque Vatican Radio",
+        "o que est\u00e1 passando na Vatican Radio"
+      ]
+    },
+    "pt-pt": {
+      "name": "Vatican Radio",
+      "description": "A R\u00e1dio Vaticano em catorze l\u00ednguas, com os seus programas.",
+      "examples": [
+        "p\u00f5e a Vatican Radio",
+        "o que est\u00e1 a dar na Vatican Radio"
+      ]
+    },
+    "sv-se": {
+      "name": "Vatican Radio",
+      "description": "Vatikanradion p\u00e5 fjorton spr\u00e5k, med programmen.",
+      "examples": [
+        "spela Vatican Radio",
+        "vad \u00e4r det p\u00e5 Vatican Radio"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T23:15:18Z",
+  "last_updated": "2026-12-28T23:22:56.181842Z",
+  "pushed_at": "2026-12-28T23:22:06Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T23:22:56.181842Z",
+  "pypi_latest_released": "2026-12-28T23:22:56.181842Z",
+  "requires_python": ">=3.10"
+}

@@ -1,0 +1,172 @@
+{
+  "id": "emkay-voice-ovos-radio-provider-rts",
+  "skill_id": "ovos-radio-provider-rts.emkay-voice",
+  "name": "RTS",
+  "description": "RTS, French-speaking Switzerland's public radio, with its programmes.",
+  "examples": [
+    "play RTS Premi\u00e8re",
+    "what is on Espace 2"
+  ],
+  "tags": [
+    "emkay",
+    "radio",
+    "radio guide"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-radio-provider-rts/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-radio-provider-rts",
+  "package_name": "ovos-radio-provider-rts",
+  "pypi_version": "0.1.0a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Radio Source Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "RTS",
+      "description": "RTS, la r\u00e0dio p\u00fablica de la Su\u00efssa franc\u00f2fona, amb els seus programes.",
+      "examples": [
+        "posa RTS Premi\u00e8re",
+        "qu\u00e8 fan a Espace 2"
+      ]
+    },
+    "da-dk": {
+      "name": "RTS",
+      "description": "RTS, det fransktalende Schweiz' public service-radio, med programmerne.",
+      "examples": [
+        "spil RTS Premi\u00e8re",
+        "hvad er der p\u00e5 Espace 2"
+      ]
+    },
+    "de-de": {
+      "name": "RTS",
+      "description": "RTS, das \u00f6ffentlich-rechtliche Radio der franz\u00f6sischsprachigen Schweiz, mit den Programmen.",
+      "examples": [
+        "spiele RTS Premi\u00e8re",
+        "was l\u00e4uft auf Espace 2"
+      ]
+    },
+    "es-es": {
+      "name": "RTS",
+      "description": "RTS, la radio p\u00fablica de la Suiza franc\u00f3fona, con sus programas.",
+      "examples": [
+        "pon RTS Premi\u00e8re",
+        "qu\u00e9 hay en Espace 2"
+      ]
+    },
+    "eu-es": {
+      "name": "RTS",
+      "description": "RTS, Suitza frantsesduneko irrati publikoa, bere programekin.",
+      "examples": [
+        "jarri RTS Premi\u00e8re",
+        "zer dago Espace 2 irratian"
+      ]
+    },
+    "fr-fr": {
+      "name": "RTS",
+      "description": "La RTS, la radio publique de Suisse romande, avec ses programmes.",
+      "examples": [
+        "mets RTS Premi\u00e8re",
+        "qu'y a-t-il sur Espace 2"
+      ]
+    },
+    "gl-es": {
+      "name": "RTS",
+      "description": "RTS, a radio p\u00fablica da Su\u00edza franc\u00f3fona, cos seus programas.",
+      "examples": [
+        "pon RTS Premi\u00e8re",
+        "que hai en Espace 2"
+      ]
+    },
+    "it-it": {
+      "name": "RTS",
+      "description": "RTS, la radio pubblica della Svizzera francese, con i suoi programmi.",
+      "examples": [
+        "metti RTS Premi\u00e8re",
+        "cosa c'\u00e8 su Espace 2"
+      ]
+    },
+    "nb-no": {
+      "name": "RTS",
+      "description": "RTS, det fransktalende Sveits' allmennkringkaster, med programmene.",
+      "examples": [
+        "spill RTS Premi\u00e8re",
+        "hva er det p\u00e5 Espace 2"
+      ]
+    },
+    "nl-nl": {
+      "name": "RTS",
+      "description": "RTS, de publieke radio van Franstalig Zwitserland, met de programma's.",
+      "examples": [
+        "speel RTS Premi\u00e8re",
+        "wat is er op Espace 2"
+      ]
+    },
+    "pt-br": {
+      "name": "RTS",
+      "description": "RTS, a r\u00e1dio p\u00fablica da Su\u00ed\u00e7a franc\u00f3fona, com seus programas.",
+      "examples": [
+        "toque RTS Premi\u00e8re",
+        "o que est\u00e1 passando na Espace 2"
+      ]
+    },
+    "pt-pt": {
+      "name": "RTS",
+      "description": "RTS, a r\u00e1dio p\u00fablica da Su\u00ed\u00e7a franc\u00f3fona, com os seus programas.",
+      "examples": [
+        "p\u00f5e a RTS Premi\u00e8re",
+        "o que est\u00e1 a dar na Espace 2"
+      ]
+    },
+    "sv-se": {
+      "name": "RTS",
+      "description": "RTS, det fransktalande Schweiz public service-radio, med programmen.",
+      "examples": [
+        "spela RTS Premi\u00e8re",
+        "vad \u00e4r det p\u00e5 Espace 2"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-28T23:06:07Z",
+  "last_updated": "2026-12-28T23:27:58.983988Z",
+  "pushed_at": "2026-12-28T23:27:02Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a1",
+  "pypi_released": "2026-12-28T23:27:58.983988Z",
+  "pypi_latest_released": "2026-12-28T23:27:58.983988Z",
+  "requires_python": ">=3.10"
+}

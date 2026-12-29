@@ -2,7 +2,7 @@
   "id": "emkay-voice-ovos-radio-provider-freie-radios",
   "skill_id": "ovos-radio-provider-freie-radios.emkay-voice",
   "name": "Free radios in Austria",
-  "description": "Free radios in Austria, AGORA and CR 94.4, with their programmes.",
+  "description": "Free radios in Austria, AGORA, CR 94.4, Radio Helsinki and FREIRAD, with their programmes.",
   "examples": [
     "play Radio AGORA",
     "what is on Radio AGORA"
@@ -18,7 +18,7 @@
   "icon_color": null,
   "source": "https://github.com/emkay-voice/ovos-radio-provider-freie-radios",
   "package_name": "ovos-radio-provider-freie-radios",
-  "pypi_version": "0.1.0a2",
+  "pypi_version": "0.1.0a3",
   "license": "Apache-2.0",
   "archived": false,
   "author": "emkay-voice",
@@ -56,7 +56,7 @@
   "locale_content": {
     "ca-es": {
       "name": "R\u00e0dios lliures d'\u00c0ustria",
-      "description": "R\u00e0dios lliures d'\u00c0ustria, AGORA i CR 94.4, amb els seus programes.",
+      "description": "R\u00e0dios lliures d'\u00c0ustria, AGORA, CR 94.4, Radio Helsinki i FREIRAD, amb els seus programes.",
       "examples": [
         "posa Radio AGORA",
         "qu\u00e8 fan a Radio AGORA"
@@ -64,7 +64,7 @@
     },
     "da-dk": {
       "name": "Frie radioer i \u00d8strig",
-      "description": "Frie radioer i \u00d8strig, AGORA og CR 94.4, med programmerne.",
+      "description": "Frie radioer i \u00d8strig, AGORA, CR 94.4, Radio Helsinki og FREIRAD, med programmerne.",
       "examples": [
         "spil Radio AGORA",
         "hvad er der p\u00e5 Radio AGORA"
@@ -72,7 +72,7 @@
     },
     "de-de": {
       "name": "Freie Radios in \u00d6sterreich",
-      "description": "Freie Radios in \u00d6sterreich, AGORA und CR 94.4, mit den Programmen.",
+      "description": "Freie Radios in \u00d6sterreich, AGORA, CR 94.4, Radio Helsinki und FREIRAD, mit den Programmen.",
       "examples": [
         "spiele Radio AGORA",
         "was l\u00e4uft auf Radio AGORA"
@@ -80,7 +80,7 @@
     },
     "es-es": {
       "name": "Radios libres de Austria",
-      "description": "Radios libres de Austria, AGORA y CR 94.4, con sus programas.",
+      "description": "Radios libres de Austria, AGORA, CR 94.4, Radio Helsinki y FREIRAD, con sus programas.",
       "examples": [
         "pon Radio AGORA",
         "qu\u00e9 hay en Radio AGORA"
@@ -88,7 +88,7 @@
     },
     "eu-es": {
       "name": "Austriako irrati libreak",
-      "description": "Austriako irrati libreak, AGORA eta CR 94.4, beren programekin.",
+      "description": "Austriako irrati libreak, AGORA, CR 94.4, Radio Helsinki eta FREIRAD, beren programekin.",
       "examples": [
         "jarri Radio AGORA",
         "zer dago Radio AGORA irratian"
@@ -96,7 +96,7 @@
     },
     "fr-fr": {
       "name": "Radios libres d'Autriche",
-      "description": "Des radios libres d'Autriche, AGORA et CR 94.4, avec leurs programmes.",
+      "description": "Des radios libres d'Autriche, AGORA, CR 94.4, Radio Helsinki et FREIRAD, avec leurs programmes.",
       "examples": [
         "mets Radio AGORA",
         "qu'y a-t-il sur Radio AGORA"
@@ -104,7 +104,7 @@
     },
     "gl-es": {
       "name": "Radios libres de Austria",
-      "description": "Radios libres de Austria, AGORA e CR 94.4, cos seus programas.",
+      "description": "Radios libres de Austria, AGORA, CR 94.4, Radio Helsinki e FREIRAD, cos seus programas.",
       "examples": [
         "pon Radio AGORA",
         "que hai en Radio AGORA"
@@ -112,7 +112,7 @@
     },
     "it-it": {
       "name": "Radio libere in Austria",
-      "description": "Radio libere in Austria, AGORA e CR 94.4, con i loro programmi.",
+      "description": "Radio libere in Austria, AGORA, CR 94.4, Radio Helsinki e FREIRAD, con i loro programmi.",
       "examples": [
         "metti Radio AGORA",
         "cosa c'\u00e8 su Radio AGORA"
@@ -120,7 +120,7 @@
     },
     "nb-no": {
       "name": "Frie radioer i \u00d8sterrike",
-      "description": "Frie radioer i \u00d8sterrike, AGORA og CR 94.4, med programmene.",
+      "description": "Frie radioer i \u00d8sterrike, AGORA, CR 94.4, Radio Helsinki og FREIRAD, med programmene.",
       "examples": [
         "spill Radio AGORA",
         "hva er det p\u00e5 Radio AGORA"
@@ -128,7 +128,7 @@
     },
     "nl-nl": {
       "name": "Vrije radio's in Oostenrijk",
-      "description": "Vrije radio's in Oostenrijk, AGORA en CR 94.4, met de programma's.",
+      "description": "Vrije radio's in Oostenrijk, AGORA, CR 94.4, Radio Helsinki en FREIRAD, met de programma's.",
       "examples": [
         "speel Radio AGORA",
         "wat is er op Radio AGORA"
@@ -136,7 +136,7 @@
     },
     "pt-br": {
       "name": "R\u00e1dios livres da \u00c1ustria",
-      "description": "R\u00e1dios livres da \u00c1ustria, AGORA e CR 94.4, com seus programas.",
+      "description": "R\u00e1dios livres da \u00c1ustria, AGORA, CR 94.4, Radio Helsinki e FREIRAD, com seus programas.",
       "examples": [
         "toque Radio AGORA",
         "o que est\u00e1 passando na Radio AGORA"
@@ -144,7 +144,7 @@
     },
     "pt-pt": {
       "name": "R\u00e1dios livres da \u00c1ustria",
-      "description": "R\u00e1dios livres da \u00c1ustria, AGORA e CR 94.4, com os seus programas.",
+      "description": "R\u00e1dios livres da \u00c1ustria, AGORA, CR 94.4, Radio Helsinki e FREIRAD, com os seus programas.",
       "examples": [
         "p\u00f5e a Radio AGORA",
         "o que est\u00e1 a dar na Radio AGORA"
@@ -152,7 +152,7 @@
     },
     "sv-se": {
       "name": "Fria radiostationer i \u00d6sterrike",
-      "description": "Fria radiostationer i \u00d6sterrike, AGORA och CR 94.4, med programmen.",
+      "description": "Fria radiostationer i \u00d6sterrike, AGORA, CR 94.4, Radio Helsinki och FREIRAD, med programmen.",
       "examples": [
         "spela Radio AGORA",
         "vad \u00e4r det p\u00e5 Radio AGORA"
@@ -161,12 +161,12 @@
   },
   "in_ovos_localize": false,
   "repo_created_at": "2026-12-28T21:56:57Z",
-  "last_updated": "2026-12-28T22:17:55.115748Z",
-  "pushed_at": "2026-12-28T22:17:00Z",
+  "last_updated": "2026-12-28T22:38:30.628236Z",
+  "pushed_at": "2026-12-28T22:37:35Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.1.0a2",
-  "pypi_released": "2026-12-28T22:30:24.660464Z",
-  "pypi_latest_released": "2026-12-28T22:30:24.660464Z",
+  "pypi_latest": "0.1.0a3",
+  "pypi_released": "2026-12-28T22:38:30.628236Z",
+  "pypi_latest_released": "2026-12-28T22:38:30.628236Z",
   "requires_python": ">=3.10"
 }

@@ -1,5 +1,5 @@
 {
-  "cursor": 463,
+  "cursor": 523,
   "attempted": [
     "0xjc65eth-cypher-trading-noncustodial",
     "0xrushi-EWON-ovos-skills",
@@ -772,6 +772,10 @@
     "emkay-voice-ovos-radio-provider-fro",
     "emkay-voice-ovos-radio-provider-kexp",
     "emkay-voice-ovos-radio-provider-rnz",
+    "emkay-voice-ovos-radio-provider-romania",
+    "emkay-voice-ovos-radio-provider-rtbf",
+    "emkay-voice-ovos-radio-provider-rts",
+    "emkay-voice-ovos-radio-provider-vatican",
     "emkay-voice-ovos-routing-judge",
     "emkay-voice-ovos-sentence",
     "emkay-voice-ovos-skill-1001-nights",
