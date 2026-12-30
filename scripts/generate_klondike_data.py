@@ -42,7 +42,7 @@ import subprocess
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from compat.feed import attach_compat, is_candidate, load_results
@@ -92,6 +92,9 @@ CHANGED_BATCH_SIZE = 60
 # the rotation as before).
 PUSHED_AT = {}
 
+# Seconds between search calls: GitHub allows 30 a minute.
+SEARCH_PAUSE = 2
+
 PROVIDER_PATTERN = re.compile(r"provider for ([\w.-]+)", re.IGNORECASE)
 ONLINE_LIBS = {"requests", "bs4", "beautifulsoup4", "feedparser", "aiohttp", "httpx"}
 # zeroconf is the standard mDNS/LAN-discovery library used across the
@@ -115,6 +118,14 @@ LAN_LIBS = {"zeroconf"}
 # ovos-skill-fallback-unknown were filed as Infrastructure for it).
 ENTRY_POINT_GROUP_PATTERN = re.compile(r"""["'](ovos\.plugin\.[\w.]+|opm\.[\w.]+|ovos\.adventure|ovos\.(?:radio|tv)\.provider)["']""")
 
+# HiveMind's own plugins (hivemind-plugin-manager's groups), and the groups
+# from before OVOS had its own, which ovos-plugin-manager still loads. Only
+# looked at when a repo declares none of the groups above.
+OTHER_GROUP_PATTERN = re.compile(
+    r"""["'](hivemind\.(?:\w+\.protocol|database)|(?:mycroft|neon)\.plugin\.[\w.]+)["']""")
+# neon.plugin.text and .audio are what OVOS now calls transformers
+OLD_GROUP_NAMES = {"neon.plugin.text": "opm.transformer.text", "neon.plugin.audio": "opm.transformer.audio"}
+
 # Readable labels for known entry-point group suffixes (prefix
 # "ovos.plugin."/"opm." stripped before matching). Checked as
 # substrings, not exact matches, since real-world group names vary
@@ -123,6 +134,9 @@ ENTRY_POINT_GROUP_PATTERN = re.compile(r"""["'](ovos\.plugin\.[\w.]+|opm\.[\w.]+
 # gets a readable fallback label instead of being dropped - see
 # derive_component_type().
 KNOWN_COMPONENT_TYPES = {
+    # first: "opm.transformer.tts" is a transformer, not a TTS engine
+    "transformer": "Transformer Plugin",
+    "hivemind": "HiveMind Plugin",
     "skill": "Skill",
     "ocp": "OCP Media Plugin",
     "pipeline": "Pipeline Plugin",
@@ -136,7 +150,6 @@ KNOWN_COMPONENT_TYPES = {
     "g2p": "G2P Plugin",
     "vad": "VAD Plugin",
     "audio": "Audio Plugin",
-    "transformer": "Transformer Plugin",
     "microphone": "Microphone Plugin",
     # ovos-skill-adventure's adventures (entry point group "ovos.adventure"):
     # data for that skill, with a skill.json per language for the stores -
@@ -163,21 +176,25 @@ CATEGORY_TAGS = {
     "home": "Home", "information": "Information", "news": "News",
 }
 
-# Orgs/authors already confirmed (by hand, from real Klondike runs)
-# to be genuine first-party parts of the OVOS ecosystem, not random
-# personal accounts. Used ONLY to avoid excluding their forks - see
-# the fork-check in main() for why "is a GitHub fork" alone isn't a
-# reliable "skip this" signal: ovos-skill-alerts, ovos-skill-
-# easter-eggs, ovos-skill-ip, and ovos-skill-date-time were ALL
-# missing from the store entirely (not just badged oddly) because
-# they're technically still registered as GitHub forks of their
-# original Mycroft-AI predecessors, never detached - excluding them
-# lost real, official, actively-maintained OpenVoiceOS skills, not
-# noise.
-TRUSTED_FORK_OWNERS = {
-    "openvoiceos", "neongeckocom", "oscillatelabsllc",
-    "tigregotico", "jarbashivemind", "smartgic",
-}
+# The organisations OVOS and HiveMind are made in. Two things follow:
+#
+# 1. All their repos are read from their own lists, not only what a search
+#    finds. Many have no topics and no "ovos" in the name (padacioso,
+#    nebulento, most of JarbasHiveMind), so no search could.
+# 2. Their forks can count (see is_working_copy). A fork is otherwise left
+#    out, but ovos-core and many official skills are still registered as
+#    forks of their Mycroft predecessors.
+ECOSYSTEM_ORGS = (
+    "OpenVoiceOS", "JarbasHiveMind", "OscillateLabsLLC",
+    "TigreGotico", "NeonGeckoCom", "smartgic",
+)
+ECOSYSTEM_OWNERS = {org.lower() for org in ECOSYSTEM_ORGS}
+
+OVOS_PACKAGE = re.compile(r"""(?:^|[\s"'\[,])(?:ovos|hivemind)[-_]\w""", re.IGNORECASE | re.MULTILINE)
+
+# GitHub hands out at most this many results of one search, whatever
+# total_count says.
+SEARCH_CAP = 1000
 
 
 def gh_json(*args, retries=4):
@@ -315,66 +332,90 @@ def search_code_repos(query):
     return names
 
 
-def search_topic_repos(topic):
-    """GitHub's repository search EXCLUDES forks by default unless
-    the query explicitly says fork:true - discovered the hard way:
-    several real, actively-maintained official OpenVoiceOS skills
-    (ovos-skill-alerts, ovos-skill-easter-eggs, ovos-skill-ip,
-    ovos-skill-date-time) were missing from Klondike entirely, not
-    just badged oddly, because they're technically still registered
-    as GitHub forks of their original Mycroft-AI predecessors (never
-    detached) - so they never even reached the fork-owner-allowlist
-    check in main(), since this function never found them in the
-    first place. fork:true here restores them to the candidate pool;
-    main()'s TRUSTED_FORK_OWNERS check still decides which forks are
-    actually kept."""
+def search_repos(query, since=date(2008, 1, 1), until=None):
+    """Every repo a repository search matches, also past SEARCH_CAP: a
+    search with more results is split in two by creation date, again and
+    again, until each part fits. Without this "ovos in:name" (2506 results
+    in Dec 2026) gave a different 1000 from run to run, and main() dropped
+    whatever was not among them - real plugins came and went.
+
+    GitHub can also answer with only part of the results
+    (incomplete_results). That is asked again, and stops the run if it goes
+    on: no update is better than one that removes repos that are still there."""
+    until = until or date.today() + timedelta(days=1)
     names = set()
-    page = 1
-    while True:
-        items = gh_json(
-            "api", f"search/repositories?q=topic:{topic}+fork:true&per_page=100&page={page}"
-        )["items"]
-        if not items:
-            break
-        for item in items:
-            names.add(item["full_name"])
-            if item.get("pushed_at"):
-                PUSHED_AT[item["full_name"]] = item["pushed_at"]
-        if len(items) < 100:
-            break
-        page += 1
-        if page > 10:
-            break
+    for attempt in range(3):
+        page, total, complete = 1, 0, True
+        while True:
+            time.sleep(SEARCH_PAUSE)
+            result = gh_json("api", f"search/repositories?q={query}+created:{since}..{until}"
+                                    f"&per_page=100&page={page}")
+            total = result["total_count"]
+            if total > SEARCH_CAP and since < until:
+                middle = since + (until - since) // 2
+                return (search_repos(query, since, middle)
+                        | search_repos(query, middle + timedelta(days=1), until))
+            complete = complete and not result.get("incomplete_results")
+            for item in result["items"]:
+                names.add(item["full_name"])
+                if item.get("pushed_at"):
+                    PUSHED_AT[item["full_name"]] = item["pushed_at"]
+            if len(result["items"]) < 100 or page * 100 >= SEARCH_CAP:
+                break
+            page += 1
+        if complete and len(names) >= min(total, SEARCH_CAP):
+            return names
+    if not complete:
+        raise RuntimeError(f"GitHub keeps answering {query!r} with only part of the results")
+    print(f"  {query}: {len(names)} of {total} results")
     return names
+
+
+def search_topic_repos(topic):
+    """Repos tagged with the topic. fork:true, since GitHub leaves forks
+    out of a search by default; main() decides which forks count."""
+    return search_repos(f"topic:{topic}+fork:true")
 
 
 def search_name_repos(keyword):
-    """Repos with the keyword literally in their own name -
-    complements the topic-search signal for repos that never got a
-    GitHub topic set at all (found by inspection: several real
-    OpenVoiceOS repos, including ovos-control-panel, have zero
-    topics AND no skill.json, making them invisible to both other
-    discovery signals despite genuinely being OVOS tools). Also
-    fork:true for the same reason as search_topic_repos - GitHub
-    excludes forks from repository search by default."""
+    """Repos with the keyword in their name - for those that never got a
+    topic. Without forks: the only ones that can count belong to
+    ECOSYSTEM_ORGS, and list_org_repos finds those."""
+    return search_repos(f"{keyword}+in:name")
+
+
+def list_org_repos(org):
+    """The organisation's own list of repos, without the archived ones."""
     names = set()
     page = 1
     while True:
-        items = gh_json(
-            "api", f"search/repositories?q={keyword}+in:name+fork:true&per_page=100&page={page}"
-        )["items"]
-        if not items:
-            break
+        items = gh_json("api", f"users/{org}/repos?type=owner&per_page=100&page={page}")
         for item in items:
+            if item.get("archived"):
+                continue
             names.add(item["full_name"])
             if item.get("pushed_at"):
                 PUSHED_AT[item["full_name"]] = item["pushed_at"]
         if len(items) < 100:
-            break
+            return names
         page += 1
-        if page > 10:
-            break
-    return names
+
+
+def is_working_copy(repo):
+    """Whether a fork is only somebody's copy, to be left out. It counts
+    when one of ECOSYSTEM_ORGS has it and it is not a copy of a repo
+    another of them still works on: OscillateLabsLLC's fork of an old
+    openHAB skill is the skill, its fork of ovos-workshop is where pull
+    requests come from. OpenVoiceOS' own always count - it is where
+    projects move to, sometimes while the old repo is still open."""
+    if not repo.get("fork"):
+        return False
+    owner = repo["full_name"].split("/", 1)[0].lower()
+    if owner not in ECOSYSTEM_OWNERS:
+        return True
+    parent = repo.get("parent") or {}
+    parent_owner = (parent.get("full_name") or "").split("/", 1)[0].lower()
+    return owner != "openvoiceos" and parent_owner in ECOSYSTEM_OWNERS and not parent.get("archived")
 
 
 def repo_info(full_name):
@@ -523,7 +564,18 @@ def derive_entry_point_groups(setup_text, pyproject_text):
     groups = set()
     groups.update(ENTRY_POINT_GROUP_PATTERN.findall(setup_text))
     groups.update(ENTRY_POINT_GROUP_PATTERN.findall(pyproject_text))
+    if not groups:
+        for group in OTHER_GROUP_PATTERN.findall(setup_text) + OTHER_GROUP_PATTERN.findall(pyproject_text):
+            group = OLD_GROUP_NAMES.get(group, group)
+            groups.add(re.sub(r"^(?:mycroft|neon)\.plugin\.", "ovos.plugin.", group))
     return groups
+
+
+def uses_ovos(*texts):
+    """Whether packaging files name an OVOS or HiveMind package - as a
+    dependency or as the package itself. Links don't count: an address
+    says where a repo lives, not what it uses."""
+    return any(OVOS_PACKAGE.search(re.sub(r"\w+://\S+", "", text or "")) for text in texts)
 
 
 def derive_component_type(entry_point_groups):
@@ -540,7 +592,7 @@ def derive_component_type(entry_point_groups):
     for group in sorted(entry_point_groups, key=lambda g: (g not in ("opm.skill", "ovos.plugin.skill"), g)):
         suffix = group.replace("ovos.plugin.", "").replace("opm.", "")
         for key, label in KNOWN_COMPONENT_TYPES.items():
-            if key in suffix:
+            if key in suffix.lower():
                 return label
         last_part = suffix.split(".")[-1].replace("_", " ")
         return f"{last_part.title()} Plugin"
@@ -1457,16 +1509,23 @@ def main():
     name_repos = search_name_repos("ovos")
     print(f"  {len(name_repos)} repos")
 
+    print(f"Reading the repo lists of {', '.join(ECOSYSTEM_ORGS)}...")
+    org_repos = set().union(*(list_org_repos(org) for org in ECOSYSTEM_ORGS))
+    print(f"  {len(org_repos)} repos")
+    # an organisation's fork with "ovos" in its name is a name match too -
+    # the name search itself leaves forks out
+    name_repos |= {r for r in org_repos if "ovos" in r.split("/", 1)[1].lower()}
+
     # A repo found via EITHER topic or name search gets the same
     # trust for the entry-points/skill-code/tool fallback path below -
     # both are similarly strong "this really is OVOS-related" signals,
     # not just an accident of being near the word "OVOS" somewhere.
     topic_or_name_repos = topic_repos | name_repos
 
+    found = with_skill_json | topic_or_name_repos | org_repos
     all_candidates = sorted(
-        (with_skill_json | topic_or_name_repos) - ignore_exact
-        - {c for c in (with_skill_json | topic_or_name_repos)
-           if c.split("/", 1)[0].lower() in ignore_owners}
+        found - ignore_exact
+        - {c for c in found if c.split("/", 1)[0].lower() in ignore_owners}
     )
     print(
         f"\n{len(all_candidates)} total unique candidates "
@@ -1528,15 +1587,8 @@ def main():
             print(f"  SKIP {full_name}: repo not accessible")
             merged_entries.pop(full_name.replace("/", "-"), None)
             continue
-        owner_lower = full_name.split("/", 1)[0].lower()
-        if repo.get("fork") and owner_lower not in TRUSTED_FORK_OWNERS:
-            # "Is a fork" alone isn't reliable - see
-            # TRUSTED_FORK_OWNERS's comment. Skipped only for
-            # accounts NOT already confirmed as first-party OVOS
-            # ecosystem orgs, to avoid pulling in random personal
-            # test-forks while still keeping e.g. OpenVoiceOS's own
-            # never-detached forks of their Mycroft predecessors.
-            print(f"  SKIP {full_name}: is a fork (untrusted owner)")
+        if is_working_copy(repo):
+            print(f"  SKIP {full_name}: is a fork")
             merged_entries.pop(full_name.replace("/", "-"), None)
             continue
         # No license exclusion - included regardless, with an
@@ -1589,11 +1641,11 @@ def main():
             # pyproject.toml declaration does.
             package_name_override = derive_package_name(setup_text, pyproject_text)
         else:
-            if full_name not in topic_or_name_repos:
+            if full_name not in topic_or_name_repos | org_repos:
                 # Found only via the skill.json search but the file
                 # vanished/moved since - and it's neither topic-
-                # tagged nor name-matched either, so there's no
-                # fallback signal to trust.
+                # tagged nor name-matched nor in one of the
+                # organisations, so there's no fallback signal to trust.
                 print(f"  SKIP {full_name}: skill.json missing, not topic/name-matched")
                 merged_entries.pop(full_name.replace("/", "-"), None)
                 continue
@@ -1608,6 +1660,17 @@ def main():
             component_type = derive_component_type(entry_point_groups)
             if component_type is not None:
                 has_confirmed_manifest = True
+            elif full_name not in topic_or_name_repos and not (
+                    package_name_override and (
+                        uses_ovos(setup_text, pyproject_text)
+                        or uses_ovos(fetch_file(full_name, "requirements.txt"))
+                        or uses_ovos(fetch_file(full_name, "requirements/requirements.txt")))):
+                # Found only in an organisation's list. They make other
+                # things too, so it takes a plugin, a skill or a package
+                # that uses OVOS or HiveMind.
+                print(f"  SKIP {full_name}: in an organisation, but no skill, plugin or package that uses OVOS")
+                merged_entries.pop(full_name.replace("/", "-"), None)
+                continue
             else:
                 # No declared entry-points group either - last-resort
                 # signals. The two are NOT equally strong though:
