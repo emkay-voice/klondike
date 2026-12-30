@@ -1,5 +1,5 @@
 ahocorasick-ner @ git+https://github.com/TigreGotico/ahocorasick-ner@11de1ecbff34ec802f47111560dd1e33a7d21db3
-anyio==4.16.0
+anyio==4.17.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
 click==8.5.1
@@ -22,7 +22,7 @@ keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matche
 kthread==0.2.3
 langcodes==3.5.2
 lazy-importer==0.1.0
-linguatag==7.8.0a1
+linguatag==7.8.1a1
 linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@e6f54943fdc3ca866ae85e2f94f96a02e18f8b39
 markdown-it-py==4.4.0
 MarkupSafe==3.0.4
@@ -63,7 +63,7 @@ ovos_translate_server_plugin==0.0.5
 ovos_utils==0.8.4
 ovoscope==0.13.1
 packaging==26.4
-padacioso @ git+https://github.com/OpenVoiceOS/padacioso@2b1331cd7fb92cd79c3fb87e0416c488e73d7ecb
+padacioso @ git+https://github.com/OpenVoiceOS/padacioso@ea0ea48a8a77ed0e3ddcd88bc17983e444699df8
 palavreado @ git+https://github.com/OpenVoiceOS/palavreado@c1caece03e66ee95aa976e07dfd3ed9d71a5ef44
 pexpect==4.9.0
 pluggy==1.7.0
@@ -80,7 +80,7 @@ python-dateutil==2.9.0.post0
 PyYAML==6.0.5
 quebra-frases==0.3.7
 RapidFuzz==3.14.7
-regex==2026.12.31
+regex==2026.12.32
 requests==2.34.2
 rich==13.9.4
 rich-click==1.9.9

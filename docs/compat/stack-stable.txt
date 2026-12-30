@@ -22,7 +22,7 @@ keyword-template-matcher @ git+https://github.com/TigreGotico/kw-template-matche
 kthread==0.2.3
 langcodes==3.3.0
 lazy-importer==0.1.0
-linguatag==7.8.0a1
+linguatag==7.8.1a1
 linha-fina @ git+https://github.com/OpenVoiceOS/linha-fina@e6f54943fdc3ca866ae85e2f94f96a02e18f8b39
 markdown-it-py==4.4.0
 mdurl==0.1.2
@@ -84,7 +84,7 @@ python-dateutil==2.9.0.post0
 PyYAML==6.0.5
 quebra-frases==0.3.7
 RapidFuzz==3.14.7
-regex==2026.12.31
+regex==2026.12.32
 requests==2.34.2
 rich==13.9.4
 rich-click==1.9.9
