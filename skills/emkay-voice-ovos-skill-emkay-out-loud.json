@@ -1,0 +1,205 @@
+{
+  "id": "emkay-voice-ovos-skill-emkay-out-loud",
+  "skill_id": "ovos-skill-emkay-out-loud.emkay-voice",
+  "name": "Emkay Out Loud",
+  "description": "Reads Emkay Out Loud, the magazine about Emkay, aloud and shows its pictures. Ask for more and hear how things work, or ask what it has written about something.",
+  "examples": [
+    "read emkay out loud",
+    "what is in emkay out loud?",
+    "read issue 1 of emkay out loud",
+    "what did emkay out loud write about the teachers?"
+  ],
+  "tags": [
+    "emkay",
+    "magazine",
+    "news",
+    "reading"
+  ],
+  "category": "News",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-emkay-out-loud/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-emkay-out-loud",
+  "package_name": "ovos-skill-emkay-out-loud",
+  "pypi_version": "0.1.0a2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Emkay Out Loud",
+      "description": "Llegeix en veu alta Emkay Out Loud, la revista sobre l'Emkay, i en mostra les imatges. Demana'n m\u00e9s i escolta com funcionen les coses, o pregunta qu\u00e8 ha escrit sobre un tema.",
+      "examples": [
+        "llegeix emkay out loud",
+        "qu\u00e8 hi ha a emkay out loud?",
+        "llegeix el n\u00famero 1 d'emkay out loud",
+        "qu\u00e8 ha escrit emkay out loud sobre els professors?"
+      ]
+    },
+    "da-dk": {
+      "name": "Emkay Out Loud",
+      "description": "L\u00e6ser Emkay Out Loud, magasinet om Emkay, h\u00f8jt og viser billederne. Bed om mere, og h\u00f8r, hvordan tingene virker, eller sp\u00f8rg, hvad det har skrevet om noget.",
+      "examples": [
+        "l\u00e6s emkay out loud",
+        "hvad st\u00e5r der i emkay out loud?",
+        "l\u00e6s nummer 1 af emkay out loud",
+        "hvad har emkay out loud skrevet om l\u00e6rerne?"
+      ]
+    },
+    "de-de": {
+      "name": "Emkay Out Loud",
+      "description": "Liest Emkay Out Loud, das Magazin \u00fcber Emkay, laut vor und zeigt die Bilder. Frag nach mehr und h\u00f6r, wie etwas funktioniert, oder frag, was darin \u00fcber ein Thema stand.",
+      "examples": [
+        "lies emkay out loud vor",
+        "was steht in emkay out loud?",
+        "lies ausgabe 1 von emkay out loud vor",
+        "was hat emkay out loud \u00fcber die Lehrer geschrieben?"
+      ]
+    },
+    "es-es": {
+      "name": "Emkay Out Loud",
+      "description": "Lee en voz alta Emkay Out Loud, la revista sobre Emkay, y muestra sus im\u00e1genes. Pide m\u00e1s y escucha c\u00f3mo funcionan las cosas, o pregunta qu\u00e9 ha escrito sobre algo.",
+      "examples": [
+        "lee emkay out loud",
+        "\u00bfqu\u00e9 hay en emkay out loud?",
+        "lee el n\u00famero 1 de emkay out loud",
+        "\u00bfqu\u00e9 ha escrito emkay out loud sobre los profesores?"
+      ]
+    },
+    "eu-es": {
+      "name": "Emkay Out Loud",
+      "description": "Emkay Out Loud, Emkayri buruzko aldizkaria, ozen irakurtzen du eta irudiak erakusten ditu. Eskatu gehiago eta entzun gauzek nola funtzionatzen duten, edo galdetu zer idatzi duen gai bati buruz.",
+      "examples": [
+        "irakurri emkay out loud",
+        "zer dago emkay out loud aldizkarian?",
+        "irakurri emkay out loud aldizkariaren 1 zenbakia",
+        "zer idatzi du emkay out loud aldizkariak irakasleei buruz?"
+      ]
+    },
+    "fr-fr": {
+      "name": "Emkay Out Loud",
+      "description": "Lit \u00e0 voix haute Emkay Out Loud, le magazine sur Emkay, et montre ses images. Demande-en plus pour savoir comment \u00e7a marche, ou demande ce qu'il a \u00e9crit sur un sujet.",
+      "examples": [
+        "lis emkay out loud",
+        "qu'est-ce qu'il y a dans emkay out loud ?",
+        "lis le num\u00e9ro 1 d'emkay out loud",
+        "qu'est-ce qu'emkay out loud a \u00e9crit sur les professeurs ?"
+      ]
+    },
+    "gl-es": {
+      "name": "Emkay Out Loud",
+      "description": "Le en voz alta Emkay Out Loud, a revista sobre Emkay, e amosa as s\u00faas imaxes. Pide m\u00e1is e escoita como funcionan as cousas, ou pregunta que escribiu sobre algo.",
+      "examples": [
+        "le emkay out loud",
+        "que hai en emkay out loud?",
+        "le o n\u00famero 1 de emkay out loud",
+        "que escribiu emkay out loud sobre os profesores?"
+      ]
+    },
+    "it-it": {
+      "name": "Emkay Out Loud",
+      "description": "Legge ad alta voce Emkay Out Loud, la rivista su Emkay, e mostra le immagini. Chiedi di pi\u00f9 e ascolta come funzionano le cose, o chiedi che cosa ha scritto su un argomento.",
+      "examples": [
+        "leggi emkay out loud",
+        "che cosa c'\u00e8 in emkay out loud?",
+        "leggi il numero 1 di emkay out loud",
+        "che cosa ha scritto emkay out loud sugli insegnanti?"
+      ]
+    },
+    "nb-no": {
+      "name": "Emkay Out Loud",
+      "description": "Leser Emkay Out Loud, magasinet om Emkay, h\u00f8yt og viser bildene. Be om mer, og h\u00f8r hvordan ting virker, eller sp\u00f8r hva det har skrevet om noe.",
+      "examples": [
+        "les emkay out loud",
+        "hva st\u00e5r det i emkay out loud?",
+        "les nummer 1 av emkay out loud",
+        "hva har emkay out loud skrevet om l\u00e6rerne?"
+      ]
+    },
+    "nl-nl": {
+      "name": "Emkay Out Loud",
+      "description": "Leest Emkay Out Loud, het tijdschrift over Emkay, voor en laat de plaatjes zien. Vraag om meer en hoor hoe iets werkt, of vraag wat er over een onderwerp in stond.",
+      "examples": [
+        "lees emkay out loud voor",
+        "wat staat er in emkay out loud?",
+        "lees nummer 1 van emkay out loud",
+        "wat heeft emkay out loud over de leraren geschreven?"
+      ]
+    },
+    "pt-br": {
+      "name": "Emkay Out Loud",
+      "description": "L\u00ea em voz alta a Emkay Out Loud, a revista sobre o Emkay, e mostra as imagens. Pe\u00e7a mais e ou\u00e7a como as coisas funcionam, ou pergunte o que ela escreveu sobre um assunto.",
+      "examples": [
+        "leia a emkay out loud",
+        "o que tem na emkay out loud?",
+        "leia o n\u00famero 1 da emkay out loud",
+        "o que a emkay out loud escreveu sobre os professores?"
+      ]
+    },
+    "pt-pt": {
+      "name": "Emkay Out Loud",
+      "description": "L\u00ea em voz alta a Emkay Out Loud, a revista sobre o Emkay, e mostra as imagens. Pede mais e ouve como as coisas funcionam, ou pergunta o que escreveu sobre um tema.",
+      "examples": [
+        "l\u00ea a emkay out loud",
+        "o que h\u00e1 na emkay out loud?",
+        "l\u00ea o n\u00famero 1 da emkay out loud",
+        "o que escreveu a emkay out loud sobre os professores?"
+      ]
+    },
+    "sv-se": {
+      "name": "Emkay Out Loud",
+      "description": "L\u00e4ser Emkay Out Loud, tidningen om Emkay, h\u00f6gt och visar bilderna. Be om mer och h\u00f6r hur saker fungerar, eller fr\u00e5ga vad den har skrivit om n\u00e5got.",
+      "examples": [
+        "l\u00e4s emkay out loud",
+        "vad st\u00e5r det i emkay out loud?",
+        "l\u00e4s nummer 1 av emkay out loud",
+        "vad har emkay out loud skrivit om l\u00e4rarna?"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-30T16:15:11Z",
+  "last_updated": "2026-12-30T18:10:52.121140Z",
+  "pushed_at": "2026-12-30T18:09:24Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a2",
+  "pypi_released": "2026-12-30T18:10:52.121140Z",
+  "pypi_latest_released": "2026-12-30T18:10:52.121140Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-emkay-out-loud.emkay-voice",
+    "channels": {}
+  }
+}
