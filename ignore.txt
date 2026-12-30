@@ -10,3 +10,8 @@ OVOSHatchery
 # Has OpenVoiceOS in its name and topics, but is a separate voice system in Go
 # (Roomtone). Its README says it is not derived from or affiliated with OpenVoiceOS.
 imranbru99/openvoiceos-alternative-source-code
+
+# Not about OpenVoiceOS: ovoscan grades eggs with image recognition, and hive-mind is
+# a guide to AI agents that only has ovos among its topics.
+ksnishat/ovoscan-pipeline
+meknas1995/hive-mind
