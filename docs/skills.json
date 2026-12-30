@@ -448,8 +448,8 @@
     "repo_created_at": "2026-12-28T21:39:04Z",
     "last_updated": "2026-12-28T21:47:19.057935Z",
     "pushed_at": "2026-12-28T21:46:12Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a1",
     "pypi_released": "2026-12-28T21:47:19.057935Z",
     "pypi_latest_released": "2026-12-28T21:47:19.057935Z",
@@ -760,32 +760,32 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.3",
-          "tested_at": "2026-12-24T09:48:53+00:00",
+          "version_tested": "0.1.5",
+          "tested_at": "2026-12-30T09:51:28+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 37/38 golden",
+          "label": "\u2713 37/39 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "0.1.3",
-          "tested_at": "2026-12-24T09:46:56+00:00",
+          "version_tested": "0.1.5",
+          "tested_at": "2026-12-30T09:51:33+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 37,
-            "counted": 38
+            "counted": 39
           }
         },
         "alpha": {
-          "label": "\u2713 loads \u00b7 22/38 golden",
+          "label": "\u2713 loads \u00b7 22/39 golden",
           "state": "warn",
           "level": 2,
-          "version_tested": "0.1.3",
-          "tested_at": "2026-12-29T10:00:14+00:00",
+          "version_tested": "0.1.5",
+          "tested_at": "2026-12-30T09:50:58+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 22,
-            "counted": 38
+            "counted": 39
           }
         }
       }
@@ -1395,30 +1395,28 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a11",
-          "tested_at": "2026-12-21T09:43:48+00:00",
+          "version_tested": "0.1.0a12",
+          "tested_at": "2026-12-30T09:52:43+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 21/21 golden \u00b7 doesn't stop",
+          "label": "\u2713 20/21 golden",
           "state": "warn",
           "level": 3,
-          "stop": "stuck",
-          "version_tested": "0.1.0a11",
-          "tested_at": "2026-12-21T09:41:19+00:00",
+          "version_tested": "0.1.0a12",
+          "tested_at": "2026-12-30T09:52:35+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 21,
+            "hit": 20,
             "counted": 21
           }
         },
         "alpha": {
-          "label": "\u2713 20/21 golden \u00b7 stops",
+          "label": "\u2713 20/21 golden",
           "state": "warn",
           "level": 3,
-          "stop": "stops",
-          "version_tested": "0.1.0a11",
-          "tested_at": "2026-12-29T10:00:37+00:00",
+          "version_tested": "0.1.0a12",
+          "tested_at": "2026-12-30T09:51:09+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 20,
@@ -1947,8 +1945,8 @@
           "label": "\u2713 52/55 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "0.14.5a2",
-          "tested_at": "2026-12-29T10:00:53+00:00",
+          "version_tested": "0.14.7a1",
+          "tested_at": "2026-12-30T09:51:22+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 52,
@@ -7027,7 +7025,7 @@
     "type_group": "Infrastructure",
     "stars": 0,
     "forks": 1,
-    "open_issues": 5,
+    "open_issues": 4,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -7041,8 +7039,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T23:09:47Z",
-    "last_updated": "2026-12-30T01:31:42Z",
-    "pushed_at": "2026-12-30T01:31:42Z",
+    "last_updated": "2026-12-30T12:37:32Z",
+    "pushed_at": "2026-12-30T12:37:32Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -7652,20 +7650,19 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.4",
-          "tested_at": "2026-12-10T17:51:21+00:00",
+          "version_tested": "0.1.5",
+          "tested_at": "2026-12-30T09:52:59+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 14/15 golden \u00b7 stops",
-          "state": "warn",
+          "label": "\u2713 15/15 golden",
+          "state": "pass",
           "level": 3,
-          "stop": "stops",
-          "version_tested": "0.1.4",
-          "tested_at": "2026-12-10T17:21:34+00:00",
+          "version_tested": "0.1.5",
+          "tested_at": "2026-12-30T09:52:54+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 14,
+            "hit": 15,
             "counted": 15
           }
         },
@@ -7673,8 +7670,8 @@
           "label": "\u2713 14/15 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "0.1.4",
-          "tested_at": "2026-12-29T09:59:49+00:00",
+          "version_tested": "0.1.5",
+          "tested_at": "2026-12-30T09:56:37+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 14,
@@ -9273,24 +9270,24 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-11T18:45:23+00:00",
+          "version_tested": "0.1.0a10",
+          "tested_at": "2026-12-30T09:53:14+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-11T18:44:27+00:00",
+          "version_tested": "0.1.0a10",
+          "tested_at": "2026-12-30T09:53:10+00:00",
           "channel_pinned": false
         },
         "alpha": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-29T10:00:44+00:00",
+          "version_tested": "0.1.0a10",
+          "tested_at": "2026-12-30T09:56:48+00:00",
           "channel_pinned": false
         }
       }
@@ -9580,34 +9577,29 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a7",
-          "tested_at": "2026-12-11T18:45:38+00:00",
+          "version_tested": "0.1.0a8",
+          "tested_at": "2026-12-30T09:53:29+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 18/18 golden \u00b7 stops",
+          "label": "\u2713 1/1 golden",
           "state": "pass",
           "level": 3,
-          "stop": "stops",
-          "version_tested": "0.1.0a7",
-          "tested_at": "2026-12-11T18:44:44+00:00",
+          "version_tested": "0.1.0a8",
+          "tested_at": "2026-12-30T09:53:26+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 18,
-            "counted": 18
+            "hit": 1,
+            "counted": 1
           }
         },
         "alpha": {
-          "label": "\u2713 18/18 golden",
+          "label": "\u2713 loads",
           "state": "pass",
-          "level": 3,
-          "version_tested": "0.1.0a7",
-          "tested_at": "2026-12-29T10:00:58+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 18,
-            "counted": 18
-          }
+          "level": 2,
+          "version_tested": "0.1.0a8",
+          "tested_at": "2026-12-30T09:57:00+00:00",
+          "channel_pinned": false
         }
       }
     }
@@ -10069,33 +10061,25 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.2.2",
-          "tested_at": "2026-12-14T18:03:21+00:00",
+          "version_tested": "0.2.3",
+          "tested_at": "2026-12-30T09:53:45+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 7/8 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.2.2",
-          "tested_at": "2026-12-14T18:02:25+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 7,
-            "counted": 8
-          }
+          "label": "\u2713 loads",
+          "state": "pass",
+          "level": 2,
+          "version_tested": "0.2.3",
+          "tested_at": "2026-12-30T09:53:45+00:00",
+          "channel_pinned": false
         },
         "alpha": {
-          "label": "\u2713 7/8 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.2.2",
-          "tested_at": "2026-12-29T09:59:30+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 7,
-            "counted": 8
-          }
+          "label": "\u2713 loads",
+          "state": "pass",
+          "level": 2,
+          "version_tested": "0.2.3",
+          "tested_at": "2026-12-30T09:57:12+00:00",
+          "channel_pinned": false
         }
       }
     }
@@ -10424,7 +10408,7 @@
     "last_updated": "2026-12-28T21:24:25.981804Z",
     "pushed_at": "2026-12-28T21:23:13Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a5",
     "pypi_released": "2026-12-28T21:24:25.981804Z",
     "pypi_latest_released": "2026-12-28T21:24:25.981804Z",
@@ -12619,7 +12603,7 @@
     "last_updated": "2026-12-28T21:39:56.857156Z",
     "pushed_at": "2026-12-28T21:39:00Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a3",
     "pypi_released": "2026-12-28T21:39:56.857156Z",
     "pypi_latest_released": "2026-12-28T21:39:56.857156Z",
@@ -12812,7 +12796,7 @@
     "type_group": "Infrastructure",
     "stars": 8,
     "forks": 2,
-    "open_issues": 38,
+    "open_issues": 37,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -12841,8 +12825,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-14T19:56:56Z",
-    "last_updated": "2026-12-30T02:49:36Z",
-    "pushed_at": "2026-12-30T02:49:36Z",
+    "last_updated": "2026-12-30T14:14:33Z",
+    "pushed_at": "2026-12-30T14:14:33Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -13445,8 +13429,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T15:34:56Z",
-    "last_updated": "2026-12-29T20:53:05Z",
-    "pushed_at": "2026-12-29T20:53:05Z",
+    "last_updated": "2026-12-30T09:53:55Z",
+    "pushed_at": "2026-12-30T09:53:55Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -13719,8 +13703,8 @@
     "repo_created_at": "2026-12-28T22:22:28Z",
     "last_updated": "2026-12-28T22:36:16.868998Z",
     "pushed_at": "2026-12-28T22:35:20Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a1",
     "pypi_released": "2026-12-28T22:36:16.868998Z",
     "pypi_latest_released": "2026-12-28T22:36:16.868998Z",
@@ -17682,7 +17666,7 @@
     "type_group": "Infrastructure",
     "stars": 3,
     "forks": 1,
-    "open_issues": 6,
+    "open_issues": 7,
     "on_pypi": false,
     "has_release": false,
     "pipeline": null,
@@ -17696,8 +17680,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2022-10-13T23:01:38Z",
-    "last_updated": "2026-12-29T14:07:49Z",
-    "pushed_at": "2026-12-29T14:07:49Z",
+    "last_updated": "2026-12-30T14:05:49Z",
+    "pushed_at": "2026-12-30T14:05:49Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -23236,8 +23220,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-18T20:54:26Z",
-    "last_updated": "2026-12-29T23:43:29Z",
-    "pushed_at": "2026-12-29T23:43:29Z",
+    "last_updated": "2026-12-30T13:58:34Z",
+    "pushed_at": "2026-12-30T13:58:34Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -23801,33 +23785,25 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a10",
-          "tested_at": "2026-12-11T18:46:37+00:00",
+          "version_tested": "0.1.0a12",
+          "tested_at": "2026-12-30T09:54:00+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 4/5 golden",
-          "state": "warn",
-          "level": 3,
-          "version_tested": "0.1.0a10",
-          "tested_at": "2026-12-11T18:45:53+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 4,
-            "counted": 5
-          }
+          "label": "\u2713 loads",
+          "state": "pass",
+          "level": 2,
+          "version_tested": "0.1.0a12",
+          "tested_at": "2026-12-30T09:54:00+00:00",
+          "channel_pinned": false
         },
         "alpha": {
-          "label": "\u2713 5/5 golden",
+          "label": "\u2713 loads",
           "state": "pass",
-          "level": 3,
-          "version_tested": "0.1.0a10",
-          "tested_at": "2026-12-29T10:00:28+00:00",
-          "channel_pinned": false,
-          "golden": {
-            "hit": 5,
-            "counted": 5
-          }
+          "level": 2,
+          "version_tested": "0.1.0a12",
+          "tested_at": "2026-12-30T09:57:23+00:00",
+          "channel_pinned": false
         }
       }
     }
@@ -25925,24 +25901,24 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a57",
-          "tested_at": "2026-12-18T08:49:44+00:00",
+          "version_tested": "0.1.0a58",
+          "tested_at": "2026-12-30T09:54:15+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a57",
-          "tested_at": "2026-12-18T08:48:25+00:00",
+          "version_tested": "0.1.0a58",
+          "tested_at": "2026-12-30T09:54:17+00:00",
           "channel_pinned": false
         },
         "alpha": {
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a57",
-          "tested_at": "2026-12-29T10:00:08+00:00",
+          "version_tested": "0.1.0a58",
+          "tested_at": "2026-12-30T09:51:26+00:00",
           "channel_pinned": false
         }
       }
@@ -27539,28 +27515,28 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.2.1",
-          "tested_at": "2026-12-14T18:05:43+00:00",
+          "version_tested": "0.2.2",
+          "tested_at": "2026-12-30T09:51:29+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 loads \u00b7 4/6 golden",
+          "label": "\u2713 loads \u00b7 4/8 golden",
           "state": "warn",
           "level": 2,
-          "version_tested": "0.2.1",
-          "tested_at": "2026-12-14T18:05:02+00:00",
+          "version_tested": "0.2.2",
+          "tested_at": "2026-12-30T09:51:26+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 4,
-            "counted": 6
+            "counted": 8
           }
         },
         "alpha": {
           "label": "\u2713 7/8 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "0.2.1",
-          "tested_at": "2026-12-29T10:01:42+00:00",
+          "version_tested": "0.2.2",
+          "tested_at": "2026-12-30T09:51:35+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 7,
@@ -30990,7 +30966,7 @@
     "last_updated": "2026-12-28T03:13:32.178177Z",
     "pushed_at": "2026-12-28T03:14:32Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.4.0",
     "pypi_released": "2026-12-28T03:13:32.178177Z",
     "pypi_latest_released": "2026-12-28T03:13:32.178177Z",
@@ -31340,7 +31316,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
-    "open_issues": 5,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -31364,7 +31340,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-05-04T15:42:18Z",
     "last_updated": "2026-01-09T06:21:49.743518Z",
-    "pushed_at": "2026-12-29T23:52:02Z",
+    "pushed_at": "2026-12-30T14:12:32Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.4a2",
@@ -31701,8 +31677,8 @@
     "repo_created_at": "2026-12-27T17:19:54Z",
     "last_updated": "2026-12-27T18:20:11.711884Z",
     "pushed_at": "2026-12-27T18:19:27Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a2",
     "pypi_released": "2026-12-27T18:20:11.711884Z",
     "pypi_latest_released": "2026-12-27T18:20:11.711884Z",
@@ -33804,6 +33780,56 @@
     "pypi_latest_released": "2026-12-25T13:58:30.321074Z"
   },
   {
+    "id": "OpenVoiceOS-ovos-eot-plugin-cuelight",
+    "skill_id": null,
+    "name": "ovos-eot-plugin-cuelight",
+    "description": "CueLight end-of-turn plugin for OpenVoiceOS",
+    "examples": [],
+    "tags": [],
+    "category": "Other",
+    "icon": null,
+    "icon_source": null,
+    "icon_color": null,
+    "source": "https://github.com/OpenVoiceOS/ovos-eot-plugin-cuelight",
+    "package_name": "ovos-eot-plugin-cuelight",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "OpenVoiceOS",
+    "tier": 2,
+    "component_type": "End Of Turn Plugin",
+    "type_group": "Plugin",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 1,
+    "on_pypi": false,
+    "has_release": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [],
+    "settings": null,
+    "gui": null,
+    "setup_notes": [
+      {
+        "heading": "Install",
+        "content": "This plugin needs the `cuelight` package from the upstream project, which is\nnot on PyPI yet:\n\npip install git+https://github.com/sshah03/CueLight\npip install ovos-eot-plugin-cuelight\n\nThe model weights download from Hugging Face the first time the plugin loads\nthem, into the shared Hugging Face cache."
+      },
+      {
+        "heading": "Configuration",
+        "content": "Add an `end_of_turn` block to the `listener` section of `mycroft.conf`:\n\n{\n  \"listener\": {\n    \"end_of_turn\": {\n      \"module\": \"ovos-eot-plugin-cuelight\",\n      \"ovos-eot-plugin-cuelight\": {\n        \"model\": \"cuelight-nano\",\n        \"preset\": \"snappy\"\n      }\n    }\n  }\n}\n\n| Key | Type | Default | Description |\n|---|---|---|---|\n| `model` | `str` | `cuelight-nano` | `cuelight-nano`, `cuelight-base`, or a local folder |\n| `preset` | `str` | `snappy` | `snappy` responds sooner. `careful` interrupts less |\n\nWhen the config sets `threshold`, `min_silence_s`, or `timeout_s`, the plugin\nbuilds a custom `EndpointPolicy` and ignores `preset`.\n\n| Key | Type | Default | Description |\n|---|---|---|---|\n| `threshold` | `float` | - | p_end above which the turn may end |\n| `min_silence_s` | `float` | -\u2026"
+      }
+    ],
+    "languages": [],
+    "locale_content": {},
+    "in_ovos_localize": false,
+    "repo_created_at": "2026-10-14T19:01:58Z",
+    "last_updated": "2026-10-15T14:37:09Z",
+    "pushed_at": "2026-10-15T14:37:09Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
     "id": "tophcodes-ovos-flake",
     "skill_id": null,
     "name": "ovos-flake",
@@ -34627,7 +34653,7 @@
     "type_group": "Infrastructure",
     "stars": 1,
     "forks": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "on_pypi": false,
     "has_release": false,
     "pipeline": null,
@@ -35033,7 +35059,7 @@
     "last_updated": "2026-12-28T13:39:07.903222Z",
     "pushed_at": "2026-12-28T13:38:07Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.3",
     "pypi_released": "2026-12-28T13:39:07.903222Z",
     "pypi_latest_released": "2026-12-28T13:39:07.903222Z",
@@ -35508,7 +35534,7 @@
     "last_updated": "2026-12-27T22:09:34.931648Z",
     "pushed_at": "2026-12-27T22:08:29Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a4",
     "pypi_released": "2026-12-27T22:09:34.931648Z",
     "pypi_latest_released": "2026-12-27T22:09:34.931648Z",
@@ -35637,7 +35663,7 @@
     "type_group": "Infrastructure",
     "stars": 335,
     "forks": 59,
-    "open_issues": 12,
+    "open_issues": 13,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -35656,8 +35682,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2023-11-07T20:31:20Z",
-    "last_updated": "2026-12-29T12:42:17Z",
-    "pushed_at": "2026-12-29T12:42:17Z",
+    "last_updated": "2026-12-30T11:57:15Z",
+    "pushed_at": "2026-12-30T11:57:15Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -35749,10 +35775,10 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2024-06-04T15:01:45Z",
-    "last_updated": "2026-12-27T15:56:05Z",
-    "pushed_at": "2026-12-27T15:56:05Z",
+    "last_updated": "2026-12-30T07:02:03Z",
+    "pushed_at": "2026-12-30T07:02:03Z",
     "is_new_repo": false,
-    "is_recently_updated": true
+    "is_recently_updated": false
   },
   {
     "id": "OpenVoiceOS-ovos-lang-detector-classics-plugin",
@@ -36083,7 +36109,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-03-18T01:39:28Z",
     "last_updated": "2026-12-29T02:31:55.213798Z",
-    "pushed_at": "2026-12-30T01:11:25Z",
+    "pushed_at": "2026-12-30T09:19:13Z",
     "is_new_repo": false,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a51",
@@ -36712,7 +36738,7 @@
     "last_updated": "2026-12-27T16:55:15.266526Z",
     "pushed_at": "2026-12-27T21:45:54Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a2",
     "pypi_released": "2026-12-27T16:55:15.266526Z",
     "pypi_latest_released": "2026-12-27T16:55:15.266526Z",
@@ -37403,7 +37429,7 @@
     "last_updated": "2026-12-28T02:27:32.661082Z",
     "pushed_at": "2026-12-28T15:38:56Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.2",
     "pypi_released": "2026-12-28T02:27:32.661082Z",
     "pypi_latest_released": "2026-12-28T02:27:32.661082Z",
@@ -37502,7 +37528,7 @@
     "archived": false,
     "author": "emkay-voice",
     "tier": 1,
-    "component_type": "OCP Media Plugin",
+    "component_type": "Audio Plugin",
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
@@ -37855,8 +37881,8 @@
     "repo_created_at": "2026-12-28T16:21:57Z",
     "last_updated": "2026-12-28T22:32:34.491434Z",
     "pushed_at": "2026-12-28T22:31:43Z",
-    "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_new_repo": true,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a4",
     "pypi_released": "2026-12-28T22:32:34.491434Z",
     "pypi_latest_released": "2026-12-28T22:32:34.491434Z",
@@ -39529,24 +39555,24 @@
           "label": "not supported",
           "state": "unsupported",
           "level": 1,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T11:06:58+00:00",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:52:30+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T11:06:05+00:00",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:52:42+00:00",
           "channel_pinned": false
         },
         "alpha": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T10:31:44+00:00",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:51:59+00:00",
           "channel_pinned": false
         }
       }
@@ -40985,7 +41011,7 @@
     "last_updated": "2026-12-27T16:15:45.837788Z",
     "pushed_at": "2026-12-27T21:46:36Z",
     "is_new_repo": false,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.5",
     "pypi_released": "2026-12-27T16:15:45.837788Z",
     "pypi_latest_released": "2026-12-27T16:15:45.837788Z",
@@ -42792,7 +42818,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 0,
-    "open_issues": 10,
+    "open_issues": 9,
     "on_pypi": false,
     "has_release": false,
     "pipeline": null,
@@ -42811,8 +42837,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-01-06T11:10:29Z",
-    "last_updated": "2026-12-30T01:10:43Z",
-    "pushed_at": "2026-12-30T01:10:43Z",
+    "last_updated": "2026-12-30T10:32:17Z",
+    "pushed_at": "2026-12-30T10:32:17Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -43345,50 +43371,6 @@
     "repo_created_at": "2024-05-20T18:14:21Z",
     "last_updated": "2026-10-16T02:03:18Z",
     "pushed_at": "2026-10-16T02:03:18Z",
-    "is_new_repo": false,
-    "is_recently_updated": false
-  },
-  {
-    "id": "timonvanhasselt-ovos-selfiecamera-mac-skill",
-    "skill_id": null,
-    "name": "ovos-selfiecamera-mac-skill",
-    "description": "",
-    "examples": [],
-    "tags": [],
-    "category": "Other",
-    "icon": null,
-    "icon_source": null,
-    "icon_color": null,
-    "source": "https://github.com/timonvanhasselt/ovos-selfiecamera-mac-skill",
-    "package_name": "ovos-selfiecamera-mac-skill",
-    "pypi_version": null,
-    "license": null,
-    "archived": false,
-    "author": "timonvanhasselt",
-    "tier": 2,
-    "component_type": "Skill",
-    "type_group": "Skill",
-    "stars": 0,
-    "forks": 0,
-    "open_issues": 0,
-    "on_pypi": false,
-    "has_release": false,
-    "pipeline": null,
-    "connectivity": null,
-    "requires_api_key": false,
-    "settings_fields": [],
-    "settings": null,
-    "gui": "basic",
-    "setup_notes": [],
-    "languages": [
-      "en-us",
-      "nl-nl"
-    ],
-    "locale_content": {},
-    "in_ovos_localize": false,
-    "repo_created_at": "2026-02-05T08:49:17Z",
-    "last_updated": "2026-02-05T08:50:01Z",
-    "pushed_at": "2026-02-05T08:50:01Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -51411,32 +51393,32 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.3",
-          "tested_at": "2026-12-23T09:31:08+00:00",
+          "version_tested": "0.1.4",
+          "tested_at": "2026-12-30T09:52:32+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 3/3 golden",
+          "label": "\u2713 9/9 golden",
           "state": "pass",
           "level": 3,
-          "version_tested": "0.1.3",
-          "tested_at": "2026-12-23T09:28:46+00:00",
+          "version_tested": "0.1.4",
+          "tested_at": "2026-12-30T09:52:47+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 3,
-            "counted": 3
+            "hit": 9,
+            "counted": 9
           }
         },
         "alpha": {
-          "label": "\u2713 3/3 golden",
+          "label": "\u2713 9/9 golden",
           "state": "pass",
           "level": 3,
-          "version_tested": "0.1.3",
-          "tested_at": "2026-12-29T10:33:45+00:00",
+          "version_tested": "0.1.4",
+          "tested_at": "2026-12-30T09:52:08+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 3,
-            "counted": 3
+            "hit": 9,
+            "counted": 9
           }
         }
       }
@@ -55906,24 +55888,24 @@
           "label": "not supported",
           "state": "unsupported",
           "level": 1,
-          "version_tested": "0.1.0a60",
-          "tested_at": "2026-12-29T11:07:00+00:00",
+          "version_tested": "0.1.0a61",
+          "tested_at": "2026-12-30T09:52:47+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.1.0a60",
-          "tested_at": "2026-12-29T11:06:12+00:00",
+          "version_tested": "0.1.0a61",
+          "tested_at": "2026-12-30T09:53:03+00:00",
           "channel_pinned": false
         },
         "alpha": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.1.0a60",
-          "tested_at": "2026-12-29T10:35:02+00:00",
+          "version_tested": "0.1.0a61",
+          "tested_at": "2026-12-30T09:52:26+00:00",
           "channel_pinned": false
         }
       }
@@ -64317,20 +64299,20 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-10T17:57:31+00:00",
+          "version_tested": "0.1.0a10",
+          "tested_at": "2026-12-30T09:52:49+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 loads \u00b7 5/13 golden",
+          "label": "\u2713 loads \u00b7 7/13 golden",
           "state": "warn",
           "level": 2,
           "stop": "stops",
-          "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-10T17:25:32+00:00",
+          "version_tested": "0.1.0a10",
+          "tested_at": "2026-12-30T09:53:09+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 5,
+            "hit": 7,
             "counted": 13
           }
         },
@@ -64339,8 +64321,8 @@
           "state": "warn",
           "level": 2,
           "stop": "stops",
-          "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-29T10:34:47+00:00",
+          "version_tested": "0.1.0a10",
+          "tested_at": "2026-12-30T09:52:34+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -64915,16 +64897,16 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-28T10:21:09+00:00",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:53:04+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2713 5/5 golden",
           "state": "pass",
           "level": 3,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T11:04:37+00:00",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:53:28+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -64935,8 +64917,8 @@
           "label": "\u2713 5/5 golden",
           "state": "pass",
           "level": 3,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T10:33:41+00:00",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:52:55+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -65643,16 +65625,17 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-10T17:55:34+00:00",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:53:19+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 9/9 golden",
-          "state": "pass",
+          "label": "\u2713 9/9 golden \u00b7 doesn't stop",
+          "state": "warn",
           "level": 3,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-10T17:25:17+00:00",
+          "stop": "stuck",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:53:57+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 9,
@@ -65660,11 +65643,12 @@
           }
         },
         "alpha": {
-          "label": "\u2713 9/9 golden",
+          "label": "\u2713 9/9 golden \u00b7 stops",
           "state": "pass",
           "level": 3,
-          "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T10:34:12+00:00",
+          "stop": "stops",
+          "version_tested": "0.1.0a6",
+          "tested_at": "2026-12-30T09:53:14+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 9,
@@ -66419,7 +66403,7 @@
     "last_updated": "2026-12-28T21:40:03.514795Z",
     "pushed_at": "2026-12-28T21:39:02Z",
     "is_new_repo": true,
-    "is_recently_updated": false,
+    "is_recently_updated": true,
     "pypi_latest": "0.1.0a3",
     "pypi_released": "2026-12-28T21:40:03.514795Z",
     "pypi_latest_released": "2026-12-28T21:40:03.514795Z",
@@ -70127,32 +70111,32 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.0a8",
-          "tested_at": "2026-12-20T08:49:47+00:00",
+          "version_tested": "0.1.0a9",
+          "tested_at": "2026-12-30T09:53:34+00:00",
           "channel_pinned": false
         },
         "testing": {
-          "label": "\u2713 52/53 golden",
-          "state": "warn",
+          "label": "\u2713 55/55 golden",
+          "state": "pass",
           "level": 3,
-          "version_tested": "0.1.0a8",
-          "tested_at": "2026-12-20T08:50:06+00:00",
+          "version_tested": "0.1.0a9",
+          "tested_at": "2026-12-30T09:54:16+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 52,
-            "counted": 53
+            "hit": 55,
+            "counted": 55
           }
         },
         "alpha": {
-          "label": "\u2713 52/53 golden",
-          "state": "warn",
+          "label": "\u2713 55/55 golden",
+          "state": "pass",
           "level": 3,
-          "version_tested": "0.1.0a8",
-          "tested_at": "2026-12-29T10:46:24+00:00",
+          "version_tested": "0.1.0a9",
+          "tested_at": "2026-12-30T09:51:20+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 52,
-            "counted": 53
+            "hit": 55,
+            "counted": 55
           }
         }
       }
@@ -71021,7 +71005,7 @@
     "type_group": "Infrastructure",
     "stars": 12,
     "forks": 0,
-    "open_issues": 19,
+    "open_issues": 18,
     "on_pypi": false,
     "has_release": false,
     "pipeline": null,
@@ -71035,8 +71019,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2023-05-29T22:30:36Z",
-    "last_updated": "2026-12-30T05:51:54Z",
-    "pushed_at": "2026-12-30T05:51:54Z",
+    "last_updated": "2026-12-30T09:59:16Z",
+    "pushed_at": "2026-12-30T09:59:16Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -72168,7 +72152,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/terminal",
     "package_name": "emkay-terminal",
-    "pypi_version": "0.1.0a53",
+    "pypi_version": "0.1.0a54",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -72196,13 +72180,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-12T09:45:39Z",
-    "last_updated": "2026-12-29T22:22:08.280585Z",
-    "pushed_at": "2026-12-30T02:39:07Z",
+    "last_updated": "2026-12-30T12:38:22.128783Z",
+    "pushed_at": "2026-12-30T12:52:21Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0a53",
-    "pypi_released": "2026-12-29T22:22:08.280585Z",
-    "pypi_latest_released": "2026-12-29T22:22:08.280585Z",
+    "pypi_latest": "0.1.0a54",
+    "pypi_released": "2026-12-30T12:38:22.128783Z",
+    "pypi_latest_released": "2026-12-30T12:38:22.128783Z",
     "requires_python": ">=3.10"
   },
   {
@@ -74341,16 +74325,16 @@
           "label": "\u2717 doesn't load",
           "state": "fail",
           "level": 1,
-          "version_tested": "0.1.1",
-          "tested_at": "2026-12-11T18:46:10+00:00",
+          "version_tested": "0.1.2",
+          "tested_at": "2026-12-30T09:51:43+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2713 26/27 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "0.1.1",
-          "tested_at": "2026-12-11T18:44:28+00:00",
+          "version_tested": "0.1.2",
+          "tested_at": "2026-12-30T09:51:04+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 26,
@@ -74358,14 +74342,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 24/27 golden",
+          "label": "\u2713 26/27 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "0.1.1",
-          "tested_at": "2026-12-29T10:55:56+00:00",
+          "version_tested": "0.1.2",
+          "tested_at": "2026-12-30T09:51:42+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 24,
+            "hit": 26,
             "counted": 27
           }
         }
@@ -75135,7 +75119,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-27T15:00:53Z",
     "last_updated": "2026-12-28T17:09:47.437334Z",
-    "pushed_at": "2026-12-29T22:14:23Z",
+    "pushed_at": "2026-12-30T06:23:06Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a2",
@@ -76032,7 +76016,7 @@
     "icon_color": null,
     "source": "https://github.com/MohamadKanso/VoiceSafeKit",
     "package_name": "voicesafekit",
-    "pypi_version": "0.8.1",
+    "pypi_version": "0.8.3",
     "license": "MIT",
     "archived": false,
     "author": "MohamadKanso",
@@ -76040,8 +76024,8 @@
     "component_type": "Tool",
     "type_group": "Tool",
     "stars": 2,
-    "forks": 0,
-    "open_issues": 3,
+    "forks": 1,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -76060,13 +76044,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-05-02T13:45:47Z",
-    "last_updated": "2026-12-29T21:36:34.503438Z",
-    "pushed_at": "2026-12-29T21:35:47Z",
+    "last_updated": "2026-12-30T10:28:29.102495Z",
+    "pushed_at": "2026-12-30T10:27:45Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.8.1",
-    "pypi_released": "2026-12-29T21:36:34.503438Z",
-    "pypi_latest_released": "2026-12-29T21:36:34.503438Z",
+    "pypi_latest": "0.8.3",
+    "pypi_released": "2026-12-30T10:28:29.102495Z",
+    "pypi_latest_released": "2026-12-30T10:28:29.102495Z",
     "requires_python": ">=3.10"
   },
   {

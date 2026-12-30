@@ -221,33 +221,25 @@
         "label": "\u2717 doesn't load",
         "state": "fail",
         "level": 1,
-        "version_tested": "0.1.0a10",
-        "tested_at": "2026-12-11T18:46:37+00:00",
+        "version_tested": "0.1.0a12",
+        "tested_at": "2026-12-30T09:54:00+00:00",
         "channel_pinned": false
       },
       "testing": {
-        "label": "\u2713 4/5 golden",
-        "state": "warn",
-        "level": 3,
-        "version_tested": "0.1.0a10",
-        "tested_at": "2026-12-11T18:45:53+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 4,
-          "counted": 5
-        }
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0a12",
+        "tested_at": "2026-12-30T09:54:00+00:00",
+        "channel_pinned": false
       },
       "alpha": {
-        "label": "\u2713 5/5 golden",
+        "label": "\u2713 loads",
         "state": "pass",
-        "level": 3,
-        "version_tested": "0.1.0a10",
-        "tested_at": "2026-12-29T10:00:28+00:00",
-        "channel_pinned": false,
-        "golden": {
-          "hit": 5,
-          "counted": 5
-        }
+        "level": 2,
+        "version_tested": "0.1.0a12",
+        "tested_at": "2026-12-30T09:57:23+00:00",
+        "channel_pinned": false
       }
     }
   }
