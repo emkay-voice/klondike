@@ -31,7 +31,7 @@ itself works.
 
 ### Discovery
 
-Two independent signals, unioned:
+Four signals, put together:
 
 1. **Code search** for `skill.json` files containing `pip_spec` -
    found by testing several candidate search terms against real
@@ -41,16 +41,27 @@ Two independent signals, unioned:
    skill.json files, across several different authors and orgs.
 2. **Topic search** for repos tagged `ovos` or `openvoiceos` on
    GitHub - catches things that exist but weren't found by signal 1
-   (missing skill.json, misplaced, or not written yet). Explicitly
-   includes forks (`fork:true`) - GitHub excludes them by default,
-   and several real, actively-maintained official OpenVoiceOS skills
-   (`ovos-skill-alerts`, `ovos-skill-easter-eggs`, `ovos-skill-ip`,
-   `ovos-skill-date-time`) are technically still registered as
-   forks of their original Mycroft-AI predecessors, never detached.
-   `TRUSTED_FORK_OWNERS` in the script then decides which forks are
-   actually kept - known first-party OVOS-ecosystem orgs (OpenVoiceOS,
-   NeonGeckoCom, OscillateLabsLLC, TigreGotico, JarbasHiveMind,
-   smartgic), not random personal test-forks.
+   (missing skill.json, misplaced, or not written yet).
+3. **Name search** for `ovos` in the repo's name - for repos that
+   never got a topic.
+4. **The organisations' own lists** - every repo of OpenVoiceOS,
+   JarbasHiveMind, OscillateLabsLLC, TigreGotico, NeonGeckoCom and
+   smartgic (`ECOSYSTEM_ORGS` in the script), archived ones left out.
+   Many of these have no topic and no `ovos` in the name (`padacioso`,
+   most of HiveMind). The organisations make other things too, so a
+   repo found only here must be a skill, a plugin, or a package that
+   uses OVOS or HiveMind.
+
+GitHub hands out at most 1000 results of one search. A search with
+more is split by creation date until each part fits, so nothing
+depends on which 1000 GitHub picks that day.
+
+**Forks** are left out, with one exception: a fork in one of those
+organisations counts, unless it is only a copy of a repo another of
+them still works on. `ovos-core` and many official skills are still
+registered as forks of their Mycroft predecessors; a fork of
+`ovos-workshop` made for pull requests is not a separate thing.
+OpenVoiceOS' own forks always count.
 
 ### Component types: not just Skills
 
@@ -64,6 +75,9 @@ OCP media plugins, pipeline plugins, personas, solvers, TTS/STT/wake-
 word/PHAL/G2P/VAD plugins, and more - each gets a readable label
 (unrecognized entry-point groups still get one instead of being
 dropped, e.g. `opm.some_new_thing` → "Some New Thing Plugin").
+HiveMind's own groups (`hivemind.database`, `hivemind.agent.protocol`)
+and the older `mycroft.plugin.*` and `neon.plugin.*` are read too, when a
+repo declares none of OVOS's.
 
 A repo with a real installable package (`setup.py`/`pyproject.toml`
 declaring a `name=`) but no skill- or plugin-specific signal at all
