@@ -6,3 +6,7 @@
 # Excluded on direct advice from a core OVOS contributor
 # (JarbasAI): "that org is literally a dumpster of broken stuff".
 OVOSHatchery
+
+# Has OpenVoiceOS in its name and topics, but is a separate voice system in Go
+# (Roomtone). Its README says it is not derived from or affiliated with OpenVoiceOS.
+imranbru99/openvoiceos-alternative-source-code
