@@ -1,0 +1,58 @@
+{
+  "id": "NeonGeckoCom-neon-iris",
+  "skill_id": null,
+  "name": "neon-iris",
+  "description": "Interactive Relay for Intelligence Systems",
+  "examples": [],
+  "tags": [],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/NeonGeckoCom/neon-iris/dev/neon_iris/static/custom/logo.svg",
+  "icon_source": "repo",
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/neon-iris",
+  "package_name": "neon-iris",
+  "pypi_version": "0.2.0",
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 1,
+  "component_type": "Tool",
+  "type_group": "Tool",
+  "stars": 5,
+  "forks": 4,
+  "open_issues": 10,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Configuration",
+      "content": "Configuration files can be specified via environment variables. By default,\n`Iris` will read configuration from `~/.config/neon/diana.yaml` where\n`XDG_CONFIG_HOME` is set to the default `~/.config`.\nMore information about configuration handling can be found\n[in the docs](https://neongeckocom.github.io/neon-docs/quick_reference/configuration/).\n\n> _Note:_ The neon-iris Docker image uses `neon.yaml` by default because the\n> `iris` web UI is often deployed with neon-core.\n\nA default configuration might look like:\n\nMQ:\n  server: neonaialpha.com\n  port: 25672\n  users:\n    mq_handler:\n      user: neon_api_utils\n      password: Klatchat2021\niris:\n  default_lang: en\n  languages:\n    - en\n    - uk\n  webui_chatbot_label: \"Neon AI\"\n  webui_mic_label: \"Speak with Neon\"\n  webui_input_placeholder: \"Chat\u2026"
+    },
+    {
+      "heading": "Interfacing with a Diana installation",
+      "content": "The `iris` CLI includes utilities for interacting with a `Diana` backend. Use\n`iris --help` to get a current list of available commands.\n\n### `iris start-listener`\n\nThis will start a local wake word recognizer and use a remote Neon\ninstance connected to MQ for processing audio and providing responses.\n\n### `iris start-gradio`\n\nThis will start a local webserver and serve a Gradio UI to interact with a Neon\ninstance connected to MQ.\n\n### `iris start-client`\n\nThis starts a CLI client for typing inputs and receiving responses from a Neon\ninstance connected via MQ.\n\n### `iris start-websat`\n\nThis starts a local webserver and serves a web UI for interacting with a Neon\ninstance connected to MQ."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The `websat` web UI is a simple web UI for interacting with a Neon instance. It\naccepts special configuration items prefixed with `webui_` to customize the UI.\n\n| parameter               | description                                                                                                                            | default                |\n| ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |\n| webui_description       | The header text for the web UI                                                                                                         | Chat with Neon         |\n| webui_title             | The title text for the web UI in the brow\u2026"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2022-03-16T23:27:17Z",
+  "last_updated": "2026-07-29T20:03:01.944493Z",
+  "pushed_at": "2026-07-29T20:02:41Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.0",
+  "pypi_released": "2026-07-29T20:03:01.944493Z",
+  "pypi_latest_released": "2026-07-29T20:03:01.944493Z",
+  "requires_python": ">=3.7"
+}
