@@ -26,8 +26,8 @@
   "component_type": "TTS Plugin",
   "type_group": "Plugin",
   "stars": 39,
-  "forks": 11,
-  "open_issues": 140,
+  "forks": 12,
+  "open_issues": 143,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -52,10 +52,10 @@
   "in_ovos_localize": true,
   "repo_created_at": "2025-07-25T02:14:01Z",
   "last_updated": "2026-02-16T00:13:42.228027Z",
-  "pushed_at": "2026-12-31T04:40:56Z",
+  "pushed_at": "2026-12-31T06:11:04Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "15.4.0a1",
+  "pypi_latest": "15.4.0a2",
   "pypi_released": "2026-02-16T00:13:42.228027Z",
-  "pypi_latest_released": "2026-12-31T04:18:01.534302Z"
+  "pypi_latest_released": "2026-12-31T05:02:17.504134Z"
 }
