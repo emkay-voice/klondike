@@ -209,7 +209,7 @@
   "last_updated": "2026-12-29T19:55:49.518696Z",
   "pushed_at": "2026-12-29T19:54:23Z",
   "is_new_repo": true,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.1.0a12",
   "pypi_released": "2026-12-29T19:55:49.518696Z",
   "pypi_latest_released": "2026-12-29T19:55:49.518696Z",

@@ -1,0 +1,53 @@
+{
+  "id": "JarbasHiveMind-HiveMind-remi",
+  "skill_id": null,
+  "name": "HiveMind-remi",
+  "description": "Simple Python GUI app for testing HiveMind connections, built with the Remi web UI framework",
+  "examples": [],
+  "tags": [
+    "hivemind",
+    "python"
+  ],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/JarbasHiveMind/HiveMind-remi",
+  "package_name": "hivemind-remi",
+  "pypi_version": "1.0.3a1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "JarbasHiveMind",
+  "tier": 1,
+  "component_type": "Tool",
+  "type_group": "Tool",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 3,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "Use Python 3.11 or 3.12. Remi does not run on 3.13 or later.\n\nuv venv --python 3.12 && source .venv/bin/activate\nuv pip install --prerelease=allow hivemind-remi"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2021-12-09T18:11:56Z",
+  "last_updated": "2026-12-23T02:24:52.157375Z",
+  "pushed_at": "2026-12-24T13:50:27Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "1.0.3a1",
+  "pypi_released": "2026-12-23T02:24:52.157375Z",
+  "pypi_latest_released": "2026-12-23T02:24:52.157375Z",
+  "requires_python": "<3.13,>=3.11"
+}

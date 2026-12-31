@@ -1,0 +1,53 @@
+{
+  "id": "JarbasHiveMind-HiveMind-presence",
+  "skill_id": null,
+  "name": "HiveMind-presence",
+  "description": "HiveMind node presence detection and announcement in local networks via UDP broadcast (beacon) and mDNS",
+  "examples": [],
+  "tags": [
+    "discovery",
+    "hivemind",
+    "python"
+  ],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/JarbasHiveMind/HiveMind-presence",
+  "package_name": "hivemind-presence",
+  "pypi_version": "0.0.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "JarbasHiveMind",
+  "tier": 1,
+  "component_type": "Tool",
+  "type_group": "Tool",
+  "stars": 0,
+  "forks": 2,
+  "open_issues": 3,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "lan",
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow hivemind-presence zeroconf\n\nThe only stable release on PyPI, 0.0.1, does not have the `hivemind-presence`\ncommand. For this reason, the line uses `--prerelease=allow`.\n\nmDNS needs the `zeroconf` library on the server and on the device that scans.\n`zeroconf` has the LGPL license, so this package does not install it. Without it,\nmDNS is off and the log shows a warning."
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2021-11-30T16:35:43Z",
+  "last_updated": "2021-12-01T11:30:23.377200Z",
+  "pushed_at": "2026-12-25T17:43:43Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.0.9a2",
+  "pypi_released": "2021-12-01T11:30:23.377200Z",
+  "pypi_latest_released": "2026-12-25T17:43:52.204863Z"
+}

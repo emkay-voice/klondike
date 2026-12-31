@@ -344,7 +344,7 @@
   "last_updated": "2026-12-29T17:33:16.855262Z",
   "pushed_at": "2026-12-29T17:30:55Z",
   "is_new_repo": false,
-  "is_recently_updated": false,
+  "is_recently_updated": true,
   "pypi_latest": "0.2.2",
   "pypi_released": "2026-12-29T17:33:16.855262Z",
   "pypi_latest_released": "2026-12-29T17:33:16.855262Z",
