@@ -1,0 +1,53 @@
+{
+  "id": "NeonGeckoCom-neon-tts-plugin-larynx_server",
+  "skill_id": null,
+  "name": "neon-tts-plugin-larynx_server",
+  "description": "TTS plugin for Larynx",
+  "examples": [],
+  "tags": [],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/neon-tts-plugin-larynx_server",
+  "package_name": "neon-tts-plugin-larynx-server",
+  "pypi_version": "0.2.1",
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 1,
+  "component_type": "TTS Plugin",
+  "type_group": "Plugin",
+  "stars": 4,
+  "forks": 5,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "`pip install neon-tts-plugin-larynx-server`"
+    },
+    {
+      "heading": "Configuration",
+      "content": "\"tts\": {\n    \"module\": \"neon-tts-plugin-larynx-server\",\n    \"neon-tts-plugin-larynx-server\": {\n      \"host\": \"http://138.68.25.242:5002\",\n      \"voice\": \"mary_ann\",\n      \"vocoder\": \"hifi_gan/vctk_small\"\n    }\n }\n\n:warning: depending on where larynx is hosted different voices and vocoders \nmight be available, see below for default list\n\n- `host` - url where larynx is running\n- `voice` - additional voices can be downloaded in the web interface, default `mary_ann`\n- `vocoder` -  recommend using `hifi_gan/vctk_small` for performance reasons, other options are `hifi_gan/universal_medium` and `hifi_gan/universal_large`\n- `noise` - Volatility of speaker (0-1, default: 0.333)\n- `denoiser` - Strength of vocoder denoiser (0-1, 0 is disabled)\n- `length` - Speed of speaker (default: 1.0, faster < 1 <\u2026"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2021-09-01T22:56:41Z",
+  "last_updated": "2025-03-19T18:56:22.743762Z",
+  "pushed_at": "2025-03-19T18:56:14Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.2.1",
+  "pypi_released": "2025-03-19T18:56:22.743762Z",
+  "pypi_latest_released": "2025-03-19T18:56:22.743762Z"
+}
