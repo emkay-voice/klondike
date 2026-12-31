@@ -40,11 +40,11 @@
   "in_ovos_localize": false,
   "repo_created_at": "2020-10-29T01:39:11Z",
   "last_updated": "2025-02-10T23:15:12.485809Z",
-  "pushed_at": "2025-09-25T16:42:39Z",
+  "pushed_at": "2026-12-31T21:05:48Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "2.4.1a5",
+  "pypi_latest": "2.4.1a7",
   "pypi_released": "2025-02-10T23:15:12.485809Z",
-  "pypi_latest_released": "2025-09-25T16:42:47.092728Z",
+  "pypi_latest_released": "2026-12-31T21:05:58.923827Z",
   "requires_python": ">=3.6"
 }

@@ -42,12 +42,12 @@
   "in_ovos_localize": false,
   "repo_created_at": "2021-04-28T18:34:43Z",
   "last_updated": "2024-10-16T09:11:41.147687Z",
-  "pushed_at": "2026-12-29T16:42:45Z",
+  "pushed_at": "2026-12-31T19:30:50Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "2.5.5a3",
+  "pypi_latest": "2.5.5a4",
   "pypi_released": "2024-10-16T09:11:41.147687Z",
-  "pypi_latest_released": "2026-12-26T05:03:38.689922Z",
+  "pypi_latest_released": "2026-12-31T19:30:54.320379Z",
   "compat": {
     "badge_id": "ovos-padacioso-pipeline-plugin",
     "channels": {

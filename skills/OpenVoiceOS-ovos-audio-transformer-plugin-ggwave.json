@@ -21,7 +21,7 @@
   "archived": false,
   "author": "OpenVoiceOS",
   "tier": 1,
-  "component_type": "Audio Plugin",
+  "component_type": "Transformer Plugin",
   "type_group": "Plugin",
   "stars": 2,
   "forks": 4,
@@ -49,10 +49,10 @@
   "in_ovos_localize": false,
   "repo_created_at": "2023-09-13T20:56:58Z",
   "last_updated": "2025-06-16T22:49:35.954419Z",
-  "pushed_at": "2026-12-24T19:37:09Z",
+  "pushed_at": "2026-12-31T19:30:09Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "1.1.2a2",
+  "pypi_latest": "1.1.2a3",
   "pypi_released": "2025-06-16T22:49:35.954419Z",
-  "pypi_latest_released": "2026-12-24T19:34:16.074623Z"
+  "pypi_latest_released": "2026-12-31T19:30:24.460322Z"
 }
