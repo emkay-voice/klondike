@@ -197,6 +197,22 @@ OVOS_PACKAGE = re.compile(r"""(?:^|[\s"'\[,])(?:ovos|hivemind)[-_]\w""", re.IGNO
 SEARCH_CAP = 1000
 
 
+class OutOfQuota(Exception):
+    """GitHub answers nothing more for now. Deliberately not a
+    CalledProcessError: gh_ok and repo_info take one of those for "this
+    does not exist", and a repo must not leave the store because the
+    quota ran out. It stops the run, with nothing written."""
+
+
+# Calls to leave in the hourly quota. One repo takes some tens of them.
+QUOTA_RESERVE = 200
+
+
+def quota_left():
+    """Calls left this hour. Asking costs none."""
+    return gh_json("api", "rate_limit")["resources"]["core"]["remaining"]
+
+
 def gh_json(*args, retries=4):
     """Runs `gh` and parses JSON output. Retries with exponential
     backoff specifically on GitHub's SECONDARY rate limit (abuse
@@ -220,6 +236,8 @@ def gh_json(*args, retries=4):
             time.sleep(wait)
             continue
         break
+    if "rate limit" in last_result.stderr.lower():
+        raise OutOfQuota(last_result.stderr.strip())
     raise subprocess.CalledProcessError(
         last_result.returncode, last_result.args, last_result.stdout, last_result.stderr
     )
@@ -1572,7 +1590,11 @@ def main():
     for e in merged_entries.values():  # OVOS's Skill Store is no longer read (it never launched)
         e.pop("in_ovos_store", None)
 
+    done = 0
     for i, full_name in enumerate(to_process):
+        if quota_left() < QUOTA_RESERVE:
+            print(f"Quota nearly used - {len(to_process) - i} repos wait for the next run")
+            break
         if i > 0 and i % 20 == 0:
             # Proactive pacing, not just reactive retry - spreads out
             # the burst of API calls this loop makes (repo info +
@@ -1581,10 +1603,12 @@ def main():
             # trip GitHub's secondary rate limit in the first place.
             time.sleep(3)
 
+        done += 1
         attempted_ids.add(full_name.replace("/", "-"))
         repo = repo_info(full_name)
         if repo is None:
             print(f"  SKIP {full_name}: repo not accessible")
+            attempted_ids.discard(full_name.replace("/", "-"))  # tried again next run
             merged_entries.pop(full_name.replace("/", "-"), None)
             continue
         if is_working_copy(repo):
@@ -1802,7 +1826,10 @@ def main():
         json.dump(entries, f, indent=2)
         f.write("\n")
 
-    new_cursor = (cursor + len(batch)) % len(known_candidates) if known_candidates else 0
+    # a run that stopped early takes the same part of the rotation again
+    moved = len(batch) if done == len(to_process) else 0
+    new_cursor = (cursor + moved) % len(known_candidates) if known_candidates else 0
+    new_done = min(done, len(new_candidates))
     # Only keep attempted-ids for candidates still actually valid -
     # a repo that's gone (deleted/private/now ignored) shouldn't
     # keep occupying a rotation slot forever.
@@ -1814,10 +1841,10 @@ def main():
     meta = {
         "total_candidates_reviewed": len(all_candidates),
         "total_entries_included": len(entries),
-        "processed_this_run": len(to_process),
-        "new_candidates_processed_this_run": len(new_candidates),
-        "new_candidates_remaining": remaining_new,
-        "changed_candidates_processed_this_run": len(changed),
+        "processed_this_run": done,
+        "new_candidates_processed_this_run": new_done,
+        "new_candidates_remaining": len(all_new_candidates) - new_done,
+        "changed_candidates_processed_this_run": min(max(done - len(new_candidates), 0), len(changed)),
         "known_candidates_count": len(known_candidates),
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
