@@ -1,0 +1,58 @@
+{
+  "id": "OpenVoiceOS-ovos-stt-plugin-rover",
+  "skill_id": null,
+  "name": "ovos-stt-plugin-rover",
+  "description": "covers: what the plugin does, how to install it, its mycroft.conf block and keys",
+  "examples": [],
+  "tags": [
+    "plugin",
+    "speech-to-text",
+    "stt",
+    "tigregotico"
+  ],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/OpenVoiceOS/ovos-stt-plugin-rover",
+  "package_name": "ovos-stt-plugin-rover",
+  "pypi_version": "0.0.1",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "OpenVoiceOS",
+  "tier": 1,
+  "component_type": "STT Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 11,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-stt-plugin-rover numpy\n\nUse `--prerelease=allow`, because the `algo` and `weight` keys exist only in prereleases. The plugin imports NumPy, but its package metadata does not require it ([issue #14](https://github.com/OpenVoiceOS/ovos-stt-plugin-rover/issues/14)). The command installs NumPy too.\n\nRun the command in the environment that runs OpenVoiceOS. Install each backend plugin in the same environment. Then restart OpenVoiceOS."
+    },
+    {
+      "heading": "Configuration",
+      "content": "The example below uses three backend plugins. Install them first.\n\nuv pip install --prerelease=allow ovos-stt-plugin-vosk ovos-stt-plugin-fasterwhisper ovos-stt-plugin-wav2vec\n\nUse `--prerelease=allow`, because the stable `ovos-stt-plugin-wav2vec` makes `available_languages` [raise an error](docs/backends.md#languages).\n\nThen add this block to `mycroft.conf`:\n\n{\n  \"stt\": {\n    \"module\": \"ovos-stt-plugin-rover\",\n    \"ovos-stt-plugin-rover\": {\n      \"algo\": \"ROVER\",\n      \"timeout\": 60,\n      \"backends\": [\n        {\"module\": \"ovos-stt-plugin-vosk\", \"config\": {}},\n        {\"module\": \"ovos-stt-plugin-fasterwhisper\", \"config\": {}},\n        {\"module\": \"ovos-stt-plugin-wav2vec\", \"config\": {}}\n      ]\n    }\n  }\n}\n\nThe keys go in the `stt.ovos-stt-plugin-rover` section.\n\n| Key | Default | Effect |\u2026"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-02-03T12:53:09Z",
+  "last_updated": "2026-02-03T17:07:03.434630Z",
+  "pushed_at": "2026-12-24T20:11:55Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.1a2",
+  "pypi_released": "2026-02-03T17:07:03.434630Z",
+  "pypi_latest_released": "2026-12-24T20:12:34.891258Z"
+}

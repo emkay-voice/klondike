@@ -1,0 +1,50 @@
+{
+  "id": "OpenVoiceOS-ovos-PHAL-plugin-dkms-patterns",
+  "skill_id": null,
+  "name": "ovos-PHAL-plugin-dkms-patterns",
+  "description": "OVOS PHAL plugin: listener states on DKMS pattern LEDs (SJ201, Mark 1, AIY, ReSpeaker), buzzer chirp and listen button",
+  "examples": [],
+  "tags": [],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/OpenVoiceOS/ovos-PHAL-plugin-dkms-patterns",
+  "package_name": "ovos-PHAL-plugin-dkms-patterns",
+  "pypi_version": null,
+  "license": "MIT",
+  "archived": false,
+  "author": "OpenVoiceOS",
+  "tier": 2,
+  "component_type": "PHAL Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 2,
+  "on_pypi": false,
+  "has_release": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "First install the DKMS driver of your board, and add the user that runs PHAL to the group `gpio`. [Boards](docs/boards.md) has the details.\n\nThe package is not on PyPI. Install it from a clone, in the environment that runs PHAL:\n\ngit clone https://github.com/OpenVoiceOS/ovos-PHAL-plugin-dkms-patterns\nuv pip install ./ovos-PHAL-plugin-dkms-patterns\n\nRestart PHAL. PHAL loads the plugin without a config entry. The plugin writes `pattern driver: <directory>` to the log when it finds a driver. It writes `no pattern LED driver found` when it finds none."
+    },
+    {
+      "heading": "Configuration",
+      "content": "All keys are optional. They go in `mycroft.conf`:\n\n{\n  \"PHAL\": {\n    \"ovos-PHAL-plugin-dkms-patterns\": {\n      \"states\": {\"listening\": [\"comet\", \"ffffff\", 900]},\n      \"say\": false\n    }\n  }\n}\n\n| Key | Default | Effect |\n| :--- | :--- | :--- |\n| `enabled` | `true` | With `false`, PHAL does not load the plugin |\n| `states` | `{}` | Replaces the pattern, colour and period of a state. See [LED states](docs/states.md) |\n| `sounds` | `{\"ovos.listener.wakeword\": \"chirp\", \"recognizer_loop:wakeword\": \"chirp\"}` | Maps bus messages to driver sound names. Your map replaces the default map. See [Buzzer](docs/buzzer.md) |\n| `say` | `true` | Plays the replies of the local session as droid beeps. See [Buzzer](docs/buzzer.md) |"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-12T12:30:18Z",
+  "last_updated": "2026-12-25T12:13:41Z",
+  "pushed_at": "2026-12-25T12:13:41Z",
+  "is_new_repo": true,
+  "is_recently_updated": true
+}

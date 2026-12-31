@@ -1,0 +1,57 @@
+{
+  "id": "OpenVoiceOS-nebulento",
+  "skill_id": null,
+  "name": "nebulento",
+  "description": "fuzzy matching intent parser",
+  "examples": [],
+  "tags": [],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/OpenVoiceOS/nebulento",
+  "package_name": "nebulento",
+  "pypi_version": "0.1.0",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "OpenVoiceOS",
+  "tier": 1,
+  "component_type": "Pipeline Plugin",
+  "type_group": "Plugin",
+  "stars": 1,
+  "forks": 1,
+  "open_issues": 5,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "The stable release on PyPI, 0.1.0, does not have `HierarchicalIntentContainer` or the hierarchical plugin. These pages describe the prereleases, so install one.\n\nuv pip install --prerelease=allow \"nebulento[ovos]\"\n\nRun this command in the environment that runs OpenVoiceOS, then restart OpenVoiceOS. For the library only, install `nebulento` without the `[ovos]` extra."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Nebulento is not in the default OpenVoiceOS pipeline. Add one or more of these stage ids to `intents.pipeline` in `mycroft.conf`.\n\n| Stage id | The stage accepts a score above |\n|---|---|\n| `ovos-nebulento-pipeline-plugin-high` | `conf_high` |\n| `ovos-nebulento-pipeline-plugin-medium` | `conf_med` |\n| `ovos-nebulento-pipeline-plugin-low` | `conf_low` |\n\nThe `pipeline` list in your file replaces the default list, so keep the other stages in it.\n\n`ovos-core` gives the plugin the section that has the plugin id as its name. It does not give the plugin a section named `intents.nebulento`.\n\n{\n  \"intents\": {\n    \"ovos-nebulento-pipeline-plugin\": {\n      \"strategy\": \"DAMERAU_LEVENSHTEIN_SIMILARITY\",\n      \"conf_high\": 0.95,\n      \"conf_med\": 0.8,\n      \"conf_low\": 0.5,\n      \"max_words\": 50\n    }\u2026"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2021-04-29T22:52:06Z",
+  "last_updated": "2024-12-11T00:24:20.992952Z",
+  "pushed_at": "2026-12-26T04:45:00Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.10.8a2",
+  "pypi_released": "2021-04-29T22:16:45.154787Z",
+  "pypi_latest_released": "2026-12-26T04:45:25.421590Z",
+  "compat": {
+    "badge_id": "OpenVoiceOS-nebulento",
+    "channels": {}
+  }
+}

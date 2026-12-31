@@ -1,0 +1,58 @@
+{
+  "id": "OpenVoiceOS-linha-fina",
+  "skill_id": null,
+  "name": "linha-fina",
+  "description": "covers: what linha-fina is, how to install it, the OVOS pipeline config, one Python example, the main limits",
+  "examples": [],
+  "tags": [],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/OpenVoiceOS/linha-fina",
+  "package_name": "linha-fina",
+  "pypi_version": "0.1.0",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "OpenVoiceOS",
+  "tier": 1,
+  "component_type": "Pipeline Plugin",
+  "type_group": "Plugin",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 3,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow linha-fina\n\nThe hierarchical plugin and the OVOS-INTENT-4 messages are not in the stable release 0.1.0, so the command allows prereleases.\nInstall the package in the environment that runs OpenVoiceOS, then restart OpenVoiceOS."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Add the stages to `intents.pipeline` in `mycroft.conf`.\nYour list replaces the default list, so keep each other stage that you use.\n\n{\n  \"intents\": {\n    \"pipeline\": [\n      \"ovos-stop-pipeline-plugin-high\",\n      \"ovos-converse-pipeline-plugin\",\n      \"ovos-linha-fina-pipeline-plugin-high\",\n      \"ovos-adapt-pipeline-plugin-high\",\n      \"ovos-fallback-pipeline-plugin-high\",\n      \"ovos-linha-fina-pipeline-plugin-medium\",\n      \"ovos-fallback-pipeline-plugin-medium\",\n      \"ovos-linha-fina-pipeline-plugin-low\",\n      \"ovos-fallback-pipeline-plugin-low\"\n    ],\n    \"ovos-linha-fina-pipeline-plugin\": {\n      \"conf_high\": 0.8,\n      \"conf_med\": 0.6,\n      \"conf_low\": 0.4\n    }\n  }\n}\n\nThe settings section has the name of the plugin, without `-high`, `-medium` or `-low`.\n\n| Key | Default | Effec\u2026"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2024-12-06T13:06:45Z",
+  "last_updated": "2026-05-21T19:26:13.929880Z",
+  "pushed_at": "2026-12-25T13:54:17Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.4.6a2",
+  "pypi_released": "2026-05-21T19:26:13.929880Z",
+  "pypi_latest_released": "2026-12-25T13:54:35.971233Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "OpenVoiceOS-linha-fina",
+    "channels": {}
+  }
+}

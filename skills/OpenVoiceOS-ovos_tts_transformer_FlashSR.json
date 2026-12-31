@@ -1,0 +1,59 @@
+{
+  "id": "OpenVoiceOS-ovos_tts_transformer_FlashSR",
+  "skill_id": null,
+  "name": "ovos_tts_transformer_FlashSR",
+  "description": "covers: what the plugin does, how to install and configure it, and one Python example",
+  "examples": [],
+  "tags": [
+    "text-to-speech",
+    "tigregotico",
+    "transformers",
+    "tts"
+  ],
+  "category": "Other",
+  "icon": null,
+  "icon_source": null,
+  "icon_color": null,
+  "source": "https://github.com/OpenVoiceOS/ovos_tts_transformer_FlashSR",
+  "package_name": "ovos_tts_transformer_FlashSR",
+  "pypi_version": "0.0.3a2",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "OpenVoiceOS",
+  "tier": 1,
+  "component_type": "Transformer Plugin",
+  "type_group": "Plugin",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 3,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [
+    {
+      "heading": "Install",
+      "content": "uv pip install --prerelease=allow ovos-tts-transformer-FlashSR\n\nPyPI has only prerelease versions of this package, so the command allows prereleases.\nRun it in the environment that runs `ovos-audio`."
+    },
+    {
+      "heading": "Configuration",
+      "content": "Add the plugin name to the `tts_transformers` section of `mycroft.conf`, then restart `ovos-audio`:\n\n{\n  \"tts_transformers\": {\n    \"ovos-tts-transformer-FlashSR\": {}\n  }\n}\n\nThe plugin loads the model when `ovos-audio` starts.\nThe first load downloads `onnx/model.onnx` from the Hugging Face repository `YatharthS/FlashSR`, so it needs internet access.\n\nThe plugin asks ONNX Runtime for `CUDAExecutionProvider` first and `CPUExecutionProvider` second.\nThe package depends on `onnxruntime`.\nTo use a CUDA GPU, uninstall `onnxruntime`, then install `onnxruntime-gpu` and a CUDA runtime.\nONNX Runtime supports only [one of the two packages](https://onnxruntime.ai/docs/get-started/with-python.html) in an environment.\nThe plugin metadata still requires `onnxruntime`, so a later install or upgrade of the\u2026"
+    }
+  ],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-01-26T12:36:58Z",
+  "last_updated": "2026-12-26T05:09:14.808488Z",
+  "pushed_at": "2026-12-26T05:08:58Z",
+  "is_new_repo": false,
+  "is_recently_updated": true,
+  "pypi_latest": "0.0.3a2",
+  "pypi_released": "2026-12-26T05:09:14.808488Z",
+  "pypi_latest_released": "2026-12-26T05:09:14.808488Z",
+  "requires_python": ">=3.11"
+}
