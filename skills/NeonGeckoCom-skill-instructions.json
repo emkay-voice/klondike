@@ -1,0 +1,53 @@
+{
+  "id": "NeonGeckoCom-skill-instructions",
+  "skill_id": null,
+  "name": "skill-instructions",
+  "description": "Reads structured instructions and guides a user through them",
+  "examples": [
+    "start instructions"
+  ],
+  "tags": [
+    "Neongecko",
+    "NeonAI",
+    "NeonGecko Original",
+    "Instructions",
+    "Custom"
+  ],
+  "category": "Other",
+  "icon": "https://0000.us/klatchat/app/files/neon_images/icons/neon_skill.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/skill-instructions",
+  "package_name": "skill-instructions",
+  "pypi_version": null,
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 2,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": false,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "en-us",
+    "pl-pl",
+    "uk-uk"
+  ],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2022-03-30T21:19:21Z",
+  "last_updated": "2025-03-20T17:02:58Z",
+  "pushed_at": "2025-03-20T17:02:58Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

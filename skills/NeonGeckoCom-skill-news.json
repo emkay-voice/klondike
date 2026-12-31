@@ -1,0 +1,68 @@
+{
+  "id": "NeonGeckoCom-skill-news",
+  "skill_id": null,
+  "name": "skill-news",
+  "description": "Play the latest news from an RSS audio feed. Your device location will be used to provide a local feed from your country if available. Otherwise, the National Public Radio (NPR) Hourly News will be used. You can also choose your own default or add a custom audio feed at: [home.mycroft.ai](https://home.mycroft.ai/#/skill). Supported stations include: - Associated Press (AP) Hourly Radio News - [AU] ABC News Australia - [BE] VRT Nieuws - [CA] CBC News - [DE] DLF - [DE] WDR - [FI] YLE - [SE] Ekot - [UK] BBC News - [US] Fox News - [US] NPR News Now - [US] PBS NewsHour",
+  "examples": [
+    "play the news",
+    "play the bbc news",
+    "tell me the news",
+    "what's the news?",
+    "restart news"
+  ],
+  "tags": [
+    "news",
+    "headlines"
+  ],
+  "category": "News",
+  "icon": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5/svgs/solid/newspaper.svg",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/skill-news",
+  "package_name": "skill-news",
+  "pypi_version": "0.4.3",
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": "online",
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "station",
+      "type": "select",
+      "label": "Options"
+    },
+    {
+      "name": "custom_url",
+      "type": "text",
+      "label": "Custom News Feed url:"
+    }
+  ],
+  "settings": "fields",
+  "gui": null,
+  "setup_notes": [],
+  "languages": [],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2021-11-24T22:59:30Z",
+  "last_updated": "2025-05-14T15:07:22.900002Z",
+  "pushed_at": "2022-07-27T02:05:09Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.4.3",
+  "pypi_released": "2025-05-14T15:07:22.900002Z",
+  "pypi_latest_released": "2025-05-14T15:07:22.900002Z",
+  "compat": {
+    "badge_id": "NeonGeckoCom-skill-news",
+    "channels": {}
+  }
+}

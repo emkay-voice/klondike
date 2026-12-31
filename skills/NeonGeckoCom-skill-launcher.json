@@ -1,0 +1,52 @@
+{
+  "id": "NeonGeckoCom-skill-launcher",
+  "skill_id": null,
+  "name": "skill-launcher",
+  "description": "This skill is used to browse the web.",
+  "examples": [
+    "Browse to neon.ai",
+    "Navigate to google.com"
+  ],
+  "tags": [
+    "NeonGecko Original",
+    "NeonAI",
+    "browser",
+    "desktop",
+    "web"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/NeonGeckoCom/skill-launcher/dev/logo.svg",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/skill-launcher",
+  "package_name": "skill-launcher",
+  "pypi_version": null,
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 1,
+  "open_issues": 3,
+  "on_pypi": false,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "en-us"
+  ],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2020-08-04T00:11:11Z",
+  "last_updated": "2026-09-23T19:29:23Z",
+  "pushed_at": "2026-09-23T19:29:23Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

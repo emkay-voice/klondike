@@ -1,0 +1,50 @@
+{
+  "id": "NeonGeckoCom-skill-demo",
+  "skill_id": null,
+  "name": "skill-demo",
+  "description": "The demo skill will prompt on first run if you'd like to see a demo. User may accept or decline and optionally choose to be asked again on next run. The demo may also be run at any time via intent.",
+  "examples": [
+    "Show me the demo."
+  ],
+  "tags": [
+    "NeonGecko Original",
+    "NeonAI",
+    "Demo"
+  ],
+  "category": "Other",
+  "icon": "https://0000.us/klatchat/app/files/neon_images/icons/neon_skill.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/skill-demo",
+  "package_name": "skill-demo",
+  "pypi_version": null,
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 1,
+  "forks": 2,
+  "open_issues": 2,
+  "on_pypi": false,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "en-us",
+    "uk-ua"
+  ],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2021-10-08T21:21:08Z",
+  "last_updated": "2025-03-18T23:56:53Z",
+  "pushed_at": "2025-03-18T23:56:53Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

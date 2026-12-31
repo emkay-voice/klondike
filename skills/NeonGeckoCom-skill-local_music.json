@@ -1,0 +1,53 @@
+{
+  "id": "NeonGeckoCom-skill-local_music",
+  "skill_id": null,
+  "name": "skill-local_music",
+  "description": "Search and play music saved to the local file system. By default, the contents of `/media` will be used, but this can be changed in skill settings. Tagged audio files will have image art and track info parsed from metadata, but you may also organize files in the following format to parse untagged files (i.e. `.wav` files). ``` Artist 1 | |- Album |  | |  |- 01 Song Title.wav |  |- Folder.jpg Artist 2 | |- Album 2 ... ```",
+  "examples": [
+    "Play local music.",
+    "Play music."
+  ],
+  "tags": [
+    "music",
+    "NeonAI",
+    "NeonGecko Original",
+    "OCP",
+    "Common Play"
+  ],
+  "category": "Music",
+  "icon": "https://freemusicarchive.org/legacy/fma-smaller.jpg",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/skill-local_music",
+  "package_name": "skill-local_music",
+  "pypi_version": null,
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 5,
+  "forks": 3,
+  "open_issues": 5,
+  "on_pypi": false,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "en-us",
+    "uk-ua"
+  ],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2022-12-27T23:13:29Z",
+  "last_updated": "2026-06-26T00:24:44Z",
+  "pushed_at": "2026-06-26T00:24:44Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

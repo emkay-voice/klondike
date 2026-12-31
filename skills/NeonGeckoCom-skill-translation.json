@@ -1,0 +1,49 @@
+{
+  "id": "NeonGeckoCom-skill-translation",
+  "skill_id": null,
+  "name": "skill-translation",
+  "description": "Use this skill to translate individual words or sentences.",
+  "examples": [
+    "Translate hello to Polish.",
+    "Translate thank you to Ukrainian."
+  ],
+  "tags": [
+    "NeonGecko Original",
+    "NeonAI"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/NeonGeckoCom/skill-translation/dev/logo.svg",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/NeonGeckoCom/skill-translation",
+  "package_name": "skill-translation",
+  "pypi_version": null,
+  "license": "NOASSERTION",
+  "archived": false,
+  "author": "NeonGeckoCom",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 4,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": false,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "en-us"
+  ],
+  "locale_content": {},
+  "in_ovos_localize": false,
+  "repo_created_at": "2020-08-04T00:24:25Z",
+  "last_updated": "2025-03-20T18:36:36Z",
+  "pushed_at": "2025-03-20T18:36:36Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}
