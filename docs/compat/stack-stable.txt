@@ -102,7 +102,7 @@ typing_extensions==4.16.0
 unicode-rbnf==2.5.2
 urllib3==2.8.1
 watchdog==2.3.1
-wcwidth==0.9.6
+wcwidth==0.9.7
 websocket-client==1.9.2
 xxhash==4.1.0
 zipp==4.1.2
