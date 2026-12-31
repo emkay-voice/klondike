@@ -61,6 +61,28 @@
   "pypi_latest_released": "2026-07-02T00:31:44.542092Z",
   "compat": {
     "badge_id": "skill-stock.neongeckocom",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:51:06+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:51:18+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:51:06+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

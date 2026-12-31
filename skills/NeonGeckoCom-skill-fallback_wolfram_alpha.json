@@ -48,6 +48,28 @@
   "pypi_latest_released": "2026-02-26T23:19:45.986942Z",
   "compat": {
     "badge_id": "skill-fallback_wolfram_alpha.neongeckocom",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:52:38+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:52:23+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:50:53+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

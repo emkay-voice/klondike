@@ -160,24 +160,24 @@
         "label": "not supported",
         "state": "unsupported",
         "level": 1,
-        "version_tested": "0.3.3",
-        "tested_at": "2026-12-23T09:31:00+00:00",
+        "version_tested": "0.5.1",
+        "tested_at": "2026-12-31T09:51:58+00:00",
         "channel_pinned": false
       },
       "testing": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.3.3",
-        "tested_at": "2026-12-23T09:29:37+00:00",
+        "version_tested": "0.5.1",
+        "tested_at": "2026-12-31T09:50:47+00:00",
         "channel_pinned": false
       },
       "alpha": {
         "label": "\u2713 loads",
         "state": "pass",
         "level": 2,
-        "version_tested": "0.3.3",
-        "tested_at": "2026-12-29T10:00:15+00:00",
+        "version_tested": "0.5.1",
+        "tested_at": "2026-12-31T09:58:52+00:00",
         "channel_pinned": false
       }
     }

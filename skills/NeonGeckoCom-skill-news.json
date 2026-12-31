@@ -62,7 +62,30 @@
   "pypi_released": "2025-05-14T15:07:22.900002Z",
   "pypi_latest_released": "2025-05-14T15:07:22.900002Z",
   "compat": {
-    "badge_id": "NeonGeckoCom-skill-news",
-    "channels": {}
+    "badge_id": "skill-ovos-news.openvoiceos",
+    "channels": {
+      "stable": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.4.3",
+        "tested_at": "2026-12-31T09:51:41+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:50:35+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:51:25+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

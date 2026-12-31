@@ -52,7 +52,32 @@
   "pypi_latest_released": "2026-12-25T13:54:35.971233Z",
   "requires_python": ">=3.10",
   "compat": {
-    "badge_id": "OpenVoiceOS-linha-fina",
-    "channels": {}
+    "badge_id": "ovos-linha-fina-domain-pipeline-plugin",
+    "channels": {
+      "stable": {
+        "label": "not supported",
+        "state": "unsupported",
+        "level": 1,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-31T09:52:27+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-31T09:52:07+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "0.1.0",
+        "tested_at": "2026-12-31T09:59:23+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

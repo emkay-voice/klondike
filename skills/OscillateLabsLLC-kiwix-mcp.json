@@ -56,7 +56,32 @@
   "pypi_latest_released": "2026-11-04T03:10:22.790505Z",
   "requires_python": ">=3.10",
   "compat": {
-    "badge_id": "OscillateLabsLLC-kiwix-mcp",
-    "channels": {}
+    "badge_id": "kiwix-mcp.oscillatelabsllc",
+    "channels": {
+      "stable": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "1.6.0",
+        "tested_at": "2026-12-31T09:52:10+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads",
+        "state": "pass",
+        "level": 2,
+        "version_tested": "1.6.0",
+        "tested_at": "2026-12-31T09:51:59+00:00",
+        "channel_pinned": false
+      },
+      "alpha": {
+        "label": "\u2717 doesn't load",
+        "state": "fail",
+        "level": 1,
+        "version_tested": "1.6.0",
+        "tested_at": "2026-12-31T09:59:15+00:00",
+        "channel_pinned": false
+      }
+    }
   }
 }

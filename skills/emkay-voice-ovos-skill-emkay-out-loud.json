@@ -200,6 +200,38 @@
   "requires_python": ">=3.10",
   "compat": {
     "badge_id": "ovos-skill-emkay-out-loud.emkay-voice",
-    "channels": {}
+    "channels": {
+      "stable": {
+        "label": "\u2717 doesn't install",
+        "state": "fail",
+        "level": 0,
+        "tested_at": "2026-12-31T09:52:02+00:00",
+        "channel_pinned": false
+      },
+      "testing": {
+        "label": "\u2713 loads \u00b7 13/17 golden",
+        "state": "warn",
+        "level": 2,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-31T09:50:52+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 13,
+          "counted": 17
+        }
+      },
+      "alpha": {
+        "label": "\u2713 17/17 golden",
+        "state": "pass",
+        "level": 3,
+        "version_tested": "0.1.0a2",
+        "tested_at": "2026-12-31T09:58:58+00:00",
+        "channel_pinned": false,
+        "golden": {
+          "hit": 17,
+          "counted": 17
+        }
+      }
+    }
   }
 }
