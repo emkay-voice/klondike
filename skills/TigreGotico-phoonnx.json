@@ -27,7 +27,7 @@
   "type_group": "Plugin",
   "stars": 39,
   "forks": 12,
-  "open_issues": 128,
+  "open_issues": 134,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -52,10 +52,10 @@
   "in_ovos_localize": true,
   "repo_created_at": "2025-07-25T02:14:01Z",
   "last_updated": "2026-02-16T00:13:42.228027Z",
-  "pushed_at": "2027-01-01T17:06:26Z",
+  "pushed_at": "2027-01-01T22:34:28Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "15.6.3a1",
+  "pypi_latest": "15.8.1a1",
   "pypi_released": "2026-02-16T00:13:42.228027Z",
-  "pypi_latest_released": "2026-12-31T22:05:03.113495Z"
+  "pypi_latest_released": "2027-01-01T22:17:37.554581Z"
 }
