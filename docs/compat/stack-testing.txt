@@ -63,7 +63,7 @@ ovos_translate_server_plugin==0.0.5
 ovos_utils==0.8.4
 ovoscope==0.13.1
 packaging==26.4
-padacioso @ git+https://github.com/OpenVoiceOS/padacioso@ea0ea48a8a77ed0e3ddcd88bc17983e444699df8
+padacioso @ git+https://github.com/OpenVoiceOS/padacioso@6571dcfecf089f0fb484942ea313198d65e67d3d
 palavreado @ git+https://github.com/OpenVoiceOS/palavreado@c1caece03e66ee95aa976e07dfd3ed9d71a5ef44
 pexpect==4.9.0
 pluggy==1.7.0

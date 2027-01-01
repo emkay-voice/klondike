@@ -1,10 +1,10 @@
 {
  "schema": "ovos-profile-report/1",
- "generated_at": "2026-12-31T13:57:40+00:00",
+ "generated_at": "2027-01-01T14:18:48+00:00",
  "channels": {
   "stable": {
    "run_at": "2026-12-31T13:57:40+00:00",
-   "klondike_run_at": "2026-12-24T13:25:24+00:00",
+   "klondike_run_at": "2027-01-01T14:18:48+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-stable.txt",
    "profiles": [
@@ -559,8 +559,8 @@
        "state": "unsupported",
        "label": "not supported",
        "level": 1,
-       "version": "0.5.1",
-       "tested_at": "2026-12-31T09:51:58+00:00",
+       "version": "0.5.2",
+       "tested_at": "2027-01-01T11:15:06+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -1031,8 +1031,8 @@
    ]
   },
   "testing": {
-   "run_at": "2026-12-31T13:57:40+00:00",
-   "klondike_run_at": "2026-12-31T13:57:40+00:00",
+   "run_at": "2027-01-01T14:18:48+00:00",
+   "klondike_run_at": "2027-01-01T14:18:48+00:00",
    "pipeline_not_loaded": [
     "ovos-m2v-pipeline-high"
    ],
@@ -1602,8 +1602,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.5.1",
-       "tested_at": "2026-12-31T09:50:47+00:00",
+       "version": "0.5.2",
+       "tested_at": "2027-01-01T11:14:44+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -1706,7 +1706,7 @@
         }
        },
        "klondike": {
-        "hit": 4,
+        "hit": 5,
         "counted": 5
        },
        "gold": true,
@@ -2074,8 +2074,8 @@
    ]
   },
   "alpha": {
-   "run_at": "2026-12-31T13:57:40+00:00",
-   "klondike_run_at": "2026-12-31T13:57:40+00:00",
+   "run_at": "2027-01-01T14:18:48+00:00",
+   "klondike_run_at": "2027-01-01T14:18:48+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
    "profiles": [
@@ -2093,7 +2093,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.6.12a1",
-       "tested_at": "2026-12-29T10:28:55+00:00",
+       "tested_at": "2027-01-01T10:46:00+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2111,7 +2111,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.1.21a3",
-       "tested_at": "2026-12-29T10:29:12+00:00",
+       "tested_at": "2027-01-01T10:45:32+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2128,15 +2128,15 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "3.8.1a2",
-       "tested_at": "2026-12-29T10:29:20+00:00",
+       "version": "3.8.1a3",
+       "tested_at": "2027-01-01T10:45:37+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
        "pipeline_route": {
         "measured": true,
         "reaches": 0,
-        "takes": 6,
+        "takes": 7,
         "examples": [
          {
           "from": "OpenVoiceOS-ovos-skill-date-time",
@@ -2179,7 +2179,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.38.2a4",
-       "tested_at": "2026-12-29T11:04:44+00:00",
+       "tested_at": "2027-01-01T11:15:15+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2223,14 +2223,14 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.6.14a2",
-       "tested_at": "2026-12-29T10:31:31+00:00",
+       "tested_at": "2027-01-01T10:46:05+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 28,
-        "takes": 19,
+        "reaches": 26,
+        "takes": 20,
         "examples": [
          {
           "from": "andlo-ovos-skill-rhythm-box",
@@ -2240,7 +2240,7 @@
          },
          {
           "from": "andlo-ovos-skill-rhythm-box",
-          "kind": "hang",
+          "kind": "unhandled",
           "taken_by": null,
           "utterance": "play the four on the floor beat at 90 bpm"
          },
@@ -2273,14 +2273,14 @@
        "label": "✓ loads",
        "level": 2,
        "version": "2.3.9a2",
-       "tested_at": "2026-12-29T10:31:38+00:00",
+       "tested_at": "2027-01-01T10:45:31+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 698,
-        "takes": 36,
+        "reaches": 715,
+        "takes": 33,
         "examples": [
          {
           "from": "emkay-voice-ovos-skill-about-emkay",
@@ -2323,7 +2323,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.10.3a2",
-       "tested_at": "2026-12-29T11:04:54+00:00",
+       "tested_at": "2027-01-01T11:15:24+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -2372,8 +2372,8 @@
        "state": "warn",
        "label": "✓ 52/55 golden",
        "level": 3,
-       "version": "0.14.10a1",
-       "tested_at": "2026-12-31T09:50:45+00:00",
+       "version": "0.14.13a1",
+       "tested_at": "2027-01-01T10:12:15+00:00",
        "golden": {
         "hit": 52,
         "counted": 55,
@@ -2402,7 +2402,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.2a9",
-       "tested_at": "2026-12-29T10:00:20+00:00",
+       "tested_at": "2027-01-01T10:11:55+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2415,7 +2415,7 @@
        "label": "needs device",
        "level": 1,
        "version": "0.9.5a2",
-       "tested_at": "2026-12-29T09:59:51+00:00",
+       "tested_at": "2027-01-01T10:12:40+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2428,7 +2428,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.3a5",
-       "tested_at": "2026-12-29T10:32:16+00:00",
+       "tested_at": "2027-01-01T10:46:17+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2438,12 +2438,12 @@
        "store_id": "OpenVoiceOS-ovos-skill-date-time",
        "kind": "skill",
        "state": "warn",
-       "label": "✓ loads · 2/5 golden",
-       "level": 2,
+       "label": "✓ 4/5 golden",
+       "level": 3,
        "version": "1.14.14a1",
-       "tested_at": "2026-12-29T09:59:41+00:00",
+       "tested_at": "2027-01-01T10:11:37+00:00",
        "golden": {
-        "hit": 2,
+        "hit": 4,
         "counted": 5,
         "langs": [
          "en-US"
@@ -2456,8 +2456,8 @@
          },
          "en-US": {
           "counted": 5,
-          "hit": 2,
-          "taken": 3
+          "hit": 4,
+          "taken": 1
          }
         }
        },
@@ -2465,7 +2465,7 @@
         "hit": 4,
         "counted": 5
        },
-       "gold": false
+       "gold": true
       },
       {
        "runtime_id": "ovos-skill-ddg.openvoiceos",
@@ -2475,7 +2475,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.2a2",
-       "tested_at": "2026-12-29T10:33:09+00:00",
+       "tested_at": "2027-01-01T10:48:01+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2488,7 +2488,7 @@
        "label": "✓ 2/2 golden",
        "level": 3,
        "version": "0.5.2a1",
-       "tested_at": "2026-12-29T10:47:15+00:00",
+       "tested_at": "2027-01-01T11:09:26+00:00",
        "golden": {
         "hit": 2,
         "counted": 2,
@@ -2517,7 +2517,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.2a2",
-       "tested_at": "2026-12-29T10:01:20+00:00",
+       "tested_at": "2027-01-01T10:14:40+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2530,7 +2530,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.3.2a4",
-       "tested_at": "2026-12-29T10:33:23+00:00",
+       "tested_at": "2027-01-01T10:48:15+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2543,7 +2543,7 @@
        "label": "✓ 4/4 golden",
        "level": 3,
        "version": "0.6.1a4",
-       "tested_at": "2026-12-29T10:33:37+00:00",
+       "tested_at": "2027-01-01T10:47:20+00:00",
        "golden": {
         "hit": 4,
         "counted": 4,
@@ -2572,7 +2572,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.9.1a2",
-       "tested_at": "2026-12-29T10:01:09+00:00",
+       "tested_at": "2027-01-01T10:14:24+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2585,7 +2585,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.12.4a2",
-       "tested_at": "2026-12-29T10:25:58+00:00",
+       "tested_at": "2027-01-01T10:40:52+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2598,7 +2598,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.11.3a2",
-       "tested_at": "2026-12-29T10:33:29+00:00",
+       "tested_at": "2027-01-01T10:48:43+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2611,7 +2611,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.1.0a1",
-       "tested_at": "2026-12-29T10:00:07+00:00",
+       "tested_at": "2027-01-01T10:11:46+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2624,7 +2624,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "2.0.2a8",
-       "tested_at": "2026-12-29T10:33:33+00:00",
+       "tested_at": "2027-01-01T10:48:17+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2637,7 +2637,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.10.1a2",
-       "tested_at": "2026-12-29T10:46:39+00:00",
+       "tested_at": "2027-01-01T11:06:12+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2650,7 +2650,7 @@
        "label": "✓ 10/10 golden",
        "level": 3,
        "version": "0.13.2a4",
-       "tested_at": "2026-12-29T10:46:49+00:00",
+       "tested_at": "2027-01-01T11:06:21+00:00",
        "golden": {
         "hit": 10,
         "counted": 10,
@@ -2684,7 +2684,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.13.4a1",
-       "tested_at": "2026-12-29T11:02:39+00:00",
+       "tested_at": "2027-01-01T11:13:31+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2697,7 +2697,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.5.23a1",
-       "tested_at": "2026-12-29T11:03:43+00:00",
+       "tested_at": "2027-01-01T11:14:35+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2710,7 +2710,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.7a2",
-       "tested_at": "2026-12-29T11:03:49+00:00",
+       "tested_at": "2027-01-01T11:14:18+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2723,7 +2723,7 @@
        "label": "✓ 11/11 golden",
        "level": 3,
        "version": "0.19.3a1",
-       "tested_at": "2026-12-29T10:34:12+00:00",
+       "tested_at": "2027-01-01T10:47:57+00:00",
        "golden": {
         "hit": 11,
         "counted": 11,
@@ -2762,7 +2762,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.13.1a2",
-       "tested_at": "2026-12-29T10:34:33+00:00",
+       "tested_at": "2027-01-01T10:48:10+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2776,8 +2776,8 @@
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 5,
-      "gold": 5
+      "routes": 6,
+      "gold": 6
      },
      "cumulative": {
       "total": 29,
@@ -2787,8 +2787,8 @@
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 5,
-      "gold": 5
+      "routes": 6,
+      "gold": 6
      }
     },
     {
@@ -2805,7 +2805,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.27.0a2",
-       "tested_at": "2026-12-29T10:01:54+00:00",
+       "tested_at": "2027-01-01T10:11:36+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2819,7 +2819,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.2.16a1",
-       "tested_at": "2026-12-29T11:05:03+00:00",
+       "tested_at": "2027-01-01T11:15:34+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2832,7 +2832,7 @@
        "label": "✓ loads · 9/11 langs",
        "level": 2,
        "version": "0.4.12a1",
-       "tested_at": "2026-12-29T10:27:15+00:00",
+       "tested_at": "2027-01-01T10:45:19+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2845,7 +2845,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.1.7a1",
-       "tested_at": "2026-12-29T10:34:33+00:00",
+       "tested_at": "2027-01-01T10:49:26+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2858,7 +2858,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.1.7a1",
-       "tested_at": "2026-12-29T10:46:07+00:00",
+       "tested_at": "2027-01-01T11:05:41+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2871,7 +2871,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.1.11a1",
-       "tested_at": "2026-12-29T11:04:36+00:00",
+       "tested_at": "2027-01-01T11:15:06+00:00",
        "golden": null,
        "klondike": null,
        "gold": false
@@ -2896,8 +2896,8 @@
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 0,
-      "routes": 5,
-      "gold": 5
+      "routes": 6,
+      "gold": 6
      }
     },
     {
@@ -2913,8 +2913,8 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.5.1",
-       "tested_at": "2026-12-31T09:58:52+00:00",
+       "version": "0.5.2",
+       "tested_at": "2027-01-01T10:11:41+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3018,7 +3018,7 @@
        "label": "✓ 4/5 golden · stops",
        "level": 3,
        "version": "0.0.5",
-       "tested_at": "2026-12-29T10:00:17+00:00",
+       "tested_at": "2027-01-01T10:38:44+00:00",
        "golden": {
         "hit": 4,
         "counted": 5,
@@ -3075,7 +3075,7 @@
        "label": "✓ 2/2 golden",
        "level": 3,
        "version": "0.1.8",
-       "tested_at": "2026-12-29T10:28:46+00:00",
+       "tested_at": "2027-01-01T10:45:53+00:00",
        "golden": {
         "hit": 2,
         "counted": 2,
@@ -3106,7 +3106,7 @@
        "label": "✓ loads · 0/6 golden",
        "level": 2,
        "version": "0.0.4",
-       "tested_at": "2026-12-29T10:34:03+00:00",
+       "tested_at": "2027-01-01T10:50:32+00:00",
        "golden": {
         "hit": 0,
         "counted": 6,
@@ -3137,7 +3137,7 @@
        "label": "✓ 3/3 golden",
        "level": 3,
        "version": "0.0.3",
-       "tested_at": "2026-12-29T10:46:15+00:00",
+       "tested_at": "2027-01-01T11:05:49+00:00",
        "golden": {
         "hit": 3,
         "counted": 3,
@@ -3173,7 +3173,7 @@
        "label": "✓ loads · 3/6 golden",
        "level": 2,
        "version": "0.0.4",
-       "tested_at": "2026-12-29T10:56:16+00:00",
+       "tested_at": "2027-01-01T11:13:01+00:00",
        "golden": {
         "hit": 3,
         "counted": 6,
@@ -3204,7 +3204,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.7.4a3",
-       "tested_at": "2026-12-29T10:00:02+00:00",
+       "tested_at": "2027-01-01T10:11:30+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3219,7 +3219,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.9.0a3",
-       "tested_at": "2026-12-29T10:00:23+00:00",
+       "tested_at": "2027-01-01T10:11:47+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3234,7 +3234,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.10.10a2",
-       "tested_at": "2026-12-29T10:55:11+00:00",
+       "tested_at": "2027-01-01T11:10:34+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3249,7 +3249,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.2.5",
-       "tested_at": "2026-12-29T10:38:48+00:00",
+       "tested_at": "2027-01-01T10:51:36+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3264,7 +3264,7 @@
        "label": "✓ 1/1 golden",
        "level": 3,
        "version": "0.9.1a1",
-       "tested_at": "2026-12-29T10:00:58+00:00",
+       "tested_at": "2027-01-01T10:12:20+00:00",
        "golden": {
         "hit": 1,
         "counted": 1,
@@ -3294,7 +3294,7 @@
        "state": "fail",
        "label": "✗ doesn't install",
        "level": 0,
-       "tested_at": "2026-12-29T10:34:03+00:00",
+       "tested_at": "2027-01-01T10:47:41+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3309,7 +3309,7 @@
        "label": "✓ 96/96 golden",
        "level": 3,
        "version": "0.7.7a1",
-       "tested_at": "2026-12-29T10:01:04+00:00",
+       "tested_at": "2027-01-01T10:39:24+00:00",
        "golden": {
         "hit": 96,
         "counted": 96,
@@ -3317,6 +3317,11 @@
          "en-US"
         ],
         "by_lang": {
+         "da-DK": {
+          "counted": 29,
+          "hit": 29,
+          "taken": 0
+         },
          "en-US": {
           "counted": 96,
           "hit": 96,
@@ -3340,7 +3345,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "0.6.5a1",
-       "tested_at": "2026-12-29T10:27:24+00:00",
+       "tested_at": "2027-01-01T10:45:31+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3354,7 +3359,7 @@
        "state": "fail",
        "label": "✗ doesn't install",
        "level": 0,
-       "tested_at": "2026-12-29T10:33:29+00:00",
+       "tested_at": "2027-01-01T10:48:14+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3369,7 +3374,7 @@
        "label": "✓ loads · 7/10 golden",
        "level": 2,
        "version": "0.8.1a2",
-       "tested_at": "2026-12-29T11:04:13+00:00",
+       "tested_at": "2027-01-01T11:14:42+00:00",
        "golden": {
         "hit": 7,
         "counted": 10,
@@ -3410,7 +3415,7 @@
        "label": "✓ 5/5 golden",
        "level": 3,
        "version": "0.15.2a2",
-       "tested_at": "2026-12-29T10:34:50+00:00",
+       "tested_at": "2027-01-01T10:48:21+00:00",
        "golden": {
         "hit": 5,
         "counted": 5,
@@ -3441,7 +3446,7 @@
        "label": "✓ loads",
        "level": 2,
        "version": "1.4.9",
-       "tested_at": "2026-12-29T10:39:05+00:00",
+       "tested_at": "2027-01-01T11:01:11+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
@@ -3468,8 +3473,8 @@
       "not_testable": 1,
       "untested": 0,
       "not_in_store": 7,
-      "routes": 11,
-      "gold": 11
+      "routes": 12,
+      "gold": 12
      }
     }
    ]

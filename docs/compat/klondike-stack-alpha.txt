@@ -4,7 +4,7 @@ aiortc==1.10.1
 annotated-types==0.9.0
 anyio==4.17.0
 astronomy-engine==2.1.19
-attrs==26.1.0
+attrs==26.2.0
 av==13.1.0
 babel==2.19.0
 beautifulsoup4==4.15.0
@@ -14,7 +14,7 @@ cattrs==26.2.1
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
-chronologia==0.94.22a1
+chronologia==0.94.36a1
 click==8.5.1
 cloudpickle==3.1.3
 combo_lock==0.3.2
@@ -79,11 +79,11 @@ ovos-audio-transformer-plugin-autovolume==0.1.3
 ovos-audio-transformer-plugin-noise-level==0.1.0
 ovos-bidirectional-translation-plugin==0.1.6a2
 ovos-broadcast-guide==0.1.0a2
-ovos-bus-client==2.12.7a4
+ovos-bus-client==2.12.7a5
 ovos-bus-names==0.1.0a1
-ovos-common-reading-pipeline-plugin==0.5.1
+ovos-common-reading-pipeline-plugin==0.5.2
 ovos-config==3.9.3a2
-ovos-core==3.8.1a2
+ovos-core==3.8.1a3
 ovos-date-parser==22.0.6a1
 ovos-ddg-plugin==1.1.8a4
 ovos-dinkum-listener==0.11.4a3
@@ -111,7 +111,7 @@ ovos-skill-365tomorrows-stories==0.2.1
 ovos-skill-about-emkay==0.1.5
 ovos-skill-adventure==0.1.5
 ovos-skill-ai-teacher==0.1.0a12
-ovos-skill-alerts==0.14.10a1
+ovos-skill-alerts==0.14.13a1
 ovos-skill-andersen-tales==0.2.2
 ovos-skill-andrew-lang-tales==0.2.2
 ovos-skill-application-launcher==0.14.1a2
@@ -151,6 +151,7 @@ ovos-skill-dictation==0.7.2a2
 ovos-skill-documents==0.1.4
 ovos-skill-doublecheck==1.0.0
 ovos-skill-drawing==0.1.5
+ovos-skill-emkay-out-loud==0.1.0a2
 ovos-skill-exercise-coach==0.1.4
 ovos-skill-fallback-learn==0.1.3
 ovos-skill-fallback-unknown==0.3.2a4
@@ -261,7 +262,7 @@ ovos-teacher-data-tatoeba==0.1.0a2
 ovos-teacher-data-wiktionary==0.1.0a2
 ovos-translate-server-plugin==0.0.11a2
 ovos-typed-slots-transformer==0.0.1a10
-ovos-utils==0.15.20a2
+ovos-utils==0.15.21a1
 ovos-utterance-normalizer==0.2.9a1
 ovos-utterance-plugin-cancel==0.3.5a2
 ovos-wikipedia-plugin==1.1.2a6
@@ -279,9 +280,9 @@ ovos_padatious==2.3.9a2
 ovos_plugin_common_play==1.3.18a2
 ovos_solver_failure_plugin==1.0.1a3
 ovos_utterance_corrections_plugin==0.1.4a2
-ovoscope==1.17.0a3
+ovoscope==1.17.1a1
 packaging==26.4
-padacioso==2.5.5a3
+padacioso==2.5.5a4
 palavreado @ git+https://github.com/OpenVoiceOS/palavreado@c1caece03e66ee95aa976e07dfd3ed9d71a5ef44
 pexpect==4.9.0
 pillow==13.0.0
@@ -332,6 +333,7 @@ simplematch==1.4
 six==1.17.0
 skill-easter-eggs==1.2.5
 skill-homeassistant==1.4.9
+skill-markII-audio-receiver==0.1.0
 skill-monster-scanner==2.2.5
 skill-musicassistant==1.0.4
 skops==0.16.0
@@ -358,7 +360,7 @@ tzlocal==5.4.5
 unicode-rbnf==2.5.2
 url-normalize==4.1.0
 urllib3==2.8.1
-vobject==0.9.14
+vobject==0.9.15
 watchdog==7.1.1
 wcwidth==0.9.7
 webcolors==26.12.1
