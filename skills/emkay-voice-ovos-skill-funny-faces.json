@@ -1,0 +1,235 @@
+{
+  "id": "emkay-voice-ovos-skill-funny-faces",
+  "skill_id": "ovos-skill-funny-faces.emkay-voice",
+  "name": "Funny faces",
+  "description": "The face on the screen shows its faces, one at a time, with a dry remark for each. Or makes a face for you to guess.",
+  "examples": [
+    "Show me your faces",
+    "Show me all your faces",
+    "Make a funny face",
+    "Look surprised for me",
+    "Can you wink",
+    "Guess a face"
+  ],
+  "tags": [
+    "emkay",
+    "face",
+    "expressions",
+    "fun",
+    "kids",
+    "game"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-funny-faces/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-funny-faces",
+  "package_name": "ovos-skill-funny-faces",
+  "pypi_version": "0.1.0a3",
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 1,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 1,
+  "on_pypi": true,
+  "has_release": true,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [],
+  "settings": null,
+  "gui": null,
+  "setup_notes": [],
+  "languages": [
+    "ca-es",
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "eu-es",
+    "fr-fr",
+    "gl-es",
+    "it-it",
+    "nb-no",
+    "nl-nl",
+    "pt-br",
+    "pt-pt",
+    "sv-se"
+  ],
+  "locale_content": {
+    "ca-es": {
+      "name": "Cares divertides",
+      "description": "La cara de la pantalla mostra les seves cares, una per una, amb un comentari sec per a cadascuna. O fa una cara perqu\u00e8 l'endevinis.",
+      "examples": [
+        "Ensenya'm les teves cares",
+        "Ensenya'm totes les teves cares",
+        "Fes una cara divertida",
+        "Fes cara de sorpr\u00e8s",
+        "Saps fer l'ullet",
+        "Endevina la cara"
+      ]
+    },
+    "da-dk": {
+      "name": "Sjove ansigter",
+      "description": "Ansigtet p\u00e5 sk\u00e6rmen viser sine ansigter, \u00e9t ad gangen, med en t\u00f8r bem\u00e6rkning til hvert. Eller laver et ansigt, som du skal g\u00e6tte.",
+      "examples": [
+        "Vis dine ansigter",
+        "Vis alle dine ansigter",
+        "Lav et sjovt ansigt",
+        "Se overrasket ud",
+        "Kan du blinke",
+        "G\u00e6t et ansigt"
+      ]
+    },
+    "de-de": {
+      "name": "Lustige Gesichter",
+      "description": "Das Gesicht auf dem Bildschirm zeigt seine Gesichter, eins nach dem anderen, mit einer trockenen Bemerkung zu jedem. Oder es macht ein Gesicht, das du raten sollst.",
+      "examples": [
+        "Zeig mir deine Gesichter",
+        "Zeig mir alle deine Gesichter",
+        "Mach ein lustiges Gesicht",
+        "Kannst du \u00fcberrascht schauen",
+        "Kannst du zwinkern",
+        "Rate ein Gesicht"
+      ]
+    },
+    "es-es": {
+      "name": "Caras graciosas",
+      "description": "La cara de la pantalla muestra sus caras, una a una, con un comentario seco para cada una. O pone una cara para que la adivines.",
+      "examples": [
+        "Ens\u00e9\u00f1ame tus caras",
+        "Ens\u00e9\u00f1ame todas tus caras",
+        "Pon una cara graciosa",
+        "Pon cara de sorprendido",
+        "Puedes gui\u00f1ar un ojo",
+        "Adivina la cara"
+      ]
+    },
+    "eu-es": {
+      "name": "Aurpegi barregarriak",
+      "description": "Pantailako aurpegiak bere aurpegiak erakusten ditu, banan-banan, bakoitzarentzat iruzkin lehor batekin. Edo aurpegi bat egiten du zuk asma dezazun.",
+      "examples": [
+        "Erakutsi zure aurpegiak",
+        "Erakutsi zure aurpegi guztiak",
+        "Egin aurpegi barregarri bat",
+        "Jarri aurpegi harritua",
+        "Begi keinua egin dezakezu",
+        "Asmatu aurpegia"
+      ]
+    },
+    "fr-fr": {
+      "name": "T\u00eates rigolotes",
+      "description": "Le visage \u00e0 l'\u00e9cran montre ses t\u00eates, une par une, avec une remarque pince-sans-rire pour chacune. Ou il fait une t\u00eate que tu dois deviner.",
+      "examples": [
+        "Montre-moi tes t\u00eates",
+        "Montre-moi toutes tes t\u00eates",
+        "Fais une t\u00eate rigolote",
+        "Fais une t\u00eate surprise",
+        "Tu peux faire un clin d'\u0153il",
+        "Devine la t\u00eate"
+      ]
+    },
+    "gl-es": {
+      "name": "Caras graciosas",
+      "description": "A cara da pantalla amosa as s\u00faas caras, unha a unha, cun comentario seco para cada unha. Ou pon unha cara para que a adivi\u00f1es.",
+      "examples": [
+        "Ens\u00edname as t\u00faas caras",
+        "Ens\u00edname todas as t\u00faas caras",
+        "Pon unha cara graciosa",
+        "Pon cara de sorprendido",
+        "Podes chiscar un ollo",
+        "Adivi\u00f1a a cara"
+      ]
+    },
+    "it-it": {
+      "name": "Facce buffe",
+      "description": "La faccia sullo schermo mostra le sue facce, una alla volta, con un commento asciutto per ciascuna. Oppure fa una faccia da indovinare.",
+      "examples": [
+        "Mostrami le tue facce",
+        "Mostrami tutte le tue facce",
+        "Fai una faccia buffa",
+        "Fai la faccia sorpresa",
+        "Sai fare l'occhiolino",
+        "Indovina la faccia"
+      ]
+    },
+    "nb-no": {
+      "name": "Morsomme ansikter",
+      "description": "Ansiktet p\u00e5 skjermen viser ansiktene sine, ett om gangen, med en t\u00f8rr kommentar til hvert. Eller lager et ansikt som du skal gjette.",
+      "examples": [
+        "Vis meg ansiktene dine",
+        "Vis meg alle ansiktene dine",
+        "Lag et morsomt ansikt",
+        "Se overrasket ut",
+        "Kan du blunke",
+        "Gjett et ansikt"
+      ]
+    },
+    "nl-nl": {
+      "name": "Grappige gezichten",
+      "description": "Het gezicht op het scherm laat zijn gezichten zien, een voor een, met een droge opmerking bij elk. Of het trekt een gezicht dat jij moet raden.",
+      "examples": [
+        "Laat me je gezichten zien",
+        "Laat me al je gezichten zien",
+        "Trek een grappig gezicht",
+        "Trek een verrast gezicht",
+        "Kun je knipogen",
+        "Raad het gezicht"
+      ]
+    },
+    "pt-br": {
+      "name": "Caras engra\u00e7adas",
+      "description": "O rosto na tela mostra suas caras, uma de cada vez, com um coment\u00e1rio seco para cada uma. Ou faz uma cara para voc\u00ea adivinhar.",
+      "examples": [
+        "Me mostra suas caras",
+        "Me mostra todas as suas caras",
+        "Faz uma cara engra\u00e7ada",
+        "Faz cara de surpreso",
+        "Voc\u00ea sabe piscar o olho",
+        "Adivinhe a cara"
+      ]
+    },
+    "pt-pt": {
+      "name": "Caras engra\u00e7adas",
+      "description": "O rosto no ecr\u00e3 mostra as suas caras, uma de cada vez, com um coment\u00e1rio seco para cada uma. Ou faz uma cara para adivinhares.",
+      "examples": [
+        "Mostra-me as tuas caras",
+        "Mostra-me todas as tuas caras",
+        "Faz uma cara engra\u00e7ada",
+        "Faz cara de surpreso",
+        "Sabes piscar o olho",
+        "Adivinha a cara"
+      ]
+    },
+    "sv-se": {
+      "name": "Roliga miner",
+      "description": "Ansiktet p\u00e5 sk\u00e4rmen visar sina miner, en i taget, med en torr kommentar till var och en. Eller g\u00f6r en min som du ska gissa.",
+      "examples": [
+        "Visa mig dina miner",
+        "Visa mig alla dina miner",
+        "G\u00f6r en rolig min",
+        "Se \u00f6verraskad ut",
+        "Kan du blinka",
+        "Gissa en min"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2026-12-31T23:22:26Z",
+  "last_updated": "2027-01-01T00:13:48.812263Z",
+  "pushed_at": "2027-01-01T00:43:10Z",
+  "is_new_repo": false,
+  "is_recently_updated": false,
+  "pypi_latest": "0.1.0a3",
+  "pypi_released": "2027-01-01T00:13:48.812263Z",
+  "pypi_latest_released": "2027-01-01T00:13:48.812263Z",
+  "requires_python": ">=3.10",
+  "compat": {
+    "badge_id": "ovos-skill-funny-faces.emkay-voice",
+    "channels": {}
+  }
+}

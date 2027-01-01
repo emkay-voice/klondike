@@ -1,5 +1,5 @@
 {
-  "cursor": 1723,
+  "cursor": 60,
   "attempted": [
     "07jaozin-Venda_ovos_de_pascoa_flask",
     "0xjc65eth-cypher-trading-noncustodial",
@@ -938,6 +938,7 @@
     "TigreGotico-deepmoji-onnx",
     "TigreGotico-desacordo_ortografico",
     "TigreGotico-difficult_dialogs",
+    "TigreGotico-dolerite",
     "TigreGotico-eggscript",
     "TigreGotico-eggsy",
     "TigreGotico-emotion-algebra",
@@ -957,7 +958,6 @@
     "TigreGotico-mediavocab",
     "TigreGotico-ml-notebooks",
     "TigreGotico-mobius",
-    "TigreGotico-my-basalt",
     "TigreGotico-numtag",
     "TigreGotico-nupyml",
     "TigreGotico-o2i-lexicons",
@@ -1285,6 +1285,7 @@
     "emkay-voice-ovos-skill-faces-example",
     "emkay-voice-ovos-skill-fallback-learn",
     "emkay-voice-ovos-skill-four-in-a-row",
+    "emkay-voice-ovos-skill-funny-faces",
     "emkay-voice-ovos-skill-geography",
     "emkay-voice-ovos-skill-geography-practice",
     "emkay-voice-ovos-skill-geometry",
