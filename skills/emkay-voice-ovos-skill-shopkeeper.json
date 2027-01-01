@@ -1,0 +1,120 @@
+{
+  "id": "emkay-voice-ovos-skill-shopkeeper",
+  "skill_id": "ovos-skill-shopkeeper.emkay-voice",
+  "name": "Shopkeeper",
+  "description": "Order at a drive-in by talking, as with a person: several things at once, questions when it is in doubt, second thoughts, and pictures of it all. A demo - nothing is ordered.",
+  "examples": [
+    "open the drive in",
+    "I would like to order a burger",
+    "open the hot dog stand"
+  ],
+  "tags": [
+    "emkay",
+    "demo",
+    "conversation",
+    "ordering",
+    "drive-in"
+  ],
+  "category": "Other",
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-shopkeeper/main/icon.png",
+  "icon_source": "skill.json",
+  "icon_color": null,
+  "source": "https://github.com/emkay-voice/ovos-skill-shopkeeper",
+  "package_name": "ovos-skill-shopkeeper",
+  "pypi_version": null,
+  "license": "Apache-2.0",
+  "archived": false,
+  "author": "emkay-voice",
+  "tier": 2,
+  "component_type": "Skill",
+  "type_group": "Skill",
+  "stars": 0,
+  "forks": 0,
+  "open_issues": 0,
+  "on_pypi": false,
+  "has_release": false,
+  "pipeline": null,
+  "connectivity": null,
+  "requires_api_key": false,
+  "settings_fields": [
+    {
+      "name": "shop",
+      "type": "select",
+      "label": "Shop when none is named"
+    },
+    {
+      "name": "shops_dir",
+      "type": "text",
+      "label": "Folder with your own shops"
+    },
+    {
+      "name": "minutes",
+      "type": "number",
+      "label": "Minutes of silence before the order is forgotten"
+    },
+    {
+      "name": "pictures",
+      "type": "checkbox",
+      "label": "Show pictures"
+    },
+    {
+      "name": "layout",
+      "type": "select",
+      "label": "Screen"
+    }
+  ],
+  "settings": "fields",
+  "gui": "basic",
+  "setup_notes": [],
+  "languages": [
+    "da-dk",
+    "de-de",
+    "en-us",
+    "es-es",
+    "fr-fr"
+  ],
+  "locale_content": {
+    "da-dk": {
+      "name": "Ekspedienten",
+      "description": "Bestil i en drive-in ved at tale, som med et menneske: flere ting p\u00e5 \u00e9n gang, sp\u00f8rgsm\u00e5l ved tvivl, fortrydelser, og billeder af det hele. En demo \u2013 der bestilles ikke noget.",
+      "examples": [
+        "\u00e5bn drive in",
+        "jeg vil gerne bestille en burger",
+        "\u00e5bn p\u00f8lsevognen"
+      ]
+    },
+    "de-de": {
+      "name": "Shopkeeper",
+      "description": "Am Drive-in bestellen, indem man einfach redet, wie mit einem Menschen: mehrere Dinge auf einmal, R\u00fcckfragen bei Zweifeln, Umentscheiden, und Bilder zu allem. Eine Demo \u2013 es wird nichts bestellt.",
+      "examples": [
+        "\u00d6ffne den Drive-in",
+        "Ich m\u00f6chte einen Burger bestellen",
+        "\u00d6ffne den Hotdog-Stand"
+      ]
+    },
+    "es-es": {
+      "name": "Shopkeeper",
+      "description": "Pedir en un drive-in hablando, como con una persona: varias cosas a la vez, preguntas cuando hay dudas, cambios de idea, e im\u00e1genes de todo. Una demo: no se pide nada.",
+      "examples": [
+        "Abre el drive in",
+        "Quiero pedir una hamburguesa",
+        "Abre el puesto de perritos"
+      ]
+    },
+    "fr-fr": {
+      "name": "Shopkeeper",
+      "description": "Commander au drive en parlant, comme avec une personne : plusieurs choses \u00e0 la fois, des questions en cas de doute, des changements d'avis, et des images de tout. Une d\u00e9mo \u2013 rien n'est command\u00e9.",
+      "examples": [
+        "Ouvre le drive",
+        "Je voudrais commander un burger",
+        "Ouvre le stand \u00e0 hot-dogs"
+      ]
+    }
+  },
+  "in_ovos_localize": false,
+  "repo_created_at": "2027-01-01T15:54:24Z",
+  "last_updated": "2027-01-01T17:05:16Z",
+  "pushed_at": "2027-01-01T17:05:16Z",
+  "is_new_repo": false,
+  "is_recently_updated": false
+}

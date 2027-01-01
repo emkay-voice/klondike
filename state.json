@@ -1,5 +1,5 @@
 {
-  "cursor": 60,
+  "cursor": 120,
   "attempted": [
     "07jaozin-Venda_ovos_de_pascoa_flask",
     "0xjc65eth-cypher-trading-noncustodial",
@@ -13,6 +13,7 @@
     "AIIX-ovos-PHAL-plugin-network-manager",
     "AIIX-skill-ovos-homeassistant-vui",
     "Aether-ract-Ovoschereum-3000",
+    "AfonsoMaximino-quinta-dos-ovos",
     "Ahmed69450-ovos-android-arabic-assistant",
     "AmmarBasha2011-apl-ovos_config",
     "AmmarBasha2011-apl-ovos_gui_api_client",
@@ -1347,6 +1348,7 @@
     "emkay-voice-ovos-skill-schedule",
     "emkay-voice-ovos-skill-science-practice",
     "emkay-voice-ovos-skill-science-teacher",
+    "emkay-voice-ovos-skill-shopkeeper",
     "emkay-voice-ovos-skill-snakes-and-ladders",
     "emkay-voice-ovos-skill-space-teacher",
     "emkay-voice-ovos-skill-star-patrol",

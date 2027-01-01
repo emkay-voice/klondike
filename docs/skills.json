@@ -112,7 +112,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.3",
-          "tested_at": "2026-12-29T09:59:58+00:00",
+          "tested_at": "2027-01-01T10:11:21+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -268,12 +268,11 @@
           }
         },
         "alpha": {
-          "label": "\u2713 2/2 golden \u00b7 stops",
+          "label": "\u2713 2/2 golden",
           "state": "pass",
           "level": 3,
-          "stop": "stops",
           "version_tested": "0.2.1",
-          "tested_at": "2026-12-29T10:00:06+00:00",
+          "tested_at": "2027-01-01T10:11:28+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -777,15 +776,15 @@
           }
         },
         "alpha": {
-          "label": "\u2713 loads \u00b7 22/39 golden",
+          "label": "\u2713 loads \u00b7 22/38 golden",
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-30T09:50:58+00:00",
+          "tested_at": "2027-01-01T10:11:36+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 22,
-            "counted": 39
+            "counted": 38
           }
         }
       }
@@ -1076,7 +1075,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T10:00:27+00:00",
+          "tested_at": "2027-01-01T10:11:48+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 4,
@@ -1469,11 +1468,12 @@
           }
         },
         "alpha": {
-          "label": "\u2713 20/21 golden",
+          "label": "\u2713 20/21 golden \u00b7 stops",
           "state": "warn",
           "level": 3,
+          "stop": "stops",
           "version_tested": "0.1.0a12",
-          "tested_at": "2026-12-30T09:51:09+00:00",
+          "tested_at": "2027-01-01T10:11:58+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 20,
@@ -1528,7 +1528,7 @@
     "type_group": "Skill",
     "stars": 2,
     "forks": 6,
-    "open_issues": 92,
+    "open_issues": 107,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -1973,7 +1973,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2023-02-09T21:13:49Z",
     "last_updated": "2025-12-15T00:19:54.660158Z",
-    "pushed_at": "2027-01-01T05:59:26Z",
+    "pushed_at": "2027-01-01T16:58:42Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.14.13a1",
@@ -2002,8 +2002,8 @@
           "label": "\u2713 52/55 golden",
           "state": "warn",
           "level": 3,
-          "version_tested": "0.14.10a1",
-          "tested_at": "2026-12-31T09:50:45+00:00",
+          "version_tested": "0.14.13a1",
+          "tested_at": "2027-01-01T10:12:15+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 52,
@@ -2157,7 +2157,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.2",
-          "tested_at": "2026-12-29T10:07:31+00:00",
+          "tested_at": "2027-01-01T10:18:43+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -2257,11 +2257,12 @@
           }
         },
         "alpha": {
-          "label": "\u2713 2/2 golden",
+          "label": "\u2713 2/2 golden \u00b7 stops",
           "state": "pass",
           "level": 3,
+          "stop": "stops",
           "version_tested": "0.2.2",
-          "tested_at": "2026-12-29T10:07:44+00:00",
+          "tested_at": "2027-01-01T10:18:53+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -2549,7 +2550,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.14.1a2",
-          "tested_at": "2026-12-29T09:59:49+00:00",
+          "tested_at": "2027-01-01T10:11:35+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 0,
@@ -2964,14 +2965,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 loads \u00b7 0/2 golden",
-          "state": "warn",
-          "level": 2,
+          "label": "\u2713 2/2 golden",
+          "state": "pass",
+          "level": 3,
           "version_tested": "0.2.1",
-          "tested_at": "2026-12-29T09:59:58+00:00",
+          "tested_at": "2027-01-01T10:11:41+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 0,
+            "hit": 2,
             "counted": 2
           }
         }
@@ -3187,7 +3188,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.1.0a1",
-          "tested_at": "2026-12-29T10:00:07+00:00",
+          "tested_at": "2027-01-01T10:11:46+00:00",
           "channel_pinned": true
         }
       }
@@ -3489,7 +3490,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.2a9",
-          "tested_at": "2026-12-29T10:00:20+00:00",
+          "tested_at": "2027-01-01T10:11:55+00:00",
           "channel_pinned": true
         }
       }
@@ -3728,7 +3729,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T10:00:54+00:00",
+          "tested_at": "2027-01-01T10:12:19+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 12,
@@ -4194,7 +4195,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:01:06+00:00",
+          "tested_at": "2027-01-01T10:12:28+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -4421,7 +4422,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.2.2",
-          "tested_at": "2026-12-29T10:01:18+00:00",
+          "tested_at": "2027-01-01T10:12:36+00:00",
           "channel_pinned": false
         }
       }
@@ -4762,7 +4763,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.0a7",
-          "tested_at": "2026-12-29T10:01:27+00:00",
+          "tested_at": "2027-01-01T10:12:41+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 0,
@@ -5097,7 +5098,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a7",
-          "tested_at": "2026-12-29T09:59:54+00:00",
+          "tested_at": "2027-01-01T10:11:02+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 12,
@@ -5431,7 +5432,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T10:00:05+00:00",
+          "tested_at": "2027-01-01T10:11:15+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 29,
@@ -5732,7 +5733,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a2",
-          "tested_at": "2026-12-29T10:00:29+00:00",
+          "tested_at": "2027-01-01T10:11:38+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 8,
@@ -5962,7 +5963,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T10:00:38+00:00",
+          "tested_at": "2027-01-01T10:11:48+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 16,
@@ -6221,7 +6222,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.4.2a1",
-          "tested_at": "2026-12-29T10:00:47+00:00",
+          "tested_at": "2027-01-01T10:11:58+00:00",
           "channel_pinned": true
         }
       }
@@ -6676,7 +6677,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:00:56+00:00",
+          "tested_at": "2027-01-01T10:12:08+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -6986,7 +6987,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:01:04+00:00",
+          "tested_at": "2027-01-01T10:12:17+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -7029,7 +7030,7 @@
     "type_group": "Tool",
     "stars": 4,
     "forks": 8,
-    "open_issues": 725,
+    "open_issues": 730,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -7117,7 +7118,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2026-07-21T15:18:36Z",
     "last_updated": "2026-08-18T01:05:04.751128Z",
-    "pushed_at": "2027-01-01T06:41:10Z",
+    "pushed_at": "2027-01-01T17:05:06Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.94.36a1",
@@ -7675,7 +7676,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:01:12+00:00",
+          "tested_at": "2027-01-01T10:12:26+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -8015,7 +8016,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-30T09:56:37+00:00",
+          "tested_at": "2027-01-01T10:11:13+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 14,
@@ -8212,7 +8213,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.4a3",
-          "tested_at": "2026-12-29T10:00:02+00:00",
+          "tested_at": "2027-01-01T10:11:30+00:00",
           "channel_pinned": true
         }
       }
@@ -8649,24 +8650,24 @@
           "label": "not supported",
           "state": "unsupported",
           "level": 1,
-          "version_tested": "0.5.1",
-          "tested_at": "2026-12-31T09:51:58+00:00",
+          "version_tested": "0.5.2",
+          "tested_at": "2027-01-01T11:15:06+00:00",
           "channel_pinned": false
         },
         "testing": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.5.1",
-          "tested_at": "2026-12-31T09:50:47+00:00",
+          "version_tested": "0.5.2",
+          "tested_at": "2027-01-01T11:14:44+00:00",
           "channel_pinned": false
         },
         "alpha": {
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "0.5.1",
-          "tested_at": "2026-12-31T09:58:52+00:00",
+          "version_tested": "0.5.2",
+          "tested_at": "2027-01-01T10:11:41+00:00",
           "channel_pinned": false
         }
       }
@@ -8937,7 +8938,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.9.0a3",
-          "tested_at": "2026-12-29T10:00:23+00:00",
+          "tested_at": "2027-01-01T10:11:47+00:00",
           "channel_pinned": true
         }
       }
@@ -9231,7 +9232,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a1",
-          "tested_at": "2026-12-29T10:00:33+00:00",
+          "tested_at": "2027-01-01T10:11:57+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 7,
@@ -9631,7 +9632,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a10",
-          "tested_at": "2026-12-30T09:56:48+00:00",
+          "tested_at": "2027-01-01T10:12:07+00:00",
           "channel_pinned": false
         }
       }
@@ -9938,12 +9939,16 @@
           }
         },
         "alpha": {
-          "label": "\u2713 loads",
+          "label": "\u2713 18/18 golden",
           "state": "pass",
-          "level": 2,
+          "level": 3,
           "version_tested": "0.1.0a8",
-          "tested_at": "2026-12-30T09:57:00+00:00",
-          "channel_pinned": false
+          "tested_at": "2027-01-01T10:12:21+00:00",
+          "channel_pinned": false,
+          "golden": {
+            "hit": 18,
+            "counted": 18
+          }
         }
       }
     }
@@ -10045,7 +10050,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.2.2",
-          "tested_at": "2026-12-29T10:01:12+00:00",
+          "tested_at": "2027-01-01T10:12:35+00:00",
           "channel_pinned": false
         }
       }
@@ -10468,12 +10473,16 @@
           "channel_pinned": false
         },
         "alpha": {
-          "label": "\u2713 loads",
-          "state": "pass",
-          "level": 2,
+          "label": "\u2713 7/8 golden",
+          "state": "warn",
+          "level": 3,
           "version_tested": "0.2.3",
-          "tested_at": "2026-12-30T09:57:12+00:00",
-          "channel_pinned": false
+          "tested_at": "2027-01-01T10:11:22+00:00",
+          "channel_pinned": false,
+          "golden": {
+            "hit": 7,
+            "counted": 8
+          }
         }
       }
     }
@@ -11200,14 +11209,14 @@
           "channel_pinned": true
         },
         "alpha": {
-          "label": "\u2713 loads \u00b7 2/5 golden",
+          "label": "\u2713 4/5 golden",
           "state": "warn",
-          "level": 2,
+          "level": 3,
           "version_tested": "1.14.14a1",
-          "tested_at": "2026-12-29T09:59:41+00:00",
+          "tested_at": "2027-01-01T10:11:37+00:00",
           "channel_pinned": true,
           "golden": {
-            "hit": 2,
+            "hit": 4,
             "counted": 5
           }
         }
@@ -11500,7 +11509,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.0a5",
-          "tested_at": "2026-12-29T10:00:59+00:00",
+          "tested_at": "2027-01-01T10:14:07+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 11,
@@ -11865,7 +11874,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.9.1a2",
-          "tested_at": "2026-12-29T10:01:09+00:00",
+          "tested_at": "2027-01-01T10:14:24+00:00",
           "channel_pinned": true
         }
       }
@@ -12113,7 +12122,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.2a2",
-          "tested_at": "2026-12-29T10:01:20+00:00",
+          "tested_at": "2027-01-01T10:14:40+00:00",
           "channel_pinned": true
         }
       }
@@ -12358,7 +12367,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.4",
-          "tested_at": "2026-12-29T10:02:00+00:00",
+          "tested_at": "2027-01-01T10:15:49+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 0,
@@ -12459,7 +12468,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "1.0.0",
-          "tested_at": "2026-12-29T10:02:07+00:00",
+          "tested_at": "2027-01-01T10:15:58+00:00",
           "channel_pinned": false
         }
       }
@@ -12870,7 +12879,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T10:02:13+00:00",
+          "tested_at": "2027-01-01T10:16:07+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 34,
@@ -13288,7 +13297,7 @@
     "type_group": "Infrastructure",
     "stars": 8,
     "forks": 2,
-    "open_issues": 42,
+    "open_issues": 43,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -13317,8 +13326,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-14T19:56:56Z",
-    "last_updated": "2026-12-31T19:18:02Z",
-    "pushed_at": "2026-12-31T19:18:02Z",
+    "last_updated": "2027-01-01T12:20:37Z",
+    "pushed_at": "2027-01-01T12:20:37Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -13759,14 +13768,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 17/17 golden",
-          "state": "pass",
+          "label": "\u2713 16/17 golden",
+          "state": "warn",
           "level": 3,
           "version_tested": "0.1.0a2",
-          "tested_at": "2026-12-31T09:58:58+00:00",
+          "tested_at": "2027-01-01T10:12:01+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 17,
+            "hit": 16,
             "counted": 17
           }
         }
@@ -14019,7 +14028,7 @@
     "type_group": "Infrastructure",
     "stars": 1,
     "forks": 0,
-    "open_issues": 17,
+    "open_issues": 19,
     "on_pypi": false,
     "has_release": true,
     "pipeline": null,
@@ -14048,8 +14057,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-16T16:44:24Z",
-    "last_updated": "2026-12-31T22:09:43Z",
-    "pushed_at": "2026-12-31T22:09:43Z",
+    "last_updated": "2027-01-01T14:59:54Z",
+    "pushed_at": "2027-01-01T14:59:54Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -14129,7 +14138,7 @@
     "type_group": "Tool",
     "stars": 0,
     "forks": 1,
-    "open_issues": 16,
+    "open_issues": 15,
     "on_pypi": false,
     "has_release": false,
     "pipeline": null,
@@ -14158,8 +14167,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-11-17T15:34:56Z",
-    "last_updated": "2026-12-31T13:51:08Z",
-    "pushed_at": "2026-12-31T13:51:08Z",
+    "last_updated": "2027-01-01T14:10:09Z",
+    "pushed_at": "2027-01-01T14:10:09Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -14794,7 +14803,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.4",
-          "tested_at": "2026-12-29T09:59:29+00:00",
+          "tested_at": "2027-01-01T10:12:13+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 14,
@@ -15170,7 +15179,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "1.1.0",
-          "tested_at": "2026-12-29T09:59:40+00:00",
+          "tested_at": "2027-01-01T10:12:27+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 14,
@@ -15432,7 +15441,7 @@
           "state": "unsupported",
           "level": 1,
           "version_tested": "0.9.5a2",
-          "tested_at": "2026-12-29T09:59:51+00:00",
+          "tested_at": "2027-01-01T10:12:40+00:00",
           "channel_pinned": true
         }
       }
@@ -15719,12 +15728,11 @@
           }
         },
         "alpha": {
-          "label": "\u2713 3/3 golden \u00b7 stops",
+          "label": "\u2713 3/3 golden",
           "state": "pass",
           "level": 3,
-          "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:14:59+00:00",
+          "tested_at": "2027-01-01T10:27:49+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -16310,7 +16318,39 @@
     "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-skill-funny-faces.emkay-voice",
-      "channels": {}
+      "channels": {
+        "stable": {
+          "label": "\u2717 doesn't install",
+          "state": "fail",
+          "level": 0,
+          "tested_at": "2027-01-01T11:15:09+00:00",
+          "channel_pinned": false
+        },
+        "testing": {
+          "label": "\u2713 18/19 golden",
+          "state": "warn",
+          "level": 3,
+          "version_tested": "0.1.0a3",
+          "tested_at": "2027-01-01T11:14:49+00:00",
+          "channel_pinned": false,
+          "golden": {
+            "hit": 18,
+            "counted": 19
+          }
+        },
+        "alpha": {
+          "label": "\u2713 19/19 golden",
+          "state": "pass",
+          "level": 3,
+          "version_tested": "0.1.0a3",
+          "tested_at": "2027-01-01T10:28:00+00:00",
+          "channel_pinned": false,
+          "golden": {
+            "hit": 19,
+            "counted": 19
+          }
+        }
+      }
     }
   },
   {
@@ -16585,7 +16625,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T10:15:11+00:00",
+          "tested_at": "2027-01-01T10:28:14+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 13,
@@ -16861,12 +16901,11 @@
           }
         },
         "alpha": {
-          "label": "\u2713 14/14 golden \u00b7 stops",
+          "label": "\u2713 14/14 golden",
           "state": "pass",
           "level": 3,
-          "stop": "stops",
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T10:15:23+00:00",
+          "tested_at": "2027-01-01T10:28:28+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 14,
@@ -17123,7 +17162,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T10:15:33+00:00",
+          "tested_at": "2027-01-01T10:11:26+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 11,
@@ -17392,16 +17431,15 @@
           }
         },
         "alpha": {
-          "label": "\u2713 10/10 golden \u00b7 stops",
+          "label": "\u2713 12/12 golden",
           "state": "pass",
           "level": 3,
-          "stop": "stops",
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T10:15:46+00:00",
+          "tested_at": "2027-01-01T10:11:39+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 10,
-            "counted": 10
+            "hit": 12,
+            "counted": 12
           }
         }
       }
@@ -17560,7 +17598,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.2",
-          "tested_at": "2026-12-29T09:59:38+00:00",
+          "tested_at": "2027-01-01T10:11:49+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -17836,7 +17874,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T09:59:48+00:00",
+          "tested_at": "2027-01-01T10:12:00+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 21,
@@ -18087,7 +18125,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "1.0.3",
-          "tested_at": "2026-12-29T09:59:59+00:00",
+          "tested_at": "2027-01-01T10:12:10+00:00",
           "channel_pinned": false
         }
       }
@@ -18456,7 +18494,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T10:00:06+00:00",
+          "tested_at": "2027-01-01T10:12:17+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 18,
@@ -18593,8 +18631,8 @@
     "archived": false,
     "author": "JarbasHiveMind",
     "tier": 1,
-    "component_type": "Tool",
-    "type_group": "Tool",
+    "component_type": "HiveMind Plugin",
+    "type_group": "Plugin",
     "stars": 0,
     "forks": 1,
     "open_issues": 9,
@@ -21070,7 +21108,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.0.3",
-          "tested_at": "2026-12-29T10:00:20+00:00",
+          "tested_at": "2027-01-01T10:12:31+00:00",
           "channel_pinned": false
         }
       }
@@ -21352,7 +21390,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.7",
-          "tested_at": "2026-12-29T10:00:31+00:00",
+          "tested_at": "2027-01-01T10:12:42+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 33,
@@ -21577,7 +21615,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-29T10:00:46+00:00",
+          "tested_at": "2027-01-01T10:11:15+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -21733,7 +21771,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.2",
-          "tested_at": "2026-12-29T10:00:57+00:00",
+          "tested_at": "2027-01-01T10:11:24+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -22081,7 +22119,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.0",
-          "tested_at": "2026-12-29T09:59:54+00:00",
+          "tested_at": "2027-01-01T10:11:31+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 18,
@@ -22409,7 +22447,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.1",
-          "tested_at": "2026-12-29T10:00:06+00:00",
+          "tested_at": "2027-01-01T10:11:40+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 29,
@@ -22805,7 +22843,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.13",
-          "tested_at": "2026-12-29T10:00:25+00:00",
+          "tested_at": "2027-01-01T10:11:53+00:00",
           "channel_pinned": false
         }
       }
@@ -23095,7 +23133,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.6.0",
-          "tested_at": "2026-12-29T10:00:42+00:00",
+          "tested_at": "2027-01-01T10:12:07+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 11,
@@ -23474,7 +23512,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.9.1a1",
-          "tested_at": "2026-12-29T10:00:58+00:00",
+          "tested_at": "2027-01-01T10:12:20+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 1,
@@ -23814,7 +23852,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.3.6",
-          "tested_at": "2026-12-29T10:01:20+00:00",
+          "tested_at": "2027-01-01T10:12:39+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -24095,7 +24133,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.3.1a3",
-          "tested_at": "2026-12-29T10:01:37+00:00",
+          "tested_at": "2027-01-01T10:11:20+00:00",
           "channel_pinned": true
         }
       }
@@ -24451,7 +24489,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.27.0a2",
-          "tested_at": "2026-12-29T10:01:54+00:00",
+          "tested_at": "2027-01-01T10:11:36+00:00",
           "channel_pinned": true
         }
       }
@@ -24586,7 +24624,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.4.0",
-          "tested_at": "2026-12-31T09:59:08+00:00",
+          "tested_at": "2027-01-01T10:11:52+00:00",
           "channel_pinned": false
         }
       }
@@ -24880,7 +24918,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T09:59:42+00:00",
+          "tested_at": "2027-01-01T10:12:01+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -25124,7 +25162,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.2.9",
-          "tested_at": "2026-12-29T09:59:52+00:00",
+          "tested_at": "2027-01-01T10:12:12+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -25586,7 +25624,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0a1",
-          "tested_at": "2026-12-29T10:00:04+00:00",
+          "tested_at": "2027-01-01T10:12:26+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 6,
@@ -25677,7 +25715,7 @@
           "state": "fail",
           "level": 1,
           "version_tested": "1.6.0",
-          "tested_at": "2026-12-31T09:59:15+00:00",
+          "tested_at": "2027-01-01T10:12:40+00:00",
           "channel_pinned": false
         }
       }
@@ -25731,8 +25769,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-08-18T20:54:26Z",
-    "last_updated": "2026-12-31T21:33:22Z",
-    "pushed_at": "2026-12-31T21:33:22Z",
+    "last_updated": "2027-01-01T14:18:49Z",
+    "pushed_at": "2027-01-01T14:18:49Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -26063,7 +26101,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:00:16+00:00",
+          "tested_at": "2027-01-01T10:12:51+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 40,
@@ -26364,12 +26402,16 @@
           "channel_pinned": false
         },
         "alpha": {
-          "label": "\u2713 loads",
+          "label": "\u2713 5/5 golden",
           "state": "pass",
-          "level": 2,
+          "level": 3,
           "version_tested": "0.1.0a12",
-          "tested_at": "2026-12-30T09:57:23+00:00",
-          "channel_pinned": false
+          "tested_at": "2027-01-01T10:37:29+00:00",
+          "channel_pinned": false,
+          "golden": {
+            "hit": 5,
+            "counted": 5
+          }
         }
       }
     }
@@ -26660,7 +26702,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:00:44+00:00",
+          "tested_at": "2027-01-01T10:37:48+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 8,
@@ -26804,7 +26846,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-31T09:59:23+00:00",
+          "tested_at": "2027-01-01T10:37:58+00:00",
           "channel_pinned": false
         }
       }
@@ -27420,7 +27462,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.3",
-          "tested_at": "2026-12-29T10:00:54+00:00",
+          "tested_at": "2027-01-01T10:38:05+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -27961,7 +28003,7 @@
           "state": "fail",
           "level": 1,
           "version_tested": "0.0.1",
-          "tested_at": "2026-12-29T10:01:04+00:00",
+          "tested_at": "2027-01-01T10:38:15+00:00",
           "channel_pinned": false
         }
       }
@@ -28354,16 +28396,16 @@
           }
         },
         "alpha": {
-          "label": "\u2713 32/33 golden \u00b7 stops",
+          "label": "\u2713 30/31 golden \u00b7 stops",
           "state": "warn",
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T09:59:49+00:00",
+          "tested_at": "2027-01-01T10:38:22+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 32,
-            "counted": 33
+            "hit": 30,
+            "counted": 31
           }
         }
       }
@@ -28670,7 +28712,7 @@
           "state": "fail",
           "level": 1,
           "version_tested": "0.1.0a58",
-          "tested_at": "2026-12-30T09:51:26+00:00",
+          "tested_at": "2027-01-01T10:38:36+00:00",
           "channel_pinned": false
         }
       }
@@ -28851,7 +28893,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.0.5",
-          "tested_at": "2026-12-29T10:00:17+00:00",
+          "tested_at": "2027-01-01T10:38:44+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 4,
@@ -29147,7 +29189,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:00:29+00:00",
+          "tested_at": "2027-01-01T10:38:48+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -29446,7 +29488,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.1",
-          "tested_at": "2026-12-29T10:00:40+00:00",
+          "tested_at": "2027-01-01T10:39:00+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 12,
@@ -29566,14 +29608,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 3/3 golden",
-          "state": "pass",
-          "level": 3,
+          "label": "\u2713 loads \u00b7 2/3 golden",
+          "state": "warn",
+          "level": 2,
           "version_tested": "0.2.4",
-          "tested_at": "2026-12-29T10:00:53+00:00",
+          "tested_at": "2027-01-01T10:39:12+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 3,
+            "hit": 2,
             "counted": 3
           }
         }
@@ -29918,7 +29960,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.7.7a1",
-          "tested_at": "2026-12-29T10:01:04+00:00",
+          "tested_at": "2027-01-01T10:39:24+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 96,
@@ -30426,7 +30468,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.2.2",
-          "tested_at": "2026-12-30T09:51:35+00:00",
+          "tested_at": "2027-01-01T10:40:01+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 7,
@@ -30649,7 +30691,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T10:25:36+00:00",
+          "tested_at": "2027-01-01T10:40:23+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 7,
@@ -30907,7 +30949,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a1",
-          "tested_at": "2026-12-29T10:25:45+00:00",
+          "tested_at": "2027-01-01T10:40:34+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 36,
@@ -31403,7 +31445,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.12.4a2",
-          "tested_at": "2026-12-29T10:25:58+00:00",
+          "tested_at": "2027-01-01T10:40:52+00:00",
           "channel_pinned": true
         }
       }
@@ -31524,7 +31566,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.3",
-          "tested_at": "2026-12-29T10:26:07+00:00",
+          "tested_at": "2027-01-01T10:42:22+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -31610,7 +31652,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-31T09:59:30+00:00",
+          "tested_at": "2027-01-01T10:42:30+00:00",
           "channel_pinned": false
         }
       }
@@ -33904,7 +33946,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:26:15+00:00",
+          "tested_at": "2027-01-01T10:42:35+00:00",
           "channel_pinned": false
         }
       }
@@ -33997,7 +34039,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:26:18+00:00",
+          "tested_at": "2027-01-01T10:42:37+00:00",
           "channel_pinned": false
         }
       }
@@ -34075,7 +34117,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:26:19+00:00",
+          "tested_at": "2027-01-01T10:42:38+00:00",
           "channel_pinned": false
         }
       }
@@ -34148,7 +34190,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:26:21+00:00",
+          "tested_at": "2027-01-01T10:42:40+00:00",
           "channel_pinned": false
         }
       }
@@ -34224,7 +34266,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:26:58+00:00",
+          "tested_at": "2027-01-01T10:42:43+00:00",
           "channel_pinned": false
         }
       }
@@ -34301,7 +34343,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:27:00+00:00",
+          "tested_at": "2027-01-01T10:42:45+00:00",
           "channel_pinned": false
         }
       }
@@ -34407,7 +34449,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:59:36+00:00",
+          "tested_at": "2027-01-01T10:45:00+00:00",
           "channel_pinned": false
         }
       }
@@ -34482,7 +34524,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:50:53+00:00",
+          "tested_at": "2027-01-01T10:45:03+00:00",
           "channel_pinned": false
         }
       }
@@ -34557,7 +34599,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:27:02+00:00",
+          "tested_at": "2027-01-01T10:45:06+00:00",
           "channel_pinned": false
         }
       }
@@ -34655,7 +34697,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:50:58+00:00",
+          "tested_at": "2027-01-01T10:45:14+00:00",
           "channel_pinned": false
         }
       }
@@ -34731,7 +34773,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:27:09+00:00",
+          "tested_at": "2027-01-01T10:45:17+00:00",
           "channel_pinned": false
         }
       }
@@ -34806,7 +34848,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:51:02+00:00",
+          "tested_at": "2027-01-01T10:45:20+00:00",
           "channel_pinned": false
         }
       }
@@ -34894,7 +34936,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:51:06+00:00",
+          "tested_at": "2027-01-01T10:45:23+00:00",
           "channel_pinned": false
         }
       }
@@ -34971,7 +35013,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:27:11+00:00",
+          "tested_at": "2027-01-01T10:45:26+00:00",
           "channel_pinned": false
         }
       }
@@ -35056,7 +35098,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:27:13+00:00",
+          "tested_at": "2027-01-01T10:45:11+00:00",
           "channel_pinned": false
         }
       }
@@ -35145,7 +35187,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:51:10+00:00",
+          "tested_at": "2027-01-01T10:45:15+00:00",
           "channel_pinned": false
         }
       }
@@ -37486,7 +37528,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.4.12a1",
-          "tested_at": "2026-12-29T10:27:15+00:00",
+          "tested_at": "2027-01-01T10:45:19+00:00",
           "channel_pinned": true
         }
       }
@@ -37522,7 +37564,7 @@
     "type_group": "Infrastructure",
     "stars": 0,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 19,
     "on_pypi": false,
     "has_release": false,
     "pipeline": null,
@@ -37536,8 +37578,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-23T00:49:12Z",
-    "last_updated": "2026-12-31T05:21:25Z",
-    "pushed_at": "2026-12-31T05:21:25Z",
+    "last_updated": "2027-01-01T15:26:44Z",
+    "pushed_at": "2027-01-01T15:26:44Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -37798,7 +37840,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.6.5a1",
-          "tested_at": "2026-12-29T10:27:24+00:00",
+          "tested_at": "2027-01-01T10:45:31+00:00",
           "channel_pinned": true
         }
       }
@@ -38024,7 +38066,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.3",
-          "tested_at": "2026-12-29T10:28:37+00:00",
+          "tested_at": "2027-01-01T10:45:44+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 1,
@@ -38279,7 +38321,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.8",
-          "tested_at": "2026-12-29T10:28:46+00:00",
+          "tested_at": "2027-01-01T10:45:53+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -38423,7 +38465,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.6.12a1",
-          "tested_at": "2026-12-29T10:28:55+00:00",
+          "tested_at": "2027-01-01T10:46:00+00:00",
           "channel_pinned": true
         }
       }
@@ -38630,7 +38672,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.2.1",
-          "tested_at": "2026-12-29T10:29:03+00:00",
+          "tested_at": "2027-01-01T10:46:07+00:00",
           "channel_pinned": false
         }
       }
@@ -39201,7 +39243,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
-    "open_issues": 5,
+    "open_issues": 4,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -39225,7 +39267,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2023-05-04T15:42:18Z",
     "last_updated": "2026-01-09T06:21:49.743518Z",
-    "pushed_at": "2026-12-30T22:14:44Z",
+    "pushed_at": "2027-01-01T17:05:19Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.4a2",
@@ -40515,7 +40557,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.1.21a3",
-          "tested_at": "2026-12-29T10:29:12+00:00",
+          "tested_at": "2027-01-01T10:45:32+00:00",
           "channel_pinned": true
         }
       }
@@ -40893,8 +40935,8 @@
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "version_tested": "3.8.1a2",
-          "tested_at": "2026-12-29T10:29:20+00:00",
+          "version_tested": "3.8.1a3",
+          "tested_at": "2027-01-01T10:45:37+00:00",
           "channel_pinned": true
         }
       }
@@ -42105,7 +42147,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.0.3",
-          "tested_at": "2026-12-31T09:51:15+00:00",
+          "tested_at": "2027-01-01T10:45:43+00:00",
           "channel_pinned": false
         }
       }
@@ -42612,8 +42654,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-24T21:23:52Z",
-    "last_updated": "2026-12-30T18:07:48Z",
-    "pushed_at": "2026-12-30T18:07:48Z",
+    "last_updated": "2027-01-01T12:57:23Z",
+    "pushed_at": "2027-01-01T12:57:23Z",
     "is_new_repo": true,
     "is_recently_updated": false
   },
@@ -42788,7 +42830,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:29:32+00:00",
+          "tested_at": "2027-01-01T10:45:48+00:00",
           "channel_pinned": false
         }
       }
@@ -42869,7 +42911,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:51:24+00:00",
+          "tested_at": "2027-01-01T10:45:50+00:00",
           "channel_pinned": false
         }
       }
@@ -42965,7 +43007,7 @@
           "state": "unsupported",
           "level": 1,
           "version_tested": "0.0.3",
-          "tested_at": "2026-12-29T10:31:15+00:00",
+          "tested_at": "2027-01-01T10:45:51+00:00",
           "channel_pinned": false
         }
       }
@@ -43706,8 +43748,8 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2023-11-07T20:31:20Z",
-    "last_updated": "2026-12-31T21:51:33Z",
-    "pushed_at": "2026-12-31T21:51:33Z",
+    "last_updated": "2027-01-01T17:19:58Z",
+    "pushed_at": "2027-01-01T17:19:58Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -44633,7 +44675,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.5.3a2",
-          "tested_at": "2026-12-29T10:31:22+00:00",
+          "tested_at": "2027-01-01T10:45:57+00:00",
           "channel_pinned": false
         }
       }
@@ -47887,7 +47929,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.6.14a2",
-          "tested_at": "2026-12-29T10:31:31+00:00",
+          "tested_at": "2027-01-01T10:46:05+00:00",
           "channel_pinned": true
         }
       }
@@ -48464,7 +48506,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "2.3.9a2",
-          "tested_at": "2026-12-29T10:31:38+00:00",
+          "tested_at": "2027-01-01T10:45:31+00:00",
           "channel_pinned": true
         }
       }
@@ -48618,7 +48660,7 @@
     "icon_color": "#4A148C",
     "source": "https://github.com/emkay-voice/ovos-people-plugin",
     "package_name": "ovos-people-plugin",
-    "pypi_version": "0.1.0a6",
+    "pypi_version": "0.1.0a7",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -48627,7 +48669,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
-    "open_issues": 4,
+    "open_issues": 3,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -48656,13 +48698,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-28T02:00:03Z",
-    "last_updated": "2026-12-29T19:10:02.091394Z",
-    "pushed_at": "2026-12-31T12:38:46Z",
+    "last_updated": "2027-01-01T14:08:21.243732Z",
+    "pushed_at": "2027-01-01T14:19:59Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.1.0a6",
-    "pypi_released": "2026-12-29T19:10:02.091394Z",
-    "pypi_latest_released": "2026-12-29T19:10:02.091394Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.1.0a7",
+    "pypi_released": "2027-01-01T14:08:21.243732Z",
+    "pypi_latest_released": "2027-01-01T14:08:21.243732Z",
     "requires_python": ">=3.10",
     "compat": {
       "badge_id": "ovos-people-pipeline-plugin",
@@ -48688,7 +48730,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a6",
-          "tested_at": "2026-12-30T09:51:59+00:00",
+          "tested_at": "2027-01-01T10:45:39+00:00",
           "channel_pinned": false
         }
       }
@@ -50043,7 +50085,7 @@
     "icon_color": "#18BCF2",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-esphome",
     "package_name": "ovos-PHAL-plugin-esphome",
-    "pypi_version": "0.1.0a12",
+    "pypi_version": "0.1.0a13",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -50081,13 +50123,13 @@
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-23T21:20:20Z",
-    "last_updated": "2026-12-31T22:18:26.127951Z",
-    "pushed_at": "2026-12-31T22:17:03Z",
+    "last_updated": "2027-01-01T15:02:39.279630Z",
+    "pushed_at": "2027-01-01T15:01:44Z",
     "is_new_repo": true,
     "is_recently_updated": false,
-    "pypi_latest": "0.1.0a12",
-    "pypi_released": "2026-12-31T22:18:26.127951Z",
-    "pypi_latest_released": "2026-12-31T22:18:26.127951Z",
+    "pypi_latest": "0.1.0a13",
+    "pypi_released": "2027-01-01T15:02:39.279630Z",
+    "pypi_latest_released": "2027-01-01T15:02:39.279630Z",
     "requires_python": ">=3.10"
   },
   {
@@ -51540,7 +51582,7 @@
     "icon_color": "#000000",
     "source": "https://github.com/emkay-voice/ovos-PHAL-plugin-peers",
     "package_name": "ovos-PHAL-plugin-peers",
-    "pypi_version": "0.3.12",
+    "pypi_version": "0.3.13",
     "license": "Apache-2.0",
     "archived": false,
     "author": "emkay-voice",
@@ -51549,7 +51591,7 @@
     "type_group": "Plugin",
     "stars": 0,
     "forks": 0,
-    "open_issues": 2,
+    "open_issues": 1,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -51587,13 +51629,13 @@
     "locale_content": {},
     "in_ovos_localize": true,
     "repo_created_at": "2026-12-03T13:37:34Z",
-    "last_updated": "2026-12-29T19:10:55.769909Z",
-    "pushed_at": "2026-12-31T12:26:20Z",
+    "last_updated": "2027-01-01T14:16:44.376016Z",
+    "pushed_at": "2027-01-01T14:14:33Z",
     "is_new_repo": true,
-    "is_recently_updated": true,
-    "pypi_latest": "0.3.12",
-    "pypi_released": "2026-12-29T19:10:55.769909Z",
-    "pypi_latest_released": "2026-12-29T19:10:55.769909Z",
+    "is_recently_updated": false,
+    "pypi_latest": "0.3.13",
+    "pypi_released": "2027-01-01T14:16:44.376016Z",
+    "pypi_latest_released": "2027-01-01T14:16:44.376016Z",
     "requires_python": ">=3.9"
   },
   {
@@ -53996,7 +54038,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.6",
-          "tested_at": "2026-12-29T10:31:50+00:00",
+          "tested_at": "2027-01-01T10:45:48+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -54538,7 +54580,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.9.1a2",
-          "tested_at": "2026-12-29T10:32:07+00:00",
+          "tested_at": "2027-01-01T10:46:04+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 8,
@@ -54718,7 +54760,7 @@
           "level": 2,
           "stop": "stops",
           "version_tested": "0.7.3a5",
-          "tested_at": "2026-12-29T10:32:16+00:00",
+          "tested_at": "2027-01-01T10:46:17+00:00",
           "channel_pinned": true
         }
       }
@@ -55004,7 +55046,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.2a2",
-          "tested_at": "2026-12-29T10:33:09+00:00",
+          "tested_at": "2027-01-01T10:48:01+00:00",
           "channel_pinned": true
         }
       }
@@ -55851,7 +55893,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.3.2a4",
-          "tested_at": "2026-12-29T10:33:23+00:00",
+          "tested_at": "2027-01-01T10:48:15+00:00",
           "channel_pinned": true
         }
       }
@@ -56369,7 +56411,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:33:32+00:00",
+          "tested_at": "2027-01-01T10:48:24+00:00",
           "channel_pinned": false
         }
       }
@@ -57228,7 +57270,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.6.1a4",
-          "tested_at": "2026-12-29T10:33:37+00:00",
+          "tested_at": "2027-01-01T10:47:20+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 4,
@@ -58099,7 +58141,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T10:33:49+00:00",
+          "tested_at": "2027-01-01T10:47:31+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 15,
@@ -58233,7 +58275,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:34:03+00:00",
+          "tested_at": "2027-01-01T10:47:41+00:00",
           "channel_pinned": true
         }
       }
@@ -58509,7 +58551,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.4",
-          "tested_at": "2026-12-29T10:34:07+00:00",
+          "tested_at": "2027-01-01T10:47:45+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 6,
@@ -59461,7 +59503,7 @@
           "level": 3,
           "stop": "stuck",
           "version_tested": "0.1.4",
-          "tested_at": "2026-12-29T10:34:31+00:00",
+          "tested_at": "2027-01-01T10:48:01+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -60868,7 +60910,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:33:29+00:00",
+          "tested_at": "2027-01-01T10:48:14+00:00",
           "channel_pinned": false
         }
       }
@@ -61280,7 +61322,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "2.0.2a8",
-          "tested_at": "2026-12-29T10:33:33+00:00",
+          "tested_at": "2027-01-01T10:48:17+00:00",
           "channel_pinned": true
         }
       }
@@ -61498,7 +61540,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.4",
-          "tested_at": "2026-12-30T09:52:08+00:00",
+          "tested_at": "2027-01-01T10:48:27+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 9,
@@ -61980,7 +62022,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.2.0",
-          "tested_at": "2026-12-29T10:34:00+00:00",
+          "tested_at": "2027-01-01T10:47:47+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -62578,7 +62620,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.19.3a1",
-          "tested_at": "2026-12-29T10:34:12+00:00",
+          "tested_at": "2027-01-01T10:47:57+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 11,
@@ -62882,7 +62924,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.13.1a2",
-          "tested_at": "2026-12-29T10:34:33+00:00",
+          "tested_at": "2027-01-01T10:48:10+00:00",
           "channel_pinned": true
         }
       }
@@ -63284,7 +63326,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.15.2a2",
-          "tested_at": "2026-12-29T10:34:50+00:00",
+          "tested_at": "2027-01-01T10:48:21+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 5,
@@ -66352,7 +66394,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a61",
-          "tested_at": "2026-12-30T09:52:26+00:00",
+          "tested_at": "2027-01-01T10:48:30+00:00",
           "channel_pinned": false
         }
       }
@@ -72548,7 +72590,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.0.0",
-          "tested_at": "2026-12-31T09:51:28+00:00",
+          "tested_at": "2027-01-01T10:48:35+00:00",
           "channel_pinned": false
         }
       }
@@ -72626,7 +72668,7 @@
           "state": "fail",
           "level": 1,
           "version_tested": "0.2.0",
-          "tested_at": "2026-12-31T09:51:08+00:00",
+          "tested_at": "2027-01-01T10:48:40+00:00",
           "channel_pinned": false
         }
       }
@@ -73169,7 +73211,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.11.3a2",
-          "tested_at": "2026-12-29T10:33:29+00:00",
+          "tested_at": "2027-01-01T10:48:43+00:00",
           "channel_pinned": true
         }
       }
@@ -73415,7 +73457,7 @@
     "type_group": "Plugin",
     "stars": 39,
     "forks": 12,
-    "open_issues": 153,
+    "open_issues": 128,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -73440,7 +73482,7 @@
     "in_ovos_localize": true,
     "repo_created_at": "2025-07-25T02:14:01Z",
     "last_updated": "2026-02-16T00:13:42.228027Z",
-    "pushed_at": "2027-01-01T06:35:55Z",
+    "pushed_at": "2027-01-01T17:06:26Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "15.6.3a1",
@@ -73719,7 +73761,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a3",
-          "tested_at": "2026-12-29T10:33:39+00:00",
+          "tested_at": "2027-01-01T10:48:14+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 13,
@@ -74016,7 +74058,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:33:49+00:00",
+          "tested_at": "2027-01-01T10:48:28+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -74284,14 +74326,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 loads \u00b7 9/12 golden",
+          "label": "\u2713 10/12 golden",
           "state": "warn",
-          "level": 2,
+          "level": 3,
           "version_tested": "0.1.0a11",
-          "tested_at": "2026-12-29T10:33:57+00:00",
+          "tested_at": "2027-01-01T10:48:38+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 9,
+            "hit": 10,
             "counted": 12
           }
         }
@@ -74716,7 +74758,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a2",
-          "tested_at": "2026-12-29T10:34:23+00:00",
+          "tested_at": "2027-01-01T10:49:15+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 27,
@@ -74977,7 +75019,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.7a1",
-          "tested_at": "2026-12-29T10:34:33+00:00",
+          "tested_at": "2027-01-01T10:49:26+00:00",
           "channel_pinned": true
         }
       }
@@ -75205,7 +75247,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.0a17",
-          "tested_at": "2026-12-29T10:34:38+00:00",
+          "tested_at": "2027-01-01T10:49:35+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 15,
@@ -76135,7 +76177,7 @@
           "level": 2,
           "stop": "stops",
           "version_tested": "0.1.0a10",
-          "tested_at": "2026-12-30T09:52:34+00:00",
+          "tested_at": "2027-01-01T10:49:46+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -76408,7 +76450,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.1",
-          "tested_at": "2026-12-29T10:33:31+00:00",
+          "tested_at": "2027-01-01T10:50:02+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -76731,7 +76773,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0a6",
-          "tested_at": "2026-12-30T09:52:55+00:00",
+          "tested_at": "2027-01-01T10:50:08+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -77026,7 +77068,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:33:54+00:00",
+          "tested_at": "2027-01-01T10:50:22+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -77139,7 +77181,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.0.4",
-          "tested_at": "2026-12-29T10:34:03+00:00",
+          "tested_at": "2027-01-01T10:50:32+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 0,
@@ -77456,12 +77498,11 @@
           }
         },
         "alpha": {
-          "label": "\u2713 9/9 golden \u00b7 stops",
+          "label": "\u2713 9/9 golden",
           "state": "pass",
           "level": 3,
-          "stop": "stops",
           "version_tested": "0.1.0a6",
-          "tested_at": "2026-12-30T09:53:14+00:00",
+          "tested_at": "2027-01-01T10:50:41+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 9,
@@ -78542,15 +78583,15 @@
           }
         },
         "alpha": {
-          "label": "\u2713 45/45 golden",
+          "label": "\u2713 42/42 golden",
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T10:34:27+00:00",
+          "tested_at": "2027-01-01T10:50:54+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 45,
-            "counted": 45
+            "hit": 42,
+            "counted": 42
           }
         }
       }
@@ -78840,7 +78881,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0a7",
-          "tested_at": "2026-12-29T10:34:40+00:00",
+          "tested_at": "2027-01-01T10:51:09+00:00",
           "channel_pinned": false
         }
       }
@@ -79122,7 +79163,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.7.1a5",
-          "tested_at": "2026-12-29T10:34:54+00:00",
+          "tested_at": "2027-01-01T10:51:26+00:00",
           "channel_pinned": true
         }
       }
@@ -79169,7 +79210,7 @@
     "type_group": "Tool",
     "stars": 3,
     "forks": 3,
-    "open_issues": 38,
+    "open_issues": 43,
     "on_pypi": true,
     "has_release": true,
     "pipeline": null,
@@ -79184,7 +79225,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-06-10T23:00:15Z",
     "last_updated": "2026-07-21T20:54:59.552923Z",
-    "pushed_at": "2027-01-01T05:34:05Z",
+    "pushed_at": "2027-01-01T17:08:07Z",
     "is_new_repo": false,
     "is_recently_updated": false,
     "pypi_latest": "0.0.4a237",
@@ -79269,6 +79310,126 @@
     "repo_created_at": "2025-08-14T20:06:26Z",
     "last_updated": "2025-08-15T00:39:54Z",
     "pushed_at": "2025-08-15T00:39:54Z",
+    "is_new_repo": false,
+    "is_recently_updated": false
+  },
+  {
+    "id": "emkay-voice-ovos-skill-shopkeeper",
+    "skill_id": "ovos-skill-shopkeeper.emkay-voice",
+    "name": "Shopkeeper",
+    "description": "Order at a drive-in by talking, as with a person: several things at once, questions when it is in doubt, second thoughts, and pictures of it all. A demo - nothing is ordered.",
+    "examples": [
+      "open the drive in",
+      "I would like to order a burger",
+      "open the hot dog stand"
+    ],
+    "tags": [
+      "emkay",
+      "demo",
+      "conversation",
+      "ordering",
+      "drive-in"
+    ],
+    "category": "Other",
+    "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-shopkeeper/main/icon.png",
+    "icon_source": "skill.json",
+    "icon_color": null,
+    "source": "https://github.com/emkay-voice/ovos-skill-shopkeeper",
+    "package_name": "ovos-skill-shopkeeper",
+    "pypi_version": null,
+    "license": "Apache-2.0",
+    "archived": false,
+    "author": "emkay-voice",
+    "tier": 2,
+    "component_type": "Skill",
+    "type_group": "Skill",
+    "stars": 0,
+    "forks": 0,
+    "open_issues": 0,
+    "on_pypi": false,
+    "has_release": false,
+    "pipeline": null,
+    "connectivity": null,
+    "requires_api_key": false,
+    "settings_fields": [
+      {
+        "name": "shop",
+        "type": "select",
+        "label": "Shop when none is named"
+      },
+      {
+        "name": "shops_dir",
+        "type": "text",
+        "label": "Folder with your own shops"
+      },
+      {
+        "name": "minutes",
+        "type": "number",
+        "label": "Minutes of silence before the order is forgotten"
+      },
+      {
+        "name": "pictures",
+        "type": "checkbox",
+        "label": "Show pictures"
+      },
+      {
+        "name": "layout",
+        "type": "select",
+        "label": "Screen"
+      }
+    ],
+    "settings": "fields",
+    "gui": "basic",
+    "setup_notes": [],
+    "languages": [
+      "da-dk",
+      "de-de",
+      "en-us",
+      "es-es",
+      "fr-fr"
+    ],
+    "locale_content": {
+      "da-dk": {
+        "name": "Ekspedienten",
+        "description": "Bestil i en drive-in ved at tale, som med et menneske: flere ting p\u00e5 \u00e9n gang, sp\u00f8rgsm\u00e5l ved tvivl, fortrydelser, og billeder af det hele. En demo \u2013 der bestilles ikke noget.",
+        "examples": [
+          "\u00e5bn drive in",
+          "jeg vil gerne bestille en burger",
+          "\u00e5bn p\u00f8lsevognen"
+        ]
+      },
+      "de-de": {
+        "name": "Shopkeeper",
+        "description": "Am Drive-in bestellen, indem man einfach redet, wie mit einem Menschen: mehrere Dinge auf einmal, R\u00fcckfragen bei Zweifeln, Umentscheiden, und Bilder zu allem. Eine Demo \u2013 es wird nichts bestellt.",
+        "examples": [
+          "\u00d6ffne den Drive-in",
+          "Ich m\u00f6chte einen Burger bestellen",
+          "\u00d6ffne den Hotdog-Stand"
+        ]
+      },
+      "es-es": {
+        "name": "Shopkeeper",
+        "description": "Pedir en un drive-in hablando, como con una persona: varias cosas a la vez, preguntas cuando hay dudas, cambios de idea, e im\u00e1genes de todo. Una demo: no se pide nada.",
+        "examples": [
+          "Abre el drive in",
+          "Quiero pedir una hamburguesa",
+          "Abre el puesto de perritos"
+        ]
+      },
+      "fr-fr": {
+        "name": "Shopkeeper",
+        "description": "Commander au drive en parlant, comme avec une personne : plusieurs choses \u00e0 la fois, des questions en cas de doute, des changements d'avis, et des images de tout. Une d\u00e9mo \u2013 rien n'est command\u00e9.",
+        "examples": [
+          "Ouvre le drive",
+          "Je voudrais commander un burger",
+          "Ouvre le stand \u00e0 hot-dogs"
+        ]
+      }
+    },
+    "in_ovos_localize": false,
+    "repo_created_at": "2027-01-01T15:54:24Z",
+    "last_updated": "2027-01-01T17:05:16Z",
+    "pushed_at": "2027-01-01T17:05:16Z",
     "is_new_repo": false,
     "is_recently_updated": false
   },
@@ -79763,7 +79924,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.2.5",
-          "tested_at": "2026-12-29T10:38:48+00:00",
+          "tested_at": "2027-01-01T10:51:36+00:00",
           "channel_pinned": false
         }
       }
@@ -80130,7 +80291,7 @@
           "level": 2,
           "stop": "stuck",
           "version_tested": "1.4.9",
-          "tested_at": "2026-12-29T10:39:05+00:00",
+          "tested_at": "2027-01-01T11:01:11+00:00",
           "channel_pinned": false
         }
       }
@@ -80474,7 +80635,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:39:46+00:00",
+          "tested_at": "2027-01-01T11:02:23+00:00",
           "channel_pinned": false
         }
       }
@@ -80565,7 +80726,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-31T09:51:13+00:00",
+          "tested_at": "2027-01-01T11:02:27+00:00",
           "channel_pinned": false
         }
       }
@@ -80688,7 +80849,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:39:48+00:00",
+          "tested_at": "2027-01-01T11:02:38+00:00",
           "channel_pinned": false
         }
       }
@@ -80807,7 +80968,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "2.2.5",
-          "tested_at": "2026-12-29T10:39:51+00:00",
+          "tested_at": "2027-01-01T11:02:43+00:00",
           "channel_pinned": false
         }
       }
@@ -80913,7 +81074,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.0.4",
-          "tested_at": "2026-12-29T10:39:58+00:00",
+          "tested_at": "2027-01-01T11:02:52+00:00",
           "channel_pinned": false
         }
       }
@@ -81004,7 +81165,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-31T09:51:25+00:00",
+          "tested_at": "2027-01-01T11:03:06+00:00",
           "channel_pinned": false
         }
       }
@@ -81315,7 +81476,7 @@
           "label": "\u2717 doesn't install",
           "state": "fail",
           "level": 0,
-          "tested_at": "2026-12-29T10:40:08+00:00",
+          "tested_at": "2027-01-01T11:03:10+00:00",
           "channel_pinned": false
         }
       }
@@ -82769,7 +82930,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:40:11+00:00",
+          "tested_at": "2027-01-01T11:05:32+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -82864,7 +83025,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.7a1",
-          "tested_at": "2026-12-29T10:46:07+00:00",
+          "tested_at": "2027-01-01T11:05:41+00:00",
           "channel_pinned": true
         }
       }
@@ -82980,7 +83141,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.0.3",
-          "tested_at": "2026-12-29T10:46:15+00:00",
+          "tested_at": "2027-01-01T11:05:49+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -83396,14 +83557,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 55/55 golden",
-          "state": "pass",
+          "label": "\u2713 54/55 golden",
+          "state": "warn",
           "level": 3,
           "version_tested": "0.1.0a9",
-          "tested_at": "2026-12-30T09:51:20+00:00",
+          "tested_at": "2027-01-01T11:05:57+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 55,
+            "hit": 54,
             "counted": 55
           }
         }
@@ -83705,9 +83866,9 @@
           "label": "\u2713 loads",
           "state": "pass",
           "level": 2,
-          "stop": "stuck",
+          "stop": "keeps_going",
           "version_tested": "0.10.1a2",
-          "tested_at": "2026-12-29T10:46:39+00:00",
+          "tested_at": "2027-01-01T11:06:12+00:00",
           "channel_pinned": true
         }
       }
@@ -83960,7 +84121,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.13.2a4",
-          "tested_at": "2026-12-29T10:46:49+00:00",
+          "tested_at": "2027-01-01T11:06:21+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 10,
@@ -84271,7 +84432,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:46:59+00:00",
+          "tested_at": "2027-01-01T11:06:31+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -84419,7 +84580,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.2.2",
-          "tested_at": "2026-12-29T10:47:08+00:00",
+          "tested_at": "2027-01-01T11:06:40+00:00",
           "channel_pinned": false
         }
       }
@@ -84922,7 +85083,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.5.2a1",
-          "tested_at": "2026-12-29T10:47:15+00:00",
+          "tested_at": "2027-01-01T11:09:26+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 2,
@@ -85189,7 +85350,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.3",
-          "tested_at": "2026-12-29T10:54:30+00:00",
+          "tested_at": "2027-01-01T11:09:47+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 11,
@@ -85435,7 +85596,7 @@
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.0a20",
-          "tested_at": "2026-12-29T10:54:42+00:00",
+          "tested_at": "2027-01-01T11:10:00+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 27,
@@ -85591,7 +85752,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-12T09:45:39Z",
     "last_updated": "2026-12-30T12:38:22.128783Z",
-    "pushed_at": "2026-12-31T13:09:05Z",
+    "pushed_at": "2027-01-01T13:41:28Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a54",
@@ -85764,7 +85925,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.6",
-          "tested_at": "2026-12-29T10:54:56+00:00",
+          "tested_at": "2027-01-01T11:10:17+00:00",
           "channel_pinned": false
         }
       }
@@ -87365,7 +87526,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.0",
-          "tested_at": "2026-12-29T10:55:03+00:00",
+          "tested_at": "2027-01-01T11:10:25+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 8,
@@ -87533,7 +87694,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.10.10a2",
-          "tested_at": "2026-12-29T10:55:11+00:00",
+          "tested_at": "2027-01-01T11:10:34+00:00",
           "channel_pinned": true
         }
       }
@@ -87797,14 +87958,14 @@
           }
         },
         "alpha": {
-          "label": "\u2713 26/27 golden",
+          "label": "\u2713 24/27 golden",
           "state": "warn",
           "level": 3,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-30T09:51:42+00:00",
+          "tested_at": "2027-01-01T11:11:28+00:00",
           "channel_pinned": false,
           "golden": {
-            "hit": 26,
+            "hit": 24,
             "counted": 27
           }
         }
@@ -88092,7 +88253,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.6",
-          "tested_at": "2026-12-29T10:56:08+00:00",
+          "tested_at": "2027-01-01T11:11:41+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 5,
@@ -88338,7 +88499,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.0.4",
-          "tested_at": "2026-12-29T10:56:16+00:00",
+          "tested_at": "2027-01-01T11:13:01+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -88574,7 +88735,7 @@
     "in_ovos_localize": false,
     "repo_created_at": "2026-12-27T15:00:53Z",
     "last_updated": "2026-12-28T17:09:47.437334Z",
-    "pushed_at": "2027-01-01T01:24:40Z",
+    "pushed_at": "2027-01-01T12:48:55Z",
     "is_new_repo": true,
     "is_recently_updated": true,
     "pypi_latest": "0.1.0a2",
@@ -88798,7 +88959,7 @@
           "state": "pass",
           "level": 3,
           "version_tested": "0.1.5",
-          "tested_at": "2026-12-29T11:02:18+00:00",
+          "tested_at": "2027-01-01T11:13:10+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 8,
@@ -89428,7 +89589,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.2.1",
-          "tested_at": "2026-12-29T11:02:32+00:00",
+          "tested_at": "2027-01-01T11:13:24+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -89442,7 +89603,7 @@
     "id": "MohamadKanso-VoiceSafeKit",
     "skill_id": null,
     "name": "VoiceSafeKit",
-    "description": "Catch spoken PII (card numbers, SSNs, emails said out loud) before voice transcripts reach an LLM. Zero deps. Pipecat, LiveKit, Open WebUI, LiteLLM drop-ins.",
+    "description": "Mask private details in call transcripts and audio. Runs locally in Python or your browser.",
     "examples": [],
     "tags": [
       "data-privacy",
@@ -89471,7 +89632,7 @@
     "icon_color": null,
     "source": "https://github.com/MohamadKanso/VoiceSafeKit",
     "package_name": "voicesafekit",
-    "pypi_version": "0.8.3",
+    "pypi_version": "0.9.0",
     "license": "MIT",
     "archived": false,
     "author": "MohamadKanso",
@@ -89489,23 +89650,18 @@
     "settings_fields": [],
     "settings": null,
     "gui": null,
-    "setup_notes": [
-      {
-        "heading": "Install",
-        "content": "python -m pip install --upgrade voicesafekit\nvoicesafekit call --demo"
-      }
-    ],
+    "setup_notes": [],
     "languages": [],
     "locale_content": {},
     "in_ovos_localize": false,
     "repo_created_at": "2026-05-02T13:45:47Z",
-    "last_updated": "2026-12-30T10:28:29.102495Z",
-    "pushed_at": "2026-12-30T20:59:18Z",
+    "last_updated": "2027-01-01T16:56:03.690649Z",
+    "pushed_at": "2027-01-01T16:55:25Z",
     "is_new_repo": false,
     "is_recently_updated": false,
-    "pypi_latest": "0.8.3",
-    "pypi_released": "2026-12-30T10:28:29.102495Z",
-    "pypi_latest_released": "2026-12-30T10:28:29.102495Z",
+    "pypi_latest": "0.9.0",
+    "pypi_released": "2027-01-01T16:56:03.690649Z",
+    "pypi_latest_released": "2027-01-01T16:56:03.690649Z",
     "requires_python": ">=3.10"
   },
   {
@@ -90245,7 +90401,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.13.4a1",
-          "tested_at": "2026-12-29T11:02:39+00:00",
+          "tested_at": "2027-01-01T11:13:31+00:00",
           "channel_pinned": true
         }
       }
@@ -91234,9 +91390,8 @@
           "label": "\u2713 loads \u00b7 11/23 golden",
           "state": "warn",
           "level": 2,
-          "stop": "stops",
           "version_tested": "2.8.1a3",
-          "tested_at": "2026-12-29T11:02:57+00:00",
+          "tested_at": "2027-01-01T11:13:48+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 11,
@@ -91942,7 +92097,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "1.5.23a1",
-          "tested_at": "2026-12-29T11:03:43+00:00",
+          "tested_at": "2027-01-01T11:14:35+00:00",
           "channel_pinned": true
         }
       }
@@ -92051,7 +92206,7 @@
           "level": 2,
           "stop": "stops",
           "version_tested": "0.0.3",
-          "tested_at": "2026-12-29T11:10:17+00:00",
+          "tested_at": "2027-01-01T11:20:55+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 2,
@@ -92191,7 +92346,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.3.0",
-          "tested_at": "2026-12-31T09:51:29+00:00",
+          "tested_at": "2027-01-01T11:21:04+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 0,
@@ -92419,7 +92574,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.1.2",
-          "tested_at": "2026-12-29T11:10:33+00:00",
+          "tested_at": "2027-01-01T11:14:08+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 0,
@@ -92663,7 +92818,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.7.7a2",
-          "tested_at": "2026-12-29T11:03:49+00:00",
+          "tested_at": "2027-01-01T11:14:18+00:00",
           "channel_pinned": true
         }
       }
@@ -92922,7 +93077,7 @@
           "state": "warn",
           "level": 2,
           "version_tested": "0.8.1a2",
-          "tested_at": "2026-12-29T11:04:13+00:00",
+          "tested_at": "2027-01-01T11:14:42+00:00",
           "channel_pinned": true,
           "golden": {
             "hit": 7,
@@ -93437,7 +93592,7 @@
           "level": 3,
           "stop": "stops",
           "version_tested": "0.1.3",
-          "tested_at": "2026-12-29T11:04:25+00:00",
+          "tested_at": "2027-01-01T11:14:55+00:00",
           "channel_pinned": false,
           "golden": {
             "hit": 3,
@@ -93679,7 +93834,7 @@
           "state": "pass",
           "level": 2,
           "version_tested": "0.1.11a1",
-          "tested_at": "2026-12-29T11:04:36+00:00",
+          "tested_at": "2027-01-01T11:15:06+00:00",
           "channel_pinned": true
         }
       }

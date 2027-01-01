@@ -256,14 +256,14 @@
         }
       },
       "alpha": {
-        "label": "\u2713 55/55 golden",
-        "state": "pass",
+        "label": "\u2713 54/55 golden",
+        "state": "warn",
         "level": 3,
         "version_tested": "0.1.0a9",
-        "tested_at": "2026-12-30T09:51:20+00:00",
+        "tested_at": "2027-01-01T11:05:57+00:00",
         "channel_pinned": false,
         "golden": {
-          "hit": 55,
+          "hit": 54,
           "counted": 55
         }
       }

@@ -324,11 +324,12 @@
         }
       },
       "alpha": {
-        "label": "\u2713 20/21 golden",
+        "label": "\u2713 20/21 golden \u00b7 stops",
         "state": "warn",
         "level": 3,
+        "stop": "stops",
         "version_tested": "0.1.0a12",
-        "tested_at": "2026-12-30T09:51:09+00:00",
+        "tested_at": "2027-01-01T10:11:58+00:00",
         "channel_pinned": false,
         "golden": {
           "hit": 20,
