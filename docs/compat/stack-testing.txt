@@ -80,7 +80,7 @@ python-dateutil==2.9.0.post0
 PyYAML==6.0.5
 quebra-frases==0.3.7
 RapidFuzz==3.14.7
-regex==2026.12.32
+regex==2027.1.1
 requests==2.34.2
 rich==13.9.4
 rich-click==1.9.9

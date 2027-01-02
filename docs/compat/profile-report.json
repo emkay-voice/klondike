@@ -1,6 +1,6 @@
 {
  "schema": "ovos-profile-report/1",
- "generated_at": "2027-01-01T14:18:48+00:00",
+ "generated_at": "2027-01-02T13:40:54+00:00",
  "channels": {
   "stable": {
    "run_at": "2026-12-31T13:57:40+00:00",
@@ -1032,7 +1032,7 @@
   },
   "testing": {
    "run_at": "2027-01-01T14:18:48+00:00",
-   "klondike_run_at": "2027-01-01T14:18:48+00:00",
+   "klondike_run_at": "2027-01-02T13:40:54+00:00",
    "pipeline_not_loaded": [
     "ovos-m2v-pipeline-high"
    ],
@@ -1706,10 +1706,10 @@
         }
        },
        "klondike": {
-        "hit": 5,
+        "hit": 3,
         "counted": 5
        },
-       "gold": true,
+       "gold": false,
        "note": "music tool",
        "in_profile": true
       },
@@ -1830,10 +1830,10 @@
         }
        },
        "klondike": {
-        "hit": 3,
+        "hit": 1,
         "counted": 3
        },
-       "gold": true,
+       "gold": false,
        "note": "animal sounds",
        "in_profile": true
       },
@@ -2057,7 +2057,7 @@
       "untested": 0,
       "not_in_store": 7,
       "routes": 3,
-      "gold": 3
+      "gold": 1
      },
      "cumulative": {
       "total": 59,
@@ -2068,14 +2068,14 @@
       "untested": 0,
       "not_in_store": 7,
       "routes": 3,
-      "gold": 3
+      "gold": 1
      }
     }
    ]
   },
   "alpha": {
-   "run_at": "2027-01-01T14:18:48+00:00",
-   "klondike_run_at": "2027-01-01T14:18:48+00:00",
+   "run_at": "2027-01-02T13:40:54+00:00",
+   "klondike_run_at": "2027-01-02T13:40:54+00:00",
    "pipeline_not_loaded": [],
    "constraints_url": "https://raw.githubusercontent.com/OpenVoiceOS/OpenVoiceOS/main/constraints-alpha.txt",
    "profiles": [
@@ -2136,7 +2136,7 @@
        "pipeline_route": {
         "measured": true,
         "reaches": 0,
-        "takes": 7,
+        "takes": 8,
         "examples": [
          {
           "from": "OpenVoiceOS-ovos-skill-date-time",
@@ -2178,15 +2178,15 @@
        "state": "pass",
        "label": "✓ loads",
        "level": 2,
-       "version": "0.38.2a4",
-       "tested_at": "2027-01-01T11:15:15+00:00",
+       "version": "0.38.3a1",
+       "tested_at": "2027-01-02T09:38:58+00:00",
        "golden": null,
        "klondike": null,
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 4,
-        "takes": 4,
+        "reaches": 12,
+        "takes": 8,
         "examples": [
          {
           "from": "emkay-voice-ovos-skill-about-emkay",
@@ -2211,6 +2211,12 @@
           "kind": "baseline",
           "taken_by": "ovos-skill-hello-world.openvoiceos",
           "utterance": "what is hypotenuse"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-reading-teacher",
+          "kind": "baseline",
+          "taken_by": "ovos-skill-dictation.openvoiceos",
+          "utterance": "Let's revise reading words"
          }
         ]
        }
@@ -2229,8 +2235,8 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 26,
-        "takes": 20,
+        "reaches": 35,
+        "takes": 27,
         "examples": [
          {
           "from": "andlo-ovos-skill-rhythm-box",
@@ -2246,19 +2252,19 @@
          },
          {
           "from": "andlo-ovos-skill-rhythm-box",
-          "kind": "hang",
+          "kind": "unhandled",
           "taken_by": null,
           "utterance": "start a rock beat at 100 bpm"
          },
          {
           "from": "andlo-ovos-skill-rhythm-box",
-          "kind": "hang",
+          "kind": "unhandled",
           "taken_by": null,
           "utterance": "start a drum loop"
          },
          {
           "from": "andlo-ovos-skill-rhythm-box",
-          "kind": "hang",
+          "kind": "unhandled",
           "taken_by": null,
           "utterance": "start the beat"
          }
@@ -2279,8 +2285,8 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 715,
-        "takes": 33,
+        "reaches": 958,
+        "takes": 47,
         "examples": [
          {
           "from": "emkay-voice-ovos-skill-about-emkay",
@@ -2330,7 +2336,7 @@
        "pipeline_route": {
         "measured": true,
         "reaches": 0,
-        "takes": 17,
+        "takes": 21,
         "examples": [
          {
           "from": "OpenVoiceOS-ovos-skill-alerts",
@@ -2372,8 +2378,8 @@
        "state": "warn",
        "label": "✓ 52/55 golden",
        "level": 3,
-       "version": "0.14.13a1",
-       "tested_at": "2027-01-01T10:12:15+00:00",
+       "version": "0.14.18a1",
+       "tested_at": "2027-01-02T09:34:04+00:00",
        "golden": {
         "hit": 52,
         "counted": 55,
@@ -2920,8 +2926,8 @@
        "gold": false,
        "pipeline_route": {
         "measured": true,
-        "reaches": 17,
-        "takes": 4,
+        "reaches": 24,
+        "takes": 7,
         "examples": [
          {
           "from": "emkay-voice-ovos-skill-documents",
@@ -2940,6 +2946,18 @@
           "kind": "unhandled",
           "taken_by": null,
           "utterance": "read me a document"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-opds-books",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "read me the book wuthering heights"
+         },
+         {
+          "from": "emkay-voice-ovos-skill-prospector",
+          "kind": "unhandled",
+          "taken_by": null,
+          "utterance": "find a skill for fairy tales"
          }
         ]
        },
