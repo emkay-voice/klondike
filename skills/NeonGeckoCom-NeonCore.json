@@ -18,7 +18,7 @@
   "tier": 3,
   "component_type": "Skill",
   "type_group": "Skill",
-  "stars": 218,
+  "stars": 219,
   "forks": 66,
   "open_issues": 5,
   "on_pypi": false,
@@ -44,5 +44,5 @@
   "last_updated": "2026-12-31T23:26:26Z",
   "pushed_at": "2026-12-31T23:26:26Z",
   "is_new_repo": false,
-  "is_recently_updated": false
+  "is_recently_updated": true
 }

@@ -27,7 +27,7 @@
   "type_group": "Plugin",
   "stars": 39,
   "forks": 12,
-  "open_issues": 134,
+  "open_issues": 129,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -42,20 +42,15 @@
       "content": "pip install --pre phoonnx\n\nphoonnx publishes alpha releases, so you must use the `--pre` flag. Without it, pip installs\nthe last stable release, which does not have the engine registry or most of the features on\nthese pages."
     }
   ],
-  "languages": [
-    "ca",
-    "en",
-    "gl",
-    "pt"
-  ],
+  "languages": [],
   "locale_content": {},
   "in_ovos_localize": true,
   "repo_created_at": "2025-07-25T02:14:01Z",
   "last_updated": "2026-02-16T00:13:42.228027Z",
-  "pushed_at": "2027-01-01T22:34:28Z",
+  "pushed_at": "2027-01-02T06:02:05Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "15.8.1a1",
+  "pypi_latest": "15.11.0a1",
   "pypi_released": "2026-02-16T00:13:42.228027Z",
-  "pypi_latest_released": "2027-01-01T22:17:37.554581Z"
+  "pypi_latest_released": "2027-01-02T05:32:19.303628Z"
 }
