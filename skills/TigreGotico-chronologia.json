@@ -31,7 +31,7 @@
   "type_group": "Tool",
   "stars": 4,
   "forks": 8,
-  "open_issues": 742,
+  "open_issues": 737,
   "on_pypi": true,
   "has_release": true,
   "pipeline": null,
@@ -119,11 +119,11 @@
   "in_ovos_localize": true,
   "repo_created_at": "2026-07-21T15:18:36Z",
   "last_updated": "2026-08-18T01:05:04.751128Z",
-  "pushed_at": "2027-01-02T05:46:41Z",
+  "pushed_at": "2027-01-02T13:37:56Z",
   "is_new_repo": false,
   "is_recently_updated": false,
-  "pypi_latest": "0.94.36a1",
+  "pypi_latest": "0.94.44a5",
   "pypi_released": "2026-08-18T01:05:04.751128Z",
-  "pypi_latest_released": "2026-12-31T22:07:29.848123Z",
+  "pypi_latest_released": "2027-01-02T11:06:21.680127Z",
   "requires_python": ">=3.10"
 }
